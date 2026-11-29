@@ -30,16 +30,16 @@
     {
       "id": "pusula",
       "sprite": "nesneler/atlas_sehir/pusula.png",
-      "x": 0.3,
-      "y": 0.265,
-      "height": 0.0139,
-      "brightness": 0.843,
+      "x": 0.065,
+      "y": 0.4668,
+      "height": 0.0165,
+      "brightness": 0.855,
       "tint": [
-        1.023,
-        0.994,
-        0.983
+        1.089,
+        0.992,
+        0.918
       ],
-      "shadow": 0.29
+      "shadow": 0.3
     },
     {
       "id": "sandal",
@@ -72,30 +72,30 @@
     {
       "id": "gozluk",
       "sprite": "nesneler/atlas_sehir/gozluk.png",
-      "x": 0.865,
-      "y": 0.263,
-      "height": 0.0139,
-      "brightness": 0.993,
+      "x": 0.7,
+      "y": 0.6903,
+      "height": 0.0193,
+      "brightness": 0.841,
       "tint": [
-        1.049,
-        0.998,
-        0.953
+        1.074,
+        0.992,
+        0.934
       ],
-      "shadow": 0.37
+      "shadow": 0.29
     },
     {
       "id": "akcaagac_yapragi",
       "sprite": "nesneler/atlas_sehir/akcaagac_yapragi.png",
-      "x": 0.62,
-      "y": 0.2611,
-      "height": 0.0139,
-      "brightness": 0.969,
+      "x": 0.156,
+      "y": 0.5959,
+      "height": 0.0181,
+      "brightness": 1.005,
       "tint": [
-        1.021,
-        0.995,
-        0.984
+        1.061,
+        0.997,
+        0.943
       ],
-      "shadow": 0.36
+      "shadow": 0.38
     },
     {
       "id": "hokka",
@@ -142,16 +142,16 @@
     {
       "id": "buyutec",
       "sprite": "nesneler/atlas_sehir/buyutec.png",
-      "x": 0.8,
-      "y": 0.5264,
-      "height": 0.0172,
-      "brightness": 0.982,
+      "x": 0.738,
+      "y": 0.7649,
+      "height": 0.0203,
+      "brightness": 0.874,
       "tint": [
-        1.037,
-        0.994,
-        0.969
+        1.065,
+        0.992,
+        0.942
       ],
-      "shadow": 0.37
+      "shadow": 0.31
     },
     {
       "id": "muhur",
@@ -184,16 +184,16 @@
     {
       "id": "kure",
       "sprite": "nesneler/atlas_sehir/kure.png",
-      "x": 0.47,
-      "y": 0.5202,
-      "height": 0.0196,
-      "brightness": 0.962,
+      "x": 0.826,
+      "y": 0.6641,
+      "height": 0.0217,
+      "brightness": 0.897,
       "tint": [
-        1.04,
+        1.083,
         0.993,
-        0.967
+        0.925
       ],
-      "shadow": 0.35
+      "shadow": 0.32
     },
     {
       "id": "sekstant",

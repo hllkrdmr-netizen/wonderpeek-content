@@ -16292,18 +16292,18 @@
       "id": 22,
       "mode": "lantern",
       "thumb": "sahneler/atlas_sehir/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_022.json",
-      "size": 5563961,
+      "size": 5563967,
       "files": [
         {
           "path": "levels/level_lantern_022.json",
-          "size": 7877,
-          "sha256": "84924a04d90928ebca35bb4ae9abd350f95c1620d17f5c5878bfccebea5d3978"
+          "size": 7883,
+          "sha256": "07fc28f8a0a087d8f143d15ec4e34bbccd00738f2ed5ff16b51a4e93470a28f8"
         },
         {
           "path": "sahneler/atlas_sehir/game/lo.webp",
