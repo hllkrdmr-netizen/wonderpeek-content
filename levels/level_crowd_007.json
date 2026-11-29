@@ -16,14 +16,14 @@
     {
       "id": "laleli_kadin",
       "sprite": "nesneler/amsterdam_kanal/laleli_kadin.png",
-      "x": 0.15,
-      "y": 0.308,
-      "height": 0.0639,
-      "brightness": 0.932,
+      "x": 0.138,
+      "y": 0.3155,
+      "height": 0.067,
+      "brightness": 0.933,
       "tint": [
-        1.04,
-        0.989,
-        0.971
+        1.042,
+        0.988,
+        0.97
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -31,39 +31,57 @@
         0.0,
         0.871,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/amsterdam_kanal/look/laleli_kadin.png",
+        "pad": [
+          0.1565,
+          0.0,
+          0.0348,
+          0.1525
+        ]
+      }
     },
     {
       "id": "kaykayli_genc",
       "sprite": "nesneler/amsterdam_kanal/kaykayli_genc.png",
-      "x": 0.82,
-      "y": 0.308,
-      "height": 0.0639,
-      "brightness": 0.951,
+      "x": 0.833,
+      "y": 0.3221,
+      "height": 0.0697,
+      "brightness": 0.94,
       "tint": [
-        1.061,
-        0.98,
-        0.959
+        1.062,
+        0.981,
+        0.957
       ],
-      "shadow": 0.35,
+      "shadow": 0.34,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/amsterdam_kanal/look/kaykayli_genc.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.3077,
+          0.1207
+        ]
+      }
     },
     {
       "id": "akordiyoncu",
       "sprite": "nesneler/amsterdam_kanal/akordiyoncu.png",
-      "x": 0.27,
-      "y": 0.4159,
-      "height": 0.1081,
-      "brightness": 0.921,
+      "x": 0.31,
+      "y": 0.4151,
+      "height": 0.1078,
+      "brightness": 0.917,
       "tint": [
-        1.045,
-        0.991,
-        0.964
+        1.033,
+        0.992,
+        0.975
       ],
       "shadow": 0.33,
       "trayCrop": [
@@ -71,19 +89,28 @@
         0.0,
         0.871,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/amsterdam_kanal/look/akordiyoncu.png",
+        "pad": [
+          0.0919,
+          0.0,
+          0.0919,
+          0.1201
+        ]
+      }
     },
     {
       "id": "peynirli_adam",
       "sprite": "nesneler/amsterdam_kanal/peynirli_adam.png",
-      "x": 0.68,
-      "y": 0.4408,
-      "height": 0.1183,
-      "brightness": 0.953,
+      "x": 0.599,
+      "y": 0.2956,
+      "height": 0.0588,
+      "brightness": 0.958,
       "tint": [
-        1.036,
-        0.987,
-        0.977
+        1.018,
+        0.998,
+        0.985
       ],
       "shadow": 0.35,
       "trayCrop": [
@@ -91,19 +118,28 @@
         0.0,
         0.9586,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/amsterdam_kanal/look/peynirli_adam.png",
+        "pad": [
+          0.0978,
+          0.0,
+          0.1304,
+          0.1531
+        ]
+      }
     },
     {
       "id": "kitapli_adam",
       "sprite": "nesneler/amsterdam_kanal/kitapli_adam.png",
-      "x": 0.33,
-      "y": 0.4574,
-      "height": 0.1251,
-      "brightness": 0.937,
+      "x": 0.369,
+      "y": 0.455,
+      "height": 0.1241,
+      "brightness": 0.941,
       "tint": [
-        1.037,
+        1.028,
         0.991,
-        0.972
+        0.981
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -111,19 +147,28 @@
         0.0,
         1.0,
         0.4222
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/amsterdam_kanal/look/kitapli_adam.png",
+        "pad": [
+          0.0632,
+          0.0,
+          0.2011,
+          0.1211
+        ]
+      }
     },
     {
       "id": "kopekli_kadin",
       "sprite": "nesneler/amsterdam_kanal/kopekli_kadin.png",
-      "x": 0.78,
-      "y": 0.4657,
-      "height": 0.1285,
-      "brightness": 0.937,
+      "x": 0.703,
+      "y": 0.4882,
+      "height": 0.1377,
+      "brightness": 0.946,
       "tint": [
-        1.061,
-        0.983,
-        0.956
+        1.043,
+        0.988,
+        0.969
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -131,19 +176,28 @@
         0.0,
         0.72,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/amsterdam_kanal/look/kopekli_kadin.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2448,
+          0.1223
+        ]
+      }
     },
     {
       "id": "yel_degirmenli_kiz",
       "sprite": "nesneler/amsterdam_kanal/yel_degirmenli_kiz.png",
-      "x": 0.355,
-      "y": 0.6514,
-      "height": 0.1572,
-      "brightness": 0.942,
+      "x": 0.321,
+      "y": 0.7024,
+      "height": 0.1733,
+      "brightness": 0.94,
       "tint": [
-        1.042,
+        1.05,
         0.989,
-        0.969
+        0.962
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -151,19 +205,28 @@
         0.0,
         0.871,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/amsterdam_kanal/look/yel_degirmenli_kiz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1233
+        ]
+      }
     },
     {
       "id": "balikci_dede",
       "sprite": "nesneler/amsterdam_kanal/balikci_dede.png",
-      "x": 0.465,
-      "y": 0.6649,
-      "height": 0.2101,
-      "brightness": 0.934,
+      "x": 0.438,
+      "y": 0.7073,
+      "height": 0.2275,
+      "brightness": 0.938,
       "tint": [
-        1.033,
-        0.988,
-        0.979
+        1.036,
+        0.987,
+        0.977
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -171,19 +234,28 @@
         0.0,
         0.72,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/amsterdam_kanal/look/balikci_dede.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1296
+        ]
+      }
     },
     {
       "id": "guvercinli_nine",
       "sprite": "nesneler/amsterdam_kanal/guvercinli_nine.png",
-      "x": 0.44,
-      "y": 0.2184,
-      "height": 0.0272,
-      "brightness": 0.931,
+      "x": 0.439,
+      "y": 0.2292,
+      "height": 0.0316,
+      "brightness": 0.926,
       "tint": [
-        1.032,
-        0.999,
-        0.968
+        1.033,
+        0.997,
+        0.97
       ],
       "shadow": 0.33,
       "trayCrop": [
@@ -191,27 +263,45 @@
         0.0,
         0.5418,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/amsterdam_kanal/look/guvercinli_nine.png",
+        "pad": [
+          0.046,
+          0.0,
+          0.0,
+          0.1619
+        ]
+      }
     },
     {
       "id": "sokak_ressami",
       "sprite": "nesneler/amsterdam_kanal/sokak_ressami.png",
-      "x": 0.6,
-      "y": 0.2333,
-      "height": 0.0333,
-      "brightness": 0.942,
+      "x": 0.664,
+      "y": 0.2425,
+      "height": 0.0371,
+      "brightness": 0.924,
       "tint": [
-        1.024,
-        0.999,
-        0.977
+        1.025,
+        0.996,
+        0.979
       ],
-      "shadow": 0.34,
+      "shadow": 0.33,
       "trayCrop": [
         0.1696,
         0.0,
         0.5724,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/amsterdam_kanal/look/sokak_ressami.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1237,
+          0.1463
+        ]
+      }
     }
   ],
   "peek": {

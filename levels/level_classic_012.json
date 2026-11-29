@@ -25,7 +25,16 @@
         1.006,
         0.906
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/botanik/look/birdhouse.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0357,
+          0.1324
+        ]
+      }
     },
     {
       "id": "hummingbird_feeder",
@@ -39,7 +48,16 @@
         1.002,
         0.927
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/botanik/look/hummingbird_feeder.png",
+        "pad": [
+          0.0698,
+          0.0,
+          0.0,
+          0.1379
+        ]
+      }
     },
     {
       "id": "picnic_hamper",
@@ -53,21 +71,39 @@
         1.003,
         0.903
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/botanik/look/picnic_hamper.png",
+        "pad": [
+          0.1471,
+          0.0,
+          0.0,
+          0.1404
+        ]
+      }
     },
     {
       "id": "butterfly_net",
       "sprite": "nesneler/botanik/butterfly_net.png",
-      "x": 0.33,
-      "y": 0.1791,
+      "x": 0.34,
+      "y": 0.1811,
       "height": 0.0178,
-      "brightness": 0.9,
+      "brightness": 0.896,
       "tint": [
-        1.077,
-        1.024,
-        0.899
+        1.076,
+        1.02,
+        0.904
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/botanik/look/butterfly_net.png",
+        "pad": [
+          0.0448,
+          0.0,
+          0.0,
+          0.1507
+        ]
+      }
     },
     {
       "id": "sundial",
@@ -81,7 +117,16 @@
         1.0,
         0.92
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/botanik/look/sundial.png",
+        "pad": [
+          0.0455,
+          0.0,
+          0.0,
+          0.1333
+        ]
+      }
     },
     {
       "id": "strawberry_basket",
@@ -95,21 +140,39 @@
         1.006,
         0.919
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/botanik/look/strawberry_basket.png",
+        "pad": [
+          0.2,
+          0.0,
+          0.0,
+          0.129
+        ]
+      }
     },
     {
       "id": "garden_gnome",
       "sprite": "nesneler/botanik/garden_gnome.png",
-      "x": 0.53,
-      "y": 0.4807,
-      "height": 0.0185,
-      "brightness": 0.933,
+      "x": 0.489,
+      "y": 0.4161,
+      "height": 0.0179,
+      "brightness": 0.95,
       "tint": [
-        1.056,
-        0.999,
-        0.945
+        1.067,
+        1.017,
+        0.916
       ],
-      "shadow": 0.34
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/botanik/look/garden_gnome.png",
+        "pad": [
+          0.1224,
+          0.0,
+          0.0,
+          0.1507
+        ]
+      }
     },
     {
       "id": "ceramic_frog",
@@ -123,7 +186,16 @@
         1.007,
         0.973
       ],
-      "shadow": 0.39
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/botanik/look/ceramic_frog.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1406,
+          0.1475
+        ]
+      }
     },
     {
       "id": "sleeping_cat",
@@ -137,63 +209,108 @@
         1.003,
         0.956
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/botanik/look/sleeping_cat.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0185,
+          0.1594
+        ]
+      }
     },
     {
       "id": "pumpkin",
       "sprite": "nesneler/botanik/pumpkin.png",
-      "x": 0.23,
-      "y": 0.6772,
-      "height": 0.0175,
-      "brightness": 0.946,
+      "x": 0.855,
+      "y": 0.7559,
+      "height": 0.0182,
+      "brightness": 0.918,
       "tint": [
-        1.067,
-        0.993,
-        0.94
+        1.078,
+        0.994,
+        0.928
       ],
-      "shadow": 0.34
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/botanik/look/pumpkin.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1333
+        ]
+      }
     },
     {
       "id": "trowel_fork",
       "sprite": "nesneler/botanik/trowel_fork.png",
-      "x": 0.8,
-      "y": 0.6713,
-      "height": 0.0175,
-      "brightness": 0.902,
+      "x": 0.801,
+      "y": 0.6563,
+      "height": 0.0173,
+      "brightness": 0.935,
       "tint": [
-        1.101,
-        1.004,
-        0.895
+        1.089,
+        1.003,
+        0.908
       ],
-      "shadow": 0.32
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/botanik/look/trowel_fork.png",
+        "pad": [
+          0.0164,
+          0.0,
+          0.0164,
+          0.1549
+        ]
+      }
     },
     {
       "id": "garden_boots",
       "sprite": "nesneler/botanik/garden_boots.png",
-      "x": 0.35,
-      "y": 0.7017,
-      "height": 0.0207,
-      "brightness": 0.942,
+      "x": 0.352,
+      "y": 0.426,
+      "height": 0.018,
+      "brightness": 0.913,
       "tint": [
-        1.055,
-        1.028,
-        0.917
+        1.086,
+        1.017,
+        0.897
       ],
-      "shadow": 0.34
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/botanik/look/garden_boots.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0896,
+          0.1486
+        ]
+      }
     },
     {
       "id": "beehive_skep",
       "sprite": "nesneler/botanik/beehive_skep.png",
-      "x": 0.2,
-      "y": 0.7516,
-      "height": 0.0227,
-      "brightness": 0.994,
+      "x": 0.745,
+      "y": 0.5248,
+      "height": 0.0203,
+      "brightness": 0.932,
       "tint": [
-        1.046,
-        0.996,
-        0.958
+        1.048,
+        1.011,
+        0.941
       ],
-      "shadow": 0.37
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/botanik/look/beehive_skep.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1566
+        ]
+      }
     },
     {
       "id": "hose_reel",
@@ -207,7 +324,16 @@
         0.996,
         0.918
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/botanik/look/hose_reel.png",
+        "pad": [
+          0.0449,
+          0.0,
+          0.0,
+          0.1183
+        ]
+      }
     }
   ],
   "peek": {

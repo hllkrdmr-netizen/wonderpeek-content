@@ -2275,18 +2275,18 @@
       "id": 12,
       "mode": "classic",
       "thumb": "sahneler/botanik/thumb.webp",
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
       ],
       "level": "levels/level_classic_012.json",
-      "size": 6034841,
+      "size": 5175022,
       "files": [
         {
           "path": "levels/level_classic_012.json",
-          "size": 6443,
-          "sha256": "75ee5b11de3bf955adc4c52a5dbdd692da7ada58b3494f054cdb7186d02b59ef"
+          "size": 8916,
+          "sha256": "ad93d97d7bd80b325c98825a891d6a45997f75c9306cc272564c9b51398b025b"
         },
         {
           "path": "sahneler/botanik/game/preview.webp",
@@ -2379,101 +2379,199 @@
         },
         {
           "path": "nesneler/botanik/birdhouse.png",
-          "size": 185881,
-          "sha256": "bcf8fe581cd22ae6ac156849211a88bcb0ab1348cbfd0949fedcd269dd3ef73a",
+          "size": 183801,
+          "sha256": "213f3105c5b50773e6fe94f4da051d2290e64cb0d50c35fd4df67f8c48b763cf",
           "width": 297,
           "height": 360
         },
         {
+          "path": "nesneler/botanik/look/birdhouse.png",
+          "size": 8574,
+          "sha256": "fac0e86e73b03f97a78fd25256fc1a1aa485dc07f8034ac06b3579b0937b8179",
+          "width": 58,
+          "height": 77
+        },
+        {
           "path": "nesneler/botanik/hummingbird_feeder.png",
-          "size": 150907,
-          "sha256": "4d80bfca8cfddff22febe18cb48a1f88172f0c418874ed2a6f810f1afa3918c4",
+          "size": 131445,
+          "sha256": "ef6c3d629b493827befbdcf20a01fd94d791491f90806d1cc4ac742a5b458923",
           "width": 270,
           "height": 360
         },
         {
+          "path": "nesneler/botanik/look/hummingbird_feeder.png",
+          "size": 6003,
+          "sha256": "209b2053b6d8335d71fb201233e2d6821916711383f2661e6bc2a5486f2e6684",
+          "width": 46,
+          "height": 66
+        },
+        {
           "path": "nesneler/botanik/picnic_hamper.png",
-          "size": 308364,
-          "sha256": "33b8e4ad886cd246e81afe80d377a5b635982aef30acb7076ac2cf611c34343d",
+          "size": 182657,
+          "sha256": "baf99f1a8e5cd9f4c5313a4f47a890050a654e71480833c0503590c8df0188b0",
           "width": 411,
           "height": 346
         },
         {
+          "path": "nesneler/botanik/look/picnic_hamper.png",
+          "size": 9254,
+          "sha256": "42b5c963b8e224b6299d1d7612430a160700f6a2654c97d71a7909d382490620",
+          "width": 78,
+          "height": 65
+        },
+        {
           "path": "nesneler/botanik/butterfly_net.png",
-          "size": 156552,
-          "sha256": "78d7f20c57902c68fefb87e06f5a9808c0fa8e5652c299fd0ac4467e3a15f255",
+          "size": 153854,
+          "sha256": "e4e35543e3312733496a2a8560da7dbbd0f9830ab14bbcb33680e330ff66edc1",
           "width": 331,
           "height": 360
         },
         {
+          "path": "nesneler/botanik/look/butterfly_net.png",
+          "size": 7648,
+          "sha256": "a6d1a6f6b6415c66301a4dee4d7f65500331a870d18520d94c888d4d446fd3da",
+          "width": 70,
+          "height": 84
+        },
+        {
           "path": "nesneler/botanik/sundial.png",
-          "size": 191807,
-          "sha256": "0b58e7b649d979faf85fe48734226669b6d9bb1f499f62b90efd32d8714e95f0",
+          "size": 108610,
+          "sha256": "6fe74ca82dd57cc842204a82c94df90dd56bae52f1ac2c6841da347d2f7e50b2",
           "width": 301,
           "height": 340
         },
         {
+          "path": "nesneler/botanik/look/sundial.png",
+          "size": 9377,
+          "sha256": "b536f11bac5adbad7c5cc25d16cf7d2e0dd20255f77f47240668fed6772cb456",
+          "width": 69,
+          "height": 85
+        },
+        {
           "path": "nesneler/botanik/strawberry_basket.png",
-          "size": 213313,
-          "sha256": "fde54f69f0bd57658ecfc0963716047c11a0c7eaca0b35f0f5e465a9eaadbcf4",
+          "size": 211275,
+          "sha256": "a0fb3b27edde9c6e6ad5967687047491930890a20958da898ff94b83e5fc4cb5",
           "width": 289,
           "height": 360
         },
         {
+          "path": "nesneler/botanik/look/strawberry_basket.png",
+          "size": 8599,
+          "sha256": "c255db03220db24bab4175665d27f96be77af452990777e1e8e39774c35e39c3",
+          "width": 60,
+          "height": 70
+        },
+        {
           "path": "nesneler/botanik/garden_gnome.png",
-          "size": 180058,
-          "sha256": "5382cee733a5ecad8373112efadfcb9c4c0b0d95eb00d59f2172cceb205b56d4",
+          "size": 110235,
+          "sha256": "3873ca95b1c55ccf61eec514cfed3dbba7ac4c722ad5c0014a0bbb07b36452b0",
           "width": 238,
           "height": 354
         },
         {
+          "path": "nesneler/botanik/look/garden_gnome.png",
+          "size": 7937,
+          "sha256": "545c7af1fee952fade1c8c073a0836a280669490f645742f2f6680ac7868a4df",
+          "width": 55,
+          "height": 84
+        },
+        {
           "path": "nesneler/botanik/ceramic_frog.png",
-          "size": 204014,
-          "sha256": "09ee2eb3f9314e4067a267f979c16424c8cf77eb30c3fb70a706c19f54b03c92",
+          "size": 95133,
+          "sha256": "1c345630f8946bf00638005dd35e0e754935f162598131da6b25ba83ae936e0c",
           "width": 310,
           "height": 296
         },
         {
+          "path": "nesneler/botanik/look/ceramic_frog.png",
+          "size": 10319,
+          "sha256": "563bf6d10ec171747421434712177b8089daf5ae87f829c040f5266a2086f00c",
+          "width": 73,
+          "height": 70
+        },
+        {
           "path": "nesneler/botanik/sleeping_cat.png",
-          "size": 201353,
-          "sha256": "f4c7520753f11c749651f0d535f6cd8328dba2a12cf0b9c1fb55a58c2a0fc1af",
+          "size": 93204,
+          "sha256": "7d3052e71b8a0d461cabaf758ea50d7f998d9fac545a7ed961afea94eeb5dd26",
           "width": 377,
           "height": 241
         },
         {
+          "path": "nesneler/botanik/look/sleeping_cat.png",
+          "size": 17833,
+          "sha256": "bbe290e4df23a36009662a9f504e87a64481640b17ae99213d8d68e88451efea",
+          "width": 110,
+          "height": 80
+        },
+        {
           "path": "nesneler/botanik/pumpkin.png",
-          "size": 213625,
-          "sha256": "5c141c235847c0436775d3b45680cf17d2ae25981d3f00e42a8db6beb2d07172",
+          "size": 133216,
+          "sha256": "024924a6363760c762b4dd18237a3f254bb1b7cae89df7588023aad9a2204fa6",
           "width": 345,
           "height": 307
         },
         {
+          "path": "nesneler/botanik/look/pumpkin.png",
+          "size": 11302,
+          "sha256": "7d545849b1688a76b1fd2bcb79b9e3e40470217cc6afeef10ae42cf166c02df7",
+          "width": 84,
+          "height": 85
+        },
+        {
           "path": "nesneler/botanik/trowel_fork.png",
-          "size": 207958,
-          "sha256": "aaaf9671d5711ea2c4c87ce57c7ef0c8c33b3e0b3e179d9ab282c2afe6f5cc16",
+          "size": 73660,
+          "sha256": "d6ea0ed3553ab5036760f6bfd3fe04532e065eaa4625288ff73426fa9af03f23",
           "width": 294,
           "height": 339
         },
         {
+          "path": "nesneler/botanik/look/trowel_fork.png",
+          "size": 8720,
+          "sha256": "b44b608b1083d3cfade8b3247cd67504f7345390b0796f483b565c8403af0fce",
+          "width": 63,
+          "height": 82
+        },
+        {
           "path": "nesneler/botanik/garden_boots.png",
-          "size": 206162,
-          "sha256": "08d2819b85175ecf7e878a2b43c42f567bcca32e3308f13a2c899c8b384890f7",
+          "size": 132181,
+          "sha256": "3a61511a0fc1324f4e574532d7083b82bc855d0fb2bbb80b9aa964455b9f8ff3",
           "width": 311,
           "height": 343
         },
         {
+          "path": "nesneler/botanik/look/garden_boots.png",
+          "size": 9025,
+          "sha256": "2dc8f8d7ee0672844c07869c3a8e4ea37ed133e689845e4e1ff899b47fbe05bc",
+          "width": 73,
+          "height": 85
+        },
+        {
           "path": "nesneler/botanik/beehive_skep.png",
-          "size": 265639,
-          "sha256": "e4b983bc00b0769f2f3d676430bbe2e6c9af1a8eaa7a20f5f55e8efabb973b62",
+          "size": 155716,
+          "sha256": "98f9425347278d35c0d198451416c6c8b0f26fbd05c60ce3e6bf76c95accde21",
           "width": 336,
           "height": 342
         },
         {
+          "path": "nesneler/botanik/look/beehive_skep.png",
+          "size": 13879,
+          "sha256": "8d81100492147b1313cc9d6f1b44f6009697ffe42ee69ad37fb5a268b46f07f5",
+          "width": 82,
+          "height": 96
+        },
+        {
           "path": "nesneler/botanik/hose_reel.png",
-          "size": 243131,
-          "sha256": "2c92ab8ab858097a4e493538b9ff22ac261b7a2d189ec1cc6128ef709b36ce82",
+          "size": 155339,
+          "sha256": "aa2338449c0ab59f1b333b520178b155cee4c0ab60e9d3448c98d2ef8d937629",
           "width": 333,
           "height": 347
+        },
+        {
+          "path": "nesneler/botanik/look/hose_reel.png",
+          "size": 17676,
+          "sha256": "e1d051caa6e2410c78280bc618e5bcf1fd933276a16d0ca2afd071ef89fa5e90",
+          "width": 93,
+          "height": 104
         }
       ]
     },
@@ -8482,18 +8580,18 @@
       "id": 7,
       "mode": "crowd",
       "thumb": "sahneler/amsterdam_kanal/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_007.json",
-      "size": 6791386,
+      "size": 7981059,
       "files": [
         {
           "path": "levels/level_crowd_007.json",
-          "size": 7280,
-          "sha256": "70408c315e569de4a1446485f539e811b705495cea07a5f64e296e3ba4d1278e"
+          "size": 9152,
+          "sha256": "35699ae985d42068a8e93202491e4b884c2a760c63a8efeac4761c35fddad803"
         },
         {
           "path": "sahneler/amsterdam_kanal/game/lo.webp",
@@ -8612,11 +8710,25 @@
           "height": 360
         },
         {
+          "path": "nesneler/amsterdam_kanal/look/laleli_kadin.png",
+          "size": 45688,
+          "sha256": "30eb7fa284b9766be789db276125e504d15bae18398782a61dee4b563b8f3d16",
+          "width": 137,
+          "height": 257
+        },
+        {
           "path": "nesneler/amsterdam_kanal/kaykayli_genc.png",
           "size": 110646,
           "sha256": "8579cf2dbad5ebe83fd2d59d7760a2bf5c164a71dd55adffa8881f30d4b6afa7",
           "width": 162,
           "height": 360
+        },
+        {
+          "path": "nesneler/amsterdam_kanal/look/kaykayli_genc.png",
+          "size": 50520,
+          "sha256": "baaa2c879cc1c8c81b953239883cd9c23446abfab0e47770f53072ed3be3f9ae",
+          "width": 136,
+          "height": 260
         },
         {
           "path": "nesneler/amsterdam_kanal/akordiyoncu.png",
@@ -8626,11 +8738,25 @@
           "height": 360
         },
         {
+          "path": "nesneler/amsterdam_kanal/look/akordiyoncu.png",
+          "size": 103714,
+          "sha256": "8b7f7403286ecd0c5c0f15d67cafdf040ed483d6ac58a8755db2ac6de91ae279",
+          "width": 219,
+          "height": 401
+        },
+        {
           "path": "nesneler/amsterdam_kanal/peynirli_adam.png",
           "size": 94382,
           "sha256": "184fcc48e0cb8c856c4328e8ce42ab4459b806bdd4d73d08f883d427f42c0cf7",
           "width": 169,
           "height": 360
+        },
+        {
+          "path": "nesneler/amsterdam_kanal/look/peynirli_adam.png",
+          "size": 35290,
+          "sha256": "6e7f36f13f9bb0157ef7814439cf005ffcdfd2eb60a176a427e069982cf3962d",
+          "width": 113,
+          "height": 226
         },
         {
           "path": "nesneler/amsterdam_kanal/kitapli_adam.png",
@@ -8640,11 +8766,25 @@
           "height": 360
         },
         {
+          "path": "nesneler/amsterdam_kanal/look/kitapli_adam.png",
+          "size": 121912,
+          "sha256": "dffe0b5926af592d7e371c12346b0636713c84905967b1c07a59d02c26867e42",
+          "width": 220,
+          "height": 463
+        },
+        {
           "path": "nesneler/amsterdam_kanal/kopekli_kadin.png",
           "size": 127163,
           "sha256": "fd10892e609506c28298e8dc5eb3c2b4c235e01105d58f494e0e3a1b1bc370c2",
           "width": 225,
           "height": 360
+        },
+        {
+          "path": "nesneler/amsterdam_kanal/look/kopekli_kadin.png",
+          "size": 204036,
+          "sha256": "8989a085b3d8f2ffaf96af3a97392f18ee9481bd91d24b892310a0621fc47c17",
+          "width": 356,
+          "height": 514
         },
         {
           "path": "nesneler/amsterdam_kanal/yel_degirmenli_kiz.png",
@@ -8654,11 +8794,25 @@
           "height": 360
         },
         {
+          "path": "nesneler/amsterdam_kanal/look/yel_degirmenli_kiz.png",
+          "size": 210052,
+          "sha256": "f9c171d11b3d78c561b92a423fa217f291cfb7b0ac446ef04a62ca290096b9c3",
+          "width": 298,
+          "height": 647
+        },
+        {
           "path": "nesneler/amsterdam_kanal/balikci_dede.png",
           "size": 111901,
           "sha256": "58ddeecbdac221858cc8550dfdac1f0b57496ad7a8bbcdb31db86b6e9ef99089",
           "width": 225,
           "height": 360
+        },
+        {
+          "path": "nesneler/amsterdam_kanal/look/balikci_dede.png",
+          "size": 369936,
+          "sha256": "975d07eb3d6cb9dca944158c91d46ec78f429ef810074628afb1b8c5170e24b5",
+          "width": 473,
+          "height": 854
         },
         {
           "path": "nesneler/amsterdam_kanal/guvercinli_nine.png",
@@ -8668,11 +8822,25 @@
           "height": 360
         },
         {
+          "path": "nesneler/amsterdam_kanal/look/guvercinli_nine.png",
+          "size": 18130,
+          "sha256": "e7ad7e4d67955eba290fb48c1daedfca770bf593c70c76e51a121d12c0cf8043",
+          "width": 91,
+          "height": 122
+        },
+        {
           "path": "nesneler/amsterdam_kanal/sokak_ressami.png",
           "size": 166459,
           "sha256": "4a48fb9f20dfbaf54752deb9b42009ba19d340253eebab22d4b48d549fe288fd",
           "width": 283,
           "height": 360
+        },
+        {
+          "path": "nesneler/amsterdam_kanal/look/sokak_ressami.png",
+          "size": 28523,
+          "sha256": "b2f2c94946f20492f8e7ad78a3a35870bcd310acedccf9bf600d97ccc0c3e2d2",
+          "width": 109,
+          "height": 141
         },
         {
           "path": "sahneler/amsterdam_kanal/effects.json",
@@ -18185,18 +18353,18 @@
       "id": 11,
       "mode": "oddone",
       "thumb": "sahneler/kum_saati/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_011.json",
-      "size": 4826496,
+      "size": 4921609,
       "files": [
         {
           "path": "levels/level_oddone_011.json",
-          "size": 5401,
-          "sha256": "2c08536281ca40a6a75733900a6fc1664a624d58ecd55c8c76c1ea545d810a99"
+          "size": 6654,
+          "sha256": "4a316f7cf25b39aa49542300998ce9e419da503292c1f54032abbbe2e3043482"
         },
         {
           "path": "sahneler/kum_saati/game/lo.webp",
@@ -18315,11 +18483,25 @@
           "height": 360
         },
         {
+          "path": "nesneler/kum_saati/look/trafik_lambasi.png",
+          "size": 19858,
+          "sha256": "75ceabaad4ca495077d7383084a4649949e5beacd53829d056df96400cbd984c",
+          "width": 85,
+          "height": 174
+        },
+        {
           "path": "nesneler/kum_saati/sakiz_makinesi.png",
           "size": 136654,
           "sha256": "c5eaf69f086e403d01aeffb6ade27c094391367ac6e3f89a0c10d7044b118cb5",
           "width": 225,
           "height": 360
+        },
+        {
+          "path": "nesneler/kum_saati/look/sakiz_makinesi.png",
+          "size": 5444,
+          "sha256": "7baaed36e986038a03d28ee93a7e1983348c0ca18cbdf458483ecc9010ad5f70",
+          "width": 38,
+          "height": 61
         },
         {
           "path": "nesneler/kum_saati/lastik_ordek.png",
@@ -18329,11 +18511,25 @@
           "height": 274
         },
         {
+          "path": "nesneler/kum_saati/look/lastik_ordek.png",
+          "size": 5258,
+          "sha256": "0e555ed7f16fc75750a42c2f73ab71b394fd324b320f0d67efc11bd94efcfe40",
+          "width": 52,
+          "height": 51
+        },
+        {
           "path": "nesneler/kum_saati/yangin_muslugu.png",
           "size": 143012,
           "sha256": "b8c24b8a093688a58e53d430ba38075b5f6a387298d4125cc9b7d2b816a09ccf",
           "width": 246,
           "height": 360
+        },
+        {
+          "path": "nesneler/kum_saati/look/yangin_muslugu.png",
+          "size": 22136,
+          "sha256": "3b485c37f6ad7abb4f1f1cc7498498cf481c399b58ccfc6acd987f7432227c58",
+          "width": 97,
+          "height": 139
         },
         {
           "path": "nesneler/kum_saati/tost_makinesi.png",
@@ -18343,6 +18539,13 @@
           "height": 319
         },
         {
+          "path": "nesneler/kum_saati/look/tost_makinesi.png",
+          "size": 4394,
+          "sha256": "7a8e432ccddbcff5bc0c36189b7fe7b1846fef1d8a5d5fc353c2bccd3e0dd9e5",
+          "width": 50,
+          "height": 55
+        },
+        {
           "path": "nesneler/kum_saati/kaykay.png",
           "size": 123106,
           "sha256": "3159320e0e711917e6ceabfa3b54d0d7687dc9a4bd83c35ad6adb22c50c4b867",
@@ -18350,11 +18553,25 @@
           "height": 223
         },
         {
+          "path": "nesneler/kum_saati/look/kaykay.png",
+          "size": 6503,
+          "sha256": "350b0186cd23d6405603eec2acfdee60596464172ef9fea6a717d3fab7b9e96b",
+          "width": 92,
+          "height": 55
+        },
+        {
           "path": "nesneler/kum_saati/hokey_sopasi.png",
           "size": 61672,
           "sha256": "b46d29f5472ef9a50e81358b435dbd3e5ba7bd508faccddb8a26bf0112d63ed7",
           "width": 310,
           "height": 360
+        },
+        {
+          "path": "nesneler/kum_saati/look/hokey_sopasi.png",
+          "size": 30267,
+          "sha256": "92b3a5c817c2fe4a1463b9553f9c78d3ec26aabdce5a3c0053f969d28873c123",
+          "width": 278,
+          "height": 302
         },
         {
           "path": "sahneler/kum_saati/effects.json",
