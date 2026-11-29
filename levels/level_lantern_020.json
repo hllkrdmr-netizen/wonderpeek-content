@@ -25,7 +25,16 @@
         0.992,
         0.921
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/demlik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0122,
+          0.1667
+        ]
+      }
     },
     {
       "id": "yelpaze",
@@ -39,7 +48,16 @@
         1.02,
         0.92
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/yelpaze.png",
+        "pad": [
+          0.0331,
+          0.0,
+          0.0,
+          0.1282
+        ]
+      }
     },
     {
       "id": "kurbaga",
@@ -53,7 +71,16 @@
         1.008,
         0.929
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/kurbaga.png",
+        "pad": [
+          0.1571,
+          0.0,
+          0.0,
+          0.13
+        ]
+      }
     },
     {
       "id": "koi",
@@ -67,7 +94,16 @@
         1.005,
         0.931
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/koi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1844,
+          0.1231
+        ]
+      }
     },
     {
       "id": "ates_bocegi_kavanoz",
@@ -81,49 +117,85 @@
         1.021,
         0.85
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/ates_bocegi_kavanoz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1358,
+          0.1429
+        ]
+      }
     },
     {
       "id": "olta",
       "sprite": "nesneler/koi_kase/olta.png",
-      "x": 0.88,
-      "y": 0.5029,
-      "height": 0.0442,
-      "brightness": 0.984,
+      "x": 0.1,
+      "y": 0.5323,
+      "height": 0.0453,
+      "brightness": 0.91,
       "tint": [
-        1.081,
-        1.0,
-        0.919
+        1.12,
+        1.001,
+        0.865
       ],
-      "shadow": 0.37
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/olta.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1056,
+          0.15
+        ]
+      }
     },
     {
       "id": "ruzgar_cani",
       "sprite": "nesneler/koi_kase/ruzgar_cani.png",
-      "x": 0.31,
-      "y": 0.4148,
-      "height": 0.0304,
-      "brightness": 0.887,
+      "x": 0.953,
+      "y": 0.4532,
+      "height": 0.0315,
+      "brightness": 0.93,
       "tint": [
-        1.12,
-        0.955,
-        0.887
+        1.073,
+        0.994,
+        0.933
       ],
-      "shadow": 0.31
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/ruzgar_cani.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2167,
+          0.1224
+        ]
+      }
     },
     {
       "id": "kayik",
       "sprite": "nesneler/koi_kase/kayik.png",
-      "x": 0.37,
-      "y": 0.6809,
-      "height": 0.0382,
-      "brightness": 0.938,
+      "x": 0.441,
+      "y": 0.4296,
+      "height": 0.0308,
+      "brightness": 0.856,
       "tint": [
-        1.037,
-        1.003,
-        0.96
+        1.015,
+        0.978,
+        1.007
       ],
-      "shadow": 0.34
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/kayik.png",
+        "pad": [
+          0.0726,
+          0.0,
+          0.0,
+          0.1158
+        ]
+      }
     },
     {
       "id": "nilufer",
@@ -137,7 +209,16 @@
         0.995,
         0.982
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/nilufer.png",
+        "pad": [
+          0.1133,
+          0.0,
+          0.0,
+          0.1261
+        ]
+      }
     },
     {
       "id": "tas_fener",
@@ -151,7 +232,16 @@
         1.001,
         0.908
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/tas_fener.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0455,
+          0.1504
+        ]
+      }
     }
   ],
   "peek": {

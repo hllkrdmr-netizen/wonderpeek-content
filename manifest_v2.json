@@ -15767,18 +15767,18 @@
       "id": 20,
       "mode": "lantern",
       "thumb": "sahneler/koi_kase/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_020.json",
-      "size": 5880130,
+      "size": 6072216,
       "files": [
         {
           "path": "levels/level_lantern_020.json",
-          "size": 6186,
-          "sha256": "7d89f05277dc2e12809e283aaf46594ad6bf454696a288a1357cc4ff6850f6d4"
+          "size": 7921,
+          "sha256": "615671ccfe73f58986f8cd0081c2e5c6f05faeababa06b374f100ecd1314f1db"
         },
         {
           "path": "sahneler/koi_kase/game/lo.webp",
@@ -15897,11 +15897,25 @@
           "height": 297
         },
         {
+          "path": "nesneler/koi_kase/look/demlik.png",
+          "size": 14671,
+          "sha256": "31b6990135afd919d11d138ae4a9ad983e5c6b7a62c56105aa3e968d2dfe0ff1",
+          "width": 83,
+          "height": 98
+        },
+        {
           "path": "nesneler/koi_kase/yelpaze.png",
           "size": 157934,
           "sha256": "c95d40b8334b58aff43a6471f02b98e998333ba32cb7a98c52d9e337fed1d32d",
           "width": 374,
           "height": 241
+        },
+        {
+          "path": "nesneler/koi_kase/look/yelpaze.png",
+          "size": 16585,
+          "sha256": "6fb36a9d54cf5669ddb0e44c434e966ebb0f70240aef7dbd85759416b1002e1f",
+          "width": 125,
+          "height": 88
         },
         {
           "path": "nesneler/koi_kase/kurbaga.png",
@@ -15911,11 +15925,25 @@
           "height": 244
         },
         {
+          "path": "nesneler/koi_kase/look/kurbaga.png",
+          "size": 25657,
+          "sha256": "24473767831bbefdbc4af47372ae882328c5973ea425fd9a85a187e58de8ffe7",
+          "width": 162,
+          "height": 113
+        },
+        {
           "path": "nesneler/koi_kase/koi.png",
           "size": 95728,
           "sha256": "b4f7aa1f97a8fb025867138c43cbe0d1dd32c6a2dbf979fc1ab1d3a55b458415",
           "width": 310,
           "height": 285
+        },
+        {
+          "path": "nesneler/koi_kase/look/koi.png",
+          "size": 24541,
+          "sha256": "0bbb11df54ea102fca34cc0dac98e70377a70d5d7d3baa53ff482fefb4556da2",
+          "width": 167,
+          "height": 146
         },
         {
           "path": "nesneler/koi_kase/ates_bocegi_kavanoz.png",
@@ -15925,11 +15953,25 @@
           "height": 315
         },
         {
+          "path": "nesneler/koi_kase/look/ates_bocegi_kavanoz.png",
+          "size": 18540,
+          "sha256": "705eaac942445a301f7d6ddf156964ebc7e17aa3850199ae8a5b0be6dc414c94",
+          "width": 92,
+          "height": 120
+        },
+        {
           "path": "nesneler/koi_kase/olta.png",
           "size": 60385,
           "sha256": "a79a35318a58cd57f6e09c385e893eb15bbc3126acbde533c9945eccaaab5f7d",
           "width": 333,
           "height": 330
+        },
+        {
+          "path": "nesneler/koi_kase/look/olta.png",
+          "size": 15941,
+          "sha256": "a174ee5f05adc3db6f658b0ab362e29f4d448dbc0860f8151415ac8cc29a27bb",
+          "width": 157,
+          "height": 161
         },
         {
           "path": "nesneler/koi_kase/ruzgar_cani.png",
@@ -15939,11 +15981,25 @@
           "height": 337
         },
         {
+          "path": "nesneler/koi_kase/look/ruzgar_cani.png",
+          "size": 11164,
+          "sha256": "146940da594c1f8b812a22d16277293abb5f079fd1229458e947614cd0790f65",
+          "width": 73,
+          "height": 110
+        },
+        {
           "path": "nesneler/koi_kase/kayik.png",
           "size": 135630,
           "sha256": "9eb4805d70b9dbd2128672ab66fbc240397a8e95031f4cb31418d2e0c7e01806",
           "width": 327,
           "height": 251
+        },
+        {
+          "path": "nesneler/koi_kase/look/kayik.png",
+          "size": 18437,
+          "sha256": "ff2bff8be7b0fc394cfb75f42552640c2d0a147a59d40b94ceed3beeaeacbdcb",
+          "width": 133,
+          "height": 106
         },
         {
           "path": "nesneler/koi_kase/nilufer.png",
@@ -15953,6 +16009,13 @@
           "height": 247
         },
         {
+          "path": "nesneler/koi_kase/look/nilufer.png",
+          "size": 30186,
+          "sha256": "8217e3f95d432a54559dd0893d2e832aee71b308194e13368d73355f2a33dbf3",
+          "width": 167,
+          "height": 125
+        },
+        {
           "path": "nesneler/koi_kase/tas_fener.png",
           "size": 112520,
           "sha256": "b1c60c432584c5f895395075c24cdf603f51aaab9579652f262b10a3b46b131e",
@@ -15960,9 +16023,16 @@
           "height": 302
         },
         {
+          "path": "nesneler/koi_kase/look/tas_fener.png",
+          "size": 14570,
+          "sha256": "5d48dfcb9eeb2ec60af228920b35014f4c3494777eee073b020e66b64c4478ca",
+          "width": 92,
+          "height": 130
+        },
+        {
           "path": "sahneler/koi_kase/effects.json",
-          "size": 3394,
-          "sha256": "4b5ca7eeda7c9ef567bdf8427eabcff19098abb4e13e914bfad1aac6c148812a"
+          "size": 3453,
+          "sha256": "2dccdaddf42df21d4c6ded6092dc1056d8985c0ba461870bb72eb71a76e4dc91"
         },
         {
           "path": "efektler/balik.png",
