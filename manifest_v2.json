@@ -9980,18 +9980,18 @@
       "id": 12,
       "mode": "crowd",
       "thumb": "sahneler/piyano_festivali/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_012.json",
-      "size": 4704028,
+      "size": 5486913,
       "files": [
         {
           "path": "levels/level_crowd_012.json",
-          "size": 8000,
-          "sha256": "f0e13e0e30a213001067ea63a592bdead7ced5c2b8b7b9fbb7b3dbe13d525bbc"
+          "size": 10227,
+          "sha256": "4aab940ac634a48b35b11e58056899cdbcb185256179026fec631f6a39ba5bd4"
         },
         {
           "path": "sahneler/piyano_festivali/game/lo.webp",
@@ -10110,11 +10110,25 @@
           "height": 314
         },
         {
+          "path": "nesneler/piyano_festivali/look/kemanci_kadin.png",
+          "size": 48736,
+          "sha256": "c602589a104223d56c1e2710dfcc06881ff7f29d05661469193623ac6b0c459a",
+          "width": 145,
+          "height": 308
+        },
+        {
           "path": "nesneler/piyano_festivali/fotografci_kadin.png",
           "size": 75528,
           "sha256": "9b1134fbcc3d32911b0695ce79dc3528999f19f7d628d28fd33f47195946d9eb",
           "width": 159,
           "height": 306
+        },
+        {
+          "path": "nesneler/piyano_festivali/look/fotografci_kadin.png",
+          "size": 16448,
+          "sha256": "cb2e9d878416c8780f4732647a6b809a308b4f6460614481bca496c43bce173d",
+          "width": 78,
+          "height": 142
         },
         {
           "path": "nesneler/piyano_festivali/bastonlu_amca.png",
@@ -10124,11 +10138,25 @@
           "height": 308
         },
         {
+          "path": "nesneler/piyano_festivali/look/bastonlu_amca.png",
+          "size": 11531,
+          "sha256": "bcd04560edc46cd3b85875d6fd120ac9e7d3666d1e264d5628a85e1a1f00822d",
+          "width": 62,
+          "height": 123
+        },
+        {
           "path": "nesneler/piyano_festivali/gulcu_kadin.png",
           "size": 84820,
           "sha256": "635f1e2db15471c0c0050af551f40a0dcf18f18dbd373186c97b57ed18aac5b8",
           "width": 169,
           "height": 317
+        },
+        {
+          "path": "nesneler/piyano_festivali/look/gulcu_kadin.png",
+          "size": 31642,
+          "sha256": "8f42a7fa3044c7d35846c8333a8b9ad9dd56f84ffbec7cfd7916d565ea3db278",
+          "width": 131,
+          "height": 233
         },
         {
           "path": "nesneler/piyano_festivali/patlamisci.png",
@@ -10138,11 +10166,25 @@
           "height": 305
         },
         {
+          "path": "nesneler/piyano_festivali/look/patlamisci.png",
+          "size": 56101,
+          "sha256": "482cc1fb96debc2e75d3215f90e50e971a9b92cafdfeab0b0a7a366f00d09f90",
+          "width": 191,
+          "height": 233
+        },
+        {
           "path": "nesneler/piyano_festivali/balonlu_kiz.png",
           "size": 60933,
           "sha256": "678c14ded3fca03503a0e3d42cb33b5d0597fd6fe212236baba11f4db50a4754",
           "width": 170,
           "height": 321
+        },
+        {
+          "path": "nesneler/piyano_festivali/look/balonlu_kiz.png",
+          "size": 32933,
+          "sha256": "26ade2bef0f173641d73baa7de1755495abc29567d5205b56b777e387047b18d",
+          "width": 135,
+          "height": 242
         },
         {
           "path": "nesneler/piyano_festivali/hokkabaz.png",
@@ -10152,11 +10194,25 @@
           "height": 335
         },
         {
+          "path": "nesneler/piyano_festivali/look/hokkabaz.png",
+          "size": 49137,
+          "sha256": "982678388ace4673a66c81cbe0cf0ddac032d549968bc1e7caac6af7beb1ea65",
+          "width": 145,
+          "height": 294
+        },
+        {
           "path": "nesneler/piyano_festivali/omuzdaki_cocuk.png",
           "size": 69764,
           "sha256": "8b0b77a7baac64b4a637f56a02c48f75993dee8886e58adc9fab853fb1eed26d",
           "width": 135,
           "height": 329
+        },
+        {
+          "path": "nesneler/piyano_festivali/look/omuzdaki_cocuk.png",
+          "size": 41219,
+          "sha256": "2cba26bbfb3a2e9bea21b6f45a652ff465c7c43e67d71c1b9acd6d51db82f508",
+          "width": 138,
+          "height": 291
         },
         {
           "path": "nesneler/piyano_festivali/trompetci.png",
@@ -10166,11 +10222,25 @@
           "height": 318
         },
         {
+          "path": "nesneler/piyano_festivali/look/trompetci.png",
+          "size": 43312,
+          "sha256": "13b5641d5595bffa0321f9eb549f54b70785d6c6f1e79dfd4c23817422d5058b",
+          "width": 143,
+          "height": 277
+        },
+        {
           "path": "nesneler/piyano_festivali/cellist.png",
           "size": 72383,
           "sha256": "4f905b595d89ef0e596f1ea694f80ac4e4fe040462145495a1138a1ea01988a6",
           "width": 136,
           "height": 309
+        },
+        {
+          "path": "nesneler/piyano_festivali/look/cellist.png",
+          "size": 164230,
+          "sha256": "b94faed1bb89ecf92a840222efca5def114d8f896ff22946a67df0822f1ce8ca",
+          "width": 270,
+          "height": 559
         },
         {
           "path": "nesneler/piyano_festivali/davulcu.png",
@@ -10180,11 +10250,25 @@
           "height": 297
         },
         {
+          "path": "nesneler/piyano_festivali/look/davulcu.png",
+          "size": 153030,
+          "sha256": "2ccc3e3671cf371e069fb2b47d491cc20cf706d57a7c9384c6a4c0fb981fa208",
+          "width": 274,
+          "height": 533
+        },
+        {
           "path": "nesneler/piyano_festivali/sef.png",
           "size": 74321,
           "sha256": "a62f94ebe846a78329c0abff38f29b1b906685d2f45a20e8246378079b82fe90",
           "width": 206,
           "height": 337
+        },
+        {
+          "path": "nesneler/piyano_festivali/look/sef.png",
+          "size": 132339,
+          "sha256": "8cc0f8c658a282a017e829660e9e8377d3163a2d31fdd890912b45bd09026765",
+          "width": 327,
+          "height": 541
         },
         {
           "path": "sahneler/piyano_festivali/effects.json",
@@ -10197,18 +10281,18 @@
       "id": 13,
       "mode": "crowd",
       "thumb": "sahneler/buz_festivali/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_013.json",
-      "size": 6112213,
+      "size": 6580556,
       "files": [
         {
           "path": "levels/level_crowd_013.json",
-          "size": 7980,
-          "sha256": "263e9c12fd7e3f6b623a479fc47b62e87a1a09332a037976abced9e565d7c30f"
+          "size": 10185,
+          "sha256": "42bf52697c8d7dc840cf507698ca1e2f0242e0a3c7a25134617841f753328488"
         },
         {
           "path": "sahneler/buz_festivali/game/lo.webp",
@@ -10327,11 +10411,25 @@
           "height": 345
         },
         {
+          "path": "nesneler/buz_festivali/look/akordeoncu.png",
+          "size": 9585,
+          "sha256": "df51121e70f4d6fb219fda4046809e00c3a08630337060650b6efb634a492fe9",
+          "width": 55,
+          "height": 93
+        },
+        {
           "path": "nesneler/buz_festivali/fener_yakici.png",
           "size": 100437,
           "sha256": "caef3876cb7783232783be15c0b67c302b9ac2cda2d373b56214058733d0c00e",
           "width": 244,
           "height": 358
+        },
+        {
+          "path": "nesneler/buz_festivali/look/fener_yakici.png",
+          "size": 15671,
+          "sha256": "8521b46ee4c0f8552f74e6381250fb0bc580a3ec8bce00e69a73195d5d727bbb",
+          "width": 86,
+          "height": 126
         },
         {
           "path": "nesneler/buz_festivali/buz_heykeltiras.png",
@@ -10341,11 +10439,25 @@
           "height": 292
         },
         {
+          "path": "nesneler/buz_festivali/look/buz_heykeltiras.png",
+          "size": 20976,
+          "sha256": "3cc22d5631662fa71dec5e1488fc3dc4991a32d72736768c60b49b905b1da5f3",
+          "width": 114,
+          "height": 97
+        },
+        {
           "path": "nesneler/buz_festivali/kakaolu_kadin.png",
           "size": 113148,
           "sha256": "4f6e21d46a22edd909a902e137ffbbf9a6e88631742f83f43f42073efbc2ad12",
           "width": 186,
           "height": 347
+        },
+        {
+          "path": "nesneler/buz_festivali/look/kakaolu_kadin.png",
+          "size": 34511,
+          "sha256": "d0b679170ce7077fad19ed3fa69f83b785111477d5a3157e4c26d07c269d3c96",
+          "width": 118,
+          "height": 200
         },
         {
           "path": "nesneler/buz_festivali/hediyeli_adam.png",
@@ -10355,11 +10467,25 @@
           "height": 342
         },
         {
+          "path": "nesneler/buz_festivali/look/hediyeli_adam.png",
+          "size": 24549,
+          "sha256": "eb9051a9b71949aca8924a4575f3f445a7c026cfe7b0bedcf6dc794a0fddd9d9",
+          "width": 90,
+          "height": 157
+        },
+        {
           "path": "nesneler/buz_festivali/pateni_cift.png",
           "size": 163418,
           "sha256": "f0e4ad650e35eaf2f55da465fb716943019d2ece9011b68c168547b5cbb930dd",
           "width": 329,
           "height": 319
+        },
+        {
+          "path": "nesneler/buz_festivali/look/pateni_cift.png",
+          "size": 37617,
+          "sha256": "40422b62d663f5bb919a331b059b99ad8f8bb7fb6de722b76877f7be81f3b398",
+          "width": 170,
+          "height": 179
         },
         {
           "path": "nesneler/buz_festivali/hokeyci_cocuk.png",
@@ -10369,11 +10495,25 @@
           "height": 292
         },
         {
+          "path": "nesneler/buz_festivali/look/hokeyci_cocuk.png",
+          "size": 36277,
+          "sha256": "9d1248c86d268a95fce9e6662a75480059e9984d8843cc431aec5e7508db45ea",
+          "width": 175,
+          "height": 205
+        },
+        {
           "path": "nesneler/buz_festivali/kopekli_amca.png",
           "size": 125291,
           "sha256": "151f6b8b72c6d7dda414eb72039465a307b21b5d15cf4a16c85e7796d98e127b",
           "width": 274,
           "height": 324
+        },
+        {
+          "path": "nesneler/buz_festivali/look/kopekli_amca.png",
+          "size": 50513,
+          "sha256": "882b8f746b119d5202b3eb44a9464ddf128a86245961e78bb86c6c7239b54f2a",
+          "width": 195,
+          "height": 215
         },
         {
           "path": "nesneler/buz_festivali/kizakli_cocuk.png",
@@ -10383,11 +10523,25 @@
           "height": 288
         },
         {
+          "path": "nesneler/buz_festivali/look/kizakli_cocuk.png",
+          "size": 59229,
+          "sha256": "cef7a1093fb5e14b847011fa4142887d0dc0db252fc886e09385168dfedab04f",
+          "width": 225,
+          "height": 219
+        },
+        {
           "path": "nesneler/buz_festivali/patenci_kiz.png",
           "size": 87696,
           "sha256": "93660de87c7c57105e5e19145ae656c4cac610f70008fb353b5f5fcbe79c2b9f",
           "width": 332,
           "height": 323
+        },
+        {
+          "path": "nesneler/buz_festivali/look/patenci_kiz.png",
+          "size": 18271,
+          "sha256": "f41325e2fa64f3131c5d6112fcc56caeff010afacf53537439cad62585f73344",
+          "width": 139,
+          "height": 155
         },
         {
           "path": "nesneler/buz_festivali/kestaneci.png",
@@ -10397,11 +10551,25 @@
           "height": 341
         },
         {
+          "path": "nesneler/buz_festivali/look/kestaneci.png",
+          "size": 126393,
+          "sha256": "505697868109f4bcfce9698c6726468b3cbe1302ec2274bf8be293e56b573530",
+          "width": 286,
+          "height": 313
+        },
+        {
           "path": "nesneler/buz_festivali/kardan_adamli_kiz.png",
           "size": 147624,
           "sha256": "2dc6a3cb2cfdc7da9ae50b8e80f8fe03155baaa5e33ea843779d57a751f721d8",
           "width": 294,
           "height": 276
+        },
+        {
+          "path": "nesneler/buz_festivali/look/kardan_adamli_kiz.png",
+          "size": 32546,
+          "sha256": "31f24d3a3ad533b3701a640ecd7735c4bc0ff3c1747cadb611b010f583640879",
+          "width": 166,
+          "height": 150
         },
         {
           "path": "sahneler/buz_festivali/effects.json",
@@ -10645,18 +10813,18 @@
       "id": 15,
       "mode": "crowd",
       "thumb": "sahneler/atlikarinca/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_015.json",
-      "size": 4963346,
+      "size": 5372054,
       "files": [
         {
           "path": "levels/level_crowd_015.json",
-          "size": 7205,
-          "sha256": "a02a4ea0d188e6ec1dfc934806d6b48877dc6ac89a693182e3e63db800516443"
+          "size": 9043,
+          "sha256": "21fc45d44ac8ed05f41813ec84be4d85a39ead41acee3896686bf503e22a5339"
         },
         {
           "path": "sahneler/atlikarinca/game/lo.webp",
@@ -10775,11 +10943,25 @@
           "height": 342
         },
         {
+          "path": "nesneler/atlikarinca/look/ayakli_adam.png",
+          "size": 27888,
+          "sha256": "48a7facfc79169c3cf2b51bc26ccec84d3a64ceeac4f7fcf31b76dbd389c0d2f",
+          "width": 149,
+          "height": 227
+        },
+        {
           "path": "nesneler/atlikarinca/guclu_adam.png",
           "size": 83192,
           "sha256": "f23afd7757d87022410ec20eb116a3fb4ec1d6b0c6890fd88eb182dc14fa96a7",
           "width": 273,
           "height": 324
+        },
+        {
+          "path": "nesneler/atlikarinca/look/guclu_adam.png",
+          "size": 23881,
+          "sha256": "366befbe86568545e075fc2cf9a1db4980b2b9c18f9af2ae9b8a0a99a307822b",
+          "width": 152,
+          "height": 167
         },
         {
           "path": "nesneler/atlikarinca/lobutlu_hokkabaz.png",
@@ -10789,11 +10971,25 @@
           "height": 341
         },
         {
+          "path": "nesneler/atlikarinca/look/lobutlu_hokkabaz.png",
+          "size": 38907,
+          "sha256": "d140c46091ba49a153587b4065fc0e5902dee25ec5a7c55057f0d390828b616a",
+          "width": 161,
+          "height": 227
+        },
+        {
           "path": "nesneler/atlikarinca/balon_sanatcisi.png",
           "size": 85689,
           "sha256": "7b27071b78d8885caa3da43b7e3e09b10184f03caacb1bd66b777edbf331bc39",
           "width": 167,
           "height": 333
+        },
+        {
+          "path": "nesneler/atlikarinca/look/balon_sanatcisi.png",
+          "size": 32419,
+          "sha256": "3f811e8871acc87f290aacef2e67a5147e3625b8040074e17eb752381b447e80",
+          "width": 119,
+          "height": 209
         },
         {
           "path": "nesneler/atlikarinca/megafonlu_sunucu.png",
@@ -10803,11 +10999,25 @@
           "height": 315
         },
         {
+          "path": "nesneler/atlikarinca/look/megafonlu_sunucu.png",
+          "size": 31288,
+          "sha256": "ff0325f60fa8178f93b05f0eb578c46b1ee49e7d6188bc2943727765ad156573",
+          "width": 148,
+          "height": 210
+        },
+        {
           "path": "nesneler/atlikarinca/kopekli_nine.png",
           "size": 113317,
           "sha256": "b0d3c2c43eacd86e6aaaa78886acdf2b300799b3c20af3e8ea5aeb6091d8f35f",
           "width": 198,
           "height": 309
+        },
+        {
+          "path": "nesneler/atlikarinca/look/kopekli_nine.png",
+          "size": 33180,
+          "sha256": "b826040866357fa3712bc3a856ae3c0570e41edcf2a068ce54fe25e06cc03c8b",
+          "width": 128,
+          "height": 181
         },
         {
           "path": "nesneler/atlikarinca/laterna_ustasi.png",
@@ -10817,11 +11027,25 @@
           "height": 333
         },
         {
+          "path": "nesneler/atlikarinca/look/laterna_ustasi.png",
+          "size": 49728,
+          "sha256": "97942ebf7cfa765cf7116f4bd4350e6aa2c12d132fcfeafd52ec9202e09cd72f",
+          "width": 149,
+          "height": 217
+        },
+        {
           "path": "nesneler/atlikarinca/pamuk_sekerli_kiz.png",
           "size": 91863,
           "sha256": "539c30b936f6767259751eaad14496184e41772ae279b17e8b67e16310e7daa9",
           "width": 209,
           "height": 315
+        },
+        {
+          "path": "nesneler/atlikarinca/look/pamuk_sekerli_kiz.png",
+          "size": 40436,
+          "sha256": "27b61b59d0a207bde9eaa6822ffde154675bfce8730f3f14cfef680493979002",
+          "width": 146,
+          "height": 255
         },
         {
           "path": "nesneler/atlikarinca/semsiyeli_cift.png",
@@ -10831,11 +11055,25 @@
           "height": 347
         },
         {
+          "path": "nesneler/atlikarinca/look/semsiyeli_cift.png",
+          "size": 79416,
+          "sha256": "ce48d01c97c1c1649953a6b11d532f292ab577e57784ab44336758cf5fbda55e",
+          "width": 191,
+          "height": 303
+        },
+        {
           "path": "nesneler/atlikarinca/ayicikli_cocuk.png",
           "size": 98858,
           "sha256": "bc1c2327e18d07dc2c57018049ca244f52d67539a1b4f4c3e4f8cdccc8fdbc08",
           "width": 206,
           "height": 312
+        },
+        {
+          "path": "nesneler/atlikarinca/look/ayicikli_cocuk.png",
+          "size": 49727,
+          "sha256": "d4efffc9b9f4ad7d2e7d153a8c04d6b09779b66b86e9267a99c5743943b3d4f9",
+          "width": 159,
+          "height": 250
         },
         {
           "path": "sahneler/atlikarinca/effects.json",
@@ -10848,18 +11086,18 @@
       "id": 16,
       "mode": "crowd",
       "thumb": "sahneler/sahil_kayik/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_016.json",
-      "size": 6536188,
+      "size": 7481620,
       "files": [
         {
           "path": "levels/level_crowd_016.json",
-          "size": 7881,
-          "sha256": "96e146a5ade2c48bb70409517dfc0e2704d3936d87fa841927609244c263bdc0"
+          "size": 10063,
+          "sha256": "aa688ca466ed231669caa694d3653703e06539fa137a11b63369d82138f6a9c3"
         },
         {
           "path": "sahneler/sahil_kayik/game/lo.webp",
@@ -10978,11 +11216,25 @@
           "height": 360
         },
         {
+          "path": "nesneler/sahil_kayik/look/ucurtmali_cocuk.png",
+          "size": 10366,
+          "sha256": "20d7f529c5b821cfa02885776fe95a3c6e75e94c29fbb561bf95e96ab4a14118",
+          "width": 68,
+          "height": 109
+        },
+        {
           "path": "nesneler/sahil_kayik/semsiyeli_adam.png",
           "size": 91876,
           "sha256": "b56dbeb1d424fd06031b8cffc1f86b15904da1d30fc423aae0e0f876cd8c77f3",
           "width": 204,
           "height": 360
+        },
+        {
+          "path": "nesneler/sahil_kayik/look/semsiyeli_adam.png",
+          "size": 25563,
+          "sha256": "2119e8b08382aaf03edcafea8ca64aaaf01e082085350893d6173ad2f785a2f9",
+          "width": 120,
+          "height": 191
         },
         {
           "path": "nesneler/sahil_kayik/cankurtaran.png",
@@ -10992,11 +11244,25 @@
           "height": 360
         },
         {
+          "path": "nesneler/sahil_kayik/look/cankurtaran.png",
+          "size": 91373,
+          "sha256": "98b631ed87f22fa01fcc90be7be6004328398c37d4a88e345c5abb09b90a0233",
+          "width": 211,
+          "height": 372
+        },
+        {
           "path": "nesneler/sahil_kayik/dondurmaci.png",
           "size": 92639,
           "sha256": "46b8bdb8d7ea06f8d3a66193e39c341d08b1c7748a8a7b6435e33770f90ed685",
           "width": 158,
           "height": 360
+        },
+        {
+          "path": "nesneler/sahil_kayik/look/dondurmaci.png",
+          "size": 20543,
+          "sha256": "8dc139be35daaabfb1fbe21b67328708d73fb6dbf7891637348268ce5b515996",
+          "width": 86,
+          "height": 175
         },
         {
           "path": "nesneler/sahil_kayik/patenli_kadin.png",
@@ -11006,11 +11272,25 @@
           "height": 360
         },
         {
+          "path": "nesneler/sahil_kayik/look/patenli_kadin.png",
+          "size": 22195,
+          "sha256": "c4944df3064cac173f313b353455142fb352a18a2e48113a592a858f0b785692",
+          "width": 108,
+          "height": 176
+        },
+        {
           "path": "nesneler/sahil_kayik/tandem_cift.png",
           "size": 195018,
           "sha256": "f66ff51d609fd02a80052d5b46af31e1018ab600ce3fb6440997d3a36ca3904d",
           "width": 302,
           "height": 360
+        },
+        {
+          "path": "nesneler/sahil_kayik/look/tandem_cift.png",
+          "size": 22401,
+          "sha256": "fc33dfaf5d267cef49c351edae6bcf5bdd8563da522f2dc9fa73708426674234",
+          "width": 120,
+          "height": 135
         },
         {
           "path": "nesneler/sahil_kayik/semsiyeli_nine.png",
@@ -11020,11 +11300,25 @@
           "height": 360
         },
         {
+          "path": "nesneler/sahil_kayik/look/semsiyeli_nine.png",
+          "size": 101992,
+          "sha256": "2dfe370a3496e1c23d6e96d0066903786bb5366c32d1f70dd6a50d646babffde",
+          "width": 261,
+          "height": 400
+        },
+        {
           "path": "nesneler/sahil_kayik/fotografci.png",
           "size": 83765,
           "sha256": "8607d52872b9492eb4039e45bb27775ccdb564716b163d6c564c44223d0909d4",
           "width": 124,
           "height": 360
+        },
+        {
+          "path": "nesneler/sahil_kayik/look/fotografci.png",
+          "size": 46675,
+          "sha256": "effa655f89352d4620e96a96a08e7bf6e3f265f8d38c8f3e85ee8282a1b8b977",
+          "width": 122,
+          "height": 314
         },
         {
           "path": "nesneler/sahil_kayik/lolipoplu_kiz.png",
@@ -11034,11 +11328,25 @@
           "height": 353
         },
         {
+          "path": "nesneler/sahil_kayik/look/lolipoplu_kiz.png",
+          "size": 50720,
+          "sha256": "101976ec425d9fba5d66fb39a065ad8097795864790cd3a965c52986bd73e9ce",
+          "width": 149,
+          "height": 305
+        },
+        {
           "path": "nesneler/sahil_kayik/gazeteli_adam.png",
           "size": 138687,
           "sha256": "ee96ea8bb63c2e435436e6f3b9ec039cf80fe106f2d8987125ac9bc21de11eee",
           "width": 274,
           "height": 360
+        },
+        {
+          "path": "nesneler/sahil_kayik/look/gazeteli_adam.png",
+          "size": 317100,
+          "sha256": "004730b1037f856b86c460a47b9887748d3e0dc1407ea4d4f8408c32985e0941",
+          "width": 477,
+          "height": 653
         },
         {
           "path": "nesneler/sahil_kayik/kepceli_cocuk.png",
@@ -11048,6 +11356,13 @@
           "height": 360
         },
         {
+          "path": "nesneler/sahil_kayik/look/kepceli_cocuk.png",
+          "size": 113739,
+          "sha256": "52df4340fadf5365b4e027791514e849f84709713745e5847147f35b6150b47b",
+          "width": 251,
+          "height": 427
+        },
+        {
           "path": "nesneler/sahil_kayik/kumdan_kaleci.png",
           "size": 164725,
           "sha256": "aa3b81245e1ae2af2274250a076c6f8e44215836dc1d81b23690649a8cf15a62",
@@ -11055,9 +11370,16 @@
           "height": 304
         },
         {
+          "path": "nesneler/sahil_kayik/look/kumdan_kaleci.png",
+          "size": 120549,
+          "sha256": "6136adcfb33b47cce5f458b732d908642d6e2970268f6388b27c2c897051e94f",
+          "width": 323,
+          "height": 304
+        },
+        {
           "path": "sahneler/sahil_kayik/effects.json",
-          "size": 982,
-          "sha256": "321904fc5e4c2b8aaa590221d29bd323aa884109be53b81b97789b2caab27949"
+          "size": 1016,
+          "sha256": "8edec3f81f8f2eaa729c3515097fb0505787e9205095a4cef910833663f68027"
         },
         {
           "path": "efektler/marti.png",

@@ -17,13 +17,13 @@
       "id": "akordeoncu",
       "sprite": "nesneler/buz_festivali/akordeoncu.png",
       "x": 0.48,
-      "y": 0.3026,
-      "height": 0.0248,
-      "brightness": 0.933,
+      "y": 0.3008,
+      "height": 0.0244,
+      "brightness": 0.931,
       "tint": [
-        1.089,
+        1.09,
         0.988,
-        0.923
+        0.922
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -31,39 +31,57 @@
         0.0,
         0.7789,
         0.4493
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/akordeoncu.png",
+        "pad": [
+          0.1042,
+          0.0,
+          0.0417,
+          0.1205
+        ]
+      }
     },
     {
       "id": "fener_yakici",
       "sprite": "nesneler/buz_festivali/fener_yakici.png",
-      "x": 0.835,
-      "y": 0.3106,
-      "height": 0.0289,
-      "brightness": 1.02,
+      "x": 0.56,
+      "y": 0.3285,
+      "height": 0.033,
+      "brightness": 0.955,
       "tint": [
-        1.0,
-        0.997,
-        1.003
+        1.027,
+        0.987,
+        0.986
       ],
-      "shadow": 0.41,
+      "shadow": 0.35,
       "trayCrop": [
         0.209,
         0.0,
         0.6598,
         0.4497
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/fener_yakici.png",
+        "pad": [
+          0.1169,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "buz_heykeltiras",
       "sprite": "nesneler/buz_festivali/buz_heykeltiras.png",
       "x": 0.24,
-      "y": 0.3658,
-      "height": 0.0244,
-      "brightness": 0.937,
+      "y": 0.3723,
+      "height": 0.0253,
+      "brightness": 0.932,
       "tint": [
-        1.039,
-        0.993,
-        0.968
+        1.047,
+        0.992,
+        0.961
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -71,99 +89,144 @@
         0.0,
         0.3797,
         0.4486
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/buz_heykeltiras.png",
+        "pad": [
+          0.1176,
+          0.0,
+          0.0,
+          0.1279
+        ]
+      }
     },
     {
       "id": "kakaolu_kadin",
       "sprite": "nesneler/buz_festivali/kakaolu_kadin.png",
-      "x": 0.27,
-      "y": 0.4798,
-      "height": 0.0505,
-      "brightness": 0.938,
+      "x": 0.282,
+      "y": 0.4908,
+      "height": 0.0524,
+      "brightness": 0.954,
       "tint": [
-        1.061,
+        1.054,
         0.984,
-        0.956
+        0.962
       ],
-      "shadow": 0.34,
+      "shadow": 0.35,
       "trayCrop": [
         0.1022,
         0.0,
         0.8387,
         0.4496
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/kakaolu_kadin.png",
+        "pad": [
+          0.2292,
+          0.0,
+          0.0,
+          0.1236
+        ]
+      }
     },
     {
       "id": "hediyeli_adam",
       "sprite": "nesneler/buz_festivali/hediyeli_adam.png",
-      "x": 0.32,
+      "x": 0.321,
       "y": 0.4245,
       "height": 0.0411,
-      "brightness": 0.912,
+      "brightness": 0.914,
       "tint": [
         1.117,
         0.986,
         0.897
       ],
-      "shadow": 0.32,
+      "shadow": 0.33,
       "trayCrop": [
         0.133,
         0.0,
         0.8138,
         0.4474
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/hediyeli_adam.png",
+        "pad": [
+          0.1558,
+          0.0,
+          0.013,
+          0.1214
+        ]
+      }
     },
     {
       "id": "pateni_cift",
       "sprite": "nesneler/buz_festivali/pateni_cift.png",
-      "x": 0.53,
-      "y": 0.4014,
-      "height": 0.0371,
-      "brightness": 0.981,
+      "x": 0.44,
+      "y": 0.4567,
+      "height": 0.0466,
+      "brightness": 1.012,
       "tint": [
-        1.019,
-        0.987,
-        0.995
+        1.012,
+        0.989,
+        0.999
       ],
-      "shadow": 0.36,
+      "shadow": 0.38,
       "trayCrop": [
         0.2401,
         0.0,
         0.4347,
         0.4483
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/pateni_cift.png",
+        "pad": [
+          0.0366,
+          0.0,
+          0.0,
+          0.1258
+        ]
+      }
     },
     {
       "id": "hokeyci_cocuk",
       "sprite": "nesneler/buz_festivali/hokeyci_cocuk.png",
-      "x": 0.585,
-      "y": 0.5082,
-      "height": 0.0435,
-      "brightness": 1.02,
+      "x": 0.551,
+      "y": 0.5785,
+      "height": 0.0529,
+      "brightness": 0.995,
       "tint": [
-        1.01,
-        0.989,
-        1.0
+        1.036,
+        0.985,
+        0.979
       ],
-      "shadow": 0.4,
+      "shadow": 0.37,
       "trayCrop": [
         0.3099,
         0.0,
         0.4613,
         0.4486
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/hokeyci_cocuk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1389
+        ]
+      }
     },
     {
       "id": "kopekli_amca",
       "sprite": "nesneler/buz_festivali/kopekli_amca.png",
-      "x": 0.875,
-      "y": 0.5166,
-      "height": 0.0568,
-      "brightness": 0.941,
+      "x": 0.854,
+      "y": 0.5129,
+      "height": 0.0561,
+      "brightness": 0.946,
       "tint": [
         1.06,
-        0.986,
-        0.954
+        0.985,
+        0.955
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -171,18 +234,27 @@
         0.0,
         0.5292,
         0.4475
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/kopekli_amca.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2112,
+          0.1257
+        ]
+      }
     },
     {
       "id": "kizakli_cocuk",
       "sprite": "nesneler/buz_festivali/kizakli_cocuk.png",
-      "x": 0.76,
-      "y": 0.6974,
-      "height": 0.0553,
-      "brightness": 1.005,
+      "x": 0.759,
+      "y": 0.6993,
+      "height": 0.0555,
+      "brightness": 1.004,
       "tint": [
         1.036,
-        0.989,
+        0.988,
         0.976
       ],
       "shadow": 0.38,
@@ -191,39 +263,57 @@
         0.0,
         0.3761,
         0.4479
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/kizakli_cocuk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1587
+        ]
+      }
     },
     {
       "id": "patenci_kiz",
       "sprite": "nesneler/buz_festivali/patenci_kiz.png",
-      "x": 0.43,
-      "y": 0.6042,
-      "height": 0.0416,
+      "x": 0.737,
+      "y": 0.5851,
+      "height": 0.0397,
       "brightness": 1.02,
       "tint": [
-        1.008,
-        0.993,
-        0.999
+        1.033,
+        0.992,
+        0.975
       ],
-      "shadow": 0.41,
+      "shadow": 0.39,
       "trayCrop": [
         0.3012,
         0.0,
         0.4367,
         0.4489
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/patenci_kiz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1481
+        ]
+      }
     },
     {
       "id": "kestaneci",
       "sprite": "nesneler/buz_festivali/kestaneci.png",
-      "x": 0.865,
-      "y": 0.6594,
-      "height": 0.0811,
+      "x": 0.863,
+      "y": 0.6622,
+      "height": 0.0816,
       "brightness": 0.965,
       "tint": [
-        1.045,
+        1.046,
         0.987,
-        0.968
+        0.967
       ],
       "shadow": 0.35,
       "trayCrop": [
@@ -231,18 +321,27 @@
         0.0,
         0.5258,
         0.4487
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/kestaneci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2068,
+          0.1259
+        ]
+      }
     },
     {
       "id": "kardan_adamli_kiz",
       "sprite": "nesneler/buz_festivali/kardan_adamli_kiz.png",
-      "x": 0.505,
-      "y": 0.6947,
-      "height": 0.0505,
-      "brightness": 1.006,
+      "x": 0.267,
+      "y": 0.5756,
+      "height": 0.0388,
+      "brightness": 1.009,
       "tint": [
-        1.039,
-        0.986,
+        1.038,
+        0.987,
         0.975
       ],
       "shadow": 0.38,
@@ -251,7 +350,16 @@
         0.0,
         0.4218,
         0.4493
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/buz_festivali/look/kardan_adamli_kiz.png",
+        "pad": [
+          0.1773,
+          0.0,
+          0.0,
+          0.1364
+        ]
+      }
     }
   ],
   "peek": {

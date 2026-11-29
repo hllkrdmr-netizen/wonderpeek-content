@@ -17,13 +17,13 @@
       "id": "ucurtmali_cocuk",
       "sprite": "nesneler/sahil_kayik/ucurtmali_cocuk.png",
       "x": 0.085,
-      "y": 0.1918,
-      "height": 0.0304,
-      "brightness": 0.956,
+      "y": 0.1899,
+      "height": 0.0302,
+      "brightness": 0.959,
       "tint": [
-        0.997,
+        0.996,
         0.995,
-        1.008
+        1.009
       ],
       "shadow": 0.35,
       "trayCrop": [
@@ -31,7 +31,16 @@
         0.0,
         0.7168,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/ucurtmali_cocuk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1525,
+          0.1596
+        ]
+      }
     },
     {
       "id": "semsiyeli_adam",
@@ -51,59 +60,86 @@
         0.0,
         0.7941,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/semsiyeli_adam.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.25,
+          0.1235
+        ]
+      }
     },
     {
       "id": "cankurtaran",
       "sprite": "nesneler/sahil_kayik/cankurtaran.png",
-      "x": 0.177,
-      "y": 0.4149,
-      "height": 0.1103,
-      "brightness": 0.968,
+      "x": 0.333,
+      "y": 0.3917,
+      "height": 0.1067,
+      "brightness": 0.951,
       "tint": [
-        1.054,
-        0.994,
-        0.951
+        1.071,
+        0.99,
+        0.939
       ],
-      "shadow": 0.36,
+      "shadow": 0.35,
       "trayCrop": [
         0.0054,
         0.0,
         0.871,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/cankurtaran.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2339,
+          0.1239
+        ]
+      }
     },
     {
       "id": "dondurmaci",
       "sprite": "nesneler/sahil_kayik/dondurmaci.png",
-      "x": 0.41,
-      "y": 0.3549,
-      "height": 0.1001,
-      "brightness": 0.929,
+      "x": 0.63,
+      "y": 0.2801,
+      "height": 0.0498,
+      "brightness": 0.865,
       "tint": [
-        1.075,
+        1.101,
         0.99,
-        0.935
+        0.909
       ],
-      "shadow": 0.33,
+      "shadow": 0.3,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.4389
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/dondurmaci.png",
+        "pad": [
+          0.2647,
+          0.0,
+          0.0,
+          0.1364
+        ]
+      }
     },
     {
       "id": "patenli_kadin",
       "sprite": "nesneler/sahil_kayik/patenli_kadin.png",
-      "x": 0.548,
-      "y": 0.3582,
-      "height": 0.1396,
-      "brightness": 0.916,
+      "x": 0.75,
+      "y": 0.2801,
+      "height": 0.0498,
+      "brightness": 0.914,
       "tint": [
-        1.073,
-        0.993,
-        0.935
+        1.087,
+        1.003,
+        0.911
       ],
       "shadow": 0.33,
       "trayCrop": [
@@ -111,19 +147,28 @@
         0.0,
         0.7826,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/patenli_kadin.png",
+        "pad": [
+          0.2135,
+          0.0,
+          0.0,
+          0.1429
+        ]
+      }
     },
     {
       "id": "tandem_cift",
       "sprite": "nesneler/sahil_kayik/tandem_cift.png",
-      "x": 0.67,
-      "y": 0.3519,
-      "height": 0.1403,
-      "brightness": 0.922,
+      "x": 0.742,
+      "y": 0.3557,
+      "height": 0.0387,
+      "brightness": 0.931,
       "tint": [
-        1.078,
-        0.993,
-        0.929
+        1.069,
+        0.989,
+        0.942
       ],
       "shadow": 0.33,
       "trayCrop": [
@@ -131,127 +176,190 @@
         0.0,
         0.5364,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/tandem_cift.png",
+        "pad": [
+          0.1881,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "semsiyeli_nine",
       "sprite": "nesneler/sahil_kayik/semsiyeli_nine.png",
-      "x": 0.77,
-      "y": 0.3581,
-      "height": 0.1198,
-      "brightness": 0.923,
+      "x": 0.466,
+      "y": 0.5675,
+      "height": 0.1151,
+      "brightness": 0.944,
       "tint": [
-        1.078,
-        0.993,
-        0.929
+        1.09,
+        0.982,
+        0.928
       ],
-      "shadow": 0.33,
+      "shadow": 0.34,
       "trayCrop": [
         0.0913,
         0.0,
         0.7397,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/semsiyeli_nine.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2028,
+          0.1204
+        ]
+      }
     },
     {
       "id": "fotografci",
       "sprite": "nesneler/sahil_kayik/fotografci.png",
-      "x": 0.832,
-      "y": 0.3603,
-      "height": 0.1154,
-      "brightness": 0.93,
+      "x": 0.192,
+      "y": 0.3799,
+      "height": 0.0903,
+      "brightness": 0.97,
       "tint": [
-        1.075,
+        1.067,
         0.993,
-        0.932
+        0.939
+      ],
+      "shadow": 0.36,
+      "trayCrop": [
+        0.0,
+        0.0,
+        1.0,
+        0.3444
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/fotografci.png",
+        "pad": [
+          0.0208,
+          0.0,
+          0.25,
+          0.1214
+        ]
+      }
+    },
+    {
+      "id": "lolipoplu_kiz",
+      "sprite": "nesneler/sahil_kayik/lolipoplu_kiz.png",
+      "x": 0.605,
+      "y": 0.3611,
+      "height": 0.0878,
+      "brightness": 0.929,
+      "tint": [
+        1.068,
+        0.992,
+        0.94
       ],
       "shadow": 0.33,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
-        0.3444
-      ]
-    },
-    {
-      "id": "lolipoplu_kiz",
-      "sprite": "nesneler/sahil_kayik/lolipoplu_kiz.png",
-      "x": 0.885,
-      "y": 0.3888,
-      "height": 0.1224,
-      "brightness": 0.949,
-      "tint": [
-        1.063,
-        0.993,
-        0.944
-      ],
-      "shadow": 0.35,
-      "trayCrop": [
-        0.0,
-        0.0,
-        1.0,
         0.4419
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/lolipoplu_kiz.png",
+        "pad": [
+          0.225,
+          0.0,
+          0.0167,
+          0.1213
+        ]
+      }
     },
     {
       "id": "gazeteli_adam",
       "sprite": "nesneler/sahil_kayik/gazeteli_adam.png",
-      "x": 0.633,
-      "y": 0.58,
-      "height": 0.16,
-      "brightness": 0.959,
+      "x": 0.593,
+      "y": 0.7074,
+      "height": 0.1831,
+      "brightness": 0.938,
       "tint": [
-        1.078,
-        0.989,
-        0.934
+        1.096,
+        0.983,
+        0.921
       ],
-      "shadow": 0.35,
+      "shadow": 0.34,
       "trayCrop": [
         0.0803,
         0.0,
         0.5912,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/gazeteli_adam.png",
+        "pad": [
+          0.1042,
+          0.0,
+          0.0,
+          0.1496
+        ]
+      }
     },
     {
       "id": "kepceli_cocuk",
       "sprite": "nesneler/sahil_kayik/kepceli_cocuk.png",
-      "x": 0.775,
-      "y": 0.6478,
-      "height": 0.1204,
-      "brightness": 0.97,
+      "x": 0.879,
+      "y": 0.6431,
+      "height": 0.1198,
+      "brightness": 0.954,
       "tint": [
-        1.076,
-        0.994,
-        0.93
+        1.083,
+        0.991,
+        0.926
       ],
-      "shadow": 0.36,
+      "shadow": 0.35,
       "trayCrop": [
         0.0188,
         0.0,
         0.7606,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/kepceli_cocuk.png",
+        "pad": [
+          0.0318,
+          0.0,
+          0.1091,
+          0.1509
+        ]
+      }
     },
     {
       "id": "kumdan_kaleci",
       "sprite": "nesneler/sahil_kayik/kumdan_kaleci.png",
-      "x": 0.41,
-      "y": 0.7275,
-      "height": 0.0949,
-      "brightness": 0.976,
+      "x": 0.364,
+      "y": 0.63,
+      "height": 0.0859,
+      "brightness": 0.996,
       "tint": [
-        1.084,
-        0.984,
-        0.932
+        1.073,
+        0.99,
+        0.937
       ],
-      "shadow": 0.36,
+      "shadow": 0.37,
       "trayCrop": [
         0.2461,
         0.0,
         0.429,
         0.4474
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/sahil_kayik/look/kumdan_kaleci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1619,
+          0.1429
+        ]
+      }
     }
   ],
   "peek": {

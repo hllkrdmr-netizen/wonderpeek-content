@@ -16,22 +16,31 @@
     {
       "id": "kemanci_kadin",
       "sprite": "nesneler/piyano_festivali/kemanci_kadin.png",
-      "x": 0.21,
-      "y": 0.2814,
-      "height": 0.0272,
-      "brightness": 1.02,
+      "x": 0.105,
+      "y": 0.535,
+      "height": 0.0719,
+      "brightness": 1.015,
       "tint": [
-        1.106,
-        0.995,
-        0.899
+        1.07,
+        0.985,
+        0.945
       ],
-      "shadow": 0.41,
+      "shadow": 0.39,
       "trayCrop": [
         0.0838,
         0.0,
         0.8443,
         0.449
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/kemanci_kadin.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1324
+        ]
+      }
     },
     {
       "id": "fotografci_kadin",
@@ -51,59 +60,86 @@
         0.0,
         0.8616,
         0.4477
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/fotografci_kadin.png",
+        "pad": [
+          0.1692,
+          0.0,
+          0.0308,
+          0.127
+        ]
+      }
     },
     {
       "id": "bastonlu_amca",
       "sprite": "nesneler/piyano_festivali/bastonlu_amca.png",
-      "x": 0.8,
-      "y": 0.2272,
-      "height": 0.0176,
+      "x": 0.3,
+      "y": 0.2906,
+      "height": 0.0288,
       "brightness": 1.02,
       "tint": [
-        1.12,
-        0.993,
-        0.873
+        1.097,
+        0.986,
+        0.917
       ],
-      "shadow": 0.4,
+      "shadow": 0.41,
       "trayCrop": [
         0.0072,
         0.0,
         0.9928,
         0.4481
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/bastonlu_amca.png",
+        "pad": [
+          0.2041,
+          0.0,
+          0.0612,
+          0.1284
+        ]
+      }
     },
     {
       "id": "gulcu_kadin",
       "sprite": "nesneler/piyano_festivali/gulcu_kadin.png",
-      "x": 0.115,
-      "y": 0.4882,
-      "height": 0.0636,
-      "brightness": 1.003,
+      "x": 0.723,
+      "y": 0.4376,
+      "height": 0.0547,
+      "brightness": 1.02,
       "tint": [
-        1.089,
-        0.972,
-        0.939
+        1.109,
+        0.985,
+        0.906
       ],
-      "shadow": 0.38,
+      "shadow": 0.39,
       "trayCrop": [
         0.0414,
         0.0,
         0.8402,
         0.4479
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/gulcu_kadin.png",
+        "pad": [
+          0.0364,
+          0.0,
+          0.1545,
+          0.1256
+        ]
+      }
     },
     {
       "id": "patlamisci",
       "sprite": "nesneler/piyano_festivali/patlamisci.png",
-      "x": 0.335,
-      "y": 0.4496,
-      "height": 0.0568,
+      "x": 0.331,
+      "y": 0.4376,
+      "height": 0.0547,
       "brightness": 1.02,
       "tint": [
-        1.088,
-        0.987,
-        0.926
+        1.089,
+        0.988,
+        0.923
       ],
       "shadow": 0.42,
       "trayCrop": [
@@ -111,14 +147,23 @@
         0.0,
         0.5502,
         0.4492
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/patlamisci.png",
+        "pad": [
+          0.1302,
+          0.0,
+          0.0,
+          0.1256
+        ]
+      }
     },
     {
       "id": "balonlu_kiz",
       "sprite": "nesneler/piyano_festivali/balonlu_kiz.png",
-      "x": 0.475,
-      "y": 0.5116,
-      "height": 0.0568,
+      "x": 0.476,
+      "y": 0.5125,
+      "height": 0.057,
       "brightness": 1.02,
       "tint": [
         1.055,
@@ -131,39 +176,57 @@
         0.0,
         0.8471,
         0.4486
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/balonlu_kiz.png",
+        "pad": [
+          0.0263,
+          0.0,
+          0.1579,
+          0.1256
+        ]
+      }
     },
     {
       "id": "hokkabaz",
       "sprite": "nesneler/piyano_festivali/hokkabaz.png",
-      "x": 0.655,
-      "y": 0.4974,
-      "height": 0.0653,
+      "x": 0.62,
+      "y": 0.5185,
+      "height": 0.069,
       "brightness": 1.02,
       "tint": [
-        1.084,
-        0.981,
-        0.935
+        1.063,
+        0.986,
+        0.95
       ],
-      "shadow": 0.4,
+      "shadow": 0.42,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.4418
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/hokkabaz.png",
+        "pad": [
+          0.0348,
+          0.0,
+          0.2261,
+          0.1264
+        ]
+      }
     },
     {
       "id": "omuzdaki_cocuk",
       "sprite": "nesneler/piyano_festivali/omuzdaki_cocuk.png",
-      "x": 0.885,
-      "y": 0.3708,
-      "height": 0.0525,
-      "brightness": 0.996,
+      "x": 0.858,
+      "y": 0.4457,
+      "height": 0.0686,
+      "brightness": 0.987,
       "tint": [
-        1.105,
-        0.972,
-        0.923
+        1.101,
+        0.981,
+        0.918
       ],
       "shadow": 0.37,
       "trayCrop": [
@@ -171,57 +234,84 @@
         0.0,
         1.0,
         0.4103
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/omuzdaki_cocuk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.3019,
+          0.1236
+        ]
+      }
     },
     {
       "id": "trompetci",
       "sprite": "nesneler/piyano_festivali/trompetci.png",
-      "x": 0.8,
-      "y": 0.5249,
-      "height": 0.0701,
+      "x": 0.788,
+      "y": 0.4965,
+      "height": 0.0651,
       "brightness": 1.02,
       "tint": [
-        1.098,
-        0.99,
-        0.912
+        1.102,
+        0.989,
+        0.909
       ],
-      "shadow": 0.39,
+      "shadow": 0.4,
       "trayCrop": [
         0.0,
         0.0,
         0.9931,
         0.4497
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/trompetci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2883,
+          0.126
+        ]
+      }
     },
     {
       "id": "cellist",
       "sprite": "nesneler/piyano_festivali/cellist.png",
-      "x": 0.13,
-      "y": 0.5951,
-      "height": 0.1197,
-      "brightness": 0.955,
+      "x": 0.2,
+      "y": 0.6324,
+      "height": 0.1292,
+      "brightness": 0.994,
       "tint": [
         1.071,
-        0.983,
-        0.946
+        0.985,
+        0.944
       ],
-      "shadow": 0.35,
+      "shadow": 0.37,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.4401
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/cellist.png",
+        "pad": [
+          0.2465,
+          0.0,
+          0.0093,
+          0.1455
+        ]
+      }
     },
     {
       "id": "davulcu",
       "sprite": "nesneler/piyano_festivali/davulcu.png",
-      "x": 0.385,
-      "y": 0.6084,
-      "height": 0.1231,
+      "x": 0.387,
+      "y": 0.6058,
+      "height": 0.1224,
       "brightness": 1.02,
       "tint": [
-        1.064,
+        1.063,
         0.986,
         0.95
       ],
@@ -231,14 +321,23 @@
         0.0,
         0.9236,
         0.4478
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/davulcu.png",
+        "pad": [
+          0.1786,
+          0.0,
+          0.0446,
+          0.1512
+        ]
+      }
     },
     {
       "id": "sef",
       "sprite": "nesneler/piyano_festivali/sef.png",
-      "x": 0.522,
-      "y": 0.6102,
-      "height": 0.1236,
+      "x": 0.521,
+      "y": 0.6111,
+      "height": 0.1238,
       "brightness": 1.02,
       "tint": [
         1.057,
@@ -251,13 +350,22 @@
         0.0,
         0.733,
         0.4481
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/piyano_festivali/look/sef.png",
+        "pad": [
+          0.0664,
+          0.0,
+          0.0769,
+          0.156
+        ]
+      }
     }
   ],
   "peek": {
     "sprite": "peek/bakan.png",
-    "x": 0.155,
-    "y": 0.41,
+    "x": 0.12,
+    "y": 0.365,
     "height": 0.02
   },
   "sceneSize": [

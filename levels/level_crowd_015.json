@@ -16,34 +16,43 @@
     {
       "id": "ayakli_adam",
       "sprite": "nesneler/atlikarinca/ayakli_adam.png",
-      "x": 0.4,
-      "y": 0.331,
-      "height": 0.0579,
-      "brightness": 1.018,
+      "x": 0.356,
+      "y": 0.3264,
+      "height": 0.0573,
+      "brightness": 1.003,
       "tint": [
         1.12,
-        0.974,
-        0.899
+        0.982,
+        0.889
       ],
-      "shadow": 0.39,
+      "shadow": 0.38,
       "trayCrop": [
         0.1705,
         0.0,
         0.7051,
         0.4474
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlikarinca/look/ayakli_adam.png",
+        "pad": [
+          0.1641,
+          0.0,
+          0.0,
+          0.1238
+        ]
+      }
     },
     {
       "id": "guclu_adam",
       "sprite": "nesneler/atlikarinca/guclu_adam.png",
-      "x": 0.53,
-      "y": 0.3307,
-      "height": 0.0427,
-      "brightness": 1.009,
+      "x": 0.531,
+      "y": 0.3278,
+      "height": 0.0424,
+      "brightness": 1.011,
       "tint": [
         1.12,
-        0.973,
-        0.871
+        0.972,
+        0.869
       ],
       "shadow": 0.38,
       "trayCrop": [
@@ -51,19 +60,28 @@
         0.0,
         0.5311,
         0.4475
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlikarinca/look/guclu_adam.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2063,
+          0.1208
+        ]
+      }
     },
     {
       "id": "lobutlu_hokkabaz",
       "sprite": "nesneler/atlikarinca/lobutlu_hokkabaz.png",
-      "x": 0.15,
-      "y": 0.5016,
-      "height": 0.0568,
-      "brightness": 1.006,
+      "x": 0.149,
+      "y": 0.5064,
+      "height": 0.0573,
+      "brightness": 1.011,
       "tint": [
-        1.113,
-        0.984,
-        0.903
+        1.11,
+        0.983,
+        0.907
       ],
       "shadow": 0.38,
       "trayCrop": [
@@ -71,59 +89,86 @@
         0.0,
         0.6681,
         0.4487
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlikarinca/look/lobutlu_hokkabaz.png",
+        "pad": [
+          0.1838,
+          0.0,
+          0.0,
+          0.1238
+        ]
+      }
     },
     {
       "id": "balon_sanatcisi",
       "sprite": "nesneler/atlikarinca/balon_sanatcisi.png",
-      "x": 0.3,
-      "y": 0.4634,
-      "height": 0.0532,
-      "brightness": 1.02,
+      "x": 0.335,
+      "y": 0.4605,
+      "height": 0.0529,
+      "brightness": 1.007,
       "tint": [
-        1.103,
+        1.102,
         0.975,
-        0.921
+        0.924
       ],
-      "shadow": 0.39,
+      "shadow": 0.38,
       "trayCrop": [
         0.006,
         0.0,
         0.8922,
         0.4474
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlikarinca/look/balon_sanatcisi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2796,
+          0.1237
+        ]
+      }
     },
     {
       "id": "megafonlu_sunucu",
       "sprite": "nesneler/atlikarinca/megafonlu_sunucu.png",
-      "x": 0.71,
-      "y": 0.4061,
-      "height": 0.0477,
-      "brightness": 0.977,
+      "x": 0.738,
+      "y": 0.4777,
+      "height": 0.0546,
+      "brightness": 1.018,
       "tint": [
         1.12,
-        0.988,
-        0.878
+        0.978,
+        0.901
       ],
-      "shadow": 0.36,
+      "shadow": 0.39,
       "trayCrop": [
         0.3004,
         0.0,
         0.5802,
         0.4476
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlikarinca/look/megafonlu_sunucu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0938
+        ]
+      }
     },
     {
       "id": "kopekli_nine",
       "sprite": "nesneler/atlikarinca/kopekli_nine.png",
-      "x": 0.9,
-      "y": 0.4469,
-      "height": 0.0462,
-      "brightness": 0.977,
+      "x": 0.901,
+      "y": 0.4402,
+      "height": 0.0457,
+      "brightness": 0.972,
       "tint": [
         1.12,
-        0.98,
-        0.887
+        0.979,
+        0.883
       ],
       "shadow": 0.36,
       "trayCrop": [
@@ -131,38 +176,56 @@
         0.0,
         0.702,
         0.4498
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlikarinca/look/kopekli_nine.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2427,
+          0.1242
+        ]
+      }
     },
     {
       "id": "laterna_ustasi",
       "sprite": "nesneler/atlikarinca/laterna_ustasi.png",
-      "x": 0.86,
-      "y": 0.5092,
-      "height": 0.0516,
-      "brightness": 0.987,
+      "x": 0.862,
+      "y": 0.5322,
+      "height": 0.0535,
+      "brightness": 0.975,
       "tint": [
-        1.113,
+        1.12,
         0.979,
-        0.908
+        0.894
       ],
-      "shadow": 0.37,
+      "shadow": 0.36,
       "trayCrop": [
         0.1082,
         0.0,
         0.645,
         0.4474
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlikarinca/look/laterna_ustasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1374,
+          0.1481
+        ]
+      }
     },
     {
       "id": "pamuk_sekerli_kiz",
       "sprite": "nesneler/atlikarinca/pamuk_sekerli_kiz.png",
-      "x": 0.42,
-      "y": 0.6693,
-      "height": 0.0615,
+      "x": 0.408,
+      "y": 0.6837,
+      "height": 0.0626,
       "brightness": 1.003,
       "tint": [
         1.12,
-        0.975,
+        0.976,
         0.904
       ],
       "shadow": 0.38,
@@ -171,17 +234,26 @@
         0.0,
         0.6746,
         0.4476
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlikarinca/look/pamuk_sekerli_kiz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1538
+        ]
+      }
     },
     {
       "id": "semsiyeli_cift",
       "sprite": "nesneler/atlikarinca/semsiyeli_cift.png",
       "x": 0.345,
-      "y": 0.6925,
-      "height": 0.075,
+      "y": 0.6953,
+      "height": 0.0753,
       "brightness": 1.008,
       "tint": [
-        1.119,
+        1.118,
         0.979,
         0.903
       ],
@@ -191,15 +263,24 @@
         0.0,
         0.7027,
         0.4496
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlikarinca/look/semsiyeli_cift.png",
+        "pad": [
+          0.0235,
+          0.0,
+          0.1,
+          0.1434
+        ]
+      }
     },
     {
       "id": "ayicikli_cocuk",
       "sprite": "nesneler/atlikarinca/ayicikli_cocuk.png",
-      "x": 0.255,
-      "y": 0.7193,
-      "height": 0.0615,
-      "brightness": 0.976,
+      "x": 0.257,
+      "y": 0.7202,
+      "height": 0.0616,
+      "brightness": 0.974,
       "tint": [
         1.12,
         0.97,
@@ -211,7 +292,16 @@
         0.0,
         0.6796,
         0.4487
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlikarinca/look/ayicikli_cocuk.png",
+        "pad": [
+          0.035,
+          0.0,
+          0.0769,
+          0.1521
+        ]
+      }
     }
   ],
   "peek": {
