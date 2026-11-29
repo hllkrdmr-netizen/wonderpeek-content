@@ -18,15 +18,15 @@
     { "type": "smoke", "note": "steam off the bean pot on the cook's table", "at": [0.16, 0.8], "count": 5, "rise": 0.05, "drift": 0.008, "size": 0.02, "opacity": 0.18 },
     {
       "type": "sprite_path",
-      "note": "butterflies by the bougainvillea, top right",
+      "note": "butterflies by the bougainvillea, front left",
       "sheet": "efektler/kelebek.png", "frames": 6, "fps": 15, "motion": "wander",
-      "area": [0.84, 0.05, 0.14, 0.2], "count": 2, "speed": 0.025, "scale": 0.028, "scale_var": 0.25, "wobble": 0.006, "phase_random": true
+      "area": [0.03, 0.62, 0.07, 0.14], "count": 2, "speed": 0.025, "scale": 0.05, "scale_var": 0.25, "wobble": 0.006, "phase_random": true
     },
     {
       "type": "sprite_path",
-      "note": "butterflies by the flower boxes of the bandstand",
+      "note": "butterflies by the flower pots in front",
       "sheet": "efektler/kelebek.png", "frames": 6, "fps": 15, "motion": "wander",
-      "area": [0.1, 0.13, 0.2, 0.1], "count": 2, "speed": 0.025, "scale": 0.026, "scale_var": 0.25, "wobble": 0.006, "phase_random": true
+      "area": [0.28, 0.62, 0.14, 0.1], "count": 2, "speed": 0.025, "scale": 0.026, "scale_var": 0.25, "wobble": 0.006, "phase_random": true
     }
   ]
 }

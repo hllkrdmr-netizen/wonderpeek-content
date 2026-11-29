@@ -13,16 +13,16 @@
     { "type": "glow", "note": "candles on the front shelf, right", "at": [0.92, 0.88], "radius": 0.03, "color": "#ffc670", "period": 1.2, "strength": 0.4 },
     {
       "type": "sprite_path",
-      "note": "butterflies over the flowers by the well",
+      "note": "butterflies by the well, left of it",
       "sheet": "efektler/kelebek.png", "frames": 6, "fps": 15, "motion": "wander",
-      "area": [0.7, 0.45, 0.12, 0.14], "count": 2, "speed": 0.025, "scale": 0.028, "scale_var": 0.25, "wobble": 0.006, "phase_random": true
+      "area": [0.6, 0.48, 0.1, 0.1], "count": 2, "speed": 0.025, "scale": 0.028, "scale_var": 0.25, "wobble": 0.006, "phase_random": true
     },
     {
       "type": "sprite_path",
-      "note": "a flock of sparrows across the sky over the castle now and then; they glide for a moment",
+      "note": "a flock of sparrows over the fair below the castle now and then; they glide for a moment",
       "sheet": "efektler/serce.png", "frames": 8, "fps": 12,
-      "path": [[-0.06, 0.06], [0.3, 0.03], [0.65, 0.05], [1.06, 0.025]],
-      "every": [9, 16], "count": [3, 5], "spacing": 0.035, "speed": 0.15, "scale": 0.03, "jitter": [0, 0.02], "both_ways": true, "wobble": 0.006,
+      "path": [[0.1, 0.15], [0.35, 0.145], [0.65, 0.152], [0.9, 0.145]],
+      "every": [9, 16], "count": [3, 5], "spacing": 0.035, "speed": 0.15, "scale": 0.013, "fade": 0.4, "jitter": [0, 0], "both_ways": true, "wobble": 0.006,
       "glide": { "sheet": "efektler/serce_suzulme.png", "every": [4, 7], "duration": 1.0 }
     }
   ]
