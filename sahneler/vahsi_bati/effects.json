@@ -194,28 +194,11 @@
     },
     {
       "type": "sprite_path",
-      "note": "a flock of sparrows over the rooftops now and then; they glide for a moment",
+      "note": "a flock of sparrows over the rooftops on the right now and then; they glide for a moment",
       "sheet": "efektler/serce.png",
       "frames": 8,
       "fps": 12,
-      "path": [
-        [
-          -0.06,
-          0.06
-        ],
-        [
-          0.3,
-          0.04
-        ],
-        [
-          0.65,
-          0.05
-        ],
-        [
-          1.06,
-          0.03
-        ]
-      ],
+      "path": [[0.6, 0.16], [0.8, 0.155], [1.06, 0.15]],
       "every": [
         9,
         16
@@ -226,12 +209,9 @@
       ],
       "spacing": 0.035,
       "speed": 0.15,
-      "scale": 0.035,
+      "scale": 0.035, "fade": 0.4,
       "scale_var": 0.15,
-      "jitter": [
-        0,
-        0.02
-      ],
+      "jitter": [0, 0],
       "both_ways": true,
       "wobble": 0.006,
       "glide": {

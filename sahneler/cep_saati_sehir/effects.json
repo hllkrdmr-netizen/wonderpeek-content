@@ -15,8 +15,8 @@
     {
       "type": "sprite_path", "note": "a small flock of sparrows over the rooftops now and then",
       "sheet": "efektler/serce.png", "frames": 8, "fps": 12,
-      "path": [[-0.06, 0.2], [0.3, 0.16], [0.6, 0.18], [1.06, 0.13]],
-      "every": [10, 18], "count": [2, 4], "spacing": 0.04, "speed": 0.15, "scale": 0.025, "jitter": [0, 0.02], "both_ways": true, "wobble": 0.005,
+      "path": [[-0.06, 0.155], [0.3, 0.15], [0.6, 0.155], [1.06, 0.15]],
+      "every": [10, 18], "count": [2, 4], "spacing": 0.04, "speed": 0.15, "scale": 0.025, "jitter": [0, 0], "both_ways": true, "wobble": 0.005,
       "glide": { "sheet": "efektler/serce_suzulme.png", "every": [4, 7], "duration": 0.9 }
     }
   ]
