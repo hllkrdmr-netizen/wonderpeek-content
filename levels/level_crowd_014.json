@@ -31,7 +31,16 @@
         0.0,
         0.8077,
         0.4482
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/gezgin.png",
+        "pad": [
+          0.1389,
+          0.0,
+          0.0278,
+          0.1562
+        ]
+      }
     },
     {
       "id": "denizci",
@@ -51,7 +60,16 @@
         0.0,
         0.8556,
         0.4494
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/denizci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1765,
+          0.125
+        ]
+      }
     },
     {
       "id": "lale_satici",
@@ -71,7 +89,16 @@
         0.0,
         0.8486,
         0.4486
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/lale_satici.png",
+        "pad": [
+          0.2603,
+          0.0,
+          0.0,
+          0.1232
+        ]
+      }
     },
     {
       "id": "bisikletli_kadin",
@@ -91,7 +118,16 @@
         0.0,
         0.5368,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/bisikletli_kadin.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0814,
+          0.1471
+        ]
+      }
     },
     {
       "id": "hamal",
@@ -111,7 +147,16 @@
         0.0,
         0.3956,
         0.4472
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/hamal.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0288,
+          0.1545
+        ]
+      }
     },
     {
       "id": "balikci",
@@ -131,7 +176,16 @@
         0.0,
         0.8222,
         0.4471
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/balikci.png",
+        "pad": [
+          0.0476,
+          0.0,
+          0.1111,
+          0.1552
+        ]
+      }
     },
     {
       "id": "dondurmaci",
@@ -151,7 +205,16 @@
         0.0,
         0.4823,
         0.4478
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/dondurmaci.png",
+        "pad": [
+          0.1739,
+          0.0,
+          0.0,
+          0.1208
+        ]
+      }
     },
     {
       "id": "kaptan",
@@ -171,7 +234,16 @@
         0.0,
         0.8439,
         0.4479
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/kaptan.png",
+        "pad": [
+          0.0435,
+          0.0,
+          0.1196,
+          0.1494
+        ]
+      }
     },
     {
       "id": "ucurtmali_kiz",
@@ -191,7 +263,16 @@
         0.0,
         0.6697,
         0.4479
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/ucurtmali_kiz.png",
+        "pad": [
+          0.0275,
+          0.0,
+          0.0826,
+          0.1288
+        ]
+      }
     },
     {
       "id": "guvercinli_nine",
@@ -211,7 +292,16 @@
         0.0,
         0.4604,
         0.4476
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/guvercinli_nine.png",
+        "pad": [
+          0.0462,
+          0.0,
+          0.0,
+          0.1236
+        ]
+      }
     },
     {
       "id": "ressam",
@@ -231,7 +321,16 @@
         0.0,
         0.54,
         0.447
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/ressam.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2157,
+          0.1243
+        ]
+      }
     },
     {
       "id": "kayikli_cocuk",
@@ -251,7 +350,16 @@
         0.0,
         0.8302,
         0.4475
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/atlas_liman/look/kayikli_cocuk.png",
+        "pad": [
+          0.2637,
+          0.0,
+          0.0,
+          0.1294
+        ]
+      }
     }
   ],
   "peek": {

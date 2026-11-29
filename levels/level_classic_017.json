@@ -25,7 +25,16 @@
         0.989,
         0.88
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/chef_hat.png",
+        "pad": [
+          0.1212,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
     },
     {
       "id": "potted_cactus",
@@ -39,7 +48,16 @@
         1.01,
         0.913
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/potted_cactus.png",
+        "pad": [
+          0.2,
+          0.0,
+          0.0,
+          0.1333
+        ]
+      }
     },
     {
       "id": "coffee_grinder",
@@ -53,7 +71,16 @@
         1.001,
         0.92
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/coffee_grinder.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0222,
+          0.1321
+        ]
+      }
     },
     {
       "id": "typewriter",
@@ -67,7 +94,16 @@
         0.984,
         0.894
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/typewriter.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1014,
+          0.1364
+        ]
+      }
     },
     {
       "id": "butterfly_dome",
@@ -81,7 +117,16 @@
         0.993,
         0.96
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/butterfly_dome.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1778,
+          0.1356
+        ]
+      }
     },
     {
       "id": "fountain_pen",
@@ -95,7 +140,16 @@
         0.989,
         0.921
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/fountain_pen.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1163,
+          0.12
+        ]
+      }
     },
     {
       "id": "marble_bust",
@@ -109,7 +163,16 @@
         0.978,
         0.867
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/marble_bust.png",
+        "pad": [
+          0.0851,
+          0.0,
+          0.0,
+          0.1324
+        ]
+      }
     },
     {
       "id": "rocking_horse",
@@ -123,7 +186,16 @@
         1.001,
         0.914
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/rocking_horse.png",
+        "pad": [
+          0.1023,
+          0.0,
+          0.0,
+          0.1235
+        ]
+      }
     },
     {
       "id": "french_horn",
@@ -137,7 +209,16 @@
         1.002,
         0.921
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/french_horn.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1667,
+          0.1304
+        ]
+      }
     },
     {
       "id": "fishbowl",
@@ -151,21 +232,39 @@
         1.022,
         0.885
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/fishbowl.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1194,
+          0.1452
+        ]
+      }
     },
     {
       "id": "pencil_tin",
       "sprite": "nesneler/raf_sehir/pencil_tin.png",
-      "x": 0.87,
-      "y": 0.5117,
-      "height": 0.0126,
-      "brightness": 0.981,
+      "x": 0.842,
+      "y": 0.8463,
+      "height": 0.0135,
+      "brightness": 0.989,
       "tint": [
-        1.089,
-        0.986,
-        0.924
+        1.102,
+        0.988,
+        0.91
       ],
-      "shadow": 0.36
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/pencil_tin.png",
+        "pad": [
+          0.1724,
+          0.0,
+          0.0,
+          0.1455
+        ]
+      }
     },
     {
       "id": "sewing_machine",
@@ -179,7 +278,16 @@
         0.991,
         0.906
       ],
-      "shadow": 0.37
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/sewing_machine.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0843,
+          0.1549
+        ]
+      }
     },
     {
       "id": "windup_robot",
@@ -193,7 +301,16 @@
         0.99,
         0.896
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/windup_robot.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1739,
+          0.1385
+        ]
+      }
     },
     {
       "id": "roller_skate",
@@ -207,21 +324,39 @@
         0.991,
         0.938
       ],
-      "shadow": 0.4
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/roller_skate.png",
+        "pad": [
+          0.0312,
+          0.0,
+          0.0156,
+          0.1644
+        ]
+      }
     },
     {
       "id": "beach_ball",
       "sprite": "nesneler/raf_sehir/beach_ball.png",
-      "x": 0.85,
-      "y": 0.6178,
-      "height": 0.0143,
-      "brightness": 0.998,
+      "x": 0.5,
+      "y": 0.7916,
+      "height": 0.0148,
+      "brightness": 1.017,
       "tint": [
-        1.101,
-        0.986,
-        0.913
+        1.05,
+        1.002,
+        0.948
       ],
-      "shadow": 0.38
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/beach_ball.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0645,
+          0.1475
+        ]
+      }
     },
     {
       "id": "pea_coat",
@@ -235,7 +370,16 @@
         0.986,
         0.913
       ],
-      "shadow": 0.37
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/raf_sehir/look/pea_coat.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.05,
+          0.1618
+        ]
+      }
     }
   ],
   "peek": {

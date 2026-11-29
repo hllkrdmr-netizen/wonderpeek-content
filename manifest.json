@@ -132,10 +132,10 @@
       "id": 2,
       "mode": "classic",
       "thumb": "sahneler/antikaci/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_002.json",
-      "size": 6297379,
+      "size": 6297193,
       "files": [
         {
           "path": "levels/level_classic_002.json",
@@ -185,8 +185,8 @@
         },
         {
           "path": "nesneler/antikaci/look/chess_pieces.png",
-          "size": 31517,
-          "sha256": "b0edb41dd22a194306ecf133881ea60949e0e1d51c43d910b87b8ac8d9de15db",
+          "size": 31473,
+          "sha256": "811aacaa46fa036d62953b80a922851d0e4345652dfd0b92c6ac33ef56b801f5",
           "width": 153,
           "height": 179
         },
@@ -199,8 +199,8 @@
         },
         {
           "path": "nesneler/antikaci/look/jeweled_egg.png",
-          "size": 28465,
-          "sha256": "993731d1216f146bc8ffad4c7ef0dc63b502c7e16b03d457ff96115db538ce83",
+          "size": 28431,
+          "sha256": "d14f1fea59b81126a962e2689e65d414bf0a344851957a6a6196ffe663411926",
           "width": 117,
           "height": 170
         },
@@ -213,8 +213,8 @@
         },
         {
           "path": "nesneler/antikaci/look/ring_box.png",
-          "size": 19905,
-          "sha256": "b4f3a44a4b2495e81de9cd246de0bd4dc4204ff20a7209271473b06b5977dd25",
+          "size": 19953,
+          "sha256": "85738599f5aec0ad64236bfb669ae1a4d2de01b28cf6a03c91cc6faaebc0fc92",
           "width": 98,
           "height": 128
         },
@@ -227,8 +227,8 @@
         },
         {
           "path": "nesneler/antikaci/look/perfume_atomizer.png",
-          "size": 39307,
-          "sha256": "7efa1615556526d4572e8b8a3705b481eceb470ef4189b242eace3ec851edd34",
+          "size": 39443,
+          "sha256": "fdd464343159254ca6b8827bd3b5480a44a7cdd2132ab880cc33d4e78ec11086",
           "width": 159,
           "height": 170
         },
@@ -241,8 +241,8 @@
         },
         {
           "path": "nesneler/antikaci/look/kid_gloves.png",
-          "size": 23755,
-          "sha256": "4ae0d2cb98e5ec3937ff78033131656461ff3bccf399aff08e9cedbec31b27ad",
+          "size": 23821,
+          "sha256": "c7a55762577272faa3fcd0e73f76b432aa73bb983ebfbcfcfae19f05112dbcc1",
           "width": 142,
           "height": 147
         },
@@ -255,8 +255,8 @@
         },
         {
           "path": "nesneler/antikaci/look/cherub.png",
-          "size": 30012,
-          "sha256": "607a88b85043bc837c14392e75980813cd5e49b73071aeb3bd7bf1940bbe963c",
+          "size": 29960,
+          "sha256": "ef9695db2832a5c15a8026bf530dc51de4dcdb6fa9597e1534e8a6c4e96d0a70",
           "width": 129,
           "height": 165
         },
@@ -269,8 +269,8 @@
         },
         {
           "path": "nesneler/antikaci/look/walking_cane.png",
-          "size": 49597,
-          "sha256": "dc45345c4e24ea58e3fcaded52edaa9ea6bab20ee8f34e4b33fe04314f1437a9",
+          "size": 49561,
+          "sha256": "85eac4d7ffe1d34efc429f69356241d5690b874ac274dd873a8764d2eb1cc8bf",
           "width": 273,
           "height": 352
         },
@@ -283,8 +283,8 @@
         },
         {
           "path": "nesneler/antikaci/look/lace_parasol.png",
-          "size": 86952,
-          "sha256": "63464dbc5c012607d3a5fb81f83ee133875de8604705186f1b4b7bcb9c04c4e9",
+          "size": 86682,
+          "sha256": "17c8ec79240eac1336f1292df9a1e6c031375c242bff6ff2b6aed46fb9ee0ba6",
           "width": 264,
           "height": 292
         }
@@ -294,10 +294,10 @@
       "id": 3,
       "mode": "classic",
       "thumb": "sahneler/fener/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_003.json",
-      "size": 5455530,
+      "size": 5455669,
       "files": [
         {
           "path": "levels/level_classic_003.json",
@@ -347,8 +347,8 @@
         },
         {
           "path": "nesneler/fener/look/oil_can.png",
-          "size": 37911,
-          "sha256": "8c881cf3f11132c5121aec92454dd8f4475f69de4fcea62662fe896bbd4e3040",
+          "size": 37881,
+          "sha256": "1c18ba87fb926a24d6e02578fa6b2302ef38290ddce71242870c5541b342edf7",
           "width": 161,
           "height": 157
         },
@@ -361,8 +361,8 @@
         },
         {
           "path": "nesneler/fener/look/kettle.png",
-          "size": 42946,
-          "sha256": "58e2969ae869f3a7ca78e7731cfda1387e8ab56e6fac110d0954aec8e417f75f",
+          "size": 42955,
+          "sha256": "9c6c733b1e1a47f9ab6b2df072796206acbcbfe3f07ccb073eb46d171b008fe1",
           "width": 170,
           "height": 154
         },
@@ -375,8 +375,8 @@
         },
         {
           "path": "nesneler/fener/look/anchor.png",
-          "size": 64981,
-          "sha256": "3d5b2fe123ac57e32560459e22aada82d4d0e30d94d287b0cd612838edcadbb8",
+          "size": 64993,
+          "sha256": "71244cdd615c4a1622ceed379c3022ccc1c578f7c6e2097b09742931e6adb266",
           "width": 190,
           "height": 222
         },
@@ -389,8 +389,8 @@
         },
         {
           "path": "nesneler/fener/look/enamel_mug.png",
-          "size": 26978,
-          "sha256": "0b189b5a4e71c2cb0ce36e94e8750a73e1d318a2501175dfee5ed903781f6007",
+          "size": 26979,
+          "sha256": "645467bd49454a3543779895bb4648f553995a79c73c5ec8701b0ce663ed0ec3",
           "width": 146,
           "height": 118
         },
@@ -403,8 +403,8 @@
         },
         {
           "path": "nesneler/fener/look/rain_hat.png",
-          "size": 42434,
-          "sha256": "43ea1a01bc73f5f2d2c5d2082886fc340649a54c51b79acbd650e3f060666cfe",
+          "size": 42470,
+          "sha256": "84b4d3cd6cb78dd31ca1f41fb5b7320be28c97c7400e2a5c5b6b14c03b04bcd1",
           "width": 168,
           "height": 156
         },
@@ -417,8 +417,8 @@
         },
         {
           "path": "nesneler/fener/look/diving_helmet.png",
-          "size": 55033,
-          "sha256": "8e68e7878d7e954c4f146545dbda97a38edfd41cf7c86e36a1146897a42355ba",
+          "size": 55116,
+          "sha256": "38f4c767b99b618a711df8345eef9128ae4e55055371a05a85ce16dbe9b73d36",
           "width": 179,
           "height": 195
         },
@@ -431,8 +431,8 @@
         },
         {
           "path": "nesneler/fener/look/harmonica.png",
-          "size": 35205,
-          "sha256": "b65f331927ba23117e33df07a70a94bafdd694d96c85c528e1b8658bb7820f72",
+          "size": 35215,
+          "sha256": "ac2b55ff98ea46887a8ce8c1ab39a8a12013865a7bf66ee36ebbfdfe839e6dc0",
           "width": 180,
           "height": 116
         },
@@ -445,15 +445,15 @@
         },
         {
           "path": "nesneler/fener/look/rubber_boot.png",
-          "size": 41700,
-          "sha256": "5150a05efe7ac2ded1a8fc3e6de259b02c1045884e586bea819b651752956c2c",
+          "size": 41716,
+          "sha256": "d1a62d8c91aac5128ac4b08adc018be37249c7ad61bed56f9396e4c8cb218d1b",
           "width": 163,
           "height": 189
         },
         {
           "path": "sahneler/fener/effects.json",
-          "size": 3763,
-          "sha256": "5be50b019eb9cfc8bd2febff6bfb43ae8c45fac3c935fdad6fe534c5b6c93a8d"
+          "size": 3765,
+          "sha256": "8c748dccd44b3a30b7697e7f1a9771ab744e7ae9e6011094ee8368c25363a1fe"
         },
         {
           "path": "efektler/marti.png",
@@ -475,10 +475,10 @@
       "id": 4,
       "mode": "classic",
       "thumb": "sahneler/gol_kesit/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_004.json",
-      "size": 7674886,
+      "size": 7674817,
       "files": [
         {
           "path": "levels/level_classic_004.json",
@@ -528,8 +528,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/binoculars.png",
-          "size": 24666,
-          "sha256": "18c32616bddada3569dbe4b0b66faa5c6d4eda3be1bdba6126dd22e400a3b89c",
+          "size": 24636,
+          "sha256": "c4f2338d6f1b3f3495e9b63f459395482b4291912033fcf8756fd62115d6505a",
           "width": 139,
           "height": 124
         },
@@ -542,8 +542,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/flannel_shirt.png",
-          "size": 27201,
-          "sha256": "92178017be6b9c1248dfafc55a2e8607dd648cee3b413cf3f32dbee7d3067a99",
+          "size": 27235,
+          "sha256": "17df62465177513ff49dba706f08d50c440fa6b53eada73dd5345e921549aaa7",
           "width": 145,
           "height": 134
         },
@@ -556,8 +556,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/camping_mug.png",
-          "size": 15495,
-          "sha256": "b2cdf2352555aee873c9b45d42bc22e93d3b7a6cd74aad6452455e91199511ae",
+          "size": 15464,
+          "sha256": "3f66c151368b8d41b609e2ea60add7ab8a09b7a23238192d2c96d222b3d943a0",
           "width": 102,
           "height": 99
         },
@@ -570,8 +570,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/life_jacket.png",
-          "size": 34536,
-          "sha256": "10ef01820d8024c06630aa8d8560ff4da756e392b06926678e7f27b7d7953bc6",
+          "size": 34552,
+          "sha256": "b6816455b59d5eae6afbe33dbf134b685fcf00cafb421104e429da781d290af4",
           "width": 152,
           "height": 154
         },
@@ -584,8 +584,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/kayak_paddle.png",
-          "size": 33232,
-          "sha256": "26d9505682c1e8bf1f5402399771dd38e6e50dc4ed1cf20d076cbb2e7e60434e",
+          "size": 33211,
+          "sha256": "0ed816e96f2452b1592f0b185d8532ed44a6f5782588331069e9afcf1a210de9",
           "width": 272,
           "height": 240
         },
@@ -598,8 +598,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/picnic_blanket.png",
-          "size": 45143,
-          "sha256": "a602765ed431c6427310fd44537a33643ca5c1b73362e4d713957944288f2855",
+          "size": 44928,
+          "sha256": "29cec769cae730cb013cedf287a8cb1c2b681dace186780cf3c10b504a72d3c6",
           "width": 173,
           "height": 154
         },
@@ -612,8 +612,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/rubber_duck.png",
-          "size": 21746,
-          "sha256": "36d7824270a254b542184e327ebfe20274af7e80c6764383954938b2fb804926",
+          "size": 21756,
+          "sha256": "a604299a139286970a1535b4f35eec33ec24018bbc395bec57026ea852185f58",
           "width": 114,
           "height": 136
         },
@@ -626,8 +626,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/sun_hat.png",
-          "size": 60834,
-          "sha256": "7f64b2d113c9a6a6907bfe5129f3b982ed95dc392c2f7e1b21ed51e42bde3a9b",
+          "size": 60812,
+          "sha256": "42432611f9595e5896d82036a9ad0ec645229adf3f541da4f969ed776e0703cf",
           "width": 254,
           "height": 195
         },
@@ -640,8 +640,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/marble_jar.png",
-          "size": 46608,
-          "sha256": "a97793405996a17441837d840a90b6786882d04891643f588ff7d77af848b437",
+          "size": 46535,
+          "sha256": "82a85c7d2f28d7c165a284bcffe36a9c681c6b0ed0f0403beb8bdfc33415f66b",
           "width": 156,
           "height": 187
         },
@@ -654,8 +654,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/purple_bottle.png",
-          "size": 32268,
-          "sha256": "f9209256d3dc651b03a6213376eeff57a370232a560306329fee009de6e6e3d1",
+          "size": 32250,
+          "sha256": "1f07ba77240980c90061c152a8ad32b300af5623f8d220a8eab6be35d245aa23",
           "width": 133,
           "height": 180
         },
@@ -668,8 +668,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/mussel_pearl.png",
-          "size": 49743,
-          "sha256": "4b464ca87bc3cfd628cfcf9f90d3132a03e3aa842dd1fc5152f1def79fd8c883",
+          "size": 49801,
+          "sha256": "7def11ef19ef0a021410915c7483e15190571de39ab6a9f8b21ce9247af0f18d",
           "width": 206,
           "height": 188
         },
@@ -682,8 +682,8 @@
         },
         {
           "path": "nesneler/gol_kesit/look/swan_figurine.png",
-          "size": 37413,
-          "sha256": "d286400f7ca5fd84e32b92f98c7d3f367c1b62eedd6c3c4836eaaca7bee765b0",
+          "size": 37636,
+          "sha256": "e481eb52f062e3161b8474938e2cb0196bc1a573e3b07ba0fdba04019c672930",
           "width": 176,
           "height": 180
         }
@@ -693,10 +693,10 @@
       "id": 5,
       "mode": "classic",
       "thumb": "sahneler/kule/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_005.json",
-      "size": 5368365,
+      "size": 5368257,
       "files": [
         {
           "path": "levels/level_classic_005.json",
@@ -746,8 +746,8 @@
         },
         {
           "path": "nesneler/kule/look/kite.png",
-          "size": 28896,
-          "sha256": "f754dcd0b7b8304e1146c2d8abce7ed368cf1b1a775e13eb988537e28cf8d028",
+          "size": 28846,
+          "sha256": "b42a33fb81206d52863b9b06bd2dd83f3861a2bddb85e0391aabbf2db594773b",
           "width": 126,
           "height": 197
         },
@@ -760,8 +760,8 @@
         },
         {
           "path": "nesneler/kule/look/top_hat.png",
-          "size": 37593,
-          "sha256": "f3682701c2b91564d5dd552175b4af6e1c07f72f485cc7dee6767e27cb0fae0c",
+          "size": 37569,
+          "sha256": "fc8f341e6b59aa0c993349380478873fb5ee2d4abdb930db5d7ccf6f257b19c0",
           "width": 188,
           "height": 155
         },
@@ -774,8 +774,8 @@
         },
         {
           "path": "nesneler/kule/look/music_box.png",
-          "size": 23814,
-          "sha256": "464137d63684b986843bb7118c0712d8890576983818ab5d0fda5a5d9ac19e68",
+          "size": 23774,
+          "sha256": "641e4b97d16168f0c7a2b00220ac3291e4eca96f20a4e2f6de8c9c6a00b96122",
           "width": 122,
           "height": 126
         },
@@ -788,8 +788,8 @@
         },
         {
           "path": "nesneler/kule/look/trumpet.png",
-          "size": 41855,
-          "sha256": "3a2d5fa046f1e73e1cbbb183ae9c9decbec3fb7cfacb9135b739a03a0f906cfb",
+          "size": 41838,
+          "sha256": "773f58e5ebdbeb14dba7b348ee050ee001d3190d1cd66e01106dc9c537045d4b",
           "width": 196,
           "height": 144
         },
@@ -802,8 +802,8 @@
         },
         {
           "path": "nesneler/kule/look/windup_mouse.png",
-          "size": 27947,
-          "sha256": "d3a42c8f3b3a6f3401dd3103473a0e1a7f3d0c0cbef412eb28551310d583575c",
+          "size": 27951,
+          "sha256": "af185ed42a732797a9b4aa446099bb437ea452c803677abf506c14282a6e7e2a",
           "width": 144,
           "height": 118
         },
@@ -816,8 +816,8 @@
         },
         {
           "path": "nesneler/kule/look/monocle.png",
-          "size": 19811,
-          "sha256": "cd7af3b27ee3efc4e1a7b144c829cb43d02e37aa0a2c74100dc18429891520ed",
+          "size": 19849,
+          "sha256": "1d109a6e47eac4a942b25dce7e51b61d4e0d377fe1e2ca53409179f81a5b4c23",
           "width": 111,
           "height": 117
         },
@@ -830,8 +830,8 @@
         },
         {
           "path": "nesneler/kule/look/lollipop.png",
-          "size": 25260,
-          "sha256": "d07284c6f04ae984f3b724babdf5df483a531a475b304203fd7231c3416d93dc",
+          "size": 25317,
+          "sha256": "ebe0c4fc1a2907e9f8bc6b2cfda9835dcc9b4b1936c1817a323788584425bb28",
           "width": 99,
           "height": 155
         },
@@ -844,8 +844,8 @@
         },
         {
           "path": "nesneler/kule/look/quill_inkwell.png",
-          "size": 18766,
-          "sha256": "6eeb188c95a1587a57be553ae3101e106cd74dbc691f081ad62d875fa751852c",
+          "size": 18732,
+          "sha256": "3dd48ddd09900394ccc812b0812046c1e11344b25dc686d1fcd3b4d3013833a8",
           "width": 113,
           "height": 126
         },
@@ -858,8 +858,8 @@
         },
         {
           "path": "nesneler/kule/look/toy_horse.png",
-          "size": 31684,
-          "sha256": "f8110d648e9e26d8e1801adb7b4108f7a250865d3451af730b1f25ed205d47cf",
+          "size": 31670,
+          "sha256": "2a60e2938e9ae1a96b61e293dac53fb2e6914ce9207b0ae635624f5a961c0601",
           "width": 135,
           "height": 156
         },
@@ -872,8 +872,8 @@
         },
         {
           "path": "nesneler/kule/look/thread_spool.png",
-          "size": 17759,
-          "sha256": "3a527dbe1a3a0f63105004242f1d7d44e3753f4468f4343013d1ab4c97e9417d",
+          "size": 17731,
+          "sha256": "32e650382e02e3512b811d8e8801eda4b1a476c733350edf690538df27e75536",
           "width": 108,
           "height": 116
         }
@@ -883,10 +883,10 @@
       "id": 6,
       "mode": "classic",
       "thumb": "sahneler/lizbon/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_006.json",
-      "size": 7040493,
+      "size": 7040328,
       "files": [
         {
           "path": "levels/level_classic_006.json",
@@ -936,8 +936,8 @@
         },
         {
           "path": "nesneler/lizbon/look/ceramic_rooster.png",
-          "size": 11939,
-          "sha256": "30a8a26e5cb6348607ff90f102dbcc93683934c4e8befc9f9de58618a51b45c4",
+          "size": 11919,
+          "sha256": "0eea0979003ee303c756b3c108a4a5933c5a1ffaf0c47e0f451e22f721d861cd",
           "width": 70,
           "height": 104
         },
@@ -950,8 +950,8 @@
         },
         {
           "path": "nesneler/lizbon/look/sugar_bowl.png",
-          "size": 14501,
-          "sha256": "7123585313ed8d1e8e19f1c56ca9408978cb8cb5c22c54a85d1285b4b16ece44",
+          "size": 14434,
+          "sha256": "d54a0c5ba826c9517b76ad7f473478e6ea9cfedd03be03d6d41ed6b0b7e96ccb",
           "width": 103,
           "height": 98
         },
@@ -964,8 +964,8 @@
         },
         {
           "path": "nesneler/lizbon/look/custard_tarts.png",
-          "size": 17903,
-          "sha256": "1d0d94f97e45611a61c98ea518c707dd12e8f642bd6d7fca48ef667cd8ddfee0",
+          "size": 17946,
+          "sha256": "f611a6eae293488f879e8a00245c1286098f7245ed4ba57919e222c9f075c3d2",
           "width": 112,
           "height": 97
         },
@@ -978,8 +978,8 @@
         },
         {
           "path": "nesneler/lizbon/look/lifebuoy.png",
-          "size": 42026,
-          "sha256": "0c65af5de7f5f6cc217fd6400fc21bda21a9f8304741a7d974e238c2d895e633",
+          "size": 42044,
+          "sha256": "a5dec1b77c642e28fb35aae3836c7c118ae735efdd302379071357504666057c",
           "width": 184,
           "height": 171
         },
@@ -992,8 +992,8 @@
         },
         {
           "path": "nesneler/lizbon/look/beach_umbrella.png",
-          "size": 52118,
-          "sha256": "3a65bdc855a83deb317a9a3f60d18a93dea3ca2c9f4111c5e06976e1a22b51c3",
+          "size": 51995,
+          "sha256": "f579ec4eda7468eac963135e38aa25560b2773a79ae3b90f15a99e47b2642104",
           "width": 240,
           "height": 246
         },
@@ -1006,8 +1006,8 @@
         },
         {
           "path": "nesneler/lizbon/look/patent_shoes.png",
-          "size": 27788,
-          "sha256": "e5a950b6ce69e48ed6ab6bfbb038e8a81518d15c9d6247840c929a5a678b52ca",
+          "size": 27754,
+          "sha256": "8617d3f62597cb5b1e4956c49d75a898bddbd178d49d80b794038004a964ab80",
           "width": 170,
           "height": 132
         },
@@ -1020,8 +1020,8 @@
         },
         {
           "path": "nesneler/lizbon/look/portuguese_guitar.png",
-          "size": 40173,
-          "sha256": "1409225bab90a09c925415fffaa594d485ac832582f56863c148aa462f1b6bad",
+          "size": 40052,
+          "sha256": "6949ee408067942ec87131155c7b8ef0fb959079e866ad6f8874e9aa02f2a042",
           "width": 215,
           "height": 228
         },
@@ -1034,8 +1034,8 @@
         },
         {
           "path": "nesneler/lizbon/look/wine_demijohn.png",
-          "size": 39169,
-          "sha256": "afd89f1374d9a97f4724fc3620ec3eb469b16040f50d9e7046153184d8e99938",
+          "size": 39116,
+          "sha256": "bb2623ebc10f763bf4b241f7adb5a08700b2731db7eb5d1ec045cc429fae2afd",
           "width": 165,
           "height": 248
         },
@@ -1048,8 +1048,8 @@
         },
         {
           "path": "nesneler/lizbon/look/sardine_tins.png",
-          "size": 26054,
-          "sha256": "d043bcb8b9512600731e44a7f713cffc7071af62b92a4f1da215b6250dea622b",
+          "size": 26098,
+          "sha256": "9186babbebb0bba7ebe6f4335508fea3f8c47009f54a56afcdd6addda73276ce",
           "width": 120,
           "height": 133
         },
@@ -1062,8 +1062,8 @@
         },
         {
           "path": "nesneler/lizbon/look/cabbage_bowl.png",
-          "size": 41392,
-          "sha256": "d0dabf98014f527d70493ea04a9382d6b0523d173fbac71744c379b1c1097ad0",
+          "size": 41460,
+          "sha256": "e8fb479baddc99d8475419c7b025c6fb090f6e6838a0a2b37c3a350b99c1f9d6",
           "width": 189,
           "height": 145
         },
@@ -1076,8 +1076,8 @@
         },
         {
           "path": "nesneler/lizbon/look/scooter_helmet.png",
-          "size": 30805,
-          "sha256": "279540fc63ea59b4232cc0e51acdf61a2f11705cc0439388d4487868a7a7d7d4",
+          "size": 30975,
+          "sha256": "965271daa912323a8a373562132f6235d076cc2a2f6bc5cada2c3805b9b3179a",
           "width": 202,
           "height": 183
         },
@@ -1090,8 +1090,8 @@
         },
         {
           "path": "nesneler/lizbon/look/cork_handbag.png",
-          "size": 25474,
-          "sha256": "7dd8810c89c4a27478f7bab28900ea0a7b93bea2c2a8088d4e44100edc3a930e",
+          "size": 25384,
+          "sha256": "ad3d931586d14b8d198aaa0c5b221a79a87c2838e65da449b1bcc6185f43236c",
           "width": 148,
           "height": 149
         }
@@ -1101,10 +1101,10 @@
       "id": 7,
       "mode": "classic",
       "thumb": "sahneler/kis_kizak/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_007.json",
-      "size": 7222823,
+      "size": 7222847,
       "files": [
         {
           "path": "levels/level_classic_007.json",
@@ -1155,7 +1155,7 @@
         {
           "path": "nesneler/kis_kizak/look/bobble_hat.png",
           "size": 23141,
-          "sha256": "8dd80c72f58b1cc83b17e79244073ab9679815443aaf118f055a9647ee75c11f",
+          "sha256": "b9320077d5a3b5f79059a1d6273132fb0bf07a2ddd9bf054500538fc94a157dc",
           "width": 114,
           "height": 155
         },
@@ -1168,8 +1168,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/snow_globe.png",
-          "size": 25455,
-          "sha256": "c1e527f1df0c6ce3a710a752a7dd7b4b81fb12949a9ef0fd254851d9a9ab9731",
+          "size": 25462,
+          "sha256": "e8f67aab7277b136ae0626df73f56b1afed1e0e471a6e403880f074d6fd5344a",
           "width": 116,
           "height": 137
         },
@@ -1182,8 +1182,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/gift_box.png",
-          "size": 42043,
-          "sha256": "9be3497f5f8f5240f402c04bdc15e600e5071a03710c6e0ca0a45bdb1a0424c3",
+          "size": 42034,
+          "sha256": "f2b177a6436cfc99591ae9387402ce233ac57e7a4d09b26f171f84058b136e28",
           "width": 158,
           "height": 166
         },
@@ -1196,8 +1196,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/earmuffs.png",
-          "size": 34042,
-          "sha256": "b45a627dc9dea24b51fc2b96257b0d95ed92b36ef642d1a3fa69910f2e5b244d",
+          "size": 34065,
+          "sha256": "59d512fd1837949003b8308ce683a4594615b7001d69794a0857c09ea6cb77de",
           "width": 153,
           "height": 156
         },
@@ -1210,8 +1210,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/honey_jar.png",
-          "size": 30788,
-          "sha256": "5d5168d8151728b1da75d1d1e0526cd30546e466f941731f480081b2603efbed",
+          "size": 30747,
+          "sha256": "5315633c40d6ab5c64135b1959fa03c29cd3a4a36474762ee58d7c91e96134e6",
           "width": 137,
           "height": 133
         },
@@ -1224,8 +1224,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/hockey_stick.png",
-          "size": 40453,
-          "sha256": "c798ab819940b1597fb332c4439400e343aa802e8f5bb4e9f5df237276479a50",
+          "size": 40490,
+          "sha256": "f7a7340a5d2cd591989950b06ce3f75e76270559f2db26b49fec7f7c96998c81",
           "width": 236,
           "height": 237
         },
@@ -1238,8 +1238,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/thermos.png",
-          "size": 21521,
-          "sha256": "d1f939c8198995b0c8c1807e8843df6896b731d8ec6561da1195d63888684b5b",
+          "size": 21569,
+          "sha256": "a2fd63e255af534f93ecedf9c18399dca952b136a1c3994911eb595c51b5e91c",
           "width": 96,
           "height": 145
         },
@@ -1252,8 +1252,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/nutcracker.png",
-          "size": 27271,
-          "sha256": "2f988e8a5e25f77661d7669d4bfe0e3172988e10a51d0e7317c2fe0bc59a3bd5",
+          "size": 27217,
+          "sha256": "06bb512304cc587119dd3d3562849ca43605d3f0c7fef0695688d263997da7d6",
           "width": 91,
           "height": 191
         },
@@ -1266,8 +1266,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/skating_trophy.png",
-          "size": 35288,
-          "sha256": "e12f84a1d05b46f51efb143dc62ab1f2e3e918051b3bc889f0986c87e116dd82",
+          "size": 35250,
+          "sha256": "bab1f0f1b0fee9e2399bdb159ba055a8da2963d048ef8c82f2c722ca7678632f",
           "width": 170,
           "height": 163
         },
@@ -1280,8 +1280,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/christmas_bauble.png",
-          "size": 29187,
-          "sha256": "7472814008def87d09145a415cbca0865b7e0ed3a323a628e4dd6016489a7465",
+          "size": 29158,
+          "sha256": "d0926411ba9f1b5fd412df64a71e895f825627086d28fe7ce22aefda181d1184",
           "width": 125,
           "height": 157
         },
@@ -1294,8 +1294,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/gingerbread_man.png",
-          "size": 20060,
-          "sha256": "082287d95aab6d792581b81dc42ff022a5d87c90d4b687029186800f5e103b34",
+          "size": 20079,
+          "sha256": "c8ff5d07e3e42c8ba77d7366839e7e52a37a9914ffb82f9df2695d0a5b26f189",
           "width": 108,
           "height": 136
         },
@@ -1308,8 +1308,8 @@
         },
         {
           "path": "nesneler/kis_kizak/look/snowshoes.png",
-          "size": 43485,
-          "sha256": "686edb048b246b2998246c31ab7403b83fa3ca2f9b3fc7e23a4cb45f040745e2",
+          "size": 43546,
+          "sha256": "fcff84e7f675fede64f478741122d3ca5a8f73fb613cf6db004a2abe4699bdb3",
           "width": 166,
           "height": 184
         }
@@ -1319,10 +1319,10 @@
       "id": 8,
       "mode": "classic",
       "thumb": "sahneler/gok_adalar/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_008.json",
-      "size": 7708512,
+      "size": 7708640,
       "files": [
         {
           "path": "levels/level_classic_008.json",
@@ -1372,8 +1372,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/weather_vane.png",
-          "size": 20897,
-          "sha256": "f91d0f35bfdd10baa044e4010c0ddaa5bacba47907960fa0fcc44e1d82a380a6",
+          "size": 20943,
+          "sha256": "83ccbe4692c575eb1b4b2a58dbd64164c279b99f9a567b5da54a17d8f9a772ec",
           "width": 115,
           "height": 167
         },
@@ -1386,8 +1386,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/anemometer.png",
-          "size": 17672,
-          "sha256": "d13b5bf994567149b3aefe36e4e02de69e93323e1bb558261b0ffd2b465d78bc",
+          "size": 17694,
+          "sha256": "ab2cf1fe6ea09774f3d253098c1b352eddb9590f604a2f4d86408b249fcc3525",
           "width": 115,
           "height": 122
         },
@@ -1400,8 +1400,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/backpack.png",
-          "size": 26193,
-          "sha256": "877830dd4c8a10c1d055a927e9964692b217b2fe0edfd08a920b5d4d9318fa87",
+          "size": 26187,
+          "sha256": "c0296b8911acc4bc93e583f61178d418a306010e2374b24cb0ce09b16137f73e",
           "width": 119,
           "height": 134
         },
@@ -1414,8 +1414,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/bird_nest.png",
-          "size": 33378,
-          "sha256": "6d93bf8d78d34dd4a888897c5773e004fdebca94839e732632b36ae4a831dc4e",
+          "size": 33377,
+          "sha256": "e9af992992f5da92e2556dad0f3fa2f8d690ab3de2aa77d6860c6657634a6c49",
           "width": 145,
           "height": 134
         },
@@ -1428,8 +1428,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/deck_chair.png",
-          "size": 49503,
-          "sha256": "d2830792f46fbd6075dd9d63f12d17e2d7815e85c142bc7b2553eda2a8899cf1",
+          "size": 49512,
+          "sha256": "06699e7d2ca7d59d9d348e69d2011f28869e72ecf5f579b62c6b09634689ffc1",
           "width": 189,
           "height": 216
         },
@@ -1442,8 +1442,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/firefly_jar.png",
-          "size": 29051,
-          "sha256": "cd856706abca36ef7fcbcacbd28b77ff9a20f9e068a791c3ba24e63cbe5a12a6",
+          "size": 29059,
+          "sha256": "badcce7f782f8e3d0ca097244e0c67db028ebc1db2a65e863d921237fbae6bb6",
           "width": 113,
           "height": 163
         },
@@ -1456,8 +1456,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/pilot_cap.png",
-          "size": 26744,
-          "sha256": "11930e111dddb60699fda732cfa3c1f8799a62f4ca0fc74e4ad4a625eba2842f",
+          "size": 26752,
+          "sha256": "55bc49db308db04e0a382cca52cfb07184b6880e644370f9141a4231a7fc2681",
           "width": 121,
           "height": 141
         },
@@ -1470,8 +1470,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/pinwheel.png",
-          "size": 20188,
-          "sha256": "aac1629e51d8b3af4f4cf801e03113c358b0c3a1f3ed98c253e508ccdc375e4d",
+          "size": 20219,
+          "sha256": "7344819d12c97672b8b79b74f0d8f95e3b7a951c3f6a010894957e84047e31ba",
           "width": 135,
           "height": 196
         },
@@ -1484,8 +1484,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/sunflower_pot.png",
-          "size": 29805,
-          "sha256": "e3632aca16ea07f94d7dbfef3eeec8c39df2f6fedfefcdf0f1a4ca370a837ee8",
+          "size": 29808,
+          "sha256": "0dc8892c74f975b297376aef20f1287fe5f7d65e42ab63ecea3dce616c7873ec",
           "width": 136,
           "height": 191
         },
@@ -1498,8 +1498,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/toy_biplane.png",
-          "size": 43053,
-          "sha256": "6f32994ec5c3718ae38b3788cece4e3fa86a7b5bfed3192a7c3dc6871e1835ed",
+          "size": 43064,
+          "sha256": "475563bad5a96bf14ef29a2eaf05c1b52114e2ade35bf6218ca2602ea88aa722",
           "width": 178,
           "height": 146
         },
@@ -1512,8 +1512,8 @@
         },
         {
           "path": "nesneler/gok_adalar/look/toy_rocket.png",
-          "size": 15655,
-          "sha256": "e6105d90849dfa8a3cb93954169410dcf4a824223501564fdf5cb49859abc4e8",
+          "size": 15601,
+          "sha256": "423983b93f0f4543bd39c7ddf4b666e88f69f5f8286abc07c796e5f6f15e386f",
           "width": 78,
           "height": 136
         },
@@ -1526,15 +1526,15 @@
         },
         {
           "path": "nesneler/gok_adalar/look/wind_chime.png",
-          "size": 12728,
-          "sha256": "418b2984bc97ff5497a7ee2a6b889ea2f618e1ccbdf3fec9efc12c5d1df83009",
+          "size": 12778,
+          "sha256": "430724d01fcbd8bbc75fb81688e8fb1baeea39f8c8e57b984611806935ac8644",
           "width": 61,
           "height": 135
         },
         {
           "path": "sahneler/gok_adalar/effects.json",
-          "size": 1127,
-          "sha256": "62e0c2c6daff268bf32c5bf9989009d35b47433ffb71329a25eec967a1e9f6d8"
+          "size": 1128,
+          "sha256": "33f9822af0b6666f13f16c42c395f95e1a53614c1c5202420aaf558808a27bce"
         },
         {
           "path": "efektler/kelebek.png",
@@ -1563,10 +1563,10 @@
       "id": 9,
       "mode": "classic",
       "thumb": "sahneler/paris/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_009.json",
-      "size": 7377462,
+      "size": 7377393,
       "files": [
         {
           "path": "levels/level_classic_009.json",
@@ -1616,8 +1616,8 @@
         },
         {
           "path": "nesneler/paris/look/macaron_tower.png",
-          "size": 25076,
-          "sha256": "2b35ca84264f6587c0e3486d84c883e22ee860dc92eac77a486033d4c34d91f8",
+          "size": 25031,
+          "sha256": "a09a9286a81ca2c821ab76cfcbea6e2455fae8474827de58589860d86d70cfa2",
           "width": 136,
           "height": 156
         },
@@ -1630,8 +1630,8 @@
         },
         {
           "path": "nesneler/paris/look/cheese.png",
-          "size": 34130,
-          "sha256": "b3202839a6f25ea23138d9d229012adc658684e52a5fdcba723ab2908e17dcdb",
+          "size": 34080,
+          "sha256": "924ec094ddbb93aa10fe7e2ede9894a63748cdb4690259ba2b51b1e3ea7c8274",
           "width": 168,
           "height": 144
         },
@@ -1644,8 +1644,8 @@
         },
         {
           "path": "nesneler/paris/look/beret.png",
-          "size": 22876,
-          "sha256": "e4015912ae609a4e567337a52e249f870e9e637d79a6b19134bab17db41aa2b2",
+          "size": 23046,
+          "sha256": "9547b8bb944fecdf8be5789319c7eceba6826f50a831a30bdfd8b7c319ee55e8",
           "width": 155,
           "height": 126
         },
@@ -1658,8 +1658,8 @@
         },
         {
           "path": "nesneler/paris/look/gramophone.png",
-          "size": 22204,
-          "sha256": "705246b53dd89f2261f805ad9c4f44ff41a38c85256946ad622218102252c3b4",
+          "size": 22263,
+          "sha256": "37e7fbecb0e7da8c3bc48d01dbd477d3d1916058f9e339e4cabd17ec2abd1ee0",
           "width": 123,
           "height": 128
         },
@@ -1672,8 +1672,8 @@
         },
         {
           "path": "nesneler/paris/look/hatbox.png",
-          "size": 55046,
-          "sha256": "c6639c8c85b868dfb5bc9efb079b0d534a0e75eae5ec038cc4e8127df4c97b56",
+          "size": 55041,
+          "sha256": "b8759f5330cae39e87a2800cc399d88ca5e207b5dd3fcd31f04646596e74738b",
           "width": 199,
           "height": 192
         },
@@ -1686,8 +1686,8 @@
         },
         {
           "path": "nesneler/paris/look/alarm_clock.png",
-          "size": 18598,
-          "sha256": "81d27a7106df537521390b3c5de77dc4af57dd06accd4310894d2fe967ac2c01",
+          "size": 18604,
+          "sha256": "d5a90230221bdfc56f7ee4d7a8d90b54671f3a654e6cb34eb4e23349f5ef441b",
           "width": 93,
           "height": 121
         },
@@ -1700,8 +1700,8 @@
         },
         {
           "path": "nesneler/paris/look/camera.png",
-          "size": 54437,
-          "sha256": "af977ad35eb847bce3731aff7b9f76a4bcf0da5a03ade07f09b7d9f58dbe4c6e",
+          "size": 54351,
+          "sha256": "5c2fb5b79ba031f8ebff9476f6058f1636ccc0e8646d551c7ace97c72faa1f93",
           "width": 227,
           "height": 156
         },
@@ -1714,8 +1714,8 @@
         },
         {
           "path": "nesneler/paris/look/lace_fan.png",
-          "size": 46478,
-          "sha256": "e5c41341e852422b660f05d0c12a01ab6d1e19cc8b7a334cdd027707d85b4658",
+          "size": 46673,
+          "sha256": "9a7035fda79ef8769eceeb7e406c3377091e12b76fb15244c22e6b9d6b1bf914",
           "width": 232,
           "height": 169
         },
@@ -1728,8 +1728,8 @@
         },
         {
           "path": "nesneler/paris/look/opera_glasses.png",
-          "size": 36249,
-          "sha256": "8c888d9281edab30673bb42230ca5f0335a91dbe31ab2cda22a9aa361621c909",
+          "size": 36157,
+          "sha256": "947363f17f9104a1bd007a35c86af2daeedd7200ee112a736511a9a6cd8b2195",
           "width": 205,
           "height": 168
         },
@@ -1742,8 +1742,8 @@
         },
         {
           "path": "nesneler/paris/look/rotary_phone.png",
-          "size": 41416,
-          "sha256": "4b712c02d6b24b2e6da4811edc451e6b3b7c10f39d91a018b6f1582fc8a87f3c",
+          "size": 41408,
+          "sha256": "3c5250f0fe995bc70f704d38ae580c5e6dd573968ea83968cb2ed97e8989babf",
           "width": 166,
           "height": 145
         },
@@ -1756,8 +1756,8 @@
         },
         {
           "path": "nesneler/paris/look/sealed_letter.png",
-          "size": 32084,
-          "sha256": "f2597a4daa13444c2fa30163fd43b428157ddf071e49711cadf0d8b5013de963",
+          "size": 31964,
+          "sha256": "eaaa594479138b654bdc66b880436c87bc1226deab58149709100f6f3d8902bd",
           "width": 175,
           "height": 135
         },
@@ -1770,8 +1770,8 @@
         },
         {
           "path": "nesneler/paris/look/ballet_slippers.png",
-          "size": 28342,
-          "sha256": "525c93b9d0e50f912547deb06ee8495b435acd9be1840ecd13b0a2182e414ddf",
+          "size": 28249,
+          "sha256": "afedc076da834abc5a80967092a494c560c03dd437fda8e27613e4b3f8a4b45d",
           "width": 144,
           "height": 141
         }
@@ -1781,10 +1781,10 @@
       "id": 10,
       "mode": "classic",
       "thumb": "sahneler/venedik/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_010.json",
-      "size": 6427788,
+      "size": 6427799,
       "files": [
         {
           "path": "levels/level_classic_010.json",
@@ -1834,8 +1834,8 @@
         },
         {
           "path": "nesneler/venedik/look/spaghetti.png",
-          "size": 39852,
-          "sha256": "c89b4cafe6d92e3648e671e2c755db333fad57251c6ca4906d0597f46ce1bafc",
+          "size": 39845,
+          "sha256": "17922ec4ceeba41a7aafbfb435706234fa009e2d8dad8413b344ea5942fd249d",
           "width": 223,
           "height": 149
         },
@@ -1848,8 +1848,8 @@
         },
         {
           "path": "nesneler/venedik/look/straw_hat.png",
-          "size": 36147,
-          "sha256": "f118fcaece17687511e5e7008fc2a3e606497f3ff22c952399a8d26587e5c9b0",
+          "size": 36113,
+          "sha256": "dba98907747b6f68aab8c49238d6971fc081aae283a9c16cdf10c94ab22d0540",
           "width": 199,
           "height": 135
         },
@@ -1862,8 +1862,8 @@
         },
         {
           "path": "nesneler/venedik/look/velvet_cushion.png",
-          "size": 58938,
-          "sha256": "580e7e61fe46050b1476de8fb997c0c1315fa5b9b80ba98f3557c81ba07b4630",
+          "size": 58955,
+          "sha256": "9214e77c6518828865c5f44477b84f9613e7040fc58a8a4d48a82ee5fcbefd96",
           "width": 247,
           "height": 186
         },
@@ -1876,8 +1876,8 @@
         },
         {
           "path": "nesneler/venedik/look/mandolin.png",
-          "size": 43791,
-          "sha256": "151cbe3ee0c0bccf4f05bb1de8cdce1dea0521d043e7d844de420754b3a0bc9d",
+          "size": 43718,
+          "sha256": "7e3e32d2e639f41f5cce58f63ec56cc71fda5c53873bd1305196f1b7921ae805",
           "width": 241,
           "height": 239
         },
@@ -1890,8 +1890,8 @@
         },
         {
           "path": "nesneler/venedik/look/gelato.png",
-          "size": 18255,
-          "sha256": "83e883b25d4147cbd728676d34c6c7fdd620bd1e47aa7081e69747416e94b57d",
+          "size": 18262,
+          "sha256": "3ec72e207fcdd815c1616d789143c7554cf347b74a4fc25ce3d28b296d4807b1",
           "width": 103,
           "height": 150
         },
@@ -1904,8 +1904,8 @@
         },
         {
           "path": "nesneler/venedik/look/globe.png",
-          "size": 14913,
-          "sha256": "d94aba64427e225eada6452e0a1ac8f6d04bd7c06a983607e9da4ade7cecec6a",
+          "size": 14904,
+          "sha256": "104b31a10f318722a762c5af5ea628ca99e613f7160fdc2a36c7a29e721835bd",
           "width": 83,
           "height": 127
         },
@@ -1918,8 +1918,8 @@
         },
         {
           "path": "nesneler/venedik/look/moka_pot.png",
-          "size": 30666,
-          "sha256": "cd7329590519755d46665f005b0abd145065878c7678c91dfcd60b1bcd47f92c",
+          "size": 30695,
+          "sha256": "b9e9501b057e7d3fed3fd11b234513f53357593072f84d1139fe59748645ddf7",
           "width": 138,
           "height": 176
         },
@@ -1932,8 +1932,8 @@
         },
         {
           "path": "nesneler/venedik/look/tambourine.png",
-          "size": 28815,
-          "sha256": "54fc106a4701c7c4ec620137f901455e2b44ba9b1a41a07a111be803263cf7c2",
+          "size": 28887,
+          "sha256": "f89edfaf42719ef58b65d90d60f4f1812d8495fc4a01eec29be89009b160c9f9",
           "width": 159,
           "height": 134
         },
@@ -1946,8 +1946,8 @@
         },
         {
           "path": "nesneler/venedik/look/murano_fish.png",
-          "size": 20523,
-          "sha256": "d7a35aebef521b69cf82256a721d95287047b8ab25e8d26aa84043f9ba66b8eb",
+          "size": 20525,
+          "sha256": "3c681032faec263e13031574d2e459467f88ee0a762c7b3d53b824f89be566ea",
           "width": 125,
           "height": 113
         },
@@ -1960,8 +1960,8 @@
         },
         {
           "path": "nesneler/venedik/look/opera_gloves.png",
-          "size": 16985,
-          "sha256": "2475274b593c452a5bb720fc082420a1685f16e85679a99cd3ce393266e4469c",
+          "size": 16992,
+          "sha256": "2887afc1eb0c09cb07e6c3b3825ab4040d21578734a1241b7f66d8091eded62f",
           "width": 114,
           "height": 141
         }
@@ -1971,10 +1971,10 @@
       "id": 1,
       "mode": "closeup",
       "thumb": "sahneler/saatci/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_closeup_001.json",
-      "size": 8010100,
+      "size": 8010051,
       "files": [
         {
           "path": "levels/level_closeup_001.json",
@@ -2024,8 +2024,8 @@
         },
         {
           "path": "nesneler/saatci/look/kum_saati.png",
-          "size": 10223,
-          "sha256": "d060e2a1a0b24bdb468ee5315c346ea73e9da22e4f4611623e25fc15685910c6",
+          "size": 10177,
+          "sha256": "e1609080f93f12037e8b1fd844f5a425a811cbaef72d77f58a8d77bc28757769",
           "width": 60,
           "height": 99
         },
@@ -2038,8 +2038,8 @@
         },
         {
           "path": "nesneler/saatci/look/mekanik_kus.png",
-          "size": 11888,
-          "sha256": "258dedce5b9dc4d0b5cb9c1eaa55e83920c7e5948bb51bd32f2d12fb9d1a676d",
+          "size": 11866,
+          "sha256": "7649bf2ae1b174db67fcf6a3d99e325463f831ae6da9712b0b312bd589723257",
           "width": 85,
           "height": 92
         },
@@ -2052,8 +2052,8 @@
         },
         {
           "path": "nesneler/saatci/look/cep_saati.png",
-          "size": 11175,
-          "sha256": "45262bcfb5d4debcd9a33e267be7a1624a774c906e244372c034fbb20381e3ae",
+          "size": 11196,
+          "sha256": "ff59b23fcf412cd7a2853f16df4bb2c97cab3fbbb1fe403243af35edb84f4f89",
           "width": 66,
           "height": 90
         },
@@ -2066,8 +2066,8 @@
         },
         {
           "path": "nesneler/saatci/look/pusula.png",
-          "size": 7357,
-          "sha256": "18ffa2d549d58ef57d2a22bc92251d075633cac427b38b1ea886e1b57dd78fd1",
+          "size": 7373,
+          "sha256": "eb2e8e625c36f96dc5027a11e281b4df747327177d9d358885534aad01b555df",
           "width": 57,
           "height": 67
         },
@@ -2080,8 +2080,8 @@
         },
         {
           "path": "nesneler/saatci/look/monokl.png",
-          "size": 11864,
-          "sha256": "b9990aa495c9ad40f5f8602ad3633d6be2838ea1288e6c687dad42c16016a8be",
+          "size": 11839,
+          "sha256": "bf10c7b5c97765771c5121882a2ff99a3dc342762e8cc6ac1d3933af46134f93",
           "width": 99,
           "height": 81
         },
@@ -2095,7 +2095,7 @@
         {
           "path": "nesneler/saatci/look/yagdanlik.png",
           "size": 13773,
-          "sha256": "e3f778890a2c1504f6897e7c4893f4de1781ce89c53692e0bd027e76e472c197",
+          "sha256": "9ff86da668da5773c831117f5fdd81b2efa1d5dfa0c9a39204622ffa43023eca",
           "width": 118,
           "height": 91
         },
@@ -2108,8 +2108,8 @@
         },
         {
           "path": "nesneler/saatci/look/enfiye_kutusu.png",
-          "size": 10629,
-          "sha256": "9737063e0240c543d3272bcd08756a8c00f5a0ef2401136a316dec07b972e9d8",
+          "size": 10631,
+          "sha256": "55aaaf1ae658f3acb4b8ea1a92b0a10fe1cbf255ab851464db12b46836fe0e1d",
           "width": 84,
           "height": 68
         },
@@ -2122,8 +2122,8 @@
         },
         {
           "path": "nesneler/saatci/look/saat_anahtari.png",
-          "size": 7642,
-          "sha256": "ad9d440fca0f44f845638167976b0991fc813a9ec4c06238ab1e36c1c81e7ef0",
+          "size": 7647,
+          "sha256": "f298cb2bab2441141e1eec82c4fc7dff9c75ea818c175b86dd5d96dca5d3060e",
           "width": 62,
           "height": 77
         },
@@ -2258,10 +2258,10 @@
       "id": 1,
       "mode": "crowd",
       "thumb": "sahneler/festival/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_crowd_001.json",
-      "size": 7981687,
+      "size": 7981720,
       "files": [
         {
           "path": "levels/level_crowd_001.json",
@@ -2311,8 +2311,8 @@
         },
         {
           "path": "nesneler/festival/look/trompetci.png",
-          "size": 219283,
-          "sha256": "fb22223f8b83fc469c89e519a5904575ed5d9834dee57ab43f7dd9bcae8111df",
+          "size": 219534,
+          "sha256": "63f3b80ed1b005a6ad59ba25e3b651d5ed9ed851205e56fedeed44bcdbd64ed7",
           "width": 429,
           "height": 654
         },
@@ -2325,8 +2325,8 @@
         },
         {
           "path": "nesneler/festival/look/semsiyeli_kadin.png",
-          "size": 210386,
-          "sha256": "4d576e036cf55e94896a74b79060b0f66ba3fe6f6154739c34a4e634180c1d6a",
+          "size": 210111,
+          "sha256": "839c3c7b35313828364ca69e5180c9b7dcfde0710c8cf5fbfddd4d3c46d5182e",
           "width": 336,
           "height": 569
         },
@@ -2339,8 +2339,8 @@
         },
         {
           "path": "nesneler/festival/look/turist.png",
-          "size": 85312,
-          "sha256": "807d7cb657d853e1bbc69ab444e23fe7449d7780a055212ccc6b93e86c4a8c4c",
+          "size": 85281,
+          "sha256": "ad8c9804cfbafaa3c995ed8d2880b5f29540c7485f81e875132f59f572ad7e59",
           "width": 243,
           "height": 358
         },
@@ -2353,8 +2353,8 @@
         },
         {
           "path": "nesneler/festival/look/postaci.png",
-          "size": 121699,
-          "sha256": "1f1a2713d4f28f6226d5fcca04c6c728179837c546b84680bd5f29b07612d4c6",
+          "size": 121728,
+          "sha256": "aba33e3400df614ffe273494f570f54dc7eaaf2345021ddce20e6432b829aeb9",
           "width": 290,
           "height": 433
         },
@@ -2367,8 +2367,8 @@
         },
         {
           "path": "nesneler/festival/look/garson.png",
-          "size": 190140,
-          "sha256": "4eeef0d898a43fdafd91dec91e429676e722306220a96d450e48c99af61a01d1",
+          "size": 190155,
+          "sha256": "38cf59707f64d0199e26dc8eee88e1591429ad7a41511fbd7090bafb6b477618",
           "width": 359,
           "height": 549
         },
@@ -2381,8 +2381,8 @@
         },
         {
           "path": "nesneler/festival/look/firinci.png",
-          "size": 166234,
-          "sha256": "53d6bb80af87819218c86b9d024f182418822d5d3e2d519ec68cf81326fb71ad",
+          "size": 166386,
+          "sha256": "470582230dc79c3ac9ec3dca681836ee0c5802f096cbdb863fb87b89da1461ba",
           "width": 331,
           "height": 528
         },
@@ -2395,8 +2395,8 @@
         },
         {
           "path": "nesneler/festival/look/kedili_kiz.png",
-          "size": 45077,
-          "sha256": "3ab6545a744f71aa86ee08b5ad91731c83b0ecd8ee13205e256472d6bb54eccb",
+          "size": 45052,
+          "sha256": "22912cae5bbcf7587a83bd2cd04d50769a3e1a3575674be5c0fbdc7d65a12a76",
           "width": 150,
           "height": 237
         },
@@ -2409,8 +2409,8 @@
         },
         {
           "path": "nesneler/festival/look/ressam.png",
-          "size": 72842,
-          "sha256": "ba148a518039d7774b1d94e82f473dccbde08838dc2b54ef8d80cb33d9b45361",
+          "size": 72759,
+          "sha256": "5cfb0c148821ae50ef3d5cd6dc73efc10f29061589c5292303d1d53e01da3dff",
           "width": 194,
           "height": 323
         }
@@ -2420,10 +2420,10 @@
       "id": 1,
       "mode": "lantern",
       "thumb": "sahneler/gece_sokak/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_001.json",
-      "size": 5558668,
+      "size": 5558853,
       "files": [
         {
           "path": "levels/level_lantern_001.json",
@@ -2473,8 +2473,8 @@
         },
         {
           "path": "nesneler/gece_sokak/look/baykus.png",
-          "size": 30133,
-          "sha256": "857ad4e2c1975581ac4bde695502c54c13f0bdcee7d6ba618732193300e1a00b",
+          "size": 30164,
+          "sha256": "b3e0ca1158cc94579fcad18a25315b708f77c5ae29c1e8fa15c04e684433f834",
           "width": 106,
           "height": 180
         },
@@ -2487,8 +2487,8 @@
         },
         {
           "path": "nesneler/gece_sokak/look/mum.png",
-          "size": 48233,
-          "sha256": "f45ba19b38f489ad656907fdde498fb3c17f7aa6f62c834cd6c2e6894f8c1c48",
+          "size": 48360,
+          "sha256": "4fbb9df379c1a676649a003924c9a67b587decfccea78c24f430738f423d9d73",
           "width": 207,
           "height": 191
         },
@@ -2501,8 +2501,8 @@
         },
         {
           "path": "nesneler/gece_sokak/look/kese.png",
-          "size": 43625,
-          "sha256": "11b31dc1856640bfb4a51b303c0774680f9c7abd3a75e89c10fb27a207703079",
+          "size": 43657,
+          "sha256": "5c4f215fb46a387e7e9a8b72fef4b5dc369a9778204dd8409e33af00ce6adbe1",
           "width": 170,
           "height": 184
         },
@@ -2515,8 +2515,8 @@
         },
         {
           "path": "nesneler/gece_sokak/look/oyuncak_tekne.png",
-          "size": 39723,
-          "sha256": "ff6cae65a2885c9a13a78bf172012d94af24f6b47f7bab59e6b7167ca0960cbf",
+          "size": 39716,
+          "sha256": "f57b264d2247d61cc87edcc1626648685ebe6d3d8af6c8153bbb64fa80547c21",
           "width": 183,
           "height": 213
         },
@@ -2530,7 +2530,7 @@
         {
           "path": "nesneler/gece_sokak/look/mektup.png",
           "size": 24200,
-          "sha256": "db6fddea1c3cba312a4f9ed6f4b0f5759cd44df2e376730fb5d297adeb52002f",
+          "sha256": "449b68ec506f2a8ed9e5c318fece47862a552ff76eae571f85d3ebfa1a8ec68c",
           "width": 163,
           "height": 126
         },
@@ -2543,8 +2543,8 @@
         },
         {
           "path": "nesneler/gece_sokak/look/zil.png",
-          "size": 18825,
-          "sha256": "0863af0213098a9a468e5fbeca8f58e591a06c3c6240b86a730a84354c08453e",
+          "size": 18851,
+          "sha256": "31cac25ce5f50de0a9a9a2e224750d74f41d0c640b2e5ea7fcef4435c7398d18",
           "width": 114,
           "height": 162
         },
@@ -2557,8 +2557,8 @@
         },
         {
           "path": "nesneler/gece_sokak/look/durbun.png",
-          "size": 17459,
-          "sha256": "d2cec965ebf5d03d09cbfd261625f61824490979a12ae4e55e7c4e58b574ffd1",
+          "size": 17443,
+          "sha256": "ceed2c7ccc3ea8640dcf3ea3b7f37834764d78ec871581bbe1a8fc58a9655fee",
           "width": 121,
           "height": 136
         },
@@ -2571,8 +2571,8 @@
         },
         {
           "path": "nesneler/gece_sokak/look/gozluk.png",
-          "size": 21335,
-          "sha256": "f35990a2ed7eb8a5ce1c9024856387a175a2742a7a432ef82250a491fb361306",
+          "size": 21327,
+          "sha256": "b5f4b1c94b9761068add65ab1f30b6e2d46d3b1aca79834dbdb9c308a519b3fa",
           "width": 171,
           "height": 104
         }
@@ -2582,10 +2582,10 @@
       "id": 2,
       "mode": "lantern",
       "thumb": "sahneler/maden/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_002.json",
-      "size": 7248640,
+      "size": 7248631,
       "files": [
         {
           "path": "levels/level_lantern_002.json",
@@ -2635,8 +2635,8 @@
         },
         {
           "path": "nesneler/maden/look/canary_cage.png",
-          "size": 16467,
-          "sha256": "de2c52fccf2b2f2f91b763aa5cd2e50602515ae2e138fa41939a79dababffc9d",
+          "size": 16539,
+          "sha256": "23ad90dde2da08384ac96c9860379e56f76d4615c78a1b15b69d5ff294df4e15",
           "width": 85,
           "height": 125
         },
@@ -2650,7 +2650,7 @@
         {
           "path": "nesneler/maden/look/knitted_bear.png",
           "size": 12663,
-          "sha256": "1e10506877a4da15f48be09bf1c2d6e20b5858c96f19f0365313f6e1b6ca11d1",
+          "sha256": "c5183ae4a99b22310d62ef79146d5337887a5f9ed04744ca076ed20473590f69",
           "width": 93,
           "height": 110
         },
@@ -2663,8 +2663,8 @@
         },
         {
           "path": "nesneler/maden/look/peppermint_jar.png",
-          "size": 10917,
-          "sha256": "18fa2ed212aba1df70af7650a7a472e68aeb638d9c654e472703025895fc5291",
+          "size": 10932,
+          "sha256": "940ddf8fa3e871fd17aac0b639686d57c6324099290c72a0fd3d7b0faa239980",
           "width": 76,
           "height": 90
         },
@@ -2677,8 +2677,8 @@
         },
         {
           "path": "nesneler/maden/look/red_mittens.png",
-          "size": 12971,
-          "sha256": "a50cb615a9aac1e168f6612860657c79309df4c1e617a062705d794510d00d38",
+          "size": 12922,
+          "sha256": "7ee723dadbd0fb61b65fe044d754771dd4fd1ec6037f57e27de94b2bc18bdf49",
           "width": 90,
           "height": 92
         },
@@ -2691,8 +2691,8 @@
         },
         {
           "path": "nesneler/maden/look/miner_helmet.png",
-          "size": 15070,
-          "sha256": "861fed85ba02f8410f4b23f05fb3ae3d72639a52260974c3b3927b25c51874fa",
+          "size": 15027,
+          "sha256": "2a166244a8fb0b756a0db8a330494466e0541f6d04bc9c402938c056a9415c29",
           "width": 128,
           "height": 99
         },
@@ -2705,8 +2705,8 @@
         },
         {
           "path": "nesneler/maden/look/yellow_raincoat.png",
-          "size": 18979,
-          "sha256": "549f6ee4c0eac878c9709a316712914b90268bd5566a61cb8c90715cea3b2c8d",
+          "size": 19035,
+          "sha256": "e6b18cd84a011980f0af36e0a8c3516379a15f18dcec46475c7b910cb401d4d6",
           "width": 122,
           "height": 127
         },
@@ -2719,8 +2719,8 @@
         },
         {
           "path": "nesneler/maden/look/silver_ladle.png",
-          "size": 9066,
-          "sha256": "52bf515f8328070c8b34498ba5fd8bbfc0163eaaa3129879b0a21443394423d5",
+          "size": 9064,
+          "sha256": "d0e7e4a517b1d64957f0008760dd6a6d9055693e0a8e56e21e1f9d30bf8f2826",
           "width": 121,
           "height": 110
         },
@@ -2733,8 +2733,8 @@
         },
         {
           "path": "nesneler/maden/look/wash_basin.png",
-          "size": 14287,
-          "sha256": "58ade20586f8874d23404d31016311f448245089b7405266253b31889a258d9b",
+          "size": 14229,
+          "sha256": "ce368576006080e7f440d4162588119c3111c735f0887fb493d5b63e145f208d",
           "width": 121,
           "height": 103
         }
@@ -2744,10 +2744,10 @@
       "id": 3,
       "mode": "lantern",
       "thumb": "sahneler/gemi/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_003.json",
-      "size": 5559344,
+      "size": 5559497,
       "files": [
         {
           "path": "levels/level_lantern_003.json",
@@ -2797,8 +2797,8 @@
         },
         {
           "path": "nesneler/gemi/look/spyglass.png",
-          "size": 28492,
-          "sha256": "ef48375265bc4953fcd43ad178fa7ba8f3490badd46b8d8adbc0c3794c35b603",
+          "size": 28513,
+          "sha256": "3b5da000c3845e407be1c51ad105b767caab6f13e19350a24bc108d08827e09d",
           "width": 150,
           "height": 138
         },
@@ -2811,8 +2811,8 @@
         },
         {
           "path": "nesneler/gemi/look/tricorn_hat.png",
-          "size": 39872,
-          "sha256": "d425f672718dcdaa996d1d8d47e0df6e1864307a740b4406a5997808d0ac5d1f",
+          "size": 39986,
+          "sha256": "f13f08be44247aa100043e782dbd229eb1062a828b1b101f933a400729acd1f8",
           "width": 196,
           "height": 125
         },
@@ -2825,8 +2825,8 @@
         },
         {
           "path": "nesneler/gemi/look/ship_bell.png",
-          "size": 30423,
-          "sha256": "44124968836580bbb7dc9ba55bcbedd4e4553bb86956d8e19294d1b004199c00",
+          "size": 30400,
+          "sha256": "2916f5b3c0e5fa062ad2c6e45966d44c923bacb4ec13bd7a8228b19057e079ea",
           "width": 132,
           "height": 149
         },
@@ -2839,8 +2839,8 @@
         },
         {
           "path": "nesneler/gemi/look/hourglass.png",
-          "size": 32883,
-          "sha256": "09b40c79e1f05bbfa3a2963c9331369108ac3e8eedf8a84d242ba39bcf0a1ec2",
+          "size": 32874,
+          "sha256": "727db8c6c1b70237c1bd09539f61a208f4905e6198591c7cd9fde84e95b678f7",
           "width": 123,
           "height": 167
         },
@@ -2853,8 +2853,8 @@
         },
         {
           "path": "nesneler/gemi/look/candlestick.png",
-          "size": 28731,
-          "sha256": "93d22e98473a51e25cff47e7d88c7f318e39e298f3bcb6a5d13ffb78511492c3",
+          "size": 28680,
+          "sha256": "d4f2a25809ef6f1277979c087ccb8b6522fdb2217c63d11b53aa9ac0d0c6297f",
           "width": 139,
           "height": 149
         },
@@ -2867,8 +2867,8 @@
         },
         {
           "path": "nesneler/gemi/look/pearl_necklace.png",
-          "size": 31196,
-          "sha256": "77af96fdeb71f4f4e786bc6f718921be2630d240e6e67e59ee03c929c475970f",
+          "size": 31236,
+          "sha256": "90d76fae982740a9336f011b8f72666b9b9ad44b89c484f4b38d94452336301e",
           "width": 133,
           "height": 132
         },
@@ -2881,8 +2881,8 @@
         },
         {
           "path": "nesneler/gemi/look/goblet.png",
-          "size": 26156,
-          "sha256": "bab70974f3cec5f5ff34c9c083c3b14db57da1be2ab7536e93fcf91be2523627",
+          "size": 26162,
+          "sha256": "4ce69523753aa2ab6d71efce75fc43c6efc848049bebb34deebd13ce941834f5",
           "width": 106,
           "height": 162
         },
@@ -2895,8 +2895,8 @@
         },
         {
           "path": "nesneler/gemi/look/sextant.png",
-          "size": 38991,
-          "sha256": "1bb57ec380ce439e51ef957e3a8ea453f107f8d6f0725f4e1631d9f016a86240",
+          "size": 39046,
+          "sha256": "9a23f1bfa3f2dd172b7f992f45900458935d07eed21563ec05a5f6d719257fff",
           "width": 168,
           "height": 151
         }
@@ -2906,10 +2906,10 @@
       "id": 4,
       "mode": "lantern",
       "thumb": "sahneler/fener_koy/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_004.json",
-      "size": 6697027,
+      "size": 6697001,
       "files": [
         {
           "path": "levels/level_lantern_004.json",
@@ -2959,8 +2959,8 @@
         },
         {
           "path": "nesneler/fener_koy/look/golden_key.png",
-          "size": 21553,
-          "sha256": "5b3a7053061d2ac676d23ac9b7db0131ff42f4583ad73a0677e1006ad85ca8d1",
+          "size": 21557,
+          "sha256": "964286f1c499b7bb19e2c5eed5c7e48c57dfcb06736545eae49494229d600483",
           "width": 132,
           "height": 169
         },
@@ -2973,8 +2973,8 @@
         },
         {
           "path": "nesneler/fener_koy/look/violin.png",
-          "size": 28677,
-          "sha256": "514b1e6f18b01c880c4863304698910eed39698bb60cf6aa6346c3e4d1cec122",
+          "size": 28641,
+          "sha256": "0e6b3fcbdd4d12b453b049b79244df444f7302bfa0eba9185bbf9492e61510b3",
           "width": 133,
           "height": 164
         },
@@ -2987,8 +2987,8 @@
         },
         {
           "path": "nesneler/fener_koy/look/rocking_chair.png",
-          "size": 24980,
-          "sha256": "0f9cd9240902ca831be133eaee8dc24062c81d6b3deb5c2c349511479f9902f4",
+          "size": 24964,
+          "sha256": "f2b521fc4109db43075d4e39bf9e64ceb477e85763f8909b3916bebb0376f2ae",
           "width": 130,
           "height": 144
         },
@@ -3001,8 +3001,8 @@
         },
         {
           "path": "nesneler/fener_koy/look/red_rose.png",
-          "size": 34952,
-          "sha256": "58e20ac76ebb02d7a418e961bfd2dac595ddb987c235c9dde33aa0e960f85b65",
+          "size": 34984,
+          "sha256": "a156332f8236945a63cc4d24eb46f96ae97932e222e243b3e0d2fec97976626b",
           "width": 157,
           "height": 198
         },
@@ -3015,8 +3015,8 @@
         },
         {
           "path": "nesneler/fener_koy/look/pocket_compass.png",
-          "size": 20623,
-          "sha256": "2f3a875ec0b5cd328b22ec35fafa058bbdb8788f3d72c89db0e76658ade54c77",
+          "size": 20656,
+          "sha256": "5ee918f74c6bed01ad486551c1c34a76c80d5ac0b964a2543b1de5478bd0d94c",
           "width": 118,
           "height": 133
         },
@@ -3029,8 +3029,8 @@
         },
         {
           "path": "nesneler/fener_koy/look/scarf.png",
-          "size": 20189,
-          "sha256": "f85418d0fc8ebae8fb2df7fd24695a1eea427a2a54855731b6fdbba4c242a1fd",
+          "size": 20199,
+          "sha256": "b05f7f41a81b9ef18f79ac5363939f4624381df3139b6c8ec5338e899fd62262",
           "width": 136,
           "height": 135
         },
@@ -3043,8 +3043,8 @@
         },
         {
           "path": "nesneler/fener_koy/look/perfume_bottle.png",
-          "size": 19991,
-          "sha256": "ec51b55b88dcf7fb78b1d1967023f15f6eecf43ae09d380ee7944b41a2696a8b",
+          "size": 19965,
+          "sha256": "d91cebf42c0d023cd2b7d62ce080b25438281c534c791ad8c703805583c4d58d",
           "width": 105,
           "height": 139
         },
@@ -3057,8 +3057,8 @@
         },
         {
           "path": "nesneler/fener_koy/look/birdcage.png",
-          "size": 19502,
-          "sha256": "aa75245cf67255f36dc049294be745159921af6c96590f4fdb1b83d8f7fd567a",
+          "size": 19508,
+          "sha256": "674d688ca3995d74dc6c18635a57e10cdc37b57f443124d7b8f1d1f93d5a0661",
           "width": 113,
           "height": 168
         },
@@ -3071,8 +3071,8 @@
         },
         {
           "path": "nesneler/fener_koy/look/paint_palette.png",
-          "size": 40559,
-          "sha256": "698aa49f94671bf6a15b3f3f30836bc1c351d660d8af33bc3c5efe46b59ab3e0",
+          "size": 40509,
+          "sha256": "16efbd874f859f59986701a9d1a4d178cf49118202967c6e0d4b0fc990586052",
           "width": 187,
           "height": 157
         },
@@ -3085,15 +3085,15 @@
         },
         {
           "path": "nesneler/fener_koy/look/lavender_vase.png",
-          "size": 29457,
-          "sha256": "23a8a82f672e5a134e65f429bdc7726165d48b0259674dcb962a5ac073ad060e",
+          "size": 29474,
+          "sha256": "9bebb2cef0ba868a13e3021d395c3c10cc44abc3a8d5f9ecd89955cfd951f616",
           "width": 146,
           "height": 166
         },
         {
           "path": "sahneler/fener_koy/effects.json",
           "size": 1261,
-          "sha256": "80104b06084a3a23896684312558a29bfc034ec3d8b20a70ed834cd7e6687c1d"
+          "sha256": "2975a1b62317ae04c92acee4138be1fd9ca7375dcdc2029012056bd6d787f67d"
         },
         {
           "path": "efektler/ates_bocegi.png",
@@ -3108,10 +3108,10 @@
       "id": 5,
       "mode": "lantern",
       "thumb": "sahneler/kutuk/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_005.json",
-      "size": 7448134,
+      "size": 7447921,
       "files": [
         {
           "path": "levels/level_lantern_005.json",
@@ -3161,8 +3161,8 @@
         },
         {
           "path": "nesneler/kutuk/look/spectacles.png",
-          "size": 21169,
-          "sha256": "8aa5bb534c9fc0cd3645e63a63c56904c221fb250d844c2f501d2f4a1f5d795e",
+          "size": 21163,
+          "sha256": "416841c3d72d7d3a5a1034fafd377dd868b02d14daae9701a4c826a7b70850d3",
           "width": 152,
           "height": 87
         },
@@ -3175,8 +3175,8 @@
         },
         {
           "path": "nesneler/kutuk/look/mitten.png",
-          "size": 16788,
-          "sha256": "41c987a11735c5b81b2437f48827cb4df3041355f6396110b5aa1e05f7d3f714",
+          "size": 16761,
+          "sha256": "2832adf1441dab350eed79b2f3271e24544eb7ab0bfc87562ed8bb626ad2db82",
           "width": 115,
           "height": 128
         },
@@ -3189,8 +3189,8 @@
         },
         {
           "path": "nesneler/kutuk/look/teapot.png",
-          "size": 26512,
-          "sha256": "e92d909daea6a7f2253f0b6c4046c262e14526e7857c5d3457c06d60e3360c17",
+          "size": 26496,
+          "sha256": "4912783b7178c2cc46e9c26fc4916d6de48497f60d5629e41efaae826b5d2330",
           "width": 144,
           "height": 122
         },
@@ -3203,8 +3203,8 @@
         },
         {
           "path": "nesneler/kutuk/look/satchel.png",
-          "size": 25523,
-          "sha256": "13e4a53b96851eda9b8571a128325ddf804e2a00d1e42093635eb81a4f12af49",
+          "size": 25496,
+          "sha256": "97cce9dfe0fb3386ea28f5b0db185ea27cf51bff3b381e68dbf029c6af3aad95",
           "width": 164,
           "height": 135
         },
@@ -3217,8 +3217,8 @@
         },
         {
           "path": "nesneler/kutuk/look/accordion.png",
-          "size": 41726,
-          "sha256": "475b74ff0279e53fac17fff980ef4355827df6c9c36478f2502bf87cf9a9867e",
+          "size": 41617,
+          "sha256": "e12b8a96ad6fd2bb22b27ebd4dff594a2c329dc23b8d0ef42aeb4619d69cedda",
           "width": 162,
           "height": 143
         },
@@ -3231,8 +3231,8 @@
         },
         {
           "path": "nesneler/kutuk/look/toy_sailboat.png",
-          "size": 32943,
-          "sha256": "2bb9a2723670b1c40142e2ae539b665bc846668edaf45a8d453a9e9985ab016b",
+          "size": 32916,
+          "sha256": "cec6e020a1ca356df11c9283c3a9675aaf461b1c64fb49017aea7dda87f69d08",
           "width": 130,
           "height": 151
         },
@@ -3245,8 +3245,8 @@
         },
         {
           "path": "nesneler/kutuk/look/spinning_top.png",
-          "size": 17851,
-          "sha256": "248e0b594ff6b6612c657c6e132702506d72584b1055364e0b650d226ad530b3",
+          "size": 17881,
+          "sha256": "313a5dbd55f71a4f59acfc2eb4a76cfed04259d34d62bb08b0734db58e1dc823",
           "width": 107,
           "height": 132
         },
@@ -3259,8 +3259,8 @@
         },
         {
           "path": "nesneler/kutuk/look/watering_can.png",
-          "size": 27164,
-          "sha256": "a56311bee70c7bbcfefdc88ebf5e5a629b8777046d05c1ab8b6bb1efa37b20da",
+          "size": 27133,
+          "sha256": "d8ed78bae6b2fdc54400855b04bc3e2a320a23d2d3a7803e3ff02fa478819b53",
           "width": 148,
           "height": 134
         }
@@ -3270,10 +3270,10 @@
       "id": 6,
       "mode": "lantern",
       "thumb": "sahneler/firavun/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_006.json",
-      "size": 6503886,
+      "size": 6504137,
       "files": [
         {
           "path": "levels/level_lantern_006.json",
@@ -3323,8 +3323,8 @@
         },
         {
           "path": "nesneler/firavun/look/kobra.png",
-          "size": 22596,
-          "sha256": "06ced4cd38cc64d48e1ea1a1153270248d9aa46b5cec0790666c5cfe4b59e5d2",
+          "size": 22601,
+          "sha256": "c541b82a73c8b766ea624f58e2a9752b202a303adcfe809852a6ec0bc93517c8",
           "width": 110,
           "height": 164
         },
@@ -3337,8 +3337,8 @@
         },
         {
           "path": "nesneler/firavun/look/kedi_heykeli.png",
-          "size": 13021,
-          "sha256": "bb85c2e02669b33c70f49115b5e92eddeedba33b09d6a78d848bf59cc4a4fc02",
+          "size": 13029,
+          "sha256": "233b5975ea1585fcfc65dfe3d2a17b26ffe99265b5a1975107257d507f1b6207",
           "width": 94,
           "height": 162
         },
@@ -3351,8 +3351,8 @@
         },
         {
           "path": "nesneler/firavun/look/maat_tuyu.png",
-          "size": 18860,
-          "sha256": "42c28562fbe3d0fd083142137ae33e414a87536421d7a47eadcc44ca608e8240",
+          "size": 18845,
+          "sha256": "0abee6f6ba7843c8ad04bfadcf084fa780c6b042d7dabc4c6509c39d61fe1fac",
           "width": 123,
           "height": 152
         },
@@ -3365,8 +3365,8 @@
         },
         {
           "path": "nesneler/firavun/look/sistrum.png",
-          "size": 14716,
-          "sha256": "7a12f24ba9d2a3edb082e0dea52668560929f3a8b9a48910819cc12b275a8eae",
+          "size": 14697,
+          "sha256": "92cb80bab3613f2cbfe975e9ac507f6a3095ee3292d74800290810239ead90b2",
           "width": 83,
           "height": 149
         },
@@ -3379,8 +3379,8 @@
         },
         {
           "path": "nesneler/firavun/look/sahin_kolye.png",
-          "size": 26227,
-          "sha256": "8e2b3571c7fa9d8b128c499f2cbff0bf143c1d1d7f36a93348fcd1158dbf5c93",
+          "size": 26251,
+          "sha256": "f2b385f762a498fe973e64e955464d512f8231abf8b64ef3a113d25b1938c532",
           "width": 138,
           "height": 156
         },
@@ -3393,8 +3393,8 @@
         },
         {
           "path": "nesneler/firavun/look/asa.png",
-          "size": 25678,
-          "sha256": "bdee49f8c5c10e6a36534940709a548bac47ad0ce6e9e18f2faedaf4ee3e85c0",
+          "size": 25688,
+          "sha256": "a5aa184100be0db3bd3b9ffaae0a4ce73ab6d456fbc190e4e07a3ec1cbee9c8a",
           "width": 189,
           "height": 238
         },
@@ -3407,8 +3407,8 @@
         },
         {
           "path": "nesneler/firavun/look/papirus.png",
-          "size": 22081,
-          "sha256": "a3552c9377e13a041fa2cffdaff1dd46209d40483f06d58ee96b518ea684d6a2",
+          "size": 22129,
+          "sha256": "5fdb50bdeedfe632682a96e6269115806f6155db9899b391e1bf11c56eca15be",
           "width": 174,
           "height": 145
         },
@@ -3421,8 +3421,8 @@
         },
         {
           "path": "nesneler/firavun/look/nilufer.png",
-          "size": 24617,
-          "sha256": "1c7e9f39520a9a7976bd8c36c0920e05f57962f61bff7318f3804de4f31fa30e",
+          "size": 24720,
+          "sha256": "60ad5b2a55fef58592067aa629b1281904f2773944212eaf1aa47df070552d64",
           "width": 150,
           "height": 148
         },
@@ -3435,8 +3435,8 @@
         },
         {
           "path": "nesneler/firavun/look/ayna.png",
-          "size": 23418,
-          "sha256": "15e23b06cee551a703a76c980e48b7d3561939ec0b9f775b0a93423b4463c4af",
+          "size": 23437,
+          "sha256": "8d080e64bdd7204d3a6d97731b75636f189cafe38a24157b649bef3195655fd3",
           "width": 137,
           "height": 192
         },
@@ -3449,8 +3449,8 @@
         },
         {
           "path": "nesneler/firavun/look/surme_kabi.png",
-          "size": 17162,
-          "sha256": "e3f8e38bdcef111c22c8c508696404a8abc783a35e642e279e80b5fc3933e220",
+          "size": 17230,
+          "sha256": "c1598095f1d02af82e87bc8b488d0c078a8c396529f90791ad5133ac04b89176",
           "width": 108,
           "height": 133
         }
@@ -3460,10 +3460,10 @@
       "id": 7,
       "mode": "lantern",
       "thumb": "sahneler/korsan/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_007.json",
-      "size": 6602054,
+      "size": 6602190,
       "files": [
         {
           "path": "levels/level_lantern_007.json",
@@ -3513,8 +3513,8 @@
         },
         {
           "path": "nesneler/korsan/look/goz_bandi.png",
-          "size": 26464,
-          "sha256": "62f8f35a2493a05a7db3e3102d8fb16a988e01bb1799810b36a17c731d6ce993",
+          "size": 26450,
+          "sha256": "c11186018ea323d1b87d061903358a1011f42a5b4379555e52d819ad7ae838c1",
           "width": 152,
           "height": 133
         },
@@ -3527,8 +3527,8 @@
         },
         {
           "path": "nesneler/korsan/look/korsan_sapkasi.png",
-          "size": 36900,
-          "sha256": "7c08c0d3c626336ae2fa1cb2d8ee64447ac31244aef8dc11683580ecbbbb8497",
+          "size": 36890,
+          "sha256": "b429e27b3bc248543dceceafb768dc34ca3ddd48140262a8826005c5c47d6a5d",
           "width": 218,
           "height": 153
         },
@@ -3541,8 +3541,8 @@
         },
         {
           "path": "nesneler/korsan/look/anahtar.png",
-          "size": 14239,
-          "sha256": "04dec519523c0d54b64bf5f71f645e8a7db2779ae83d2ad0d4823602bf1bdc8a",
+          "size": 14212,
+          "sha256": "9029b2d2fc96c49359324db632a62f6ba6943cedd3be4a96fff458d137083716",
           "width": 123,
           "height": 143
         },
@@ -3555,8 +3555,8 @@
         },
         {
           "path": "nesneler/korsan/look/papagan.png",
-          "size": 22127,
-          "sha256": "d2036b008c804233b1c0a07ffad819081c67a48cbe778119caf576fa82a75cee",
+          "size": 22190,
+          "sha256": "d7de76589feed77d464abf74824845b074960a5750fed7483e02b5ad6a7c5034",
           "width": 112,
           "height": 169
         },
@@ -3569,8 +3569,8 @@
         },
         {
           "path": "nesneler/korsan/look/pala.png",
-          "size": 22147,
-          "sha256": "609938626cfc002cb19966321a592e0dcd9b88de90eb7f3529ab5873e899c0be",
+          "size": 22151,
+          "sha256": "8747624f29b0869ccf941fdf6a78fcfa23836be9975b76e0ec220093bdb80f49",
           "width": 193,
           "height": 187
         },
@@ -3583,8 +3583,8 @@
         },
         {
           "path": "nesneler/korsan/look/sisede_gemi.png",
-          "size": 55143,
-          "sha256": "ad13856159d406b9fedab74a87865b2c05906cffe098e5e83a60bdf574af857d",
+          "size": 55189,
+          "sha256": "da1285684f338a2b80db1fecde809fe61d205c3f0eeae5b25a6e0fba19649793",
           "width": 268,
           "height": 165
         },
@@ -3598,7 +3598,7 @@
         {
           "path": "nesneler/korsan/look/capa.png",
           "size": 23968,
-          "sha256": "bc990e055b635d5d4f8563c0954c9f0afca10c5ae703d9acd6d259470772c39b",
+          "sha256": "8452acdd3d5d13a7915baa8f63d3d80c3c96b9794f905624a03f7c8d5b1f80bd",
           "width": 124,
           "height": 192
         },
@@ -3611,8 +3611,8 @@
         },
         {
           "path": "nesneler/korsan/look/dumen.png",
-          "size": 34038,
-          "sha256": "8660e6826dc34862b947338a4a4a49e11a938de5291b8f44e5d6f7a15678de3c",
+          "size": 34075,
+          "sha256": "106dfbbc85842f65d08a28f634615c6d841deafc915b73b15142f85f613b2963",
           "width": 177,
           "height": 186
         },
@@ -3625,8 +3625,8 @@
         },
         {
           "path": "nesneler/korsan/look/tabanca.png",
-          "size": 26734,
-          "sha256": "94b8f62aaf4a847a90d10b2a72825622d9117fb1d81ed34a89caa4be26972103",
+          "size": 26732,
+          "sha256": "2574563d9463850128498def9d93bd867356f68d3d5ad9070e13d10cc3f67430",
           "width": 245,
           "height": 179
         },
@@ -3639,8 +3639,8 @@
         },
         {
           "path": "nesneler/korsan/look/kanca.png",
-          "size": 16804,
-          "sha256": "f567f78633e51dee6e2f5c03dab1cc0e6f9be561a3e4e5d0ab7cb57f015ecdd8",
+          "size": 16843,
+          "sha256": "b7ed031b186e469f559841840a019a8e334e49288a97c8d0f7a198fd3add748c",
           "width": 124,
           "height": 156
         }
@@ -3650,10 +3650,10 @@
       "id": 8,
       "mode": "lantern",
       "thumb": "sahneler/muze/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_008.json",
-      "size": 7339304,
+      "size": 7339290,
       "files": [
         {
           "path": "levels/level_lantern_008.json",
@@ -3703,8 +3703,8 @@
         },
         {
           "path": "nesneler/muze/look/viking_migferi.png",
-          "size": 29017,
-          "sha256": "43900ce4bdc8a07882244c6fb4e385a7378a68d2f7f7550bc9801cc56b4ab6fc",
+          "size": 29063,
+          "sha256": "0017e39700b3411e8f374218104b74e3ffda6132e403ce623caf71efe2b44142",
           "width": 170,
           "height": 150
         },
@@ -3717,8 +3717,8 @@
         },
         {
           "path": "nesneler/muze/look/fanus_kolibri.png",
-          "size": 24959,
-          "sha256": "10ad6c6ce80ae55766975f9df08219886740b85b452b760e64c96baa97207a2d",
+          "size": 24973,
+          "sha256": "4dc53e0d8d1d7fd93dc7bafa1bd8a800247198b06c2bc14179d4e7297a4a2937",
           "width": 109,
           "height": 153
         },
@@ -3731,8 +3731,8 @@
         },
         {
           "path": "nesneler/muze/look/yunan_bust.png",
-          "size": 28881,
-          "sha256": "2cfb8401a7533788295e6bdc64f0e6525d74e40fd40d27da93ecf15fa73522c1",
+          "size": 28777,
+          "sha256": "4403dfb935b4a51c190be5d5eb93cb309c51e6efa62769b5d4d997da0e8a7090",
           "width": 126,
           "height": 176
         },
@@ -3745,8 +3745,8 @@
         },
         {
           "path": "nesneler/muze/look/el_feneri.png",
-          "size": 32025,
-          "sha256": "7a02848182e594317b85e6d266e3ea018dbdd69e3a4bde9f868248a94a5f614c",
+          "size": 31996,
+          "sha256": "c0991442008cc56e2c3141adb5c6544ea187bbdd5b4299ef91730c1d85a3e2e8",
           "width": 173,
           "height": 143
         },
@@ -3759,8 +3759,8 @@
         },
         {
           "path": "nesneler/muze/look/anahtarlar.png",
-          "size": 20710,
-          "sha256": "c79c93b29147b6d8d16d23fef8b368cbc62b4ed3ff55c89122b4841401130930",
+          "size": 20700,
+          "sha256": "b7de9793039474e0c8e4ccce004d839859ac632c4e1e6c081b52cb0c545bf385",
           "width": 139,
           "height": 137
         },
@@ -3773,8 +3773,8 @@
         },
         {
           "path": "nesneler/muze/look/buyutec.png",
-          "size": 23688,
-          "sha256": "0f655f8ebb065d1884ac84e9904cb4dbc230f0b104a7f382a1bb4127ca8faa82",
+          "size": 23712,
+          "sha256": "89459bb0fe3a93b641eeffdb2d1e4bb2c2e033d5baf85df1b8023b44a9286a8b",
           "width": 175,
           "height": 165
         },
@@ -3787,8 +3787,8 @@
         },
         {
           "path": "nesneler/muze/look/yesim_maske.png",
-          "size": 28718,
-          "sha256": "4a79d028f6a76aa56f482fc56b44900d9e89bb2fb03d2f405d9d0e6786b76fa9",
+          "size": 28717,
+          "sha256": "7a2cad39410c1dfa8086a9187d3099fe99a0c1d7766833cbcc579008d7b857eb",
           "width": 144,
           "height": 153
         },
@@ -3801,8 +3801,8 @@
         },
         {
           "path": "nesneler/muze/look/trilobit.png",
-          "size": 27183,
-          "sha256": "9142e4020cd03a9a6f22dee9239366aadcbbbb5b1d6c76769e8966f72b5f9f28",
+          "size": 27209,
+          "sha256": "46246d47220fb609f488c89519520b250bad2c34fac52534851aac5baaeb382c",
           "width": 122,
           "height": 143
         },
@@ -3815,8 +3815,8 @@
         },
         {
           "path": "nesneler/muze/look/divit.png",
-          "size": 20549,
-          "sha256": "3a1e5dbedc6679f59d32c2c5c45daa33c45eef2c665c820f33ea0d073f605e49",
+          "size": 20541,
+          "sha256": "fb031682c58ba1771226ac5c700269945bd1c3433506aa6ff388046914ddf258",
           "width": 127,
           "height": 168
         },
@@ -3829,8 +3829,8 @@
         },
         {
           "path": "nesneler/muze/look/goktasi.png",
-          "size": 33565,
-          "sha256": "d38db1bbfaf839980aab16c37d199a77a87a7803ac52fd08c0c693c10350064f",
+          "size": 33593,
+          "sha256": "a815439d5ccf9ae83d9603ac93c4583f0227e9d15c908622c7d3808149a60395",
           "width": 151,
           "height": 160
         }
@@ -3840,10 +3840,10 @@
       "id": 9,
       "mode": "lantern",
       "thumb": "sahneler/buyucu/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_009.json",
-      "size": 7450787,
+      "size": 7450681,
       "files": [
         {
           "path": "levels/level_lantern_009.json",
@@ -3893,8 +3893,8 @@
         },
         {
           "path": "nesneler/buyucu/look/kara_kedi.png",
-          "size": 20917,
-          "sha256": "5fcef4f006bcb2e63c8f47813c2cc1fa6f68fcb573f5b5879cf412c0bbaf4e23",
+          "size": 20906,
+          "sha256": "5f9b5a971f7649fda51b281ce3564dcdf5c7c5e85f65b3b8411bd85141f66476",
           "width": 102,
           "height": 172
         },
@@ -3907,8 +3907,8 @@
         },
         {
           "path": "nesneler/buyucu/look/cep_saati.png",
-          "size": 26432,
-          "sha256": "c8962e4abf964223a8ef684d74f2bfa86761fd3b92d8110d4f8f7312a776cf0e",
+          "size": 26418,
+          "sha256": "515fb5a8827decde611eb97e2f1c61bd1370aabc33ba6e1397250b02b378cfa5",
           "width": 140,
           "height": 152
         },
@@ -3921,8 +3921,8 @@
         },
         {
           "path": "nesneler/buyucu/look/kral_kurbaga.png",
-          "size": 35832,
-          "sha256": "86ae2ca29f9535f0302b16f54034ce50d72ec4b4ccb130e22315c38e3c1cb106",
+          "size": 35857,
+          "sha256": "f3d8c805dcdbab3829faa45cf6dc7491e055a8218edeb3c4a761eb65a3c85955",
           "width": 209,
           "height": 214
         },
@@ -3935,8 +3935,8 @@
         },
         {
           "path": "nesneler/buyucu/look/hilal_kolye.png",
-          "size": 15510,
-          "sha256": "118e103a3dcf8b8c02632fb35d42ed65db3e68cf4b9083feb4ca54a83c7f8252",
+          "size": 15552,
+          "sha256": "492138ac53acf357c9f561c91ae6408f5474b40b225fb826410b57c2e03abd75",
           "width": 106,
           "height": 139
         },
@@ -3949,8 +3949,8 @@
         },
         {
           "path": "nesneler/buyucu/look/kazan.png",
-          "size": 35272,
-          "sha256": "2a27c845e8764abcb9858544add66c9b785c739bceac5abc1e852505ea059d06",
+          "size": 35327,
+          "sha256": "e0747e32a4dd452bf708bffe1e1aa79aa72fe67f5f757a0d31d865bf48d66f65",
           "width": 172,
           "height": 196
         },
@@ -3963,8 +3963,8 @@
         },
         {
           "path": "nesneler/buyucu/look/ejder_yumurtasi.png",
-          "size": 33525,
-          "sha256": "340e470f6765e6abc66c841f54a490adecd220298e14b72bf7dbf03824881c9b",
+          "size": 33468,
+          "sha256": "ded569441694f972950e76c559c06239caed3c0805f51c9e184a7cdea87474dc",
           "width": 144,
           "height": 174
         },
@@ -3977,8 +3977,8 @@
         },
         {
           "path": "nesneler/buyucu/look/mantar.png",
-          "size": 36878,
-          "sha256": "6557cd445f027c2ac055c5d71f670afe09f68ea85cd072f2db2b8eb066d43578",
+          "size": 36815,
+          "sha256": "385bbf3785e862a7de02a9c8f957dc4efb9be5cb85050868e82097d48298ebb5",
           "width": 167,
           "height": 205
         },
@@ -3991,8 +3991,8 @@
         },
         {
           "path": "nesneler/buyucu/look/kanatli_anahtar.png",
-          "size": 20986,
-          "sha256": "2a543cdbec4ed3a6a2f500fb951722a1f6a85cec0f16896a7533ede34d93f74f",
+          "size": 20970,
+          "sha256": "7f932dd33b8dda66602a1ad4ee2357d385b5454a29b48fb5c6a1c037ead1238a",
           "width": 142,
           "height": 149
         },
@@ -4005,8 +4005,8 @@
         },
         {
           "path": "nesneler/buyucu/look/supurge.png",
-          "size": 77525,
-          "sha256": "5f1bc4c79c756ebe589f01a7dfc4219b85cac17c8c1623b2c1b5c94b95b99e50",
+          "size": 77539,
+          "sha256": "4c423f584f9d78d283fd996a3fbca1cb87f1d36c0a836703b7d07fac1222e77c",
           "width": 326,
           "height": 317
         },
@@ -4019,8 +4019,8 @@
         },
         {
           "path": "nesneler/buyucu/look/run_tasi.png",
-          "size": 41292,
-          "sha256": "dd947a34d61521f02345ee1ede9be98aca99af500b8d488fa4fbb14470dd9e2a",
+          "size": 41211,
+          "sha256": "891078879f565fc260496795e439a990826ca79d22d47f363e248798d6b27cf8",
           "width": 179,
           "height": 191
         }
@@ -4030,10 +4030,10 @@
       "id": 10,
       "mode": "lantern",
       "thumb": "sahneler/istasyon/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_010.json",
-      "size": 6395384,
+      "size": 6395387,
       "files": [
         {
           "path": "levels/level_lantern_010.json",
@@ -4083,8 +4083,8 @@
         },
         {
           "path": "nesneler/istasyon/look/guvercin.png",
-          "size": 16332,
-          "sha256": "1c0f6865b18a6e138e30a1fcdd2a156a630e6dcf5ae9fc87bd1145d1af803c48",
+          "size": 16317,
+          "sha256": "57d00f92174915c39e2b1c92d65562bf5c66e39b662d1a5ce0fb33e714c4ac27",
           "width": 124,
           "height": 146
         },
@@ -4097,8 +4097,8 @@
         },
         {
           "path": "nesneler/istasyon/look/yag_kabi.png",
-          "size": 22988,
-          "sha256": "6e20a09acb16cef4227f62e6edaa728be70de78c14db0a813e2acf4362c92343",
+          "size": 23031,
+          "sha256": "92fea6afe611f34ac46fe7c4a7d26b547a3cb69f8ad9e44b97340dcc61a8d5e0",
           "width": 149,
           "height": 151
         },
@@ -4111,8 +4111,8 @@
         },
         {
           "path": "nesneler/istasyon/look/oyuncak_ayi.png",
-          "size": 31426,
-          "sha256": "75c3f50c7f916b705835a752c29f85b1e259a762852e08ef23a3ce6163e858e9",
+          "size": 31485,
+          "sha256": "c2e58bbf5cfcf8a64ed9a9bf362a3c125bd22ede41ec6c37c2bba93a519ad816",
           "width": 155,
           "height": 193
         },
@@ -4125,8 +4125,8 @@
         },
         {
           "path": "nesneler/istasyon/look/eldivenler.png",
-          "size": 26491,
-          "sha256": "220e8c5a8216ef46f96f28079e50164fddd963ca8a8210041dbb8c2de7724f32",
+          "size": 26444,
+          "sha256": "dc24931ba607a782c1d33076d39e147dec686f90442833d4abd32df1cfacc913",
           "width": 149,
           "height": 147
         },
@@ -4139,8 +4139,8 @@
         },
         {
           "path": "nesneler/istasyon/look/kutu_kamera.png",
-          "size": 34846,
-          "sha256": "00d17671156b7a308df422b0b0c0481797e3ee41ce1a134d8ebd1da97c87646d",
+          "size": 34796,
+          "sha256": "9e937bbecbe3d62221792b4b9c28837a3b17a37e8c187b68d849a75d716e5d45",
           "width": 166,
           "height": 153
         },
@@ -4153,8 +4153,8 @@
         },
         {
           "path": "nesneler/istasyon/look/ingiliz_anahtari.png",
-          "size": 21832,
-          "sha256": "9925074459850e7f425ce47697d946626d3110bc3afac6d66309798c0e6f949b",
+          "size": 21836,
+          "sha256": "4806b960ea8d5e0abb81e6d5b707951a2948b17f7e425950de2b54c627e2c584",
           "width": 157,
           "height": 181
         },
@@ -4167,8 +4167,8 @@
         },
         {
           "path": "nesneler/istasyon/look/semsiye.png",
-          "size": 42469,
-          "sha256": "fc8e4892da97d2d56b445c0ba20bcf8c7ec1ca8018cac0bf30ac2d27aed32022",
+          "size": 42514,
+          "sha256": "5d0bf1e4202aec9700009f29494c82ef051cd343b82cb042b6133fede80a564e",
           "width": 260,
           "height": 266
         },
@@ -4181,8 +4181,8 @@
         },
         {
           "path": "nesneler/istasyon/look/duduk.png",
-          "size": 23753,
-          "sha256": "c716cfb59660b4708eb52de232d61fc91ce0fa0f0d82d890dfcae3dbfabf155a",
+          "size": 23717,
+          "sha256": "d43e1b08cfcec0dfdb69072ef0c246a90e694192ef319f18125e29a15af752ae",
           "width": 122,
           "height": 131
         }
@@ -4192,10 +4192,10 @@
       "id": 1,
       "mode": "oddone",
       "thumb": "sahneler/balikci_limani/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_oddone_001.json",
-      "size": 7504565,
+      "size": 7504450,
       "files": [
         {
           "path": "levels/level_oddone_001.json",
@@ -4245,8 +4245,8 @@
         },
         {
           "path": "nesneler/balikci_limani/look/penguen.png",
-          "size": 55953,
-          "sha256": "5325e84bd13379b7433a1a7a83bed39fdb4673598cf38bd18a8bf20ee58dd9f9",
+          "size": 56120,
+          "sha256": "4ec4ae320b1b1ca20a17c9148cf7bc530a64eb9bef75de356a3a1d16a5e38dfe",
           "width": 175,
           "height": 293
         },
@@ -4259,8 +4259,8 @@
         },
         {
           "path": "nesneler/balikci_limani/look/kardan_adam.png",
-          "size": 75255,
-          "sha256": "db3f2484f992d16c9701d36763b251cad6fd87c9e5221c2d36a01a6b0a1ea86a",
+          "size": 75196,
+          "sha256": "0e3a7cc3d9e9a070c7773079723ea9ff98f723a0b968a2d40274491e10a00e4c",
           "width": 246,
           "height": 287
         },
@@ -4273,8 +4273,8 @@
         },
         {
           "path": "nesneler/balikci_limani/look/flamingo.png",
-          "size": 34443,
-          "sha256": "45fb0721c8213ca06902f63eff930216f97cea5fa0ad5ba19d2df1a1f229fd07",
+          "size": 34381,
+          "sha256": "e6eb9ec6141ed375a4ebcff34109566510b6f62f733a65209e737cadb129de44",
           "width": 175,
           "height": 250
         },
@@ -4287,8 +4287,8 @@
         },
         {
           "path": "nesneler/balikci_limani/look/deve.png",
-          "size": 64125,
-          "sha256": "4cfb9e86f3ba8c9bfa97ee7b961b1297178abec77094405b408ee16bfb54e260",
+          "size": 64116,
+          "sha256": "e48c226ce825eede110c3fd69ff44f33570220fdf337585328c619aa5ff6dc43",
           "width": 217,
           "height": 225
         },
@@ -4301,8 +4301,8 @@
         },
         {
           "path": "nesneler/balikci_limani/look/sovalye_migferi.png",
-          "size": 32368,
-          "sha256": "5afd2b7d00f581c0073ff0cafdc0eaa1cf0197a205e0f44377ae07c0a3a952c0",
+          "size": 32434,
+          "sha256": "c1de07c1a2b388ead9f940c39f19bc423242f8a3d030224a08c3daaee4f72a2d",
           "width": 139,
           "height": 171
         },
@@ -4315,8 +4315,8 @@
         },
         {
           "path": "nesneler/balikci_limani/look/yilbasi_agaci.png",
-          "size": 68976,
-          "sha256": "0b4f3a50e8817ac2d497ea161dd46664602a4e1974281255aa7ff0243c89dff0",
+          "size": 68758,
+          "sha256": "e8deb9abece4d685d85d21d166c8f54b86d43cfd0ca605c400f66d13a39650e7",
           "width": 191,
           "height": 284
         }
