@@ -44,8 +44,8 @@
       "type": "sprite_path",
       "note": "seagulls, 2–3 at a time, across the sunset sky above the lighthouse now and then (either way)",
       "sheet": "efektler/marti.png", "frames": 8, "fps": 12,
-      "path": [[-0.08, 0.1], [0.3, 0.065], [0.65, 0.075], [1.08, 0.05]],
-      "every": [8, 15], "count": [2, 3], "spacing": 0.06, "speed": 0.19, "scale": 0.075, "jitter": [0, 0.03], "both_ways": true, "wobble": 0.008
+      "path": [[-0.08, 0.185], [0.3, 0.162], [0.65, 0.17], [1.08, 0.162]],
+      "every": [8, 15], "count": [2, 3], "spacing": 0.06, "speed": 0.19, "scale": 0.075, "jitter": [0, 0.01], "both_ways": true, "wobble": 0.008
     },
     {
       "type": "sprite_path",

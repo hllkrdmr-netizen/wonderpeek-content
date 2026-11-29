@@ -14,10 +14,10 @@
     { "type": "smoke", "note": "ferry funnel", "at": [0.485, 0.455], "count": 7, "rise": 0.06, "drift": 0.02, "size": 0.02, "opacity": 0.22 },
     {
       "type": "sprite_path",
-      "note": "a fish swimming across the aquarium below the sea now and then",
+      "note": "a fish swimming across the sea above the aquarium now and then",
       "sheet": "efektler/balik.png", "frames": 4, "fps": 8,
-      "path": [[0.12, 0.72], [0.4, 0.71], [0.7, 0.73], [0.92, 0.72]],
-      "every": [8, 14], "count": [1, 2], "spacing": 0.05, "speed": 0.06, "scale": 0.03, "jitter": [0, 0.03], "both_ways": true, "wobble": 0.004, "fade": 0.4
+      "path": [[0.27, 0.61], [0.5, 0.605], [0.7, 0.612], [0.88, 0.608]],
+      "every": [8, 14], "count": [1, 2], "spacing": 0.05, "speed": 0.06, "scale": 0.03, "jitter": [0, 0.008], "both_ways": true, "wobble": 0.004, "fade": 0.4
     }
   ]
 }

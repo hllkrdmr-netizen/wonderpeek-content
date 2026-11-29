@@ -13,8 +13,8 @@
       "type": "sprite_path",
       "note": "gulls across the pink sky above the islands now and then (either way), like the ones drawn top right",
       "sheet": "efektler/marti.png", "frames": 8, "fps": 12,
-      "path": [[-0.06, 0.12], [0.3, 0.085], [0.65, 0.1], [1.06, 0.06]],
-      "every": [9, 16], "count": [2, 3], "spacing": 0.045, "speed": 0.15, "scale": 0.04, "jitter": [0, 0.03], "both_ways": true, "wobble": 0.006
+      "path": [[-0.06, 0.26], [0.3, 0.24], [0.65, 0.25], [1.06, 0.27]],
+      "every": [9, 16], "count": [2, 3], "spacing": 0.045, "speed": 0.15, "scale": 0.04, "jitter": [0, 0.015], "both_ways": true, "wobble": 0.006
     }
   ]
 }

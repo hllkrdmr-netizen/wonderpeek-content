@@ -15,8 +15,8 @@
       "type": "sprite_path",
       "note": "little gulls over the teacup sea now and then, like the drawn ones",
       "sheet": "efektler/marti.png", "frames": 8, "fps": 12,
-      "path": [[-0.06, 0.2], [0.3, 0.16], [0.6, 0.2], [1.06, 0.15]],
-      "every": [9, 16], "count": [1, 2], "spacing": 0.04, "speed": 0.12, "scale": 0.03, "jitter": [0, 0.03], "both_ways": true, "wobble": 0.006
+      "path": [[-0.06, 0.21], [0.3, 0.2], [0.6, 0.215], [0.8, 0.275], [1.06, 0.3]],
+      "every": [9, 16], "count": [1, 2], "spacing": 0.04, "speed": 0.12, "scale": 0.036, "jitter": [0, 0.01], "both_ways": true, "wobble": 0.006
     }
   ]
 }
