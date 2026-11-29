@@ -14,7 +14,7 @@
       "type": "sprite_path",
       "note": "butterflies in the jungle clearing",
       "sheet": "efektler/kelebek.png", "frames": 6, "fps": 15, "motion": "wander",
-      "area": [0.3, 0.42, 0.4, 0.2], "count": 3, "speed": 0.025, "scale": 0.03, "scale_var": 0.25, "wobble": 0.006, "phase_random": true
+      "area": [0.32, 0.38, 0.34, 0.11], "count": 3, "speed": 0.025, "scale": 0.03, "scale_var": 0.25, "wobble": 0.006, "phase_random": true
     }
   ]
 }

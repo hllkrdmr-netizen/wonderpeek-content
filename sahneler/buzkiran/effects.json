@@ -16,8 +16,8 @@
     {
       "type": "sprite_path", "note": "a few gulls over the pack ice now and then (either way)",
       "sheet": "efektler/marti.png", "frames": 8, "fps": 12,
-      "path": [[-0.08, 0.12], [0.3, 0.1], [0.65, 0.11], [1.08, 0.08]],
-      "every": [10, 18], "count": [2, 3], "spacing": 0.04, "speed": 0.14, "scale": 0.025, "jitter": [0, 0.02], "both_ways": true, "wobble": 0.006
+      "path": [[0.16, 0.161], [0.4, 0.158], [0.7, 0.163], [1.08, 0.158]],
+      "every": [10, 18], "count": [2, 3], "spacing": 0.04, "speed": 0.14, "scale": 0.05, "fade": 0.4, "jitter": [0, 0], "both_ways": true, "wobble": 0.006
     },
     {
       "type": "sprite_path", "note": "light snow falling over the ship",

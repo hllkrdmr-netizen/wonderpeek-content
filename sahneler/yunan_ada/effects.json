@@ -39,10 +39,10 @@
     { "type": "splash", "note": "waves on the rocks, bottom right", "at": [0.905, 0.815], "direction": -100, "spread": 60, "speed": 0.045, "count": 10 },
     {
       "type": "sprite_path",
-      "note": "gulls over the caldera now and then (one is painted on the quay)",
+      "note": "gulls over the caldera on the left now and then (one is painted on the quay)",
       "sheet": "efektler/marti.png", "frames": 8, "fps": 12,
-      "path": [[-0.08, 0.06], [0.3, 0.04], [0.65, 0.055], [1.08, 0.035]],
-      "every": [8, 15], "count": [2, 3], "spacing": 0.05, "speed": 0.16, "scale": 0.045, "jitter": [0, 0.02], "both_ways": true, "wobble": 0.006
+      "path": [[-0.08, 0.19], [0.12, 0.18], [0.32, 0.165]],
+      "every": [8, 15], "count": [2, 3], "spacing": 0.05, "speed": 0.16, "scale": 0.045, "fade": 0.4, "jitter": [0, 0.005], "both_ways": true, "wobble": 0.006
     },
     {
       "type": "sprite_path",
@@ -54,9 +54,9 @@
       "type": "sprite_path",
       "note": "a fish jumping in the open sea now and then, splash where it goes back in",
       "sheet": "efektler/balik.png", "frames": 4, "fps": 12,
-      "path": [[0.72, 0.93], [0.79, 0.925]],
-      "every": [7, 13], "count": 1, "speed": 0.07, "scale": 0.035, "arc": 0.03, "rotate_to_path": true, "fade": 0.08,
-      "jitter": [0.03, 0.01], "both_ways": true, "wobble": 0,
+      "path": [[0.86, 0.85], [0.94, 0.845]],
+      "every": [7, 13], "count": 1, "speed": 0.07, "scale": 0.08, "arc": 0.03, "rotate_to_path": true, "fade": 0.08,
+      "jitter": [0.02, 0.005], "both_ways": true, "wobble": 0,
       "splash_on_end": { "count": 10, "speed": 0.08, "size": 0.005, "life": 0.6 }
     }
   ]
