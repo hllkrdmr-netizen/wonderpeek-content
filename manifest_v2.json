@@ -11590,18 +11590,18 @@
       "id": 17,
       "mode": "crowd",
       "thumb": "sahneler/defile/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_017.json",
-      "size": 5329678,
+      "size": 7127979,
       "files": [
         {
           "path": "levels/level_crowd_017.json",
-          "size": 7621,
-          "sha256": "7ca31838349cdd4a0f3afeddd856462f024eae423fd548e9b3597fd6492257fb"
+          "size": 9693,
+          "sha256": "a4a95f0216458194c21b142bf770cd3efc0c9301b567a91777c234a002fc1353"
         },
         {
           "path": "sahneler/defile/game/lo.webp",
@@ -11713,18 +11713,18 @@
           "height": 352
         },
         {
-          "path": "nesneler/defile/sapkali_hanim.png",
-          "size": 59160,
-          "sha256": "cac8a03bcafcb37d9b6867b84daceaed068e154464c0e91e8535d32a8fcd627d",
-          "width": 99,
+          "path": "nesneler/defile/terzi.png",
+          "size": 79122,
+          "sha256": "b1c35ac57e1e7b183b34f2dbce66603fa4bb12063e65351195abfea1e67bae09",
+          "width": 136,
           "height": 360
         },
         {
-          "path": "nesneler/defile/asistan.png",
-          "size": 133435,
-          "sha256": "c76d3a6708f13901612dcd72fcdc9b200b88250f46485adeaca30736da7ff8d2",
-          "width": 222,
-          "height": 360
+          "path": "nesneler/defile/look/terzi.png",
+          "size": 30810,
+          "sha256": "92a0515359ab4ab1cf0e894cf19efb42a318ebcb492427bef2abe2bf2f076961",
+          "width": 117,
+          "height": 265
         },
         {
           "path": "nesneler/defile/lornyonlu_bey.png",
@@ -11734,25 +11734,11 @@
           "height": 360
         },
         {
-          "path": "nesneler/defile/garson.png",
-          "size": 72890,
-          "sha256": "0495447b62c55fa816168456ccd1d338573fdd87d0bcbb1d55f9fcd6518200a5",
-          "width": 179,
-          "height": 360
-        },
-        {
-          "path": "nesneler/defile/terzi.png",
-          "size": 79122,
-          "sha256": "b1c35ac57e1e7b183b34f2dbce66603fa4bb12063e65351195abfea1e67bae09",
-          "width": 136,
-          "height": 360
-        },
-        {
-          "path": "nesneler/defile/pembe_model.png",
-          "size": 135784,
-          "sha256": "37caa6dabc4362e05877e49a70a236c6d067f2ad1e376d57aa6405ebe94746aa",
-          "width": 252,
-          "height": 360
+          "path": "nesneler/defile/look/lornyonlu_bey.png",
+          "size": 50028,
+          "sha256": "9dce98940be76b93728f1e6e45243e3a31a20912a6d604fb2c7a5523fe951dab",
+          "width": 141,
+          "height": 272
         },
         {
           "path": "nesneler/defile/kopekli_nine.png",
@@ -11762,11 +11748,53 @@
           "height": 360
         },
         {
+          "path": "nesneler/defile/look/kopekli_nine.png",
+          "size": 24118,
+          "sha256": "8caf450c29a4a39f81fe4c9c3446220717de4c4be121db32de5c909917e171ad",
+          "width": 84,
+          "height": 171
+        },
+        {
+          "path": "nesneler/defile/asistan.png",
+          "size": 133435,
+          "sha256": "c76d3a6708f13901612dcd72fcdc9b200b88250f46485adeaca30736da7ff8d2",
+          "width": 222,
+          "height": 360
+        },
+        {
+          "path": "nesneler/defile/look/asistan.png",
+          "size": 167218,
+          "sha256": "9cee9859ec70dc617421c400d10e99b8d3c5ba240c632c909bb3e1bfc51ae102",
+          "width": 322,
+          "height": 476
+        },
+        {
+          "path": "nesneler/defile/pembe_model.png",
+          "size": 135784,
+          "sha256": "37caa6dabc4362e05877e49a70a236c6d067f2ad1e376d57aa6405ebe94746aa",
+          "width": 252,
+          "height": 360
+        },
+        {
+          "path": "nesneler/defile/look/pembe_model.png",
+          "size": 105720,
+          "sha256": "fddd821e47882b4491d0e890a99575f4ab9df42ea113b1e8de9fc96f121360e9",
+          "width": 236,
+          "height": 379
+        },
+        {
           "path": "nesneler/defile/gelin.png",
           "size": 157742,
           "sha256": "14bdb5c98169f5a4cf0b32455ba7e6afe5c1a5075bacf8c7b4e9bad2b62b893e",
           "width": 273,
           "height": 360
+        },
+        {
+          "path": "nesneler/defile/look/gelin.png",
+          "size": 34589,
+          "sha256": "ee6e8143549a760347a9efb22961f08040ec4cfe3c5b0ae49bb1ae8fe4081f54",
+          "width": 132,
+          "height": 182
         },
         {
           "path": "nesneler/defile/kutulu_kiz.png",
@@ -11776,11 +11804,53 @@
           "height": 360
         },
         {
-          "path": "nesneler/defile/cicekci.png",
-          "size": 105571,
-          "sha256": "3696c612a90d1a05eed148e520834b35e695794785a6345b4dfe3c62256301cc",
-          "width": 191,
+          "path": "nesneler/defile/look/kutulu_kiz.png",
+          "size": 25682,
+          "sha256": "a262d0f4b7ed8252b47f495c9f3009c475d876d40c23f665063dc72c989a42b6",
+          "width": 107,
+          "height": 182
+        },
+        {
+          "path": "nesneler/defile/garson.png",
+          "size": 72890,
+          "sha256": "0495447b62c55fa816168456ccd1d338573fdd87d0bcbb1d55f9fcd6518200a5",
+          "width": 179,
           "height": 360
+        },
+        {
+          "path": "nesneler/defile/look/garson.png",
+          "size": 34510,
+          "sha256": "d47cba2785d7f03280fb3d3810ccd5a615722563569d1ee41171d9bf8de4667b",
+          "width": 135,
+          "height": 246
+        },
+        {
+          "path": "nesneler/defile/siyah_model.png",
+          "size": 73298,
+          "sha256": "9198c019100e6fdd4b2369b4bcbd86af7919ffe441a7e01a616f21b7dc8ceb88",
+          "width": 144,
+          "height": 360
+        },
+        {
+          "path": "nesneler/defile/look/siyah_model.png",
+          "size": 28768,
+          "sha256": "50f8461c8f4e80bd5dae7369b7cfac9b16ff3256138e9440c14e21db853a249f",
+          "width": 106,
+          "height": 226
+        },
+        {
+          "path": "nesneler/defile/sapkali_hanim.png",
+          "size": 59160,
+          "sha256": "cac8a03bcafcb37d9b6867b84daceaed068e154464c0e91e8535d32a8fcd627d",
+          "width": 99,
+          "height": 360
+        },
+        {
+          "path": "nesneler/defile/look/sapkali_hanim.png",
+          "size": 37087,
+          "sha256": "6e4a9bdf0982b0f407bc0088fd440602e0f9b95452bcd7a6eabb6cf106faa6f3",
+          "width": 111,
+          "height": 301
         },
         {
           "path": "nesneler/defile/fotografci.png",
@@ -11790,11 +11860,25 @@
           "height": 324
         },
         {
-          "path": "nesneler/defile/siyah_model.png",
-          "size": 73298,
-          "sha256": "9198c019100e6fdd4b2369b4bcbd86af7919ffe441a7e01a616f21b7dc8ceb88",
-          "width": 144,
+          "path": "nesneler/defile/look/fotografci.png",
+          "size": 732096,
+          "sha256": "cf1550238f558fc4bb3c3926de7a73cb0d33d0372f2770c8d89a25fb429af68c",
+          "width": 616,
+          "height": 965
+        },
+        {
+          "path": "nesneler/defile/cicekci.png",
+          "size": 105571,
+          "sha256": "3696c612a90d1a05eed148e520834b35e695794785a6345b4dfe3c62256301cc",
+          "width": 191,
           "height": 360
+        },
+        {
+          "path": "nesneler/defile/look/cicekci.png",
+          "size": 525603,
+          "sha256": "ff0bf40a8979923e4a491888119decd57be20ba0299bf10c4e9ca14c168a5560",
+          "width": 545,
+          "height": 980
         },
         {
           "path": "sahneler/defile/effects.json",
