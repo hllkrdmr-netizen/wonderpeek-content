@@ -25,7 +25,16 @@
         0.996,
         0.909
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/trapper_hat.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0702,
+          0.1333
+        ]
+      }
     },
     {
       "id": "glass_float",
@@ -39,7 +48,16 @@
         0.988,
         1.107
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/glass_float.png",
+        "pad": [
+          0.0667,
+          0.0,
+          0.0,
+          0.1176
+        ]
+      }
     },
     {
       "id": "toy_seaplane",
@@ -53,21 +71,39 @@
         0.986,
         1.006
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/toy_seaplane.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0092,
+          0.1299
+        ]
+      }
     },
     {
       "id": "milk_churn",
       "sprite": "nesneler/kis_kutup/milk_churn.png",
-      "x": 0.14,
+      "x": 0.104,
       "y": 0.4509,
       "height": 0.0222,
-      "brightness": 0.915,
+      "brightness": 0.935,
       "tint": [
-        1.094,
-        0.994,
-        0.912
+        1.057,
+        0.989,
+        0.954
       ],
-      "shadow": 0.33
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/milk_churn.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1429
+        ]
+      }
     },
     {
       "id": "wooden_cup",
@@ -81,21 +117,39 @@
         0.988,
         0.989
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/wooden_cup.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0685,
+          0.125
+        ]
+      }
     },
     {
       "id": "wool_socks",
       "sprite": "nesneler/kis_kutup/wool_socks.png",
-      "x": 0.28,
-      "y": 0.4971,
-      "height": 0.0157,
-      "brightness": 0.955,
+      "x": 0.267,
+      "y": 0.6463,
+      "height": 0.0175,
+      "brightness": 1.02,
       "tint": [
-        1.083,
-        0.975,
-        0.942
+        1.008,
+        0.984,
+        1.008
       ],
-      "shadow": 0.35
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/wool_socks.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1528
+        ]
+      }
     },
     {
       "id": "nordic_sweater",
@@ -109,7 +163,16 @@
         0.961,
         0.958
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/nordic_sweater.png",
+        "pad": [
+          0.0769,
+          0.0,
+          0.0,
+          0.1212
+        ]
+      }
     },
     {
       "id": "jam_jar",
@@ -123,35 +186,62 @@
         0.977,
         0.956
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/jam_jar.png",
+        "pad": [
+          0.1333,
+          0.0,
+          0.0,
+          0.129
+        ]
+      }
     },
     {
       "id": "yarn_balls",
       "sprite": "nesneler/kis_kutup/yarn_balls.png",
-      "x": 0.45,
-      "y": 0.6405,
-      "height": 0.019,
+      "x": 0.498,
+      "y": 0.6365,
+      "height": 0.0189,
       "brightness": 1.02,
       "tint": [
         1.032,
-        0.988,
-        0.98
+        0.987,
+        0.981
       ],
-      "shadow": 0.4
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/yarn_balls.png",
+        "pad": [
+          0.1625,
+          0.0,
+          0.0,
+          0.1429
+        ]
+      }
     },
     {
       "id": "cinnamon_bun",
       "sprite": "nesneler/kis_kutup/cinnamon_bun.png",
-      "x": 0.65,
-      "y": 0.6918,
-      "height": 0.0163,
+      "x": 0.6,
+      "y": 0.7247,
+      "height": 0.0167,
       "brightness": 1.02,
       "tint": [
-        1.01,
+        1.024,
         0.984,
-        1.007
+        0.993
       ],
-      "shadow": 0.41
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/cinnamon_bun.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1618
+        ]
+      }
     },
     {
       "id": "felt_stocking",
@@ -165,7 +255,16 @@
         0.976,
         0.996
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/kis_kutup/look/felt_stocking.png",
+        "pad": [
+          0.0875,
+          0.0,
+          0.0,
+          0.1538
+        ]
+      }
     }
   ],
   "peek": {

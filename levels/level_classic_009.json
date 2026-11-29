@@ -25,7 +25,16 @@
         0.983,
         0.912
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/paris/look/macaron_tower.png",
+        "pad": [
+          0.2035,
+          0.0,
+          0.0,
+          0.1223
+        ]
+      }
     },
     {
       "id": "cheese",
@@ -39,21 +48,39 @@
         0.997,
         0.864
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/paris/look/cheese.png",
+        "pad": [
+          0.1275,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "beret",
       "sprite": "nesneler/paris/beret.png",
-      "x": 0.4,
-      "y": 0.3372,
+      "x": 0.468,
+      "y": 0.3352,
       "height": 0.0177,
-      "brightness": 0.986,
+      "brightness": 0.969,
       "tint": [
-        1.08,
-        0.993,
-        0.927
+        1.075,
+        1.003,
+        0.922
       ],
-      "shadow": 0.37
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/paris/look/beret.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0265,
+          0.156
+        ]
+      }
     },
     {
       "id": "gramophone",
@@ -67,7 +94,16 @@
         0.995,
         0.959
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/paris/look/gramophone.png",
+        "pad": [
+          0.1604,
+          0.0,
+          0.0,
+          0.1327
+        ]
+      }
     },
     {
       "id": "hatbox",
@@ -81,7 +117,16 @@
         0.999,
         0.906
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/paris/look/hatbox.png",
+        "pad": [
+          0.1437,
+          0.0,
+          0.0,
+          0.1429
+        ]
+      }
     },
     {
       "id": "alarm_clock",
@@ -95,7 +140,16 @@
         0.991,
         0.926
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/paris/look/alarm_clock.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2237,
+          0.1308
+        ]
+      }
     },
     {
       "id": "camera",
@@ -109,7 +163,16 @@
         0.996,
         0.96
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/paris/look/camera.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0413,
+          0.1556
+        ]
+      }
     },
     {
       "id": "lace_fan",
@@ -123,21 +186,39 @@
         0.991,
         0.938
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/paris/look/lace_fan.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1717,
+          0.1267
+        ]
+      }
     },
     {
       "id": "opera_glasses",
       "sprite": "nesneler/paris/opera_glasses.png",
-      "x": 0.44,
-      "y": 0.7451,
-      "height": 0.0237,
-      "brightness": 0.91,
+      "x": 0.528,
+      "y": 0.7491,
+      "height": 0.0238,
+      "brightness": 0.907,
       "tint": [
-        1.093,
-        0.999,
-        0.908
+        1.066,
+        1.008,
+        0.926
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/paris/look/opera_glasses.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0963,
+          0.1507
+        ]
+      }
     },
     {
       "id": "rotary_phone",
@@ -151,7 +232,16 @@
         0.993,
         0.917
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/paris/look/rotary_phone.png",
+        "pad": [
+          0.1448,
+          0.0,
+          0.0,
+          0.124
+        ]
+      }
     },
     {
       "id": "sealed_letter",
@@ -165,7 +255,16 @@
         0.991,
         0.968
       ],
-      "shadow": 0.41
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/paris/look/sealed_letter.png",
+        "pad": [
+          0.1438,
+          0.0,
+          0.0,
+          0.1441
+        ]
+      }
     },
     {
       "id": "ballet_slippers",
@@ -179,7 +278,16 @@
         0.993,
         0.932
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/paris/look/ballet_slippers.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1707,
+          0.128
+        ]
+      }
     }
   ],
   "peek": {

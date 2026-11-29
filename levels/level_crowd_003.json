@@ -16,14 +16,14 @@
     {
       "id": "balli_dede",
       "sprite": "nesneler/hasat_senligi/balli_dede.png",
-      "x": 0.22,
-      "y": 0.2309,
-      "height": 0.0783,
-      "brightness": 0.93,
+      "x": 0.222,
+      "y": 0.1684,
+      "height": 0.0571,
+      "brightness": 0.926,
       "tint": [
-        1.096,
-        0.979,
-        0.926
+        1.12,
+        0.973,
+        0.904
       ],
       "shadow": 0.33,
       "trayCrop": [
@@ -31,39 +31,57 @@
         0.0,
         1.0,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/hasat_senligi/look/balli_dede.png",
+        "pad": [
+          0.2353,
+          0.0,
+          0.0,
+          0.1421
+        ]
+      }
     },
     {
       "id": "banjocu",
       "sprite": "nesneler/hasat_senligi/banjocu.png",
-      "x": 0.76,
-      "y": 0.2309,
-      "height": 0.0783,
-      "brightness": 0.901,
+      "x": 0.763,
+      "y": 0.189,
+      "height": 0.0641,
+      "brightness": 0.891,
       "tint": [
-        1.099,
-        0.983,
-        0.917
+        1.111,
+        0.986,
+        0.903
       ],
-      "shadow": 0.32,
+      "shadow": 0.31,
       "trayCrop": [
         0.0291,
         0.0,
         0.7864,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/hasat_senligi/look/banjocu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1885,
+          0.1455
+        ]
+      }
     },
     {
       "id": "ciftci",
       "sprite": "nesneler/hasat_senligi/ciftci.png",
-      "x": 0.52,
-      "y": 0.2565,
-      "height": 0.087,
-      "brightness": 0.944,
+      "x": 0.636,
+      "y": 0.3531,
+      "height": 0.1198,
+      "brightness": 0.942,
       "tint": [
-        1.085,
-        0.982,
-        0.933
+        1.103,
+        0.981,
+        0.916
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -71,59 +89,86 @@
         0.0,
         0.6835,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/hasat_senligi/look/ciftci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2328,
+          0.1231
+        ]
+      }
     },
     {
       "id": "turtali_kadin",
       "sprite": "nesneler/hasat_senligi/turtali_kadin.png",
-      "x": 0.66,
-      "y": 0.4018,
-      "height": 0.1363,
-      "brightness": 0.935,
+      "x": 0.889,
+      "y": 0.189,
+      "height": 0.0641,
+      "brightness": 0.922,
       "tint": [
-        1.106,
-        0.982,
-        0.912
+        1.102,
+        0.983,
+        0.915
       ],
-      "shadow": 0.34,
+      "shadow": 0.33,
       "trayCrop": [
         0.0226,
         0.0,
         0.9153,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/hasat_senligi/look/turtali_kadin.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2667,
+          0.1221
+        ]
+      }
     },
     {
       "id": "kuzulu_kiz",
       "sprite": "nesneler/hasat_senligi/kuzulu_kiz.png",
-      "x": 0.74,
-      "y": 0.4597,
-      "height": 0.1206,
-      "brightness": 0.937,
+      "x": 0.747,
+      "y": 0.3509,
+      "height": 0.0921,
+      "brightness": 0.905,
       "tint": [
-        1.091,
-        0.989,
-        0.92
+        1.092,
+        0.981,
+        0.927
       ],
-      "shadow": 0.34,
+      "shadow": 0.32,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.4056
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/hasat_senligi/look/kuzulu_kiz.png",
+        "pad": [
+          0.0565,
+          0.0,
+          0.2177,
+          0.1209
+        ]
+      }
     },
     {
       "id": "el_arabali_kadin",
       "sprite": "nesneler/hasat_senligi/el_arabali_kadin.png",
-      "x": 0.3,
-      "y": 0.4275,
-      "height": 0.145,
-      "brightness": 0.936,
+      "x": 0.431,
+      "y": 0.4215,
+      "height": 0.143,
+      "brightness": 0.946,
       "tint": [
-        1.093,
-        0.987,
-        0.92
+        1.098,
+        0.99,
+        0.912
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -131,19 +176,28 @@
         0.0,
         0.6067,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/hasat_senligi/look/el_arabali_kadin.png",
+        "pad": [
+          0.1955,
+          0.0,
+          0.0,
+          0.1221
+        ]
+      }
     },
     {
       "id": "kuzu_kostumlu_cocuk",
       "sprite": "nesneler/hasat_senligi/kuzu_kostumlu_cocuk.png",
-      "x": 0.385,
-      "y": 0.7041,
-      "height": 0.1718,
-      "brightness": 0.941,
+      "x": 0.393,
+      "y": 0.6533,
+      "height": 0.1594,
+      "brightness": 0.946,
       "tint": [
         1.12,
-        0.989,
-        0.885
+        0.988,
+        0.891
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -151,27 +205,45 @@
         0.0,
         1.0,
         0.4472
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/hasat_senligi/look/kuzu_kostumlu_cocuk.png",
+        "pad": [
+          0.097,
+          0.0,
+          0.1435,
+          0.1208
+        ]
+      }
     },
     {
       "id": "balkabakli_kiz",
       "sprite": "nesneler/hasat_senligi/balkabakli_kiz.png",
-      "x": 0.305,
-      "y": 0.7085,
-      "height": 0.1729,
-      "brightness": 0.951,
+      "x": 0.288,
+      "y": 0.6034,
+      "height": 0.1472,
+      "brightness": 0.944,
       "tint": [
-        1.113,
-        0.984,
-        0.903
+        1.112,
+        0.982,
+        0.906
       ],
-      "shadow": 0.35,
+      "shadow": 0.34,
       "trayCrop": [
         0.0,
         0.0,
         0.9759,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/hasat_senligi/look/balkabakli_kiz.png",
+        "pad": [
+          0.2743,
+          0.0,
+          0.0,
+          0.1207
+        ]
+      }
     }
   ],
   "peek": {

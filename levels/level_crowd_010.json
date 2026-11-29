@@ -16,14 +16,14 @@
     {
       "id": "vinc_operatoru",
       "sprite": "nesneler/satranc_kralligi/vinc_operatoru.png",
-      "x": 0.37,
-      "y": 0.2886,
-      "height": 0.0327,
-      "brightness": 0.96,
+      "x": 0.373,
+      "y": 0.3078,
+      "height": 0.0343,
+      "brightness": 0.955,
       "tint": [
-        1.081,
+        1.079,
         1.001,
-        0.918
+        0.92
       ],
       "shadow": 0.35,
       "trayCrop": [
@@ -31,7 +31,16 @@
         0.0,
         0.8852,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/satranc_kralligi/look/vinc_operatoru.png",
+        "pad": [
+          0.0339,
+          0.0,
+          0.1017,
+          0.1293
+        ]
+      }
     },
     {
       "id": "borazanci_haberci",
@@ -51,15 +60,24 @@
         0.0,
         0.6559,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/satranc_kralligi/look/borazanci_haberci.png",
+        "pad": [
+          0.1235,
+          0.0,
+          0.0,
+          0.1525
+        ]
+      }
     },
     {
       "id": "firinci",
       "sprite": "nesneler/satranc_kralligi/firinci.png",
-      "x": 0.2,
-      "y": 0.4997,
-      "height": 0.0505,
-      "brightness": 0.992,
+      "x": 0.198,
+      "y": 0.4978,
+      "height": 0.0504,
+      "brightness": 0.991,
       "tint": [
         1.097,
         0.989,
@@ -71,39 +89,57 @@
         0.0,
         0.802,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/satranc_kralligi/look/firinci.png",
+        "pad": [
+          0.2211,
+          0.0,
+          0.0,
+          0.1235
+        ]
+      }
     },
     {
       "id": "soytari",
       "sprite": "nesneler/satranc_kralligi/soytari.png",
-      "x": 0.78,
-      "y": 0.3846,
-      "height": 0.0408,
-      "brightness": 1.015,
+      "x": 0.782,
+      "y": 0.3827,
+      "height": 0.0406,
+      "brightness": 1.012,
       "tint": [
-        1.09,
+        1.091,
         0.992,
-        0.918
+        0.917
       ],
-      "shadow": 0.39,
+      "shadow": 0.38,
       "trayCrop": [
         0.0,
         0.0,
         0.9643,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/satranc_kralligi/look/soytari.png",
+        "pad": [
+          0.0312,
+          0.0,
+          0.2031,
+          0.1241
+        ]
+      }
     },
     {
       "id": "uzumlu_hanim",
       "sprite": "nesneler/satranc_kralligi/uzumlu_hanim.png",
-      "x": 0.66,
-      "y": 0.5765,
-      "height": 0.057,
-      "brightness": 0.963,
+      "x": 0.662,
+      "y": 0.5784,
+      "height": 0.0572,
+      "brightness": 0.961,
       "tint": [
-        1.093,
-        1.007,
-        0.9
+        1.094,
+        1.008,
+        0.898
       ],
       "shadow": 0.35,
       "trayCrop": [
@@ -111,39 +147,57 @@
         0.0,
         0.7364,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/satranc_kralligi/look/uzumlu_hanim.png",
+        "pad": [
+          0.1525,
+          0.0,
+          0.0,
+          0.1503
+        ]
+      }
     },
     {
       "id": "elmali_bahcivan",
       "sprite": "nesneler/satranc_kralligi/elmali_bahcivan.png",
-      "x": 0.87,
-      "y": 0.6149,
-      "height": 0.0602,
-      "brightness": 0.981,
+      "x": 0.884,
+      "y": 0.6936,
+      "height": 0.0669,
+      "brightness": 0.992,
       "tint": [
-        1.099,
-        1.015,
-        0.886
+        1.104,
+        0.994,
+        0.902
       ],
-      "shadow": 0.36,
+      "shadow": 0.37,
       "trayCrop": [
         0.3887,
         0.0,
         0.6113,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/satranc_kralligi/look/elmali_bahcivan.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0933
+        ]
+      }
     },
     {
       "id": "piyon_balonlu_kiz",
       "sprite": "nesneler/satranc_kralligi/piyon_balonlu_kiz.png",
-      "x": 0.2,
-      "y": 0.6902,
-      "height": 0.0597,
+      "x": 0.198,
+      "y": 0.6911,
+      "height": 0.0598,
       "brightness": 1.02,
       "tint": [
-        1.1,
+        1.099,
         1.009,
-        0.891
+        0.893
       ],
       "shadow": 0.4,
       "trayCrop": [
@@ -151,7 +205,16 @@
         0.0,
         0.931,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/satranc_kralligi/look/piyon_balonlu_kiz.png",
+        "pad": [
+          0.2577,
+          0.0,
+          0.0,
+          0.1443
+        ]
+      }
     }
   ],
   "peek": {

@@ -25,7 +25,16 @@
         0.985,
         0.936
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/lunapark/look/oyuncak_trompet.png",
+        "pad": [
+          0.1006,
+          0.0,
+          0.0,
+          0.1273
+        ]
+      }
     },
     {
       "id": "elma_sekeri",
@@ -39,7 +48,16 @@
         0.987,
         0.997
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/lunapark/look/elma_sekeri.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1867,
+          0.1284
+        ]
+      }
     },
     {
       "id": "yoyo",
@@ -53,7 +71,16 @@
         0.982,
         1.001
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/lunapark/look/yoyo.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1681,
+          0.125
+        ]
+      }
     },
     {
       "id": "palyaco_ayakkabisi",
@@ -67,21 +94,39 @@
         0.989,
         0.92
       ],
-      "shadow": 0.28
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/lunapark/look/palyaco_ayakkabisi.png",
+        "pad": [
+          0.1039,
+          0.0,
+          0.0,
+          0.1453
+        ]
+      }
     },
     {
       "id": "ruzgar_gulu",
       "sprite": "nesneler/lunapark/ruzgar_gulu.png",
-      "x": 0.4,
-      "y": 0.3773,
+      "x": 0.385,
+      "y": 0.3873,
       "height": 0.0154,
-      "brightness": 0.865,
+      "brightness": 0.868,
       "tint": [
-        1.022,
+        1.016,
         0.995,
-        0.984
+        0.988
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/lunapark/look/ruzgar_gulu.png",
+        "pad": [
+          0.1942,
+          0.0,
+          0.0,
+          0.122
+        ]
+      }
     },
     {
       "id": "kutudan_palyaco",
@@ -95,21 +140,39 @@
         0.987,
         0.906
       ],
-      "shadow": 0.27
+      "shadow": 0.27,
+      "look": {
+        "sprite": "nesneler/lunapark/look/kutudan_palyaco.png",
+        "pad": [
+          0.0935,
+          0.0,
+          0.0,
+          0.1511
+        ]
+      }
     },
     {
       "id": "topac",
       "sprite": "nesneler/lunapark/topac.png",
-      "x": 0.62,
-      "y": 0.4493,
+      "x": 0.64,
+      "y": 0.4443,
       "height": 0.0114,
-      "brightness": 0.832,
+      "brightness": 0.867,
       "tint": [
-        1.077,
-        0.992,
+        1.076,
+        0.993,
         0.931
       ],
-      "shadow": 0.29
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/lunapark/look/topac.png",
+        "pad": [
+          0.0619,
+          0.0,
+          0.0,
+          0.1475
+        ]
+      }
     },
     {
       "id": "lobutlar",
@@ -123,21 +186,39 @@
         0.988,
         0.993
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/lunapark/look/lobutlar.png",
+        "pad": [
+          0.0252,
+          0.0,
+          0.042,
+          0.1509
+        ]
+      }
     },
     {
       "id": "dondurma",
       "sprite": "nesneler/lunapark/dondurma.png",
-      "x": 0.462,
-      "y": 0.1462,
+      "x": 0.492,
+      "y": 0.1561,
       "height": 0.0117,
-      "brightness": 0.894,
+      "brightness": 0.898,
       "tint": [
-        1.004,
-        0.988,
-        1.008
+        0.971,
+        0.995,
+        1.034
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/lunapark/look/dondurma.png",
+        "pad": [
+          0.0641,
+          0.0,
+          0.0513,
+          0.128
+        ]
+      }
     },
     {
       "id": "oyuncak_davul",
@@ -151,21 +232,39 @@
         0.991,
         0.921
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/lunapark/look/oyuncak_davul.png",
+        "pad": [
+          0.1118,
+          0.0,
+          0.0,
+          0.1172
+        ]
+      }
     },
     {
       "id": "lolipop",
       "sprite": "nesneler/lunapark/lolipop.png",
-      "x": 0.18,
-      "y": 0.6494,
+      "x": 0.145,
+      "y": 0.6444,
       "height": 0.0152,
       "brightness": 0.78,
       "tint": [
-        1.046,
-        0.99,
-        0.965
+        1.081,
+        0.989,
+        0.93
       ],
-      "shadow": 0.24
+      "shadow": 0.24,
+      "look": {
+        "sprite": "nesneler/lunapark/look/lolipop.png",
+        "pad": [
+          0.1212,
+          0.0,
+          0.0,
+          0.1173
+        ]
+      }
     },
     {
       "id": "zilli_maymun",
@@ -179,7 +278,16 @@
         0.982,
         0.949
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/lunapark/look/zilli_maymun.png",
+        "pad": [
+          0.0769,
+          0.0,
+          0.0,
+          0.1233
+        ]
+      }
     }
   ],
   "peek": {
@@ -197,18 +305,18 @@
       {
         "path": "sahneler/lunapark/tile_lo_0_0.webp",
         "rect": [
-          0,
-          0,
-          1,
+          0.0,
+          0.0,
+          1.0,
           0.500375
         ]
       },
       {
         "path": "sahneler/lunapark/tile_lo_1_0.webp",
         "rect": [
-          0,
+          0.0,
           0.499625,
-          1,
+          1.0,
           0.500375
         ]
       }
@@ -217,27 +325,27 @@
       {
         "path": "sahneler/lunapark/tile_hi_0_0.webp",
         "rect": [
-          0,
-          0,
-          1,
+          0.0,
+          0.0,
+          1.0,
           0.33349
         ]
       },
       {
         "path": "sahneler/lunapark/tile_hi_1_0.webp",
         "rect": [
-          0,
+          0.0,
           0.333115,
-          1,
+          1.0,
           0.333771
         ]
       },
       {
         "path": "sahneler/lunapark/tile_hi_2_0.webp",
         "rect": [
-          0,
+          0.0,
           0.66651,
-          1,
+          1.0,
           0.33349
         ]
       }

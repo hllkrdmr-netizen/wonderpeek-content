@@ -16,100 +16,163 @@
     {
       "id": "plastik_sandalye",
       "sprite": "nesneler/kaplumbaga_ada/plastik_sandalye.png",
-      "x": 0.84,
-      "y": 0.2511,
-      "height": 0.0219,
-      "brightness": 0.909,
+      "x": 0.898,
+      "y": 0.1857,
+      "height": 0.0205,
+      "brightness": 0.931,
       "tint": [
-        1.02,
-        1.002,
-        0.979
+        0.932,
+        1.023,
+        1.046
       ],
-      "shadow": 0.32
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/kaplumbaga_ada/look/plastik_sandalye.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0545,
+          0.1471
+        ]
+      }
     },
     {
       "id": "posta_kutusu",
       "sprite": "nesneler/kaplumbaga_ada/posta_kutusu.png",
       "x": 0.205,
-      "y": 0.2907,
-      "height": 0.0245,
-      "brightness": 0.949,
+      "y": 0.2848,
+      "height": 0.0364,
+      "brightness": 0.945,
       "tint": [
-        1.034,
-        0.999,
-        0.966
+        1.04,
+        0.998,
+        0.962
       ],
-      "shadow": 0.35
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/kaplumbaga_ada/look/posta_kutusu.png",
+        "pad": [
+          0.0312,
+          0.0,
+          0.1406,
+          0.15
+        ]
+      }
     },
     {
       "id": "bisiklet_kaski",
       "sprite": "nesneler/kaplumbaga_ada/bisiklet_kaski.png",
       "x": 0.29,
-      "y": 0.4216,
-      "height": 0.0209,
-      "brightness": 0.995,
+      "y": 0.4255,
+      "height": 0.013,
+      "brightness": 1.016,
       "tint": [
-        1.034,
-        0.996,
-        0.969
+        1.032,
+        0.997,
+        0.97
       ],
-      "shadow": 0.37
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/kaplumbaga_ada/look/bisiklet_kaski.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0909,
+          0.1628
+        ]
+      }
     },
     {
       "id": "masa_lambasi",
       "sprite": "nesneler/kaplumbaga_ada/masa_lambasi.png",
       "x": 0.795,
-      "y": 0.3744,
-      "height": 0.0272,
-      "brightness": 0.858,
+      "y": 0.3801,
+      "height": 0.0159,
+      "brightness": 0.822,
       "tint": [
-        1.087,
-        0.992,
-        0.92
+        1.086,
+        0.996,
+        0.919
       ],
-      "shadow": 0.3
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/kaplumbaga_ada/look/masa_lambasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1778,
+          0.1346
+        ]
+      }
     },
     {
       "id": "renkli_bardaklar",
       "sprite": "nesneler/kaplumbaga_ada/renkli_bardaklar.png",
-      "x": 0.6,
-      "y": 0.402,
-      "height": 0.0201,
-      "brightness": 1.006,
+      "x": 0.452,
+      "y": 0.3135,
+      "height": 0.013,
+      "brightness": 0.955,
       "tint": [
-        1.056,
-        1.0,
-        0.944
+        1.039,
+        0.993,
+        0.967
       ],
-      "shadow": 0.38
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/kaplumbaga_ada/look/renkli_bardaklar.png",
+        "pad": [
+          0.0741,
+          0.0,
+          0.0741,
+          0.1628
+        ]
+      }
     },
     {
       "id": "simit_can_simidi",
       "sprite": "nesneler/kaplumbaga_ada/simit_can_simidi.png",
-      "x": 0.63,
-      "y": 0.6675,
-      "height": 0.0449,
-      "brightness": 0.832,
+      "x": 0.82,
+      "y": 0.692,
+      "height": 0.016,
+      "brightness": 0.935,
       "tint": [
-        0.91,
-        1.053,
-        1.036
+        0.986,
+        1.023,
+        0.991
       ],
-      "shadow": 0.29
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/kaplumbaga_ada/look/simit_can_simidi.png",
+        "pad": [
+          0.0317,
+          0.0,
+          0.0,
+          0.1509
+        ]
+      }
     },
     {
       "id": "teyp",
       "sprite": "nesneler/kaplumbaga_ada/teyp.png",
       "x": 0.66,
-      "y": 0.6077,
-      "height": 0.0287,
-      "brightness": 0.825,
+      "y": 0.6147,
+      "height": 0.0146,
+      "brightness": 0.802,
       "tint": [
-        1.064,
-        1.005,
-        0.931
+        1.077,
+        0.999,
+        0.923
       ],
-      "shadow": 0.28
+      "shadow": 0.27,
+      "look": {
+        "sprite": "nesneler/kaplumbaga_ada/look/teyp.png",
+        "pad": [
+          0.0882,
+          0.0,
+          0.0,
+          0.1667
+        ]
+      }
     }
   ],
   "peek": {

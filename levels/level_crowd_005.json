@@ -16,94 +16,130 @@
     {
       "id": "asci",
       "sprite": "nesneler/noel_pazari/asci.png",
-      "x": 0.2,
-      "y": 0.325,
-      "height": 0.07,
-      "brightness": 0.912,
+      "x": 0.219,
+      "y": 0.2687,
+      "height": 0.0325,
+      "brightness": 0.96,
       "tint": [
-        1.084,
-        0.983,
-        0.933
+        1.092,
+        0.99,
+        0.918
       ],
-      "shadow": 0.32,
+      "shadow": 0.35,
       "trayCrop": [
         0.0152,
         0.0,
         0.8182,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/noel_pazari/look/asci.png",
+        "pad": [
+          0.1017,
+          0.0,
+          0.0678,
+          0.1574
+        ]
+      }
     },
     {
       "id": "elf",
       "sprite": "nesneler/noel_pazari/elf.png",
-      "x": 0.47,
-      "y": 0.332,
-      "height": 0.056,
+      "x": 0.164,
+      "y": 0.3,
+      "height": 0.04,
+      "brightness": 0.915,
+      "tint": [
+        1.094,
+        0.984,
+        0.922
+      ],
+      "shadow": 0.33,
+      "trayCrop": [
+        0.0,
+        0.0,
+        1.0,
+        0.4389
+      ],
+      "look": {
+        "sprite": "nesneler/noel_pazari/look/elf.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2759,
+          0.1353
+        ]
+      }
+    },
+    {
+      "id": "hediyeli_kadin",
+      "sprite": "nesneler/noel_pazari/hediyeli_kadin.png",
+      "x": 0.866,
+      "y": 0.2875,
+      "height": 0.045,
+      "brightness": 0.994,
+      "tint": [
+        1.067,
+        0.977,
+        0.955
+      ],
+      "shadow": 0.37,
+      "trayCrop": [
+        0.0879,
+        0.0,
+        0.8901,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/noel_pazari/look/hediyeli_kadin.png",
+        "pad": [
+          0.1711,
+          0.0,
+          0.0263,
+          0.1533
+        ]
+      }
+    },
+    {
+      "id": "fotografci_kadin",
+      "sprite": "nesneler/noel_pazari/fotografci_kadin.png",
+      "x": 0.307,
+      "y": 0.3513,
+      "height": 0.0875,
       "brightness": 0.901,
       "tint": [
-        1.08,
-        0.975,
-        0.944
+        1.069,
+        0.983,
+        0.949
       ],
       "shadow": 0.32,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
-        0.4389
-      ]
-    },
-    {
-      "id": "hediyeli_kadin",
-      "sprite": "nesneler/noel_pazari/hediyeli_kadin.png",
-      "x": 0.74,
-      "y": 0.325,
-      "height": 0.07,
-      "brightness": 0.948,
-      "tint": [
-        1.026,
-        0.984,
-        0.99
-      ],
-      "shadow": 0.34,
-      "trayCrop": [
-        0.0879,
-        0.0,
-        0.8901,
-        0.45
-      ]
-    },
-    {
-      "id": "fotografci_kadin",
-      "sprite": "nesneler/noel_pazari/fotografci_kadin.png",
-      "x": 0.27,
-      "y": 0.4675,
-      "height": 0.165,
-      "brightness": 0.887,
-      "tint": [
-        1.088,
-        0.979,
-        0.933
-      ],
-      "shadow": 0.31,
-      "trayCrop": [
-        0.0,
-        0.0,
-        1.0,
         0.4306
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/noel_pazari/look/fotografci_kadin.png",
+        "pad": [
+          0.112,
+          0.0,
+          0.144,
+          0.1512
+        ]
+      }
     },
     {
       "id": "ren_geyikli_cocuk",
       "sprite": "nesneler/noel_pazari/ren_geyikli_cocuk.png",
-      "x": 0.4,
-      "y": 0.6384,
-      "height": 0.1931,
-      "brightness": 0.906,
+      "x": 0.337,
+      "y": 0.7197,
+      "height": 0.2306,
+      "brightness": 0.91,
       "tint": [
-        1.095,
-        0.974,
-        0.931
+        1.091,
+        0.975,
+        0.934
       ],
       "shadow": 0.32,
       "trayCrop": [
@@ -111,19 +147,28 @@
         0.0,
         1.0,
         0.3722
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/noel_pazari/look/ren_geyikli_cocuk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0561,
+          0.1173
+        ]
+      }
     },
     {
       "id": "yilbasi_agacli_dede",
       "sprite": "nesneler/noel_pazari/yilbasi_agacli_dede.png",
-      "x": 0.725,
-      "y": 0.4675,
-      "height": 0.165,
-      "brightness": 0.931,
+      "x": 0.691,
+      "y": 0.4,
+      "height": 0.12,
+      "brightness": 0.916,
       "tint": [
-        1.058,
-        0.981,
-        0.962
+        1.061,
+        0.978,
+        0.961
       ],
       "shadow": 0.33,
       "trayCrop": [
@@ -131,19 +176,28 @@
         0.0,
         0.9,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/noel_pazari/look/yilbasi_agacli_dede.png",
+        "pad": [
+          0.27,
+          0.0,
+          0.0,
+          0.1278
+        ]
+      }
     },
     {
       "id": "kar_kureli_kiz",
       "sprite": "nesneler/noel_pazari/kar_kureli_kiz.png",
-      "x": 0.635,
-      "y": 0.6303,
-      "height": 0.1894,
-      "brightness": 0.906,
+      "x": 0.629,
+      "y": 0.6059,
+      "height": 0.1781,
+      "brightness": 0.907,
       "tint": [
-        1.084,
-        0.98,
-        0.935
+        1.085,
+        0.982,
+        0.933
       ],
       "shadow": 0.32,
       "trayCrop": [
@@ -151,7 +205,16 @@
         0.0,
         1.0,
         0.4472
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/noel_pazari/look/kar_kureli_kiz.png",
+        "pad": [
+          0.0113,
+          0.0,
+          0.1509,
+          0.1166
+        ]
+      }
     }
   ],
   "peek": {

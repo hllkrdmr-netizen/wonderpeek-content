@@ -25,7 +25,16 @@
         0.994,
         0.877
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/kiraz.png",
+        "pad": [
+          0.0755,
+          0.0,
+          0.0,
+          0.1333
+        ]
+      }
     },
     {
       "id": "tuy_kalem",
@@ -39,7 +48,16 @@
         1.005,
         0.956
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/tuy_kalem.png",
+        "pad": [
+          0.0746,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "kus_yuvasi",
@@ -53,7 +71,16 @@
         1.018,
         0.914
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/kus_yuvasi.png",
+        "pad": [
+          0.1622,
+          0.0,
+          0.0,
+          0.127
+        ]
+      }
     },
     {
       "id": "igne_kilic",
@@ -67,7 +94,16 @@
         0.999,
         0.969
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/igne_kilic.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.197,
+          0.1264
+        ]
+      }
     },
     {
       "id": "altin_anahtar",
@@ -81,63 +117,108 @@
         1.004,
         1.0
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/altin_anahtar.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1324,
+          0.125
+        ]
+      }
     },
     {
       "id": "salyangoz",
       "sprite": "nesneler/mantar_ormani/salyangoz.png",
-      "x": 0.42,
-      "y": 0.49,
-      "height": 0.0199,
-      "brightness": 0.89,
+      "x": 0.189,
+      "y": 0.4751,
+      "height": 0.0197,
+      "brightness": 0.843,
       "tint": [
-        1.022,
-        1.02,
-        0.958
+        1.058,
+        0.99,
+        0.952
       ],
-      "shadow": 0.31
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/salyangoz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1364,
+          0.1364
+        ]
+      }
     },
     {
       "id": "yuksuk_saksi",
       "sprite": "nesneler/mantar_ormani/yuksuk_saksi.png",
-      "x": 0.645,
-      "y": 0.4702,
-      "height": 0.0197,
-      "brightness": 0.922,
+      "x": 0.529,
+      "y": 0.634,
+      "height": 0.0221,
+      "brightness": 0.964,
       "tint": [
-        1.08,
-        1.005,
-        0.916
+        1.022,
+        1.043,
+        0.935
       ],
-      "shadow": 0.33
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/yuksuk_saksi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1233
+        ]
+      }
     },
     {
       "id": "atkili_ugur_bocegi",
       "sprite": "nesneler/mantar_ormani/atkili_ugur_bocegi.png",
-      "x": 0.93,
-      "y": 0.4702,
-      "height": 0.0197,
-      "brightness": 0.899,
+      "x": 0.918,
+      "y": 0.8245,
+      "height": 0.0249,
+      "brightness": 0.944,
       "tint": [
-        0.996,
-        1.033,
-        0.971
+        0.968,
+        1.048,
+        0.984
       ],
-      "shadow": 0.32
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/atkili_ugur_bocegi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0693,
+          0.1446
+        ]
+      }
     },
     {
       "id": "cikrik",
       "sprite": "nesneler/mantar_ormani/cikrik.png",
-      "x": 0.06,
-      "y": 0.7596,
-      "height": 0.0308,
-      "brightness": 0.882,
+      "x": 0.374,
+      "y": 0.7734,
+      "height": 0.0311,
+      "brightness": 0.905,
       "tint": [
-        1.059,
-        0.992,
-        0.948
+        1.098,
+        1.007,
+        0.895
       ],
-      "shadow": 0.31
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/cikrik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1553
+        ]
+      }
     },
     {
       "id": "ceviz_kayik",
@@ -151,7 +232,16 @@
         0.997,
         0.917
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/ceviz_kayik.png",
+        "pad": [
+          0.1546,
+          0.0,
+          0.0,
+          0.1402
+        ]
+      }
     },
     {
       "id": "gumus_tac",
@@ -165,21 +255,39 @@
         1.013,
         0.962
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/gumus_tac.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1758,
+          0.1299
+        ]
+      }
     },
     {
       "id": "mavi_kelebek",
       "sprite": "nesneler/mantar_ormani/mavi_kelebek.png",
-      "x": 0.74,
-      "y": 0.6803,
-      "height": 0.0195,
-      "brightness": 0.925,
+      "x": 0.518,
+      "y": 0.7866,
+      "height": 0.0208,
+      "brightness": 0.898,
       "tint": [
-        1.029,
-        1.025,
-        0.946
+        1.061,
+        1.033,
+        0.906
       ],
-      "shadow": 0.33
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/mavi_kelebek.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0104,
+          0.1594
+        ]
+      }
     },
     {
       "id": "pirinc_zil",
@@ -193,7 +301,16 @@
         1.015,
         0.941
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/pirinc_zil.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0423,
+          0.1585
+        ]
+      }
     }
   ],
   "peek": {

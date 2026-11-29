@@ -16,16 +16,25 @@
     {
       "id": "lacquer_box",
       "sprite": "nesneler/yuzen_pazar/lacquer_box.png",
-      "x": 0.12,
+      "x": 0.06,
       "y": 0.2104,
       "height": 0.0092,
-      "brightness": 0.895,
+      "brightness": 0.9,
       "tint": [
-        1.1,
-        0.992,
-        0.909
+        1.089,
+        0.989,
+        0.922
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/lacquer_box.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0588,
+          0.1316
+        ]
+      }
     },
     {
       "id": "silver_bowl",
@@ -39,7 +48,16 @@
         0.992,
         0.927
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/silver_bowl.png",
+        "pad": [
+          0.0192,
+          0.0,
+          0.0,
+          0.1136
+        ]
+      }
     },
     {
       "id": "piggy_bank",
@@ -53,7 +71,16 @@
         0.997,
         0.986
       ],
-      "shadow": 0.37
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/piggy_bank.png",
+        "pad": [
+          0.1556,
+          0.0,
+          0.0,
+          0.1463
+        ]
+      }
     },
     {
       "id": "purple_scarf",
@@ -67,7 +94,16 @@
         0.998,
         0.934
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/purple_scarf.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1538,
+          0.1373
+        ]
+      }
     },
     {
       "id": "sling_bag",
@@ -81,7 +117,16 @@
         1.02,
         0.923
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/sling_bag.png",
+        "pad": [
+          0.1818,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
     },
     {
       "id": "takraw_ball",
@@ -95,7 +140,16 @@
         1.009,
         0.909
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/takraw_ball.png",
+        "pad": [
+          0.1698,
+          0.0,
+          0.0,
+          0.1481
+        ]
+      }
     },
     {
       "id": "toy_tuktuk",
@@ -109,63 +163,108 @@
         0.999,
         0.974
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/toy_tuktuk.png",
+        "pad": [
+          0.0517,
+          0.0,
+          0.0,
+          0.1525
+        ]
+      }
     },
     {
       "id": "bamboo_steamer",
       "sprite": "nesneler/yuzen_pazar/bamboo_steamer.png",
-      "x": 0.66,
-      "y": 0.5223,
-      "height": 0.0153,
-      "brightness": 0.9,
+      "x": 0.723,
+      "y": 0.5273,
+      "height": 0.0154,
+      "brightness": 0.98,
       "tint": [
-        1.06,
+        1.027,
         0.998,
-        0.942
+        0.975
       ],
-      "shadow": 0.32
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/bamboo_steamer.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1429
+        ]
+      }
     },
     {
       "id": "tiffin_carrier",
       "sprite": "nesneler/yuzen_pazar/tiffin_carrier.png",
-      "x": 0.7,
-      "y": 0.446,
-      "height": 0.018,
-      "brightness": 0.974,
+      "x": 0.863,
+      "y": 0.4421,
+      "height": 0.0179,
+      "brightness": 0.933,
       "tint": [
-        1.064,
-        0.996,
-        0.939
+        1.062,
+        0.998,
+        0.94
       ],
-      "shadow": 0.36
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/tiffin_carrier.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2273,
+          0.1233
+        ]
+      }
     },
     {
       "id": "iron_wok",
       "sprite": "nesneler/yuzen_pazar/iron_wok.png",
-      "x": 0.57,
-      "y": 0.5761,
-      "height": 0.0177,
-      "brightness": 0.953,
+      "x": 0.303,
+      "y": 0.5563,
+      "height": 0.0174,
+      "brightness": 0.918,
       "tint": [
-        1.032,
-        1.002,
-        0.965
+        1.049,
+        0.996,
+        0.954
       ],
-      "shadow": 0.35
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/iron_wok.png",
+        "pad": [
+          0.0619,
+          0.0,
+          0.0,
+          0.1268
+        ]
+      }
     },
     {
       "id": "mangosteens",
       "sprite": "nesneler/yuzen_pazar/mangosteens.png",
-      "x": 0.34,
-      "y": 0.6223,
+      "x": 0.336,
+      "y": 0.6262,
       "height": 0.0155,
-      "brightness": 0.917,
+      "brightness": 0.915,
       "tint": [
-        1.083,
-        0.993,
-        0.924
+        1.089,
+        0.987,
+        0.923
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/mangosteens.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.127
+        ]
+      }
     },
     {
       "id": "painted_fish",
@@ -179,7 +278,16 @@
         0.993,
         0.95
       ],
-      "shadow": 0.28
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/painted_fish.png",
+        "pad": [
+          0.1031,
+          0.0,
+          0.0,
+          0.1266
+        ]
+      }
     },
     {
       "id": "coconut_drink",
@@ -193,7 +301,16 @@
         0.984,
         0.93
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/coconut_drink.png",
+        "pad": [
+          0.12,
+          0.0,
+          0.0,
+          0.1512
+        ]
+      }
     },
     {
       "id": "flip_flops",
@@ -207,7 +324,16 @@
         1.007,
         0.951
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/flip_flops.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1573
+        ]
+      }
     },
     {
       "id": "silk_cushion",
@@ -221,7 +347,16 @@
         1.009,
         0.936
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/silk_cushion.png",
+        "pad": [
+          0.0144,
+          0.0,
+          0.0,
+          0.1553
+        ]
+      }
     },
     {
       "id": "pellet_drum",
@@ -235,7 +370,16 @@
         1.01,
         0.893
       ],
-      "shadow": 0.39
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/pellet_drum.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1932,
+          0.1341
+        ]
+      }
     }
   ],
   "peek": {

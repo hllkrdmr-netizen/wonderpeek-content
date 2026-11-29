@@ -25,7 +25,16 @@
         0.981,
         0.899
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/gece_sokak/look/baykus.png",
+        "pad": [
+          0.1398,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "mum",
@@ -39,7 +48,16 @@
         0.994,
         0.947
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/gece_sokak/look/mum.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0049,
+          0.1235
+        ]
+      }
     },
     {
       "id": "kese",
@@ -53,7 +71,16 @@
         0.99,
         1.006
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/gece_sokak/look/kese.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0897,
+          0.15
+        ]
+      }
     },
     {
       "id": "oyuncak_tekne",
@@ -67,7 +94,16 @@
         0.983,
         0.947
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/gece_sokak/look/oyuncak_tekne.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0339,
+          0.1211
+        ]
+      }
     },
     {
       "id": "mektup",
@@ -81,7 +117,16 @@
         0.988,
         1.022
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/gece_sokak/look/mektup.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0654,
+          0.125
+        ]
+      }
     },
     {
       "id": "zil",
@@ -95,7 +140,16 @@
         0.999,
         0.952
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/gece_sokak/look/zil.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1068,
+          0.125
+        ]
+      }
     },
     {
       "id": "durbun",
@@ -109,7 +163,16 @@
         0.992,
         0.993
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/gece_sokak/look/durbun.png",
+        "pad": [
+          0.0168,
+          0.0,
+          0.0,
+          0.1525
+        ]
+      }
     },
     {
       "id": "gozluk",
@@ -123,7 +186,16 @@
         0.984,
         0.983
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/gece_sokak/look/gozluk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0823,
+          0.1183
+        ]
+      }
     }
   ],
   "peek": {

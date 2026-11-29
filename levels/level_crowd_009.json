@@ -16,14 +16,14 @@
     {
       "id": "ucurtmaci",
       "sprite": "nesneler/baharat_pazari/ucurtmaci.png",
-      "x": 0.65,
-      "y": 0.3307,
-      "height": 0.0585,
-      "brightness": 0.957,
+      "x": 0.631,
+      "y": 0.3097,
+      "height": 0.0466,
+      "brightness": 0.959,
       "tint": [
-        1.068,
-        0.984,
-        0.948
+        1.064,
+        0.988,
+        0.949
       ],
       "shadow": 0.35,
       "trayCrop": [
@@ -31,39 +31,57 @@
         0.0,
         0.7678,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/baharat_pazari/look/ucurtmaci.png",
+        "pad": [
+          0.022,
+          0.0,
+          0.1209,
+          0.1548
+        ]
+      }
     },
     {
       "id": "turbanli_dede",
       "sprite": "nesneler/baharat_pazari/turbanli_dede.png",
-      "x": 0.205,
-      "y": 0.3151,
-      "height": 0.0497,
-      "brightness": 0.936,
+      "x": 0.137,
+      "y": 0.3658,
+      "height": 0.0783,
+      "brightness": 0.951,
       "tint": [
-        1.071,
-        0.984,
-        0.946
+        1.068,
+        0.987,
+        0.944
       ],
-      "shadow": 0.34,
+      "shadow": 0.35,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.4111
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/baharat_pazari/look/turbanli_dede.png",
+        "pad": [
+          0.271,
+          0.0,
+          0.0093,
+          0.1423
+        ]
+      }
     },
     {
       "id": "balonlu_adam",
       "sprite": "nesneler/baharat_pazari/balonlu_adam.png",
-      "x": 0.47,
-      "y": 0.4555,
-      "height": 0.1289,
-      "brightness": 0.936,
+      "x": 0.465,
+      "y": 0.3908,
+      "height": 0.0924,
+      "brightness": 0.94,
       "tint": [
-        1.078,
-        0.982,
-        0.94
+        1.076,
+        0.986,
+        0.938
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -71,99 +89,144 @@
         0.0,
         0.8141,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/baharat_pazari/look/balonlu_adam.png",
+        "pad": [
+          0.1353,
+          0.0,
+          0.0294,
+          0.1498
+        ]
+      }
     },
     {
       "id": "testili_kadin",
       "sprite": "nesneler/baharat_pazari/testili_kadin.png",
-      "x": 0.16,
-      "y": 0.4945,
-      "height": 0.1509,
-      "brightness": 0.913,
+      "x": 0.071,
+      "y": 0.3658,
+      "height": 0.0783,
+      "brightness": 0.904,
       "tint": [
-        1.08,
-        0.981,
-        0.938
+        1.12,
+        0.965,
+        0.91
       ],
-      "shadow": 0.33,
+      "shadow": 0.32,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.3611
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/baharat_pazari/look/testili_kadin.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0106,
+          0.1346
+        ]
+      }
     },
     {
       "id": "turist",
       "sprite": "nesneler/baharat_pazari/turist.png",
-      "x": 0.6,
-      "y": 0.4399,
-      "height": 0.1201,
-      "brightness": 0.935,
+      "x": 0.54,
+      "y": 0.3783,
+      "height": 0.0854,
+      "brightness": 0.954,
       "tint": [
-        1.078,
+        1.072,
         0.973,
-        0.948
+        0.955
       ],
-      "shadow": 0.34,
+      "shadow": 0.35,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/baharat_pazari/look/turist.png",
+        "pad": [
+          0.0938,
+          0.0,
+          0.0859,
+          0.1479
+        ]
+      }
     },
     {
       "id": "kecili_cocuk",
       "sprite": "nesneler/baharat_pazari/kecili_cocuk.png",
-      "x": 0.8,
-      "y": 0.5014,
-      "height": 0.1172,
-      "brightness": 0.933,
+      "x": 0.812,
+      "y": 0.7165,
+      "height": 0.2091,
+      "brightness": 0.954,
       "tint": [
-        1.077,
-        0.979,
-        0.945
+        1.085,
+        0.978,
+        0.937
       ],
-      "shadow": 0.34,
+      "shadow": 0.35,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.3806
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/baharat_pazari/look/kecili_cocuk.png",
+        "pad": [
+          0.1623,
+          0.0,
+          0.1509,
+          0.1209
+        ]
+      }
     },
     {
       "id": "pamuk_sekerli_kiz",
       "sprite": "nesneler/baharat_pazari/pamuk_sekerli_kiz.png",
-      "x": 0.735,
-      "y": 0.6415,
-      "height": 0.1771,
-      "brightness": 0.944,
+      "x": 0.717,
+      "y": 0.7165,
+      "height": 0.2091,
+      "brightness": 0.95,
       "tint": [
-        1.072,
-        0.981,
-        0.947
+        1.076,
+        0.984,
+        0.94
       ],
-      "shadow": 0.34,
+      "shadow": 0.35,
       "trayCrop": [
         0.0,
         0.0,
         0.9419,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/baharat_pazari/look/pamuk_sekerli_kiz.png",
+        "pad": [
+          0.1747,
+          0.0,
+          0.0361,
+          0.1209
+        ]
+      }
     },
     {
       "id": "biberli_kadin",
       "sprite": "nesneler/baharat_pazari/biberli_kadin.png",
-      "x": 0.255,
-      "y": 0.6232,
-      "height": 0.2235,
-      "brightness": 0.921,
+      "x": 0.082,
+      "y": 0.4782,
+      "height": 0.1417,
+      "brightness": 0.916,
       "tint": [
-        1.094,
-        0.984,
-        0.922
+        1.092,
+        0.974,
+        0.933
       ],
       "shadow": 0.33,
       "trayCrop": [
@@ -171,19 +234,28 @@
         0.0,
         0.8571,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/baharat_pazari/look/biberli_kadin.png",
+        "pad": [
+          0.2105,
+          0.0,
+          0.0,
+          0.1423
+        ]
+      }
     },
     {
       "id": "narli_kiz",
       "sprite": "nesneler/baharat_pazari/narli_kiz.png",
-      "x": 0.735,
-      "y": 0.4246,
-      "height": 0.0909,
-      "brightness": 0.958,
+      "x": 0.736,
+      "y": 0.4172,
+      "height": 0.0875,
+      "brightness": 0.96,
       "tint": [
-        1.07,
+        1.071,
         0.983,
-        0.947
+        0.946
       ],
       "shadow": 0.35,
       "trayCrop": [
@@ -191,27 +263,45 @@
         0.0,
         0.806,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/baharat_pazari/look/narli_kiz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2346,
+          0.1409
+        ]
+      }
     },
     {
       "id": "lokumcu_kadin",
       "sprite": "nesneler/baharat_pazari/lokumcu_kadin.png",
-      "x": 0.38,
-      "y": 0.3307,
-      "height": 0.0585,
-      "brightness": 0.932,
+      "x": 0.394,
+      "y": 0.3284,
+      "height": 0.0572,
+      "brightness": 0.929,
       "tint": [
-        1.06,
-        0.997,
-        0.943
+        1.066,
+        0.995,
+        0.939
       ],
-      "shadow": 0.34,
+      "shadow": 0.33,
       "trayCrop": [
         0.0759,
         0.0,
         0.7232,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/baharat_pazari/look/lokumcu_kadin.png",
+        "pad": [
+          0.1017,
+          0.0,
+          0.0254,
+          0.1526
+        ]
+      }
     }
   ],
   "peek": {

@@ -25,7 +25,16 @@
         1.001,
         0.929
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/sekstant.png",
+        "pad": [
+          0.0286,
+          0.0,
+          0.0,
+          0.1324
+        ]
+      }
     },
     {
       "id": "kum_saati",
@@ -39,7 +48,16 @@
         0.998,
         0.909
       ],
-      "shadow": 0.4
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/kum_saati.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.125,
+          0.1364
+        ]
+      }
     },
     {
       "id": "uc_kose_sapka",
@@ -53,7 +71,16 @@
         1.014,
         0.918
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/uc_kose_sapka.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0909,
+          0.1364
+        ]
+      }
     },
     {
       "id": "mesaj_sisesi",
@@ -67,7 +94,16 @@
         1.007,
         0.932
       ],
-      "shadow": 0.39
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/mesaj_sisesi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0857,
+          0.1667
+        ]
+      }
     },
     {
       "id": "yakutlu_kadeh",
@@ -81,21 +117,39 @@
         0.991,
         0.906
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/yakutlu_kadeh.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0625,
+          0.1304
+        ]
+      }
     },
     {
       "id": "muz",
       "sprite": "nesneler/hazine_haritasi/muz.png",
-      "x": 0.53,
-      "y": 0.4332,
-      "height": 0.0137,
-      "brightness": 0.88,
+      "x": 0.586,
+      "y": 0.4232,
+      "height": 0.0136,
+      "brightness": 0.941,
       "tint": [
-        1.103,
-        0.997,
-        0.901
+        1.08,
+        1.011,
+        0.909
       ],
-      "shadow": 0.31
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/muz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.02,
+          0.1277
+        ]
+      }
     },
     {
       "id": "hasir_sapka",
@@ -109,7 +163,16 @@
         1.002,
         0.902
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/hasir_sapka.png",
+        "pad": [
+          0.0282,
+          0.0,
+          0.0,
+          0.1277
+        ]
+      }
     },
     {
       "id": "ananas",
@@ -123,7 +186,16 @@
         0.993,
         0.91
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/ananas.png",
+        "pad": [
+          0.027,
+          0.0,
+          0.0811,
+          0.1296
+        ]
+      }
     },
     {
       "id": "olta_makarasi",
@@ -137,35 +209,62 @@
         1.009,
         0.95
       ],
-      "shadow": 0.42
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/olta_makarasi.png",
+        "pad": [
+          0.087,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "hindistancevizi_icecek",
       "sprite": "nesneler/hazine_haritasi/hindistancevizi_icecek.png",
-      "x": 0.04,
-      "y": 0.5514,
-      "height": 0.0172,
-      "brightness": 1.02,
+      "x": 0.062,
+      "y": 0.5913,
+      "height": 0.0175,
+      "brightness": 0.965,
       "tint": [
-        1.064,
-        1.001,
-        0.934
+        1.078,
+        1.0,
+        0.922
       ],
-      "shadow": 0.42
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/hindistancevizi_icecek.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
     },
     {
       "id": "kirmizi_bandana",
       "sprite": "nesneler/hazine_haritasi/kirmizi_bandana.png",
-      "x": 0.15,
-      "y": 0.7631,
-      "height": 0.0217,
-      "brightness": 1.02,
+      "x": 0.216,
+      "y": 0.793,
+      "height": 0.022,
+      "brightness": 0.958,
       "tint": [
-        1.025,
+        1.049,
         1.006,
-        0.97
+        0.945
       ],
-      "shadow": 0.42
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/kirmizi_bandana.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1579
+        ]
+      }
     },
     {
       "id": "inci_kolye",
@@ -179,7 +278,16 @@
         1.008,
         0.957
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/inci_kolye.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0556,
+          0.1636
+        ]
+      }
     },
     {
       "id": "yakut_yuzuk",
@@ -193,35 +301,62 @@
         0.995,
         0.943
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/yakut_yuzuk.png",
+        "pad": [
+          0.0488,
+          0.0,
+          0.0,
+          0.1591
+        ]
+      }
     },
     {
       "id": "altin_kesesi",
       "sprite": "nesneler/hazine_haritasi/altin_kesesi.png",
-      "x": 0.82,
-      "y": 0.7208,
-      "height": 0.0183,
-      "brightness": 0.896,
+      "x": 0.865,
+      "y": 0.7457,
+      "height": 0.0185,
+      "brightness": 0.859,
       "tint": [
-        0.983,
-        1.022,
-        0.995
+        1.082,
+        0.994,
+        0.924
       ],
-      "shadow": 0.32
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/altin_kesesi.png",
+        "pad": [
+          0.069,
+          0.0,
+          0.0,
+          0.1562
+        ]
+      }
     },
     {
       "id": "sisede_gemi",
       "sprite": "nesneler/hazine_haritasi/sisede_gemi.png",
-      "x": 0.87,
-      "y": 0.5315,
-      "height": 0.0171,
+      "x": 0.926,
+      "y": 0.5813,
+      "height": 0.0174,
       "brightness": 1.02,
       "tint": [
-        1.01,
-        1.031,
-        0.959
+        1.067,
+        1.004,
+        0.929
       ],
-      "shadow": 0.39
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/hazine_haritasi/look/sisede_gemi.png",
+        "pad": [
+          0.1531,
+          0.0,
+          0.0,
+          0.1333
+        ]
+      }
     }
   ],
   "peek": {

@@ -25,7 +25,16 @@
         0.992,
         0.981
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/yunan_ada/look/penguen.png",
+        "pad": [
+          0.0833,
+          0.0,
+          0.125,
+          0.1556
+        ]
+      }
     },
     {
       "id": "yilbasi_agaci",
@@ -39,7 +48,16 @@
         0.964,
         0.991
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/yunan_ada/look/yilbasi_agaci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2131,
+          0.1325
+        ]
+      }
     },
     {
       "id": "kizak",
@@ -53,7 +71,16 @@
         0.999,
         0.934
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/yunan_ada/look/kizak.png",
+        "pad": [
+          0.1455,
+          0.0,
+          0.0,
+          0.1282
+        ]
+      }
     },
     {
       "id": "buz_pateni",
@@ -67,7 +94,16 @@
         0.994,
         0.953
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/yunan_ada/look/buz_pateni.png",
+        "pad": [
+          0.0159,
+          0.0,
+          0.0159,
+          0.1268
+        ]
+      }
     },
     {
       "id": "kar_kuresi",
@@ -81,7 +117,16 @@
         0.993,
         0.959
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/yunan_ada/look/kar_kuresi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.186,
+          0.1376
+        ]
+      }
     },
     {
       "id": "kardan_adam",
@@ -95,7 +140,16 @@
         0.997,
         0.957
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/yunan_ada/look/kardan_adam.png",
+        "pad": [
+          0.092,
+          0.0,
+          0.0,
+          0.1514
+        ]
+      }
     }
   ],
   "peek": {

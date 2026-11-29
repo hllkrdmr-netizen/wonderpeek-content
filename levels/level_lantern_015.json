@@ -16,44 +16,71 @@
     {
       "id": "bento_kutusu",
       "sprite": "nesneler/japon_tapinak/bento_kutusu.png",
-      "x": 0.28,
-      "y": 0.5496,
-      "height": 0.0208,
-      "brightness": 0.873,
+      "x": 0.245,
+      "y": 0.4602,
+      "height": 0.0195,
+      "brightness": 0.881,
       "tint": [
-        1.068,
-        1.01,
-        0.921
+        1.082,
+        1.016,
+        0.902
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/japon_tapinak/look/bento_kutusu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "geta_terlik",
       "sprite": "nesneler/japon_tapinak/geta_terlik.png",
-      "x": 0.33,
-      "y": 0.7621,
-      "height": 0.0257,
+      "x": 0.188,
+      "y": 0.7175,
+      "height": 0.025,
       "brightness": 0.893,
       "tint": [
-        1.036,
-        1.014,
-        0.95
+        1.094,
+        0.991,
+        0.915
       ],
-      "shadow": 0.32
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/japon_tapinak/look/geta_terlik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0529,
+          0.1494
+        ]
+      }
     },
     {
       "id": "origami_turna",
       "sprite": "nesneler/japon_tapinak/origami_turna.png",
-      "x": 0.15,
-      "y": 0.3554,
-      "height": 0.0192,
-      "brightness": 0.889,
+      "x": 0.19,
+      "y": 0.3653,
+      "height": 0.0194,
+      "brightness": 0.87,
       "tint": [
-        1.008,
-        1.013,
-        0.979
+        1.033,
+        1.024,
+        0.943
       ],
-      "shadow": 0.31
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/japon_tapinak/look/origami_turna.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1261
+        ]
+      }
     },
     {
       "id": "kokeshi_bebek",
@@ -67,7 +94,16 @@
         1.004,
         0.893
       ],
-      "shadow": 0.28
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/japon_tapinak/look/kokeshi_bebek.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2561,
+          0.1345
+        ]
+      }
     },
     {
       "id": "sake_takimi",
@@ -81,7 +117,16 @@
         0.988,
         0.94
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/japon_tapinak/look/sake_takimi.png",
+        "pad": [
+          0.1603,
+          0.0,
+          0.0,
+          0.1274
+        ]
+      }
     },
     {
       "id": "oni_maskesi",
@@ -95,7 +140,16 @@
         0.975,
         0.943
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/japon_tapinak/look/oni_maskesi.png",
+        "pad": [
+          0.1735,
+          0.0,
+          0.0,
+          0.1273
+        ]
+      }
     },
     {
       "id": "sansli_kedi",
@@ -109,7 +163,16 @@
         0.998,
         0.958
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/japon_tapinak/look/sansli_kedi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.12,
+          0.1212
+        ]
+      }
     },
     {
       "id": "onigiri",
@@ -123,7 +186,16 @@
         1.011,
         0.962
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/japon_tapinak/look/onigiri.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.069,
+          0.1282
+        ]
+      }
     },
     {
       "id": "ruzgar_cani",
@@ -137,21 +209,39 @@
         0.994,
         0.958
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/japon_tapinak/look/ruzgar_cani.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2063,
+          0.1185
+        ]
+      }
     },
     {
       "id": "daruma",
       "sprite": "nesneler/japon_tapinak/daruma.png",
-      "x": 0.1,
-      "y": 0.4404,
-      "height": 0.0192,
+      "x": 0.045,
+      "y": 0.4056,
+      "height": 0.0187,
       "brightness": 0.78,
       "tint": [
         1.12,
-        0.973,
+        0.972,
         0.85
       ],
-      "shadow": 0.26
+      "shadow": 0.26,
+      "look": {
+        "sprite": "nesneler/japon_tapinak/look/daruma.png",
+        "pad": [
+          0.0288,
+          0.0,
+          0.0,
+          0.1217
+        ]
+      }
     }
   ],
   "peek": {
@@ -180,8 +270,8 @@
       {
         "path": "sahneler/japon_tapinak/tile_hi_0_0.webp",
         "rect": [
-          0,
-          0,
+          0.0,
+          0.0,
           0.500298,
           0.500326
         ]
@@ -190,7 +280,7 @@
         "path": "sahneler/japon_tapinak/tile_hi_0_1.webp",
         "rect": [
           0.499702,
-          0,
+          0.0,
           0.500298,
           0.500326
         ]
@@ -198,7 +288,7 @@
       {
         "path": "sahneler/japon_tapinak/tile_hi_1_0.webp",
         "rect": [
-          0,
+          0.0,
           0.499674,
           0.500298,
           0.500326

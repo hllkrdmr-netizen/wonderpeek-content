@@ -25,21 +25,39 @@
         0.992,
         0.957
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/lizbon/look/ceramic_rooster.png",
+        "pad": [
+          0.0156,
+          0.0,
+          0.0781,
+          0.1183
+        ]
+      }
     },
     {
       "id": "sugar_bowl",
       "sprite": "nesneler/lizbon/sugar_bowl.png",
-      "x": 0.45,
-      "y": 0.3053,
-      "height": 0.0135,
-      "brightness": 0.826,
+      "x": 0.455,
+      "y": 0.3291,
+      "height": 0.0138,
+      "brightness": 0.864,
       "tint": [
-        1.054,
-        0.987,
-        0.959
+        1.019,
+        0.99,
+        0.991
       ],
-      "shadow": 0.28
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/lizbon/look/sugar_bowl.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0404,
+          0.1529
+        ]
+      }
     },
     {
       "id": "custard_tarts",
@@ -53,7 +71,16 @@
         0.991,
         0.944
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/lizbon/look/custard_tarts.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1548
+        ]
+      }
     },
     {
       "id": "lifebuoy",
@@ -67,7 +94,16 @@
         0.998,
         0.928
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/lizbon/look/lifebuoy.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1871,
+          0.125
+        ]
+      }
     },
     {
       "id": "beach_umbrella",
@@ -81,7 +117,16 @@
         0.99,
         0.969
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/lizbon/look/beach_umbrella.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1881,
+          0.1233
+        ]
+      }
     },
     {
       "id": "patent_shoes",
@@ -95,7 +140,16 @@
         0.993,
         0.985
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/lizbon/look/patent_shoes.png",
+        "pad": [
+          0.1644,
+          0.0,
+          0.0,
+          0.1282
+        ]
+      }
     },
     {
       "id": "portuguese_guitar",
@@ -109,35 +163,62 @@
         0.995,
         0.952
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/lizbon/look/portuguese_guitar.png",
+        "pad": [
+          0.114,
+          0.0,
+          0.0,
+          0.1232
+        ]
+      }
     },
     {
       "id": "wine_demijohn",
       "sprite": "nesneler/lizbon/wine_demijohn.png",
-      "x": 0.71,
-      "y": 0.6509,
-      "height": 0.0341,
-      "brightness": 0.913,
+      "x": 0.795,
+      "y": 0.7151,
+      "height": 0.0359,
+      "brightness": 0.897,
       "tint": [
-        1.044,
-        0.986,
-        0.97
+        1.014,
+        0.988,
+        0.998
       ],
-      "shadow": 0.33
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/lizbon/look/wine_demijohn.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1222
+        ]
+      }
     },
     {
       "id": "sardine_tins",
       "sprite": "nesneler/lizbon/sardine_tins.png",
-      "x": 0.86,
-      "y": 0.6557,
-      "height": 0.0186,
-      "brightness": 0.977,
+      "x": 0.92,
+      "y": 0.6656,
+      "height": 0.0187,
+      "brightness": 0.973,
       "tint": [
-        1.025,
-        0.991,
-        0.984
+        1.026,
+        0.986,
+        0.987
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/lizbon/look/sardine_tins.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1009,
+          0.1565
+        ]
+      }
     },
     {
       "id": "cabbage_bowl",
@@ -151,21 +232,39 @@
         0.987,
         0.942
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/lizbon/look/cabbage_bowl.png",
+        "pad": [
+          0.0988,
+          0.0,
+          0.0,
+          0.1508
+        ]
+      }
     },
     {
       "id": "scooter_helmet",
       "sprite": "nesneler/lizbon/scooter_helmet.png",
-      "x": 0.33,
-      "y": 0.6595,
-      "height": 0.0249,
-      "brightness": 0.939,
+      "x": 0.897,
+      "y": 0.7418,
+      "height": 0.0265,
+      "brightness": 0.804,
       "tint": [
-        1.054,
-        0.998,
-        0.948
+        1.012,
+        0.992,
+        0.996
       ],
-      "shadow": 0.34
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/lizbon/look/scooter_helmet.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1813,
+          0.1227
+        ]
+      }
     },
     {
       "id": "cork_handbag",
@@ -179,7 +278,16 @@
         0.998,
         0.925
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/lizbon/look/cork_handbag.png",
+        "pad": [
+          0.1746,
+          0.0,
+          0.0,
+          0.1288
+        ]
+      }
     }
   ],
   "peek": {

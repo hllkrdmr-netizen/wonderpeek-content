@@ -25,7 +25,16 @@
         0.973,
         0.937
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/buyucu/look/kara_kedi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1591,
+          0.1169
+        ]
+      }
     },
     {
       "id": "cep_saati",
@@ -39,21 +48,39 @@
         0.983,
         0.905
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/buyucu/look/cep_saati.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.12,
+          0.1259
+        ]
+      }
     },
     {
       "id": "kral_kurbaga",
       "sprite": "nesneler/buyucu/kral_kurbaga.png",
-      "x": 0.2,
-      "y": 0.7748,
-      "height": 0.0304,
-      "brightness": 0.839,
+      "x": 0.235,
+      "y": 0.7947,
+      "height": 0.0306,
+      "brightness": 0.832,
       "tint": [
         1.12,
-        0.976,
-        0.9
+        0.972,
+        0.905
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/buyucu/look/kral_kurbaga.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1676,
+          0.1383
+        ]
+      }
     },
     {
       "id": "hilal_kolye",
@@ -67,7 +94,16 @@
         0.955,
         0.858
       ],
-      "shadow": 0.25
+      "shadow": 0.25,
+      "look": {
+        "sprite": "nesneler/buyucu/look/hilal_kolye.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1648,
+          0.121
+        ]
+      }
     },
     {
       "id": "kazan",
@@ -81,7 +117,16 @@
         0.977,
         0.871
       ],
-      "shadow": 0.28
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/buyucu/look/kazan.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1097,
+          0.12
+        ]
+      }
     },
     {
       "id": "ejder_yumurtasi",
@@ -95,21 +140,39 @@
         0.991,
         0.864
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/buyucu/look/ejder_yumurtasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0588,
+          0.1226
+        ]
+      }
     },
     {
       "id": "mantar",
       "sprite": "nesneler/buyucu/mantar.png",
-      "x": 0.58,
-      "y": 0.8304,
-      "height": 0.0291,
-      "brightness": 0.811,
+      "x": 0.545,
+      "y": 0.8205,
+      "height": 0.029,
+      "brightness": 0.892,
       "tint": [
         1.12,
-        0.978,
-        0.881
+        0.99,
+        0.869
       ],
-      "shadow": 0.28
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/buyucu/look/mantar.png",
+        "pad": [
+          0.0123,
+          0.0,
+          0.0185,
+          0.1517
+        ]
+      }
     },
     {
       "id": "kanatli_anahtar",
@@ -123,7 +186,16 @@
         0.984,
         0.994
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/buyucu/look/kanatli_anahtar.png",
+        "pad": [
+          0.0597,
+          0.0,
+          0.0,
+          0.1203
+        ]
+      }
     },
     {
       "id": "supurge",
@@ -137,7 +209,16 @@
         0.987,
         0.926
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/buyucu/look/supurge.png",
+        "pad": [
+          0.0415,
+          0.0,
+          0.0,
+          0.1201
+        ]
+      }
     },
     {
       "id": "run_tasi",
@@ -151,7 +232,16 @@
         0.981,
         0.85
       ],
-      "shadow": 0.28
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/buyucu/look/run_tasi.png",
+        "pad": [
+          0.1118,
+          0.0,
+          0.0,
+          0.1437
+        ]
+      }
     }
   ],
   "peek": {

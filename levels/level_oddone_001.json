@@ -25,21 +25,39 @@
         0.988,
         0.956
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/balikci_limani/look/penguen.png",
+        "pad": [
+          0.1986,
+          0.0,
+          0.0,
+          0.1445
+        ]
+      }
     },
     {
       "id": "kardan_adam",
       "sprite": "nesneler/balikci_limani/kardan_adam.png",
-      "x": 0.47,
-      "y": 0.4057,
-      "height": 0.0385,
-      "brightness": 0.957,
+      "x": 0.49,
+      "y": 0.5641,
+      "height": 0.0417,
+      "brightness": 0.982,
       "tint": [
-        1.059,
-        0.996,
-        0.945
+        1.041,
+        0.995,
+        0.963
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/balikci_limani/look/kardan_adam.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1942,
+          0.1211
+        ]
+      }
     },
     {
       "id": "flamingo",
@@ -53,7 +71,16 @@
         1.002,
         0.972
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/balikci_limani/look/flamingo.png",
+        "pad": [
+          0.1905,
+          0.0,
+          0.0,
+          0.1416
+        ]
+      }
     },
     {
       "id": "deve",
@@ -67,7 +94,16 @@
         0.996,
         0.946
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/balikci_limani/look/deve.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0383,
+          0.1538
+        ]
+      }
     },
     {
       "id": "sovalye_migferi",
@@ -81,7 +117,16 @@
         0.992,
         0.903
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/balikci_limani/look/sovalye_migferi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0945,
+          0.1554
+        ]
+      }
     },
     {
       "id": "yilbasi_agaci",
@@ -95,7 +140,16 @@
         0.987,
         0.96
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/balikci_limani/look/yilbasi_agaci.png",
+        "pad": [
+          0.04,
+          0.0,
+          0.0514,
+          0.1225
+        ]
+      }
     }
   ],
   "peek": {

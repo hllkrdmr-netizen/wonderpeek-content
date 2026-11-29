@@ -16,16 +16,25 @@
     {
       "id": "guvercin",
       "sprite": "nesneler/istasyon/guvercin.png",
-      "x": 0.24,
+      "x": 0.23,
       "y": 0.1894,
       "height": 0.0211,
-      "brightness": 0.848,
+      "brightness": 0.859,
       "tint": [
-        0.967,
-        1.04,
-        0.993
+        0.981,
+        1.043,
+        0.977
       ],
-      "shadow": 0.29
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/istasyon/look/guvercin.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1589,
+          0.1231
+        ]
+      }
     },
     {
       "id": "yag_kabi",
@@ -39,35 +48,62 @@
         0.978,
         0.943
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/istasyon/look/yag_kabi.png",
+        "pad": [
+          0.1203,
+          0.0,
+          0.0,
+          0.1439
+        ]
+      }
     },
     {
       "id": "oyuncak_ayi",
       "sprite": "nesneler/istasyon/oyuncak_ayi.png",
-      "x": 0.12,
+      "x": 0.075,
       "y": 0.6544,
       "height": 0.0272,
-      "brightness": 0.846,
+      "brightness": 0.875,
       "tint": [
-        1.111,
-        0.998,
-        0.891
+        1.11,
+        1.008,
+        0.882
       ],
-      "shadow": 0.29
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/istasyon/look/oyuncak_ayi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0197,
+          0.1557
+        ]
+      }
     },
     {
       "id": "eldivenler",
       "sprite": "nesneler/istasyon/eldivenler.png",
-      "x": 0.12,
-      "y": 0.3344,
-      "height": 0.0211,
-      "brightness": 0.827,
+      "x": 0.118,
+      "y": 0.3225,
+      "height": 0.021,
+      "brightness": 0.866,
       "tint": [
-        1.053,
+        1.042,
         1.031,
-        0.916
+        0.927
       ],
-      "shadow": 0.28
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/istasyon/look/eldivenler.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1641,
+          0.1395
+        ]
+      }
     },
     {
       "id": "kutu_kamera",
@@ -81,7 +117,16 @@
         1.007,
         0.961
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/istasyon/look/kutu_kamera.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1608,
+          0.125
+        ]
+      }
     },
     {
       "id": "ingiliz_anahtari",
@@ -95,7 +140,16 @@
         1.01,
         0.87
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/istasyon/look/ingiliz_anahtari.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0828,
+          0.1529
+        ]
+      }
     },
     {
       "id": "semsiye",
@@ -109,7 +163,16 @@
         1.014,
         0.983
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/istasyon/look/semsiye.png",
+        "pad": [
+          0.1872,
+          0.0,
+          0.0,
+          0.1224
+        ]
+      }
     },
     {
       "id": "duduk",
@@ -123,7 +186,16 @@
         0.993,
         0.959
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/istasyon/look/duduk.png",
+        "pad": [
+          0.0083,
+          0.0,
+          0.0,
+          0.1293
+        ]
+      }
     }
   ],
   "peek": {

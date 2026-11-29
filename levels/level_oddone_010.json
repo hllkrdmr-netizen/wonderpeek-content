@@ -17,85 +17,139 @@
       "id": "posta_kutusu",
       "sprite": "nesneler/agac_ev_koyu/posta_kutusu.png",
       "x": 0.09,
-      "y": 0.3197,
-      "height": 0.0306,
-      "brightness": 0.886,
+      "y": 0.3114,
+      "height": 0.0471,
+      "brightness": 0.892,
       "tint": [
-        1.118,
-        1.001,
-        0.881
+        1.119,
+        0.998,
+        0.883
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/agac_ev_koyu/look/posta_kutusu.png",
+        "pad": [
+          0.2162,
+          0.0,
+          0.0,
+          0.1274
+        ]
+      }
     },
     {
       "id": "ofis_koltugu",
       "sprite": "nesneler/agac_ev_koyu/ofis_koltugu.png",
       "x": 0.6,
-      "y": 0.2863,
-      "height": 0.0335,
-      "brightness": 0.926,
+      "y": 0.2823,
+      "height": 0.0415,
+      "brightness": 0.911,
       "tint": [
-        1.097,
-        1.009,
-        0.894
+        1.104,
+        1.004,
+        0.893
       ],
-      "shadow": 0.33
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/agac_ev_koyu/look/ofis_koltugu.png",
+        "pad": [
+          0.2121,
+          0.0,
+          0.0,
+          0.1232
+        ]
+      }
     },
     {
       "id": "trafik_lambasi",
       "sprite": "nesneler/agac_ev_koyu/trafik_lambasi.png",
-      "x": 0.22,
-      "y": 0.5525,
-      "height": 0.105,
-      "brightness": 1.011,
+      "x": 0.065,
+      "y": 0.5249,
+      "height": 0.0602,
+      "brightness": 0.857,
       "tint": [
-        0.984,
-        1.02,
-        0.996
+        1.115,
+        1.013,
+        0.872
       ],
-      "shadow": 0.38
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/agac_ev_koyu/look/trafik_lambasi.png",
+        "pad": [
+          0.2784,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "taksi_tabelasi",
       "sprite": "nesneler/agac_ev_koyu/taksi_tabelasi.png",
       "x": 0.845,
-      "y": 0.5066,
-      "height": 0.0228,
-      "brightness": 0.973,
+      "y": 0.5107,
+      "height": 0.0145,
+      "brightness": 0.981,
       "tint": [
-        1.055,
-        0.996,
-        0.949
+        1.067,
+        1.007,
+        0.926
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/agac_ev_koyu/look/taksi_tabelasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0306,
+          0.1667
+        ]
+      }
     },
     {
       "id": "parkmetre",
       "sprite": "nesneler/agac_ev_koyu/parkmetre.png",
       "x": 0.465,
-      "y": 0.6627,
-      "height": 0.0945,
-      "brightness": 0.945,
+      "y": 0.6724,
+      "height": 0.0752,
+      "brightness": 0.946,
       "tint": [
-        1.094,
+        1.093,
         0.998,
-        0.908
+        0.91
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/agac_ev_koyu/look/parkmetre.png",
+        "pad": [
+          0.0114,
+          0.0,
+          0.3409,
+          0.12
+        ]
+      }
     },
     {
       "id": "yangin_muslugu",
       "sprite": "nesneler/agac_ev_koyu/yangin_muslugu.png",
-      "x": 0.78,
-      "y": 0.7246,
-      "height": 0.0608,
-      "brightness": 0.967,
+      "x": 0.942,
+      "y": 0.6427,
+      "height": 0.0445,
+      "brightness": 0.953,
       "tint": [
-        1.002,
-        1.029,
-        0.969
+        1.067,
+        0.975,
+        0.959
       ],
-      "shadow": 0.36
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/agac_ev_koyu/look/yangin_muslugu.png",
+        "pad": [
+          0.1515,
+          0.0,
+          0.0,
+          0.1486
+        ]
+      }
     }
   ],
   "peek": {

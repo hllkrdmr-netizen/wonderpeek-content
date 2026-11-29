@@ -25,7 +25,16 @@
         0.984,
         0.904
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/saatci/look/kum_saati.png",
+        "pad": [
+          0.25,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "mekanik_kus",
@@ -39,7 +48,16 @@
         0.991,
         0.923
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/saatci/look/mekanik_kus.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0897,
+          0.15
+        ]
+      }
     },
     {
       "id": "cep_saati",
@@ -53,7 +71,16 @@
         1.011,
         0.944
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/saatci/look/cep_saati.png",
+        "pad": [
+          0.0317,
+          0.0,
+          0.0159,
+          0.1538
+        ]
+      }
     },
     {
       "id": "pusula",
@@ -67,7 +94,16 @@
         1.002,
         0.931
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/saatci/look/pusula.png",
+        "pad": [
+          0.14,
+          0.0,
+          0.0,
+          0.1356
+        ]
+      }
     },
     {
       "id": "monokl",
@@ -81,7 +117,16 @@
         0.998,
         0.946
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/saatci/look/monokl.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1379,
+          0.125
+        ]
+      }
     },
     {
       "id": "yagdanlik",
@@ -95,7 +140,16 @@
         0.982,
         0.895
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/saatci/look/yagdanlik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1028,
+          0.1519
+        ]
+      }
     },
     {
       "id": "enfiye_kutusu",
@@ -109,7 +163,16 @@
         0.991,
         0.904
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/saatci/look/enfiye_kutusu.png",
+        "pad": [
+          0.0633,
+          0.0,
+          0.0,
+          0.1525
+        ]
+      }
     },
     {
       "id": "saat_anahtari",
@@ -123,7 +186,16 @@
         1.016,
         0.96
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/saatci/look/saat_anahtari.png",
+        "pad": [
+          0.1698,
+          0.0,
+          0.0,
+          0.1324
+        ]
+      }
     }
   ],
   "peek": {

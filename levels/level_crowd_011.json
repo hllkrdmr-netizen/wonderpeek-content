@@ -31,87 +31,132 @@
         0.0,
         0.9701,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/fenerci.png",
+        "pad": [
+          0.0213,
+          0.0,
+          0.2128,
+          0.1176
+        ]
+      }
     },
     {
       "id": "semsiyeli_hanim",
       "sprite": "nesneler/saat_kasabasi/semsiyeli_hanim.png",
-      "x": 0.42,
-      "y": 0.2608,
-      "height": 0.0343,
-      "brightness": 0.976,
+      "x": 0.501,
+      "y": 0.2776,
+      "height": 0.0348,
+      "brightness": 0.989,
       "tint": [
-        1.106,
-        0.985,
-        0.909
+        1.03,
+        0.982,
+        0.987
       ],
-      "shadow": 0.36,
+      "shadow": 0.37,
       "trayCrop": [
         0.2098,
         0.0,
         0.7232,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/semsiyeli_hanim.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1293
+        ]
+      }
     },
     {
       "id": "balerin",
       "sprite": "nesneler/saat_kasabasi/balerin.png",
-      "x": 0.925,
-      "y": 0.2803,
-      "height": 0.0314,
-      "brightness": 0.959,
+      "x": 0.848,
+      "y": 0.3622,
+      "height": 0.0336,
+      "brightness": 0.99,
       "tint": [
-        1.12,
-        0.958,
-        0.911
+        1.091,
+        0.986,
+        0.923
       ],
-      "shadow": 0.35,
+      "shadow": 0.37,
       "trayCrop": [
         0.1574,
         0.0,
         0.75,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/balerin.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0746,
+          0.125
+        ]
+      }
     },
     {
       "id": "laternaci",
       "sprite": "nesneler/saat_kasabasi/laternaci.png",
-      "x": 0.075,
+      "x": 0.076,
       "y": 0.4253,
       "height": 0.0393,
-      "brightness": 0.95,
+      "brightness": 0.948,
       "tint": [
         1.063,
         0.977,
         0.96
       ],
-      "shadow": 0.35,
+      "shadow": 0.34,
       "trayCrop": [
         0.1076,
         0.0,
         0.7265,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/laternaci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1728,
+          0.1221
+        ]
+      }
     },
     {
       "id": "saatci",
       "sprite": "nesneler/saat_kasabasi/saatci.png",
-      "x": 0.2,
-      "y": 0.5435,
-      "height": 0.0429,
-      "brightness": 0.979,
+      "x": 0.199,
+      "y": 0.5317,
+      "height": 0.0426,
+      "brightness": 0.964,
       "tint": [
-        1.064,
+        1.067,
         0.988,
-        0.949
+        0.945
       ],
-      "shadow": 0.36,
+      "shadow": 0.35,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.4333
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/saatci.png",
+        "pad": [
+          0.2295,
+          0.0,
+          0.0164,
+          0.1197
+        ]
+      }
     },
     {
       "id": "menekseli_beyefendi",
@@ -131,37 +176,55 @@
         0.0,
         0.9939,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/menekseli_beyefendi.png",
+        "pad": [
+          0.1864,
+          0.0,
+          0.0508,
+          0.1221
+        ]
+      }
     },
     {
       "id": "gazeteci_cocuk",
       "sprite": "nesneler/saat_kasabasi/gazeteci_cocuk.png",
-      "x": 0.3,
-      "y": 0.6443,
+      "x": 0.302,
+      "y": 0.6463,
       "height": 0.0414,
-      "brightness": 0.962,
+      "brightness": 0.967,
       "tint": [
-        1.074,
+        1.073,
         0.978,
         0.948
       ],
-      "shadow": 0.35,
+      "shadow": 0.36,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/gazeteci_cocuk.png",
+        "pad": [
+          0.2581,
+          0.0,
+          0.0,
+          0.1232
+        ]
+      }
     },
     {
       "id": "cicekci_kiz",
       "sprite": "nesneler/saat_kasabasi/cicekci_kiz.png",
       "x": 0.73,
-      "y": 0.7282,
+      "y": 0.7292,
       "height": 0.0437,
-      "brightness": 1.005,
+      "brightness": 1.006,
       "tint": [
-        1.093,
+        1.092,
         0.972,
         0.936
       ],
@@ -171,7 +234,16 @@
         0.0,
         0.8223,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/cicekci_kiz.png",
+        "pad": [
+          0.0625,
+          0.0,
+          0.1125,
+          0.1586
+        ]
+      }
     },
     {
       "id": "durbunlu_dede",
@@ -191,59 +263,86 @@
         0.0,
         0.9101,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/durbunlu_dede.png",
+        "pad": [
+          0.14,
+          0.0,
+          0.04,
+          0.1188
+        ]
+      }
     },
     {
       "id": "postaci",
       "sprite": "nesneler/saat_kasabasi/postaci.png",
-      "x": 0.15,
-      "y": 0.317,
-      "height": 0.036,
-      "brightness": 0.939,
+      "x": 0.254,
+      "y": 0.3721,
+      "height": 0.0377,
+      "brightness": 0.911,
       "tint": [
-        1.069,
-        0.98,
-        0.95
+        1.076,
+        0.983,
+        0.941
       ],
-      "shadow": 0.34,
+      "shadow": 0.32,
       "trayCrop": [
         0.1015,
         0.0,
         0.8223,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/postaci.png",
+        "pad": [
+          0.1884,
+          0.0,
+          0.0,
+          0.128
+        ]
+      }
     },
     {
       "id": "firinci",
       "sprite": "nesneler/saat_kasabasi/firinci.png",
-      "x": 0.6,
-      "y": 0.6962,
-      "height": 0.0476,
-      "brightness": 0.998,
+      "x": 0.499,
+      "y": 0.7267,
+      "height": 0.0485,
+      "brightness": 0.937,
       "tint": [
-        1.087,
-        0.978,
-        0.935
+        1.076,
+        0.972,
+        0.952
       ],
-      "shadow": 0.38,
+      "shadow": 0.34,
       "trayCrop": [
         0.1245,
         0.0,
         0.6722,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/firinci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1491
+        ]
+      }
     },
     {
       "id": "kanisli_hanim",
       "sprite": "nesneler/saat_kasabasi/kanisli_hanim.png",
-      "x": 0.8,
-      "y": 0.5484,
+      "x": 0.799,
+      "y": 0.5494,
       "height": 0.0431,
       "brightness": 1.02,
       "tint": [
-        1.052,
+        1.053,
         0.99,
-        0.958
+        0.956
       ],
       "shadow": 0.4,
       "trayCrop": [
@@ -251,7 +350,16 @@
         0.0,
         0.6,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/saat_kasabasi/look/kanisli_hanim.png",
+        "pad": [
+          0.0935,
+          0.0,
+          0.0,
+          0.1538
+        ]
+      }
     }
   ],
   "peek": {

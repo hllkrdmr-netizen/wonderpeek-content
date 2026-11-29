@@ -17,85 +17,139 @@
       "id": "gunes_paneli",
       "sprite": "nesneler/cep_saati_sehir/gunes_paneli.png",
       "x": 0.3,
-      "y": 0.2753,
-      "height": 0.0294,
-      "brightness": 0.905,
+      "y": 0.2646,
+      "height": 0.0508,
+      "brightness": 0.927,
       "tint": [
-        1.051,
-        0.984,
-        0.965
+        1.076,
+        0.99,
+        0.934
       ],
-      "shadow": 0.32
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/cep_saati_sehir/look/gunes_paneli.png",
+        "pad": [
+          0.1534,
+          0.0,
+          0.0,
+          0.1401
+        ]
+      }
     },
     {
       "id": "bubble_tea",
       "sprite": "nesneler/cep_saati_sehir/bubble_tea.png",
       "x": 0.13,
-      "y": 0.2149,
-      "height": 0.0203,
-      "brightness": 0.995,
+      "y": 0.2185,
+      "height": 0.013,
+      "brightness": 1.02,
       "tint": [
-        1.051,
-        0.984,
-        0.965
+        1.048,
+        0.985,
+        0.968
       ],
-      "shadow": 0.37
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/cep_saati_sehir/look/bubble_tea.png",
+        "pad": [
+          0.25,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "alisveris_arabasi",
       "sprite": "nesneler/cep_saati_sehir/alisveris_arabasi.png",
       "x": 0.555,
-      "y": 0.5188,
-      "height": 0.0323,
-      "brightness": 0.912,
+      "y": 0.4928,
+      "height": 0.0845,
+      "brightness": 0.94,
       "tint": [
-        1.078,
-        0.988,
-        0.934
+        1.082,
+        0.989,
+        0.929
       ],
-      "shadow": 0.32
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/cep_saati_sehir/look/alisveris_arabasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1914,
+          0.126
+        ]
+      }
     },
     {
       "id": "robot_supurge",
       "sprite": "nesneler/cep_saati_sehir/robot_supurge.png",
       "x": 0.87,
-      "y": 0.5275,
-      "height": 0.015,
-      "brightness": 0.902,
+      "y": 0.5285,
+      "height": 0.013,
+      "brightness": 0.905,
       "tint": [
-        1.076,
+        1.075,
         1.001,
         0.923
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/cep_saati_sehir/look/robot_supurge.png",
+        "pad": [
+          0.0492,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
     },
     {
       "id": "armut_koltuk",
       "sprite": "nesneler/cep_saati_sehir/armut_koltuk.png",
-      "x": 0.625,
-      "y": 0.656,
-      "height": 0.068,
-      "brightness": 0.964,
+      "x": 0.68,
+      "y": 0.6205,
+      "height": 0.079,
+      "brightness": 0.923,
       "tint": [
-        1.067,
-        0.995,
-        0.938
+        1.089,
+        0.99,
+        0.92
       ],
-      "shadow": 0.35
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/cep_saati_sehir/look/armut_koltuk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1224
+        ]
+      }
     },
     {
       "id": "sisme_dinozor",
       "sprite": "nesneler/cep_saati_sehir/sisme_dinozor.png",
-      "x": 0.835,
-      "y": 0.7879,
-      "height": 0.0601,
-      "brightness": 0.894,
+      "x": 0.41,
+      "y": 0.7591,
+      "height": 0.1419,
+      "brightness": 0.95,
       "tint": [
-        1.074,
-        0.997,
-        0.929
+        1.082,
+        0.974,
+        0.944
       ],
-      "shadow": 0.32
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/cep_saati_sehir/look/sisme_dinozor.png",
+        "pad": [
+          0.0473,
+          0.0,
+          0.0,
+          0.1227
+        ]
+      }
     }
   ],
   "peek": {

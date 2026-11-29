@@ -25,49 +25,85 @@
         1.019,
         0.91
       ],
-      "shadow": 0.25
+      "shadow": 0.25,
+      "look": {
+        "sprite": "nesneler/londra/look/teneke_asker.png",
+        "pad": [
+          0.0417,
+          0.0,
+          0.25,
+          0.1429
+        ]
+      }
     },
     {
       "id": "baca_fircasi",
       "sprite": "nesneler/londra/baca_fircasi.png",
-      "x": 0.93,
-      "y": 0.2422,
-      "height": 0.0257,
-      "brightness": 0.783,
+      "x": 0.935,
+      "y": 0.2323,
+      "height": 0.0255,
+      "brightness": 0.78,
       "tint": [
-        1.047,
-        0.993,
-        0.96
+        1.037,
+        0.991,
+        0.972
       ],
-      "shadow": 0.27
+      "shadow": 0.26,
+      "look": {
+        "sprite": "nesneler/londra/look/baca_fircasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1118,
+          0.121
+        ]
+      }
     },
     {
       "id": "aslan_tokmak",
       "sprite": "nesneler/londra/aslan_tokmak.png",
-      "x": 0.12,
-      "y": 0.6084,
-      "height": 0.0233,
-      "brightness": 0.887,
+      "x": 0.085,
+      "y": 0.6034,
+      "height": 0.0232,
+      "brightness": 0.889,
       "tint": [
-        1.017,
-        1.009,
-        0.974
+        1.028,
+        1.002,
+        0.97
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/londra/look/aslan_tokmak.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1189
+        ]
+      }
     },
     {
       "id": "melon_sapka",
       "sprite": "nesneler/londra/melon_sapka.png",
-      "x": 0.19,
-      "y": 0.787,
-      "height": 0.0261,
-      "brightness": 0.849,
+      "x": 0.185,
+      "y": 0.8018,
+      "height": 0.0263,
+      "brightness": 0.885,
       "tint": [
-        1.077,
-        0.99,
-        0.933
+        1.067,
+        0.991,
+        0.942
       ],
-      "shadow": 0.29
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/londra/look/melon_sapka.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1235
+        ]
+      }
     },
     {
       "id": "doktor_cantasi",
@@ -81,7 +117,16 @@
         0.99,
         0.937
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/londra/look/doktor_cantasi.png",
+        "pad": [
+          0.1758,
+          0.0,
+          0.0,
+          0.1172
+        ]
+      }
     },
     {
       "id": "polis_kaski",
@@ -95,21 +140,39 @@
         0.966,
         0.945
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/londra/look/polis_kaski.png",
+        "pad": [
+          0.1339,
+          0.0,
+          0.0,
+          0.1259
+        ]
+      }
     },
     {
       "id": "porselen_bebek",
       "sprite": "nesneler/londra/porselen_bebek.png",
-      "x": 0.4,
-      "y": 0.7357,
-      "height": 0.0287,
-      "brightness": 0.847,
+      "x": 0.47,
+      "y": 0.4463,
+      "height": 0.0235,
+      "brightness": 0.882,
       "tint": [
-        1.005,
-        1.003,
-        0.992
+        1.045,
+        0.994,
+        0.961
       ],
-      "shadow": 0.29
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/londra/look/porselen_bebek.png",
+        "pad": [
+          0.0993,
+          0.0,
+          0.0,
+          0.1458
+        ]
+      }
     },
     {
       "id": "bakir_caydanlik",
@@ -123,7 +186,16 @@
         0.995,
         0.972
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/londra/look/bakir_caydanlik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1835,
+          0.1368
+        ]
+      }
     },
     {
       "id": "zencefilli_kurabiye",
@@ -137,7 +209,16 @@
         1.01,
         0.961
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/londra/look/zencefilli_kurabiye.png",
+        "pad": [
+          0.098,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
     },
     {
       "id": "monokl",
@@ -151,21 +232,39 @@
         0.99,
         0.96
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/londra/look/monokl.png",
+        "pad": [
+          0.1203,
+          0.0,
+          0.0,
+          0.1417
+        ]
+      }
     },
     {
       "id": "baston",
       "sprite": "nesneler/londra/baston.png",
-      "x": 0.925,
-      "y": 0.7412,
-      "height": 0.0477,
-      "brightness": 0.892,
+      "x": 0.945,
+      "y": 0.7559,
+      "height": 0.0481,
+      "brightness": 0.845,
       "tint": [
-        1.056,
-        0.983,
-        0.961
+        1.057,
+        0.977,
+        0.966
       ],
-      "shadow": 0.31
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/londra/look/baston.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1318
+        ]
+      }
     },
     {
       "id": "para_kesesi",
@@ -179,7 +278,16 @@
         0.992,
         0.95
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/londra/look/para_kesesi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0909,
+          0.1216
+        ]
+      }
     }
   ],
   "peek": {
@@ -208,8 +316,8 @@
       {
         "path": "sahneler/londra/tile_hi_0_0.webp",
         "rect": [
-          0,
-          0,
+          0.0,
+          0.0,
           0.500297,
           0.500326
         ]
@@ -218,7 +326,7 @@
         "path": "sahneler/londra/tile_hi_0_1.webp",
         "rect": [
           0.499703,
-          0,
+          0.0,
           0.500297,
           0.500326
         ]
@@ -226,7 +334,7 @@
       {
         "path": "sahneler/londra/tile_hi_1_0.webp",
         "rect": [
-          0,
+          0.0,
           0.499674,
           0.500297,
           0.500326

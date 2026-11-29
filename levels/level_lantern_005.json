@@ -25,21 +25,39 @@
         0.973,
         0.863
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/kutuk/look/spectacles.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1299
+        ]
+      }
     },
     {
       "id": "mitten",
       "sprite": "nesneler/kutuk/mitten.png",
-      "x": 0.435,
-      "y": 0.2956,
-      "height": 0.0187,
-      "brightness": 0.861,
+      "x": 0.305,
+      "y": 0.2557,
+      "height": 0.0186,
+      "brightness": 0.892,
       "tint": [
         1.12,
-        0.972,
-        0.853
+        0.983,
+        0.867
       ],
-      "shadow": 0.3
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/kutuk/look/mitten.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1856,
+          0.1228
+        ]
+      }
     },
     {
       "id": "teapot",
@@ -53,21 +71,39 @@
         0.972,
         0.85
       ],
-      "shadow": 0.27
+      "shadow": 0.27,
+      "look": {
+        "sprite": "nesneler/kutuk/look/teapot.png",
+        "pad": [
+          0.1339,
+          0.0,
+          0.0,
+          0.1296
+        ]
+      }
     },
     {
       "id": "satchel",
       "sprite": "nesneler/kutuk/satchel.png",
-      "x": 0.09,
-      "y": 0.4523,
-      "height": 0.0195,
-      "brightness": 0.9,
+      "x": 0.085,
+      "y": 0.4722,
+      "height": 0.0196,
+      "brightness": 0.888,
       "tint": [
-        1.12,
-        0.982,
-        0.892
+        1.115,
+        0.984,
+        0.901
       ],
-      "shadow": 0.32
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/kutuk/look/satchel.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1799,
+          0.125
+        ]
+      }
     },
     {
       "id": "accordion",
@@ -81,7 +117,16 @@
         0.995,
         0.873
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/kutuk/look/accordion.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.126
+        ]
+      }
     },
     {
       "id": "toy_sailboat",
@@ -95,7 +140,16 @@
         0.99,
         0.902
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/kutuk/look/toy_sailboat.png",
+        "pad": [
+          0.0079,
+          0.0,
+          0.0157,
+          0.1185
+        ]
+      }
     },
     {
       "id": "spinning_top",
@@ -109,7 +163,16 @@
         0.986,
         0.883
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/kutuk/look/spinning_top.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2159,
+          0.1282
+        ]
+      }
     },
     {
       "id": "watering_can",
@@ -123,7 +186,16 @@
         0.977,
         0.85
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/kutuk/look/watering_can.png",
+        "pad": [
+          0.1654,
+          0.0,
+          0.0,
+          0.1261
+        ]
+      }
     }
   ],
   "peek": {

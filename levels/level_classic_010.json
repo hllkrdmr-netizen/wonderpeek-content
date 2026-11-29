@@ -16,16 +16,25 @@
     {
       "id": "spaghetti",
       "sprite": "nesneler/venedik/spaghetti.png",
-      "x": 0.31,
-      "y": 0.5961,
+      "x": 0.29,
+      "y": 0.5922,
       "height": 0.0217,
-      "brightness": 0.939,
+      "brightness": 0.928,
       "tint": [
-        1.074,
+        1.081,
         0.984,
-        0.942
+        0.936
       ],
-      "shadow": 0.34
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/venedik/look/spaghetti.png",
+        "pad": [
+          0.132,
+          0.0,
+          0.0,
+          0.1203
+        ]
+      }
     },
     {
       "id": "straw_hat",
@@ -39,7 +48,16 @@
         0.98,
         0.948
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/venedik/look/straw_hat.png",
+        "pad": [
+          0.157,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "velvet_cushion",
@@ -53,21 +71,39 @@
         0.988,
         0.954
       ],
-      "shadow": 0.37
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/venedik/look/velvet_cushion.png",
+        "pad": [
+          0.1542,
+          0.0,
+          0.0,
+          0.1273
+        ]
+      }
     },
     {
       "id": "mandolin",
       "sprite": "nesneler/venedik/mandolin.png",
-      "x": 0.57,
+      "x": 0.546,
       "y": 0.7179,
       "height": 0.0341,
-      "brightness": 0.933,
+      "brightness": 0.929,
       "tint": [
-        1.046,
-        0.992,
-        0.962
+        1.06,
+        0.988,
+        0.953
       ],
-      "shadow": 0.34
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/venedik/look/mandolin.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1699,
+          0.1381
+        ]
+      }
     },
     {
       "id": "gelato",
@@ -81,7 +117,16 @@
         0.986,
         0.893
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/venedik/look/gelato.png",
+        "pad": [
+          0.1839,
+          0.0,
+          0.0,
+          0.145
+        ]
+      }
     },
     {
       "id": "globe",
@@ -95,7 +140,16 @@
         0.978,
         0.941
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/venedik/look/globe.png",
+        "pad": [
+          0.1528,
+          0.0,
+          0.0,
+          0.1441
+        ]
+      }
     },
     {
       "id": "moka_pot",
@@ -109,7 +163,16 @@
         0.996,
         0.954
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/venedik/look/moka_pot.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0455,
+          0.1579
+        ]
+      }
     },
     {
       "id": "tambourine",
@@ -123,7 +186,16 @@
         0.987,
         0.942
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/venedik/look/tambourine.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1691,
+          0.1356
+        ]
+      }
     },
     {
       "id": "murano_fish",
@@ -137,21 +209,39 @@
         0.994,
         0.929
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/venedik/look/murano_fish.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1905,
+          0.1188
+        ]
+      }
     },
     {
       "id": "opera_gloves",
       "sprite": "nesneler/venedik/opera_gloves.png",
-      "x": 0.12,
-      "y": 0.5446,
+      "x": 0.068,
+      "y": 0.5485,
       "height": 0.0209,
-      "brightness": 0.852,
+      "brightness": 0.913,
       "tint": [
-        1.097,
-        0.978,
-        0.924
+        1.051,
+        0.984,
+        0.965
       ],
-      "shadow": 0.3
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/venedik/look/opera_gloves.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1016
+        ]
+      }
     }
   ],
   "peek": {

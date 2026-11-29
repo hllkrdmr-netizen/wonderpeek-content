@@ -25,7 +25,16 @@
         0.993,
         0.885
       ],
-      "shadow": 0.37
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/fener_koy/look/golden_key.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1092,
+          0.1497
+        ]
+      }
     },
     {
       "id": "violin",
@@ -39,7 +48,16 @@
         1.053,
         0.955
       ],
-      "shadow": 0.39
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/fener_koy/look/violin.png",
+        "pad": [
+          0.0813,
+          0.0,
+          0.0,
+          0.1233
+        ]
+      }
     },
     {
       "id": "rocking_chair",
@@ -53,7 +71,16 @@
         1.002,
         0.882
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/fener_koy/look/rocking_chair.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0924,
+          0.125
+        ]
+      }
     },
     {
       "id": "red_rose",
@@ -67,7 +94,16 @@
         1.026,
         0.905
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/fener_koy/look/red_rose.png",
+        "pad": [
+          0.1295,
+          0.0,
+          0.0,
+          0.1445
+        ]
+      }
     },
     {
       "id": "pocket_compass",
@@ -81,21 +117,39 @@
         0.996,
         0.85
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/fener_koy/look/pocket_compass.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1683,
+          0.1466
+        ]
+      }
     },
     {
       "id": "scarf",
       "sprite": "nesneler/fener_koy/scarf.png",
       "x": 0.62,
-      "y": 0.3152,
+      "y": 0.3103,
       "height": 0.0195,
-      "brightness": 0.974,
+      "brightness": 0.97,
       "tint": [
-        1.083,
-        1.017,
-        0.9
+        1.088,
+        1.018,
+        0.894
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/fener_koy/look/scarf.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0968,
+          0.125
+        ]
+      }
     },
     {
       "id": "perfume_bottle",
@@ -109,21 +163,39 @@
         1.007,
         0.85
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/fener_koy/look/perfume_bottle.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2353,
+          0.1393
+        ]
+      }
     },
     {
       "id": "birdcage",
       "sprite": "nesneler/fener_koy/birdcage.png",
-      "x": 0.3,
-      "y": 0.3758,
+      "x": 0.29,
+      "y": 0.3808,
       "height": 0.0244,
-      "brightness": 0.87,
+      "brightness": 0.862,
       "tint": [
         1.12,
-        1.008,
-        0.872
+        1.01,
+        0.865
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/fener_koy/look/birdcage.png",
+        "pad": [
+          0.1414,
+          0.0,
+          0.0,
+          0.12
+        ]
+      }
     },
     {
       "id": "paint_palette",
@@ -137,7 +209,16 @@
         1.008,
         0.906
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/fener_koy/look/paint_palette.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1761,
+          0.1295
+        ]
+      }
     },
     {
       "id": "lavender_vase",
@@ -151,7 +232,16 @@
         1.012,
         0.863
       ],
-      "shadow": 0.37
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/fener_koy/look/lavender_vase.png",
+        "pad": [
+          0.2066,
+          0.0,
+          0.0,
+          0.1293
+        ]
+      }
     }
   ],
   "peek": {

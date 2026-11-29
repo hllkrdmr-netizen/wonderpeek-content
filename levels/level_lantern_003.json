@@ -25,7 +25,16 @@
         1.047,
         1.008
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/gemi/look/spyglass.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0638,
+          0.15
+        ]
+      }
     },
     {
       "id": "tricorn_hat",
@@ -39,7 +48,16 @@
         1.014,
         0.936
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/gemi/look/tricorn_hat.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0889,
+          0.1468
+        ]
+      }
     },
     {
       "id": "ship_bell",
@@ -53,7 +71,16 @@
         1.074,
         1.072
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/gemi/look/ship_bell.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1478,
+          0.1462
+        ]
+      }
     },
     {
       "id": "hourglass",
@@ -67,7 +94,16 @@
         1.023,
         0.939
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/gemi/look/hourglass.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1495,
+          0.1208
+        ]
+      }
     },
     {
       "id": "candlestick",
@@ -81,7 +117,16 @@
         1.004,
         0.932
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/gemi/look/candlestick.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1393,
+          0.1462
+        ]
+      }
     },
     {
       "id": "pearl_necklace",
@@ -95,7 +140,16 @@
         0.997,
         0.908
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/gemi/look/pearl_necklace.png",
+        "pad": [
+          0.031,
+          0.0,
+          0.0,
+          0.1282
+        ]
+      }
     },
     {
       "id": "goblet",
@@ -109,7 +163,16 @@
         1.028,
         0.917
       ],
-      "shadow": 0.28
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/gemi/look/goblet.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1042,
+          0.1172
+        ]
+      }
     },
     {
       "id": "sextant",
@@ -123,7 +186,16 @@
         1.003,
         0.933
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/gemi/look/sextant.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1667,
+          0.1353
+        ]
+      }
     }
   ],
   "peek": {

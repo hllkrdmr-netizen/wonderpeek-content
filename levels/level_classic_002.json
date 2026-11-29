@@ -25,7 +25,16 @@
         0.996,
         0.903
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/antikaci/look/chess_pieces.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1333,
+          0.1258
+        ]
+      }
     },
     {
       "id": "jeweled_egg",
@@ -39,7 +48,16 @@
         0.979,
         0.911
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/antikaci/look/jeweled_egg.png",
+        "pad": [
+          0.125,
+          0.0,
+          0.0,
+          0.1184
+        ]
+      }
     },
     {
       "id": "ring_box",
@@ -53,7 +71,16 @@
         0.988,
         0.923
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/antikaci/look/ring_box.png",
+        "pad": [
+          0.0323,
+          0.0,
+          0.0215,
+          0.1228
+        ]
+      }
     },
     {
       "id": "perfume_atomizer",
@@ -67,7 +94,16 @@
         1.004,
         0.92
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/antikaci/look/perfume_atomizer.png",
+        "pad": [
+          0.0392,
+          0.0,
+          0.0,
+          0.1184
+        ]
+      }
     },
     {
       "id": "kid_gloves",
@@ -81,7 +117,16 @@
         0.965,
         0.91
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/antikaci/look/kid_gloves.png",
+        "pad": [
+          0.127,
+          0.0,
+          0.0,
+          0.1484
+        ]
+      }
     },
     {
       "id": "cherub",
@@ -95,21 +140,39 @@
         0.997,
         0.901
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/antikaci/look/cherub.png",
+        "pad": [
+          0.0661,
+          0.0,
+          0.0,
+          0.1224
+        ]
+      }
     },
     {
       "id": "walking_cane",
       "sprite": "nesneler/antikaci/walking_cane.png",
-      "x": 0.372,
+      "x": 0.392,
       "y": 0.6904,
       "height": 0.0511,
-      "brightness": 0.966,
+      "brightness": 0.968,
       "tint": [
-        1.1,
+        1.099,
         0.987,
-        0.912
+        0.914
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/antikaci/look/walking_cane.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0706,
+          0.121
+        ]
+      }
     },
     {
       "id": "lace_parasol",
@@ -123,7 +186,16 @@
         0.99,
         0.922
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/antikaci/look/lace_parasol.png",
+        "pad": [
+          0.0154,
+          0.0,
+          0.0,
+          0.1231
+        ]
+      }
     }
   ],
   "peek": {

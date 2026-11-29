@@ -16,58 +16,94 @@
     {
       "id": "binoculars",
       "sprite": "nesneler/gol_kesit/binoculars.png",
-      "x": 0.5,
-      "y": 0.2671,
-      "height": 0.0178,
-      "brightness": 0.964,
+      "x": 0.448,
+      "y": 0.2691,
+      "height": 0.0179,
+      "brightness": 0.976,
       "tint": [
-        1.046,
-        1.006,
-        0.948
+        1.066,
+        1.001,
+        0.933
       ],
-      "shadow": 0.35
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/binoculars.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1273
+        ]
+      }
     },
     {
       "id": "flannel_shirt",
       "sprite": "nesneler/gol_kesit/flannel_shirt.png",
-      "x": 0.3,
-      "y": 0.3053,
+      "x": 0.304,
+      "y": 0.3033,
       "height": 0.0194,
-      "brightness": 0.957,
+      "brightness": 0.956,
       "tint": [
         1.093,
         0.992,
         0.915
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/flannel_shirt.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0985,
+          0.1261
+        ]
+      }
     },
     {
       "id": "camping_mug",
       "sprite": "nesneler/gol_kesit/camping_mug.png",
-      "x": 0.7,
-      "y": 0.3089,
+      "x": 0.655,
+      "y": 0.3069,
       "height": 0.0143,
-      "brightness": 1.008,
+      "brightness": 1.004,
       "tint": [
-        1.043,
-        0.997,
-        0.96
+        1.055,
+        1.0,
+        0.945
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/camping_mug.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "life_jacket",
       "sprite": "nesneler/gol_kesit/life_jacket.png",
-      "x": 0.81,
-      "y": 0.307,
-      "height": 0.0221,
+      "x": 0.77,
+      "y": 0.302,
+      "height": 0.022,
       "brightness": 1.02,
       "tint": [
-        1.0,
-        0.999,
-        1.001
+        1.022,
+        0.997,
+        0.98
       ],
-      "shadow": 0.42
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/life_jacket.png",
+        "pad": [
+          0.1692,
+          0.0,
+          0.0,
+          0.1407
+        ]
+      }
     },
     {
       "id": "kayak_paddle",
@@ -81,7 +117,16 @@
         0.994,
         0.932
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/kayak_paddle.png",
+        "pad": [
+          0.1775,
+          0.0,
+          0.0,
+          0.1268
+        ]
+      }
     },
     {
       "id": "picnic_blanket",
@@ -95,21 +140,39 @@
         1.021,
         0.907
       ],
-      "shadow": 0.39
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/picnic_blanket.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1579
+        ]
+      }
     },
     {
       "id": "rubber_duck",
       "sprite": "nesneler/gol_kesit/rubber_duck.png",
-      "x": 0.84,
-      "y": 0.4643,
-      "height": 0.0194,
+      "x": 0.81,
+      "y": 0.4334,
+      "height": 0.0192,
       "brightness": 1.02,
       "tint": [
-        0.999,
-        1.044,
-        0.957
+        0.993,
+        1.008,
+        1.0
       ],
-      "shadow": 0.41
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/rubber_duck.png",
+        "pad": [
+          0.0182,
+          0.0,
+          0.0182,
+          0.1525
+        ]
+      }
     },
     {
       "id": "sun_hat",
@@ -123,7 +186,16 @@
         1.023,
         0.926
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/sun_hat.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1272
+        ]
+      }
     },
     {
       "id": "marble_jar",
@@ -137,7 +209,16 @@
         1.027,
         0.945
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/marble_jar.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0331,
+          0.1265
+        ]
+      }
     },
     {
       "id": "purple_bottle",
@@ -151,7 +232,16 @@
         1.034,
         0.938
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/purple_bottle.png",
+        "pad": [
+          0.2202,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "mussel_pearl",
@@ -165,7 +255,16 @@
         1.009,
         0.926
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/mussel_pearl.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1381,
+          0.1257
+        ]
+      }
     },
     {
       "id": "swan_figurine",
@@ -179,7 +278,16 @@
         1.035,
         0.942
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/gol_kesit/look/swan_figurine.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1282,
+          0.125
+        ]
+      }
     }
   ],
   "peek": {

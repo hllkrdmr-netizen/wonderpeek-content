@@ -16,16 +16,25 @@
     {
       "id": "kagit_turna",
       "sprite": "nesneler/cay_fincani/kagit_turna.png",
-      "x": 0.76,
-      "y": 0.1448,
-      "height": 0.0163,
-      "brightness": 0.966,
+      "x": 0.745,
+      "y": 0.1966,
+      "height": 0.0169,
+      "brightness": 0.871,
       "tint": [
-        1.066,
-        0.992,
-        0.942
+        1.082,
+        0.984,
+        0.934
       ],
-      "shadow": 0.36
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/kagit_turna.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1343
+        ]
+      }
     },
     {
       "id": "yelpaze",
@@ -39,49 +48,85 @@
         0.986,
         0.907
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/yelpaze.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1266,
+          0.1324
+        ]
+      }
     },
     {
       "id": "seker_masasi",
       "sprite": "nesneler/cay_fincani/seker_masasi.png",
-      "x": 0.13,
-      "y": 0.3259,
-      "height": 0.0182,
-      "brightness": 0.928,
+      "x": 0.238,
+      "y": 0.3906,
+      "height": 0.0189,
+      "brightness": 0.962,
       "tint": [
-        1.09,
-        0.995,
-        0.914
+        1.037,
+        1.005,
+        0.959
       ],
-      "shadow": 0.33
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/seker_masasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1467
+        ]
+      }
     },
     {
       "id": "bal_kasigi",
       "sprite": "nesneler/cay_fincani/bal_kasigi.png",
-      "x": 0.64,
+      "x": 0.595,
       "y": 0.3159,
       "height": 0.0181,
-      "brightness": 1.005,
+      "brightness": 0.943,
       "tint": [
-        1.057,
-        0.997,
-        0.946
+        1.041,
+        0.995,
+        0.964
       ],
-      "shadow": 0.38
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/bal_kasigi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1268
+        ]
+      }
     },
     {
       "id": "can_simidi",
       "sprite": "nesneler/cay_fincani/can_simidi.png",
-      "x": 0.45,
-      "y": 0.4552,
-      "height": 0.0196,
-      "brightness": 1.007,
+      "x": 0.384,
+      "y": 0.6671,
+      "height": 0.0218,
+      "brightness": 0.891,
       "tint": [
-        0.971,
-        1.037,
-        0.992
+        1.04,
+        1.01,
+        0.951
       ],
-      "shadow": 0.38
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/can_simidi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.163,
+          0.1279
+        ]
+      }
     },
     {
       "id": "yelkenli",
@@ -95,35 +140,62 @@
         1.014,
         0.98
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/yelkenli.png",
+        "pad": [
+          0.0526,
+          0.0,
+          0.0,
+          0.1263
+        ]
+      }
     },
     {
       "id": "sut_ibrigi",
       "sprite": "nesneler/cay_fincani/sut_ibrigi.png",
-      "x": 0.7,
-      "y": 0.3912,
-      "height": 0.0175,
-      "brightness": 0.913,
+      "x": 0.72,
+      "y": 0.3017,
+      "height": 0.0167,
+      "brightness": 0.861,
       "tint": [
-        1.073,
+        1.082,
         0.994,
-        0.932
+        0.923
       ],
-      "shadow": 0.33
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/sut_ibrigi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1212
+        ]
+      }
     },
     {
       "id": "ahtapot",
       "sprite": "nesneler/cay_fincani/ahtapot.png",
-      "x": 0.08,
-      "y": 0.5547,
-      "height": 0.0206,
-      "brightness": 0.895,
+      "x": 0.042,
+      "y": 0.6094,
+      "height": 0.0212,
+      "brightness": 0.953,
       "tint": [
-        1.082,
-        0.987,
-        0.931
+        1.066,
+        0.99,
+        0.945
       ],
-      "shadow": 0.32
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/ahtapot.png",
+        "pad": [
+          0.0211,
+          0.0,
+          0.0,
+          0.131
+        ]
+      }
     },
     {
       "id": "istiridye_inci",
@@ -137,7 +209,16 @@
         1.004,
         0.962
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/istiridye_inci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0729,
+          0.1481
+        ]
+      }
     },
     {
       "id": "cilek",
@@ -151,7 +232,16 @@
         0.993,
         0.929
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/cilek.png",
+        "pad": [
+          0.1613,
+          0.0,
+          0.0,
+          0.1188
+        ]
+      }
     },
     {
       "id": "kruvasan",
@@ -165,7 +255,16 @@
         0.998,
         0.966
       ],
-      "shadow": 0.39
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/kruvasan.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1603
+        ]
+      }
     },
     {
       "id": "cay_kasigi",
@@ -179,7 +278,16 @@
         0.993,
         0.978
       ],
-      "shadow": 0.42
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/cay_fincani/look/cay_kasigi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1825,
+          0.1333
+        ]
+      }
     }
   ],
   "peek": {

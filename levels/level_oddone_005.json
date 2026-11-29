@@ -25,7 +25,16 @@
         1.025,
         1.038
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/mercan_resif/look/kus_kafesi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1774,
+          0.1429
+        ]
+      }
     },
     {
       "id": "aycicegi",
@@ -39,7 +48,16 @@
         1.016,
         1.082
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/mercan_resif/look/aycicegi.png",
+        "pad": [
+          0.2028,
+          0.0,
+          0.0,
+          0.1326
+        ]
+      }
     },
     {
       "id": "tost_makinesi",
@@ -53,21 +71,39 @@
         0.999,
         0.974
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/mercan_resif/look/tost_makinesi.png",
+        "pad": [
+          0.1442,
+          0.0,
+          0.0,
+          0.1262
+        ]
+      }
     },
     {
       "id": "bisiklet",
       "sprite": "nesneler/mercan_resif/bisiklet.png",
-      "x": 0.73,
-      "y": 0.4422,
-      "height": 0.0956,
-      "brightness": 0.971,
+      "x": 0.7,
+      "y": 0.5052,
+      "height": 0.1037,
+      "brightness": 0.958,
       "tint": [
-        1.017,
-        1.005,
+        1.015,
+        1.007,
         0.978
       ],
-      "shadow": 0.36
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/mercan_resif/look/bisiklet.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.142
+        ]
+      }
     },
     {
       "id": "dogum_gunu_pastasi",
@@ -81,7 +117,16 @@
         0.991,
         0.948
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/mercan_resif/look/dogum_gunu_pastasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0486,
+          0.121
+        ]
+      }
     },
     {
       "id": "sallanan_sandalye",
@@ -95,7 +140,16 @@
         0.984,
         0.956
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/mercan_resif/look/sallanan_sandalye.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0782,
+          0.1212
+        ]
+      }
     }
   ],
   "peek": {

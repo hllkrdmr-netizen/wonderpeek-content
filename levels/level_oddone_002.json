@@ -25,21 +25,39 @@
         0.992,
         1.007
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/fiyort/look/flamingo.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2041,
+          0.1233
+        ]
+      }
     },
     {
       "id": "palmiye",
       "sprite": "nesneler/fiyort/palmiye.png",
-      "x": 0.42,
-      "y": 0.3244,
-      "height": 0.0212,
-      "brightness": 0.917,
+      "x": 0.3,
+      "y": 0.3322,
+      "height": 0.0215,
+      "brightness": 0.929,
       "tint": [
-        1.018,
-        0.994,
-        0.988
+        1.038,
+        0.991,
+        0.971
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/fiyort/look/palmiye.png",
+        "pad": [
+          0.0253,
+          0.0,
+          0.0127,
+          0.1591
+        ]
+      }
     },
     {
       "id": "kaktus",
@@ -53,21 +71,39 @@
         0.995,
         1.004
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/fiyort/look/kaktus.png",
+        "pad": [
+          0.2353,
+          0.0,
+          0.0,
+          0.1308
+        ]
+      }
     },
     {
       "id": "plaj_semsiyesi",
       "sprite": "nesneler/fiyort/plaj_semsiyesi.png",
-      "x": 0.48,
-      "y": 0.5368,
-      "height": 0.0384,
-      "brightness": 0.948,
+      "x": 0.25,
+      "y": 0.5261,
+      "height": 0.0378,
+      "brightness": 0.923,
       "tint": [
-        0.97,
-        0.998,
-        1.033
+        0.989,
+        0.996,
+        1.015
       ],
-      "shadow": 0.34
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/fiyort/look/plaj_semsiyesi.png",
+        "pad": [
+          0.0247,
+          0.0,
+          0.1481,
+          0.1226
+        ]
+      }
     },
     {
       "id": "ordek_simit",
@@ -81,7 +117,16 @@
         0.995,
         1.025
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/fiyort/look/ordek_simit.png",
+        "pad": [
+          0.1651,
+          0.0,
+          0.0,
+          0.1368
+        ]
+      }
     },
     {
       "id": "dondurma",
@@ -95,7 +140,16 @@
         0.992,
         0.993
       ],
-      "shadow": 0.35
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/fiyort/look/dondurma.png",
+        "pad": [
+          0.175,
+          0.0,
+          0.0,
+          0.1316
+        ]
+      }
     }
   ],
   "peek": {

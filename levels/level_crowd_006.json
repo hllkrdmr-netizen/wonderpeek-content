@@ -17,13 +17,13 @@
       "id": "kayak_egitmeni",
       "sprite": "nesneler/kayak_koyu/kayak_egitmeni.png",
       "x": 0.45,
-      "y": 0.31,
-      "height": 0.0399,
-      "brightness": 0.934,
+      "y": 0.3058,
+      "height": 0.0384,
+      "brightness": 0.933,
       "tint": [
-        0.999,
+        1.002,
         0.988,
-        1.013
+        1.01
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -31,99 +31,144 @@
         0.0,
         1.0,
         0.3944
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/kayak_koyu/look/kayak_egitmeni.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.3,
+          0.1406
+        ]
+      }
     },
     {
       "id": "kopekli_nine",
       "sprite": "nesneler/kayak_koyu/kopekli_nine.png",
-      "x": 0.72,
-      "y": 0.3356,
-      "height": 0.0489,
-      "brightness": 0.968,
+      "x": 0.712,
+      "y": 0.333,
+      "height": 0.048,
+      "brightness": 0.96,
       "tint": [
-        1.007,
+        1.013,
         0.993,
-        1.0
+        0.994
       ],
-      "shadow": 0.36,
+      "shadow": 0.35,
       "trayCrop": [
         0.0088,
         0.0,
         0.7105,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/kayak_koyu/look/kopekli_nine.png",
+        "pad": [
+          0.2277,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "kirmizi_ponponlu_kayakci",
       "sprite": "nesneler/kayak_koyu/kirmizi_ponponlu_kayakci.png",
-      "x": 0.24,
-      "y": 0.4121,
-      "height": 0.0759,
-      "brightness": 0.925,
+      "x": 0.236,
+      "y": 0.4418,
+      "height": 0.0864,
+      "brightness": 0.911,
       "tint": [
-        1.017,
-        0.989,
-        0.993
+        1.026,
+        0.987,
+        0.987
       ],
-      "shadow": 0.33,
+      "shadow": 0.32,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.4472
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/kayak_koyu/look/kirmizi_ponponlu_kayakci.png",
+        "pad": [
+          0.2891,
+          0.0,
+          0.0,
+          0.1289
+        ]
+      }
     },
     {
       "id": "sicak_cikolatali_kadin",
       "sprite": "nesneler/kayak_koyu/sicak_cikolatali_kadin.png",
-      "x": 0.555,
-      "y": 0.5056,
-      "height": 0.1089,
-      "brightness": 0.93,
+      "x": 0.534,
+      "y": 0.5098,
+      "height": 0.1104,
+      "brightness": 0.933,
       "tint": [
-        1.046,
-        0.984,
-        0.97
+        1.042,
+        0.983,
+        0.975
       ],
-      "shadow": 0.33,
+      "shadow": 0.34,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.4
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/kayak_koyu/look/sicak_cikolatali_kadin.png",
+        "pad": [
+          0.1293,
+          0.0,
+          0.1633,
+          0.1199
+        ]
+      }
     },
     {
       "id": "geyik_kulaklikli_adam",
       "sprite": "nesneler/kayak_koyu/geyik_kulaklikli_adam.png",
-      "x": 0.8,
-      "y": 0.4546,
-      "height": 0.0909,
-      "brightness": 0.996,
+      "x": 0.864,
+      "y": 0.5574,
+      "height": 0.1272,
+      "brightness": 0.947,
       "tint": [
-        1.0,
-        0.995,
-        1.005
+        1.036,
+        0.993,
+        0.971
       ],
-      "shadow": 0.37,
+      "shadow": 0.34,
       "trayCrop": [
         0.0,
         0.0,
         1.0,
         0.3944
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/kayak_koyu/look/geyik_kulaklikli_adam.png",
+        "pad": [
+          0.0719,
+          0.0,
+          0.2216,
+          0.1489
+        ]
+      }
     },
     {
       "id": "kizakli_kiz",
       "sprite": "nesneler/kayak_koyu/kizakli_kiz.png",
-      "x": 0.44,
-      "y": 0.4812,
-      "height": 0.0775,
-      "brightness": 0.996,
+      "x": 0.437,
+      "y": 0.4997,
+      "height": 0.0826,
+      "brightness": 0.988,
       "tint": [
-        1.012,
-        0.99,
-        0.998
+        1.013,
+        0.988,
+        0.999
       ],
       "shadow": 0.37,
       "trayCrop": [
@@ -131,15 +176,24 @@
         0.0,
         0.8663,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/kayak_koyu/look/kizakli_kiz.png",
+        "pad": [
+          0.1608,
+          0.0,
+          0.028,
+          0.1491
+        ]
+      }
     },
     {
       "id": "kartopu_cocuk",
       "sprite": "nesneler/kayak_koyu/kartopu_cocuk.png",
-      "x": 0.3,
-      "y": 0.6396,
-      "height": 0.1207,
-      "brightness": 0.937,
+      "x": 0.299,
+      "y": 0.6405,
+      "height": 0.121,
+      "brightness": 0.936,
       "tint": [
         1.016,
         0.99,
@@ -151,39 +205,57 @@
         0.0,
         0.9643,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/kayak_koyu/look/kartopu_cocuk.png",
+        "pad": [
+          0.2181,
+          0.0,
+          0.0,
+          0.1443
+        ]
+      }
     },
     {
       "id": "snowboardcu",
       "sprite": "nesneler/kayak_koyu/snowboardcu.png",
-      "x": 0.68,
-      "y": 0.6245,
-      "height": 0.1509,
-      "brightness": 0.958,
+      "x": 0.757,
+      "y": 0.6186,
+      "height": 0.1488,
+      "brightness": 0.947,
       "tint": [
-        1.024,
-        0.988,
-        0.987
+        1.031,
+        0.989,
+        0.98
       ],
-      "shadow": 0.35,
+      "shadow": 0.34,
       "trayCrop": [
         0.0,
         0.0,
         0.8182,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/kayak_koyu/look/snowboardcu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1475
+        ]
+      }
     },
     {
       "id": "kestaneci_kadin",
       "sprite": "nesneler/kayak_koyu/kestaneci_kadin.png",
-      "x": 0.19,
-      "y": 0.5141,
-      "height": 0.1119,
+      "x": 0.187,
+      "y": 0.5166,
+      "height": 0.1128,
       "brightness": 0.935,
       "tint": [
-        1.028,
-        0.989,
-        0.983
+        1.029,
+        0.99,
+        0.981
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -191,7 +263,16 @@
         0.0,
         0.895,
         0.45
-      ]
+      ],
+      "look": {
+        "sprite": "nesneler/kayak_koyu/look/kestaneci_kadin.png",
+        "pad": [
+          0.254,
+          0.0,
+          0.0,
+          0.12
+        ]
+      }
     }
   ],
   "peek": {

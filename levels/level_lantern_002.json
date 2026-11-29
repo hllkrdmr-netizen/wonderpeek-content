@@ -25,7 +25,16 @@
         0.964,
         0.974
       ],
-      "shadow": 0.28
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/maden/look/canary_cage.png",
+        "pad": [
+          0.1333,
+          0.0,
+          0.0,
+          0.1261
+        ]
+      }
     },
     {
       "id": "knitted_bear",
@@ -39,7 +48,16 @@
         0.988,
         0.909
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/maden/look/knitted_bear.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1923,
+          0.1224
+        ]
+      }
     },
     {
       "id": "peppermint_jar",
@@ -53,7 +71,16 @@
         0.989,
         0.898
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/maden/look/peppermint_jar.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0704,
+          0.125
+        ]
+      }
     },
     {
       "id": "red_mittens",
@@ -67,7 +94,16 @@
         0.987,
         0.899
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/maden/look/red_mittens.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
     },
     {
       "id": "miner_helmet",
@@ -81,7 +117,16 @@
         0.989,
         0.931
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/maden/look/miner_helmet.png",
+        "pad": [
+          0.1034,
+          0.0,
+          0.0,
+          0.1512
+        ]
+      }
     },
     {
       "id": "yellow_raincoat",
@@ -95,7 +140,16 @@
         0.988,
         0.916
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/maden/look/yellow_raincoat.png",
+        "pad": [
+          0.1193,
+          0.0,
+          0.0,
+          0.1441
+        ]
+      }
     },
     {
       "id": "silver_ladle",
@@ -109,7 +163,16 @@
         0.98,
         0.91
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/maden/look/silver_ladle.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1863,
+          0.1224
+        ]
+      }
     },
     {
       "id": "wash_basin",
@@ -123,7 +186,16 @@
         0.995,
         0.979
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/maden/look/wash_basin.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1863,
+          0.1196
+        ]
+      }
     }
   ],
   "peek": {

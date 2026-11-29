@@ -25,7 +25,16 @@
         0.98,
         0.989
       ],
-      "shadow": 0.28
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/kurma_anahtari.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0753,
+          0.1163
+        ]
+      }
     },
     {
       "id": "topac",
@@ -39,7 +48,16 @@
         0.974,
         0.973
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/topac.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1471,
+          0.1183
+        ]
+      }
     },
     {
       "id": "kaleydoskop",
@@ -53,7 +71,16 @@
         0.982,
         0.889
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/kaleydoskop.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0824,
+          0.1311
+        ]
+      }
     },
     {
       "id": "oyuncak_ayi",
@@ -67,7 +94,16 @@
         0.983,
         0.964
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/oyuncak_ayi.png",
+        "pad": [
+          0.1772,
+          0.0,
+          0.0,
+          0.1237
+        ]
+      }
     },
     {
       "id": "sallanan_at",
@@ -81,21 +117,39 @@
         0.982,
         0.958
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/sallanan_at.png",
+        "pad": [
+          0.168,
+          0.0,
+          0.0,
+          0.1238
+        ]
+      }
     },
     {
       "id": "kutudan_cikan_ay",
       "sprite": "nesneler/muzik_kutusu/kutudan_cikan_ay.png",
-      "x": 0.035,
-      "y": 0.7838,
-      "height": 0.0325,
-      "brightness": 0.898,
+      "x": 0.039,
+      "y": 0.7491,
+      "height": 0.0318,
+      "brightness": 0.828,
       "tint": [
-        1.056,
-        0.986,
-        0.958
+        1.083,
+        0.982,
+        0.935
       ],
-      "shadow": 0.32
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/kutudan_cikan_ay.png",
+        "pad": [
+          0.1238,
+          0.0,
+          0.0,
+          0.121
+        ]
+      }
     },
     {
       "id": "mizika",
@@ -109,7 +163,16 @@
         0.978,
         0.91
       ],
-      "shadow": 0.27
+      "shadow": 0.27,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/mizika.png",
+        "pad": [
+          0.0865,
+          0.0,
+          0.0,
+          0.1237
+        ]
+      }
     },
     {
       "id": "balerin",
@@ -123,7 +186,16 @@
         0.965,
         0.869
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/balerin.png",
+        "pad": [
+          0.0488,
+          0.0,
+          0.061,
+          0.1538
+        ]
+      }
     },
     {
       "id": "oyuncak_asker",
@@ -137,7 +209,16 @@
         0.963,
         0.872
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/oyuncak_asker.png",
+        "pad": [
+          0.1591,
+          0.0,
+          0.1818,
+          0.1538
+        ]
+      }
     },
     {
       "id": "parfum_sisesi",
@@ -151,35 +232,62 @@
         0.964,
         0.85
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/parfum_sisesi.png",
+        "pad": [
+          0.0217,
+          0.0,
+          0.0652,
+          0.1527
+        ]
+      }
     },
     {
       "id": "oyuncak_tren",
       "sprite": "nesneler/muzik_kutusu/oyuncak_tren.png",
       "x": 0.83,
-      "y": 0.8184,
-      "height": 0.0332,
-      "brightness": 0.851,
+      "y": 0.8125,
+      "height": 0.033,
+      "brightness": 0.847,
       "tint": [
         1.12,
-        0.96,
-        0.888
+        0.963,
+        0.887
       ],
-      "shadow": 0.29
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/oyuncak_tren.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0432,
+          0.124
+        ]
+      }
     },
     {
       "id": "samdan",
       "sprite": "nesneler/muzik_kutusu/samdan.png",
-      "x": 0.735,
-      "y": 0.8402,
-      "height": 0.0336,
-      "brightness": 0.904,
+      "x": 0.885,
+      "y": 0.757,
+      "height": 0.032,
+      "brightness": 0.78,
       "tint": [
         1.12,
-        0.972,
-        0.85
+        0.962,
+        0.886
       ],
-      "shadow": 0.32
+      "shadow": 0.25,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/samdan.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2198,
+          0.128
+        ]
+      }
     }
   ],
   "peek": {

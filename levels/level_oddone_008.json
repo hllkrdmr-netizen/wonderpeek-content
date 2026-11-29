@@ -25,7 +25,16 @@
         1.004,
         0.968
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/japon_koyu/look/kement.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0588,
+          0.1702
+        ]
+      }
     },
     {
       "id": "cali_topu",
@@ -39,7 +48,16 @@
         1.005,
         0.916
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/japon_koyu/look/cali_topu.png",
+        "pad": [
+          0.0189,
+          0.0,
+          0.0,
+          0.1569
+        ]
+      }
     },
     {
       "id": "kovboy_sapkasi",
@@ -53,21 +71,39 @@
         0.969,
         0.959
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/japon_koyu/look/kovboy_sapkasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0845,
+          0.1633
+        ]
+      }
     },
     {
       "id": "serif_yildizi",
       "sprite": "nesneler/japon_koyu/serif_yildizi.png",
-      "x": 0.098,
-      "y": 0.5393,
-      "height": 0.0154,
-      "brightness": 0.837,
+      "x": 0.087,
+      "y": 0.6901,
+      "height": 0.0197,
+      "brightness": 0.925,
       "tint": [
-        1.105,
-        0.999,
-        0.896
+        1.071,
+        1.028,
+        0.902
       ],
-      "shadow": 0.29
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/japon_koyu/look/serif_yildizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1364
+        ]
+      }
     },
     {
       "id": "eyer",
@@ -81,21 +117,39 @@
         1.003,
         0.963
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/japon_koyu/look/eyer.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1622,
+          0.1294
+        ]
+      }
     },
     {
       "id": "kaktus",
       "sprite": "nesneler/japon_koyu/kaktus.png",
-      "x": 0.256,
-      "y": 0.7541,
-      "height": 0.0438,
-      "brightness": 0.908,
+      "x": 0.209,
+      "y": 0.7386,
+      "height": 0.0429,
+      "brightness": 0.882,
       "tint": [
-        1.042,
-        0.999,
-        0.959
+        1.052,
+        1.009,
+        0.938
       ],
-      "shadow": 0.32
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/japon_koyu/look/kaktus.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1892,
+          0.1189
+        ]
+      }
     },
     {
       "id": "kovboy_cizmesi",
@@ -109,7 +163,16 @@
         0.993,
         0.936
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/japon_koyu/look/kovboy_cizmesi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1951,
+          0.122
+        ]
+      }
     }
   ],
   "peek": {

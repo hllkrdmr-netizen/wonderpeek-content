@@ -25,7 +25,16 @@
         1.003,
         0.929
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/popup_kitap/look/ufo.png",
+        "pad": [
+          0.0339,
+          0.0,
+          0.0,
+          0.1481
+        ]
+      }
     },
     {
       "id": "uydu",
@@ -39,7 +48,16 @@
         0.984,
         0.951
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/popup_kitap/look/uydu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0337,
+          0.1692
+        ]
+      }
     },
     {
       "id": "robot",
@@ -53,35 +71,62 @@
         0.998,
         0.947
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/popup_kitap/look/robot.png",
+        "pad": [
+          0.2353,
+          0.0,
+          0.0,
+          0.1379
+        ]
+      }
     },
     {
       "id": "mars_araci",
       "sprite": "nesneler/popup_kitap/mars_araci.png",
-      "x": 0.185,
-      "y": 0.548,
-      "height": 0.024,
-      "brightness": 0.926,
+      "x": 0.32,
+      "y": 0.6191,
+      "height": 0.0258,
+      "brightness": 0.919,
       "tint": [
-        1.063,
-        1.008,
-        0.928
+        1.081,
+        0.994,
+        0.926
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/popup_kitap/look/mars_araci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0971,
+          0.1264
+        ]
+      }
     },
     {
       "id": "roket",
       "sprite": "nesneler/popup_kitap/roket.png",
-      "x": 0.765,
-      "y": 0.644,
-      "height": 0.0481,
-      "brightness": 0.911,
+      "x": 0.79,
+      "y": 0.5628,
+      "height": 0.0443,
+      "brightness": 0.919,
       "tint": [
-        1.046,
-        1.003,
-        0.95
+        1.04,
+        1.011,
+        0.948
       ],
-      "shadow": 0.32
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/popup_kitap/look/roket.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1905,
+          0.1208
+        ]
+      }
     },
     {
       "id": "astronot_kaski",
@@ -95,7 +140,16 @@
         0.999,
         0.946
       ],
-      "shadow": 0.39
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/popup_kitap/look/astronot_kaski.png",
+        "pad": [
+          0.0238,
+          0.0,
+          0.0,
+          0.1609
+        ]
+      }
     }
   ],
   "peek": {

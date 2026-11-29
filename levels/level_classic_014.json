@@ -16,16 +16,25 @@
     {
       "id": "moroccan_teapot",
       "sprite": "nesneler/riad/moroccan_teapot.png",
-      "x": 0.42,
-      "y": 0.1263,
-      "height": 0.0175,
-      "brightness": 0.904,
+      "x": 0.364,
+      "y": 0.1784,
+      "height": 0.0172,
+      "brightness": 0.89,
       "tint": [
-        1.116,
-        0.967,
-        0.917
+        1.107,
+        0.98,
+        0.913
       ],
-      "shadow": 0.32
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/riad/look/moroccan_teapot.png",
+        "pad": [
+          0.1739,
+          0.0,
+          0.0,
+          0.1286
+        ]
+      }
     },
     {
       "id": "straw_fedora",
@@ -39,7 +48,16 @@
         0.986,
         0.932
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/riad/look/straw_fedora.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0865,
+          0.1538
+        ]
+      }
     },
     {
       "id": "olive_bowl",
@@ -53,7 +71,16 @@
         0.982,
         0.879
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/riad/look/olive_bowl.png",
+        "pad": [
+          0.16,
+          0.0,
+          0.0,
+          0.129
+        ]
+      }
     },
     {
       "id": "spice_bowl",
@@ -67,21 +94,39 @@
         0.981,
         0.898
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/riad/look/spice_bowl.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.175,
+          0.1324
+        ]
+      }
     },
     {
       "id": "silver_mirror",
       "sprite": "nesneler/riad/silver_mirror.png",
-      "x": 0.8,
-      "y": 0.2558,
+      "x": 0.876,
+      "y": 0.2518,
       "height": 0.0184,
-      "brightness": 0.871,
+      "brightness": 0.937,
       "tint": [
-        1.12,
-        0.992,
-        0.869
+        1.103,
+        1.005,
+        0.892
       ],
-      "shadow": 0.3
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/riad/look/silver_mirror.png",
+        "pad": [
+          0.197,
+          0.0,
+          0.0,
+          0.1333
+        ]
+      }
     },
     {
       "id": "velvet_pouch",
@@ -95,7 +140,16 @@
         0.987,
         0.933
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/riad/look/velvet_pouch.png",
+        "pad": [
+          0.0508,
+          0.0,
+          0.0,
+          0.1613
+        ]
+      }
     },
     {
       "id": "bead_strand",
@@ -109,21 +163,39 @@
         0.984,
         0.894
       ],
-      "shadow": 0.31
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/riad/look/bead_strand.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.169,
+          0.1406
+        ]
+      }
     },
     {
       "id": "ebony_elephant",
       "sprite": "nesneler/riad/ebony_elephant.png",
-      "x": 0.47,
-      "y": 0.4894,
-      "height": 0.0171,
-      "brightness": 0.909,
+      "x": 0.306,
+      "y": 0.3822,
+      "height": 0.0177,
+      "brightness": 0.876,
       "tint": [
-        1.096,
-        0.994,
-        0.91
+        1.12,
+        0.978,
+        0.879
       ],
-      "shadow": 0.32
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/riad/look/ebony_elephant.png",
+        "pad": [
+          0.0361,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
     },
     {
       "id": "camel_figurine",
@@ -137,7 +209,16 @@
         0.991,
         0.905
       ],
-      "shadow": 0.33
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/riad/look/camel_figurine.png",
+        "pad": [
+          0.1757,
+          0.0,
+          0.0,
+          0.1385
+        ]
+      }
     },
     {
       "id": "tagine_pot",
@@ -151,7 +232,16 @@
         0.993,
         0.873
       ],
-      "shadow": 0.32
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/riad/look/tagine_pot.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1765,
+          0.1493
+        ]
+      }
     },
     {
       "id": "leather_pouf",
@@ -165,21 +255,39 @@
         0.971,
         0.875
       ],
-      "shadow": 0.3
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/riad/look/leather_pouf.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1647,
+          0.1282
+        ]
+      }
     },
     {
       "id": "goblet_drum",
       "sprite": "nesneler/riad/goblet_drum.png",
-      "x": 0.78,
+      "x": 0.84,
       "y": 0.6555,
       "height": 0.0189,
-      "brightness": 0.897,
+      "brightness": 0.958,
       "tint": [
-        1.12,
-        0.979,
-        0.883
+        1.096,
+        0.984,
+        0.919
       ],
-      "shadow": 0.32
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/riad/look/goblet_drum.png",
+        "pad": [
+          0.1774,
+          0.0,
+          0.0,
+          0.1429
+        ]
+      }
     },
     {
       "id": "fig_plate",
@@ -193,35 +301,62 @@
         0.999,
         0.943
       ],
-      "shadow": 0.34
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/riad/look/fig_plate.png",
+        "pad": [
+          0.1319,
+          0.0,
+          0.0,
+          0.1385
+        ]
+      }
     },
     {
       "id": "babouche_slippers",
       "sprite": "nesneler/riad/babouche_slippers.png",
-      "x": 0.76,
-      "y": 0.7766,
+      "x": 0.881,
+      "y": 0.7665,
       "height": 0.0169,
-      "brightness": 0.983,
+      "brightness": 0.954,
       "tint": [
-        1.072,
-        0.994,
-        0.934
+        1.097,
+        0.99,
+        0.913
       ],
-      "shadow": 0.37
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/riad/look/babouche_slippers.png",
+        "pad": [
+          0.0133,
+          0.0,
+          0.0,
+          0.1304
+        ]
+      }
     },
     {
       "id": "dove_cage",
       "sprite": "nesneler/riad/dove_cage.png",
-      "x": 0.3,
-      "y": 0.7796,
-      "height": 0.0207,
-      "brightness": 0.934,
+      "x": 0.177,
+      "y": 0.7345,
+      "height": 0.021,
+      "brightness": 0.991,
       "tint": [
         1.074,
-        1.001,
-        0.925
+        0.984,
+        0.941
       ],
-      "shadow": 0.34
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/riad/look/dove_cage.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2188,
+          0.1279
+        ]
+      }
     }
   ],
   "peek": {

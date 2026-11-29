@@ -16,58 +16,94 @@
     {
       "id": "gul",
       "sprite": "nesneler/keman_kutusu/gul.png",
-      "x": 0.15,
-      "y": 0.3044,
-      "height": 0.0111,
-      "brightness": 0.928,
+      "x": 0.124,
+      "y": 0.431,
+      "height": 0.0119,
+      "brightness": 1.019,
       "tint": [
-        1.093,
-        1.009,
-        0.898
+        1.103,
+        0.994,
+        0.903
       ],
-      "shadow": 0.33
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/gul.png",
+        "pad": [
+          0.1731,
+          0.0,
+          0.0,
+          0.1224
+        ]
+      }
     },
     {
       "id": "silindir_sapka",
       "sprite": "nesneler/keman_kutusu/silindir_sapka.png",
-      "x": 0.3,
-      "y": 0.2526,
-      "height": 0.0108,
-      "brightness": 1.016,
+      "x": 0.403,
+      "y": 0.2476,
+      "height": 0.0107,
+      "brightness": 0.985,
       "tint": [
-        1.088,
-        0.992,
-        0.921
+        0.998,
+        1.002,
+        1.0
       ],
-      "shadow": 0.39
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/silindir_sapka.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0185,
+          0.1364
+        ]
+      }
     },
     {
       "id": "nota_sehpasi",
       "sprite": "nesneler/keman_kutusu/nota_sehpasi.png",
-      "x": 0.45,
-      "y": 0.3233,
-      "height": 0.0135,
-      "brightness": 1.0,
+      "x": 0.47,
+      "y": 0.3482,
+      "height": 0.0137,
+      "brightness": 0.967,
       "tint": [
-        1.103,
-        1.025,
-        0.872
+        1.12,
+        1.015,
+        0.864
       ],
-      "shadow": 0.38
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/nota_sehpasi.png",
+        "pad": [
+          0.0588,
+          0.0,
+          0.0882,
+          0.1429
+        ]
+      }
     },
     {
       "id": "yelpaze",
       "sprite": "nesneler/keman_kutusu/yelpaze.png",
-      "x": 0.8,
-      "y": 0.3144,
-      "height": 0.0112,
-      "brightness": 1.02,
+      "x": 0.923,
+      "y": 0.2317,
+      "height": 0.0106,
+      "brightness": 0.99,
       "tint": [
-        1.067,
-        0.994,
-        0.939
+        1.063,
+        0.99,
+        0.947
       ],
-      "shadow": 0.41
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/yelpaze.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1163
+        ]
+      }
     },
     {
       "id": "trompet",
@@ -81,21 +117,39 @@
         0.973,
         0.925
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/trompet.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1569
+        ]
+      }
     },
     {
       "id": "menekse",
       "sprite": "nesneler/keman_kutusu/menekse.png",
-      "x": 0.58,
-      "y": 0.5287,
-      "height": 0.0126,
-      "brightness": 1.015,
+      "x": 0.24,
+      "y": 0.3304,
+      "height": 0.0113,
+      "brightness": 0.955,
       "tint": [
-        1.052,
-        0.964,
-        0.984
+        1.101,
+        0.972,
+        0.927
       ],
-      "shadow": 0.39
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/menekse.png",
+        "pad": [
+          0.025,
+          0.0,
+          0.05,
+          0.1304
+        ]
+      }
     },
     {
       "id": "kruvasan_tabak",
@@ -109,7 +163,16 @@
         0.987,
         0.903
       ],
-      "shadow": 0.38
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/kruvasan_tabak.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1507,
+          0.1373
+        ]
+      }
     },
     {
       "id": "recine",
@@ -123,7 +186,16 @@
         0.99,
         0.899
       ],
-      "shadow": 0.36
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/recine.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0926,
+          0.1163
+        ]
+      }
     },
     {
       "id": "sokak_lambasi",
@@ -137,7 +209,16 @@
         0.989,
         0.945
       ],
-      "shadow": 0.41
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/sokak_lambasi.png",
+        "pad": [
+          0.0345,
+          0.0,
+          0.3448,
+          0.1429
+        ]
+      }
     },
     {
       "id": "diyapazon",
@@ -151,63 +232,108 @@
         0.992,
         0.897
       ],
-      "shadow": 0.41
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/diyapazon.png",
+        "pad": [
+          0.1212,
+          0.0,
+          0.0,
+          0.16
+        ]
+      }
     },
     {
       "id": "keman_yayi",
       "sprite": "nesneler/keman_kutusu/keman_yayi.png",
-      "x": 0.27,
-      "y": 0.6271,
-      "height": 0.0159,
+      "x": 0.196,
+      "y": 0.6669,
+      "height": 0.0162,
       "brightness": 1.02,
       "tint": [
-        1.065,
-        0.995,
-        0.94
+        1.097,
+        0.972,
+        0.932
       ],
-      "shadow": 0.42
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/keman_yayi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1515
+        ]
+      }
     },
     {
       "id": "cep_saati",
       "sprite": "nesneler/keman_kutusu/cep_saati.png",
-      "x": 0.12,
-      "y": 0.6247,
+      "x": 0.085,
+      "y": 0.6317,
       "height": 0.0106,
-      "brightness": 0.933,
+      "brightness": 1.02,
       "tint": [
-        1.088,
-        0.986,
-        0.926
+        1.092,
+        0.992,
+        0.916
       ],
-      "shadow": 0.34
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/cep_saati.png",
+        "pad": [
+          0.1579,
+          0.0,
+          0.0,
+          0.1395
+        ]
+      }
     },
     {
       "id": "opera_durbunu",
       "sprite": "nesneler/keman_kutusu/opera_durbunu.png",
-      "x": 0.6,
-      "y": 0.6546,
-      "height": 0.0107,
-      "brightness": 0.924,
+      "x": 0.724,
+      "y": 0.6786,
+      "height": 0.0108,
+      "brightness": 1.02,
       "tint": [
-        1.038,
-        0.998,
-        0.963
+        1.053,
+        0.994,
+        0.954
       ],
-      "shadow": 0.33
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/opera_durbunu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1818
+        ]
+      }
     },
     {
       "id": "gondol",
       "sprite": "nesneler/keman_kutusu/gondol.png",
-      "x": 0.47,
-      "y": 0.6493,
-      "height": 0.0214,
-      "brightness": 0.959,
+      "x": 0.416,
+      "y": 0.699,
+      "height": 0.0219,
+      "brightness": 1.02,
       "tint": [
-        0.992,
-        1.015,
-        0.992
+        1.022,
+        1.01,
+        0.968
       ],
-      "shadow": 0.35
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/gondol.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0687,
+          0.1556
+        ]
+      }
     },
     {
       "id": "anahtar",
@@ -221,21 +347,39 @@
         0.989,
         0.937
       ],
-      "shadow": 0.42
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/anahtar.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.075,
+          0.1818
+        ]
+      }
     },
     {
       "id": "metronom",
       "sprite": "nesneler/keman_kutusu/metronom.png",
-      "x": 0.93,
-      "y": 0.5586,
-      "height": 0.0128,
+      "x": 0.961,
+      "y": 0.5237,
+      "height": 0.0125,
       "brightness": 1.02,
       "tint": [
-        1.113,
-        0.994,
-        0.893
+        1.077,
+        0.985,
+        0.938
       ],
-      "shadow": 0.39
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/metronom.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1373
+        ]
+      }
     }
   ],
   "peek": {
