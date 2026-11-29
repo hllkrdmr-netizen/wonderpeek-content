@@ -42,6 +42,29 @@
       "intensity": 0.55
     },
     {
+      "type": "water",
+      "note": "open water of the tank below the surface and above the sea floor, where the fish swim",
+      "polygon": [
+        [
+          0.06,
+          0.64
+        ],
+        [
+          0.94,
+          0.64
+        ],
+        [
+          0.94,
+          0.76
+        ],
+        [
+          0.06,
+          0.76
+        ]
+      ],
+      "intensity": 0.2
+    },
+    {
       "type": "glow",
       "note": "NEON: cyan strip along the pier edge, left",
       "at": [
@@ -242,7 +265,7 @@
       ],
       "spacing": 0.025,
       "speed": 0.035,
-      "scale": 0.022,
+      "scale": 0.045,
       "jitter": [
         0,
         0.03
