@@ -1971,13 +1971,13 @@
       "id": 11,
       "mode": "classic",
       "thumb": "sahneler/kis_paten/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
       ],
       "level": "levels/level_classic_011.json",
-      "size": 4758775,
+      "size": 5016893,
       "files": [
         {
           "path": "levels/level_classic_011.json",
@@ -2048,6 +2048,11 @@
           "path": "sahneler/kis_paten/game/t_3_2.webp",
           "size": 127532,
           "sha256": "c4c2e7ddf3a294b75546bb7ef29b6519bad4506409dc8e75c0a3fca91bc034d4"
+        },
+        {
+          "path": "sahneler/kis_paten/scene_2048.webp",
+          "size": 258118,
+          "sha256": "b95fc0b2a3347cefd00c4d2cd37f241536031baee5bf60a1a1728a25e78163d9"
         },
         {
           "path": "sahneler/kis_paten/bg_blur.webp",
@@ -2275,13 +2280,13 @@
       "id": 12,
       "mode": "classic",
       "thumb": "sahneler/botanik/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
       ],
       "level": "levels/level_classic_012.json",
-      "size": 5175022,
+      "size": 5506866,
       "files": [
         {
           "path": "levels/level_classic_012.json",
@@ -2352,6 +2357,11 @@
           "path": "sahneler/botanik/game/t_3_2.webp",
           "size": 160088,
           "sha256": "bc85acfacf4289b8e0eaab79754aff68bac974c5016d3da1c22d000e442fe2e9"
+        },
+        {
+          "path": "sahneler/botanik/scene_2048.webp",
+          "size": 331844,
+          "sha256": "ace60185cf8fa8ebb1429c6083f803e6da9a8b24a1c28cb79383c5f8c7cd9f6f"
         },
         {
           "path": "sahneler/botanik/bg_blur.webp",
@@ -2579,13 +2589,13 @@
       "id": 13,
       "mode": "classic",
       "thumb": "sahneler/gok_kapadokya/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
       ],
       "level": "levels/level_classic_013.json",
-      "size": 5404825,
+      "size": 5702223,
       "files": [
         {
           "path": "levels/level_classic_013.json",
@@ -2656,6 +2666,11 @@
           "path": "sahneler/gok_kapadokya/game/t_3_2.webp",
           "size": 169122,
           "sha256": "097ce7a4c84aad48fab0f8da8fd12136bb59a1911beb39e56cc4b8932fa64fd9"
+        },
+        {
+          "path": "sahneler/gok_kapadokya/scene_2048.webp",
+          "size": 297398,
+          "sha256": "5520538b35c2396f1fabea9ae69bae4ba490f464c5ebb29d52da00e4db7179c1"
         },
         {
           "path": "sahneler/gok_kapadokya/bg_blur.webp",
@@ -2897,13 +2912,13 @@
       "id": 14,
       "mode": "classic",
       "thumb": "sahneler/riad/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
       ],
       "level": "levels/level_classic_014.json",
-      "size": 5870056,
+      "size": 6176746,
       "files": [
         {
           "path": "levels/level_classic_014.json",
@@ -2974,6 +2989,11 @@
           "path": "sahneler/riad/game/t_3_2.webp",
           "size": 148806,
           "sha256": "670a7940ff2e447b13fad59747cd9b013fdafcb53efc5ac4f4bbad36729cc825"
+        },
+        {
+          "path": "sahneler/riad/scene_2048.webp",
+          "size": 306690,
+          "sha256": "b33bf4b45190d5ddbcf39327b17bf8e1d18c32a4f04b886fdea893e90df59f15"
         },
         {
           "path": "sahneler/riad/bg_blur.webp",
@@ -3215,13 +3235,13 @@
       "id": 15,
       "mode": "classic",
       "thumb": "sahneler/kis_kutup/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
       ],
       "level": "levels/level_classic_015.json",
-      "size": 4185147,
+      "size": 4456781,
       "files": [
         {
           "path": "levels/level_classic_015.json",
@@ -3292,6 +3312,11 @@
           "path": "sahneler/kis_kutup/game/t_3_2.webp",
           "size": 131936,
           "sha256": "5a0f6c3e616f6ea80778a125b4587ffd61709a661ca26da0bd0cccda00e2dcfa"
+        },
+        {
+          "path": "sahneler/kis_kutup/scene_2048.webp",
+          "size": 271634,
+          "sha256": "b6fae20722b6dbed8bfc322a7248f02a1ada071b0c724f0ff5d80ec99422f21c"
         },
         {
           "path": "sahneler/kis_kutup/bg_blur.webp",
@@ -3477,13 +3502,13 @@
       "id": 16,
       "mode": "classic",
       "thumb": "sahneler/yuzen_pazar/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
       ],
       "level": "levels/level_classic_016.json",
-      "size": 4543918,
+      "size": 4761938,
       "files": [
         {
           "path": "levels/level_classic_016.json",
@@ -3554,6 +3579,11 @@
           "path": "sahneler/yuzen_pazar/game/t_3_2.webp",
           "size": 54150,
           "sha256": "7108e9a4ac9c3129cf7f0c005fa9df35edaea31b99454aa644376a949f464cd6"
+        },
+        {
+          "path": "sahneler/yuzen_pazar/scene_2048.webp",
+          "size": 218020,
+          "sha256": "8dddb623b91885d4bc15e433dd2d3c0f2e892d6cdc8eb34835498984db289d27"
         },
         {
           "path": "sahneler/yuzen_pazar/bg_blur.webp",
@@ -3809,13 +3839,13 @@
       "id": 17,
       "mode": "classic",
       "thumb": "sahneler/raf_sehir/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
       ],
       "level": "levels/level_classic_017.json",
-      "size": 5415460,
+      "size": 5681816,
       "files": [
         {
           "path": "levels/level_classic_017.json",
@@ -3886,6 +3916,11 @@
           "path": "sahneler/raf_sehir/game/t_3_2.webp",
           "size": 122906,
           "sha256": "d487f41c41750d50a7afc990d7f77b5cc0a6c56bbbbcc8713c0abdb1653fad2c"
+        },
+        {
+          "path": "sahneler/raf_sehir/scene_2048.webp",
+          "size": 266356,
+          "sha256": "570621abdb4060d213a5088e78399aceb97a69afa686ccd08f526f5903b8a472"
         },
         {
           "path": "sahneler/raf_sehir/bg_blur.webp",
@@ -4141,13 +4176,13 @@
       "id": 18,
       "mode": "classic",
       "thumb": "sahneler/gokyuzu_limani/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_classic_018.json",
-      "size": 6022018,
+      "size": 7267550,
       "files": [
         {
           "path": "levels/level_classic_018.json",
@@ -4238,6 +4273,11 @@
           "path": "sahneler/gokyuzu_limani/game/t_3_3.webp",
           "size": 116764,
           "sha256": "98df7c6c8931b33fee0e4e12db65c2b0ed1d7a3f437570cb78d8293b03998868"
+        },
+        {
+          "path": "sahneler/gokyuzu_limani/scene_2048.webp",
+          "size": 1245532,
+          "sha256": "f2d789c58910a0f1fed1c9b3c35a483509d13084c660ff5a3ea6fe277db80495"
         },
         {
           "path": "sahneler/gokyuzu_limani/bg_blur.webp",
@@ -4477,13 +4517,13 @@
       "id": 19,
       "mode": "classic",
       "thumb": "sahneler/hazine_haritasi/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_classic_019.json",
-      "size": 6974936,
+      "size": 8393926,
       "files": [
         {
           "path": "levels/level_classic_019.json",
@@ -4574,6 +4614,11 @@
           "path": "sahneler/hazine_haritasi/game/t_3_3.webp",
           "size": 116608,
           "sha256": "da1820bba4021a84e23d400ab11f7e8528c8a5ffd8d20a8a9aa2de90af96b09f"
+        },
+        {
+          "path": "sahneler/hazine_haritasi/scene_2048.webp",
+          "size": 1418990,
+          "sha256": "7eb61239257a50bbf42fc1b71ca46e5690890eaeb5fc7d267732f33e658510cd"
         },
         {
           "path": "sahneler/hazine_haritasi/bg_blur.webp",
@@ -4834,13 +4879,13 @@
       "id": 20,
       "mode": "classic",
       "thumb": "sahneler/cay_fincani/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_classic_020.json",
-      "size": 5264570,
+      "size": 6305740,
       "files": [
         {
           "path": "levels/level_classic_020.json",
@@ -4931,6 +4976,11 @@
           "path": "sahneler/cay_fincani/game/t_3_3.webp",
           "size": 124488,
           "sha256": "22ed83fb499ed1cd1cba7d0f143c6a89742ac59d024ba5c835eb94dcb301a687"
+        },
+        {
+          "path": "sahneler/cay_fincani/scene_2048.webp",
+          "size": 1041170,
+          "sha256": "1df93af6f85ff11b58c319c823cc711925351a038850bd3247dc342b63462ccd"
         },
         {
           "path": "sahneler/cay_fincani/bg_blur.webp",
@@ -5142,13 +5192,13 @@
       "id": 21,
       "mode": "classic",
       "thumb": "sahneler/kus_kafesi/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_classic_021.json",
-      "size": 6858918,
+      "size": 8301334,
       "files": [
         {
           "path": "levels/level_classic_021.json",
@@ -5239,6 +5289,11 @@
           "path": "sahneler/kus_kafesi/game/t_3_3.webp",
           "size": 150030,
           "sha256": "80294c57ba876471403f7d36ea42dfc4dc3838e48d97792e9cd1928d38117a07"
+        },
+        {
+          "path": "sahneler/kus_kafesi/scene_2048.webp",
+          "size": 1442416,
+          "sha256": "dc9d539a8152bd2c7079d802a8f70336c43417f31f7a290535c1c33ef68d4b79"
         },
         {
           "path": "sahneler/kus_kafesi/bg_blur.webp",
@@ -5520,13 +5575,13 @@
       "id": 22,
       "mode": "classic",
       "thumb": "sahneler/keman_kutusu/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_classic_022.json",
-      "size": 5216982,
+      "size": 6222672,
       "files": [
         {
           "path": "levels/level_classic_022.json",
@@ -5617,6 +5672,11 @@
           "path": "sahneler/keman_kutusu/game/t_3_3.webp",
           "size": 109018,
           "sha256": "55c332e1bdbeedbdec3f4a6419a6aeb7ac32a10f5484b33e7001d370ed3b8be3"
+        },
+        {
+          "path": "sahneler/keman_kutusu/scene_2048.webp",
+          "size": 1005690,
+          "sha256": "4a00b5fccc642b26d6e459f6836356c65f2705a44fa1c921b6e9e04949afc67c"
         },
         {
           "path": "sahneler/keman_kutusu/bg_blur.webp",
@@ -5877,13 +5937,13 @@
       "id": 23,
       "mode": "classic",
       "thumb": "sahneler/balkabagi_koy/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_classic_023.json",
-      "size": 7220403,
+      "size": 8842273,
       "files": [
         {
           "path": "levels/level_classic_023.json",
@@ -5974,6 +6034,11 @@
           "path": "sahneler/balkabagi_koy/game/t_3_3.webp",
           "size": 149180,
           "sha256": "20b96fb7a46de7405d9a1576dbd69bf6dd43a2f2fcf7c1d143318a488b585343"
+        },
+        {
+          "path": "sahneler/balkabagi_koy/scene_2048.webp",
+          "size": 1621870,
+          "sha256": "8be92f1f6eead3f2b6b5c3f256a51d617659771b5a0351da4e5e4cc41f63445c"
         },
         {
           "path": "sahneler/balkabagi_koy/bg_blur.webp",
@@ -6255,13 +6320,13 @@
       "id": 24,
       "mode": "classic",
       "thumb": "sahneler/istanbul_diorama/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_classic_024.json",
-      "size": 6213085,
+      "size": 7604337,
       "files": [
         {
           "path": "levels/level_classic_024.json",
@@ -6352,6 +6417,11 @@
           "path": "sahneler/istanbul_diorama/game/t_3_3.webp",
           "size": 130376,
           "sha256": "1a03377813b255d5b1696aa3315dd2e12cc949943a78322747356d2d7184060a"
+        },
+        {
+          "path": "sahneler/istanbul_diorama/scene_2048.webp",
+          "size": 1391252,
+          "sha256": "b8705448958ff43058098a972f97e8dd28cfb6fcf9caea0c3a65ca23e03e5d9d"
         },
         {
           "path": "sahneler/istanbul_diorama/bg_blur.webp",
@@ -6619,13 +6689,13 @@
       "id": 25,
       "mode": "classic",
       "thumb": "sahneler/terraryum/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_classic_025.json",
-      "size": 5680521,
+      "size": 6889473,
       "files": [
         {
           "path": "levels/level_classic_025.json",
@@ -6716,6 +6786,11 @@
           "path": "sahneler/terraryum/game/t_3_3.webp",
           "size": 129710,
           "sha256": "6f556d2760590dbf0a3713489fcc7c264dcb3a0d0dbc8d9a54bfca9e3810cd07"
+        },
+        {
+          "path": "sahneler/terraryum/scene_2048.webp",
+          "size": 1208952,
+          "sha256": "0c9b996d3cdd47180510d424eb228d661da5432f01c9cf7b863856e6a43e6ee9"
         },
         {
           "path": "sahneler/terraryum/bg_blur.webp",
@@ -7390,13 +7465,13 @@
       "id": 2,
       "mode": "crowd",
       "thumb": "sahneler/sahil_iskele/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_002.json",
-      "size": 7136851,
+      "size": 8602377,
       "files": [
         {
           "path": "levels/level_crowd_002.json",
@@ -7487,6 +7562,11 @@
           "path": "sahneler/sahil_iskele/game/t_3_3.webp",
           "size": 153052,
           "sha256": "ae37439a83fc0afc5ec720314568dbe74e03ea82dc9a13fc4d689289892b0336"
+        },
+        {
+          "path": "sahneler/sahil_iskele/scene_2048.webp",
+          "size": 1465526,
+          "sha256": "43277b38b793462848efe877253733a0cad9ee07d59eabe0548bae579d6fbca5"
         },
         {
           "path": "sahneler/sahil_iskele/bg_blur.webp",
@@ -7649,13 +7729,13 @@
       "id": 3,
       "mode": "crowd",
       "thumb": "sahneler/hasat_senligi/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_003.json",
-      "size": 7349876,
+      "size": 8917172,
       "files": [
         {
           "path": "levels/level_crowd_003.json",
@@ -7746,6 +7826,11 @@
           "path": "sahneler/hasat_senligi/game/t_3_3.webp",
           "size": 158482,
           "sha256": "af8b7a2eb2c1a7c8acc6a3f0e08c39880cbabac4d17127d8a6901c4594fc675e"
+        },
+        {
+          "path": "sahneler/hasat_senligi/scene_2048.webp",
+          "size": 1567296,
+          "sha256": "0f9bbcebeb1bae02e60fc6728593ba2b8322c8350c2720b3068f3ee1595bff05"
         },
         {
           "path": "sahneler/hasat_senligi/bg_blur.webp",
@@ -7915,13 +8000,13 @@
       "id": 4,
       "mode": "crowd",
       "thumb": "sahneler/sovalye_panayiri/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_004.json",
-      "size": 7963934,
+      "size": 9529948,
       "files": [
         {
           "path": "levels/level_crowd_004.json",
@@ -8012,6 +8097,11 @@
           "path": "sahneler/sovalye_panayiri/game/t_3_3.webp",
           "size": 145026,
           "sha256": "21c820f69c9f5e3c7d611d8cb1bb035a94db73e83667dab5ea48acc0a06a3841"
+        },
+        {
+          "path": "sahneler/sovalye_panayiri/scene_2048.webp",
+          "size": 1566014,
+          "sha256": "e77ec3f1e416c82c631c6819a1de7bd1e9473e47b5458a6ee00add8b233ce135"
         },
         {
           "path": "sahneler/sovalye_panayiri/bg_blur.webp",
@@ -8195,13 +8285,13 @@
       "id": 5,
       "mode": "crowd",
       "thumb": "sahneler/noel_pazari/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_005.json",
-      "size": 6721154,
+      "size": 8355948,
       "files": [
         {
           "path": "levels/level_crowd_005.json",
@@ -8292,6 +8382,11 @@
           "path": "sahneler/noel_pazari/game/t_3_3.webp",
           "size": 154516,
           "sha256": "6ae81893fc2aee19d513f0e46856d92030b40dbf4de115a7920810630717a394"
+        },
+        {
+          "path": "sahneler/noel_pazari/scene_2048.webp",
+          "size": 1634794,
+          "sha256": "e366d2cd2bc26ce4f5b6d2751f7eb7872a2ec6b8423cef41913c973116a0c053"
         },
         {
           "path": "sahneler/noel_pazari/bg_blur.webp",
@@ -8433,13 +8528,13 @@
       "id": 6,
       "mode": "crowd",
       "thumb": "sahneler/kayak_koyu/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_006.json",
-      "size": 6587340,
+      "size": 8113690,
       "files": [
         {
           "path": "levels/level_crowd_006.json",
@@ -8530,6 +8625,11 @@
           "path": "sahneler/kayak_koyu/game/t_3_3.webp",
           "size": 150622,
           "sha256": "625547fc29d9625d73cf82b719f99e64ed7d82be2ddfe1757936ec1cd30e6f4f"
+        },
+        {
+          "path": "sahneler/kayak_koyu/scene_2048.webp",
+          "size": 1526350,
+          "sha256": "d173ae32a3ccc577546a925444e827b6cd5f6108795f4bf9f058a3ccd2e654bd"
         },
         {
           "path": "sahneler/kayak_koyu/bg_blur.webp",
@@ -8692,13 +8792,13 @@
       "id": 7,
       "mode": "crowd",
       "thumb": "sahneler/amsterdam_kanal/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_007.json",
-      "size": 7981206,
+      "size": 9616578,
       "files": [
         {
           "path": "levels/level_crowd_007.json",
@@ -8789,6 +8889,11 @@
           "path": "sahneler/amsterdam_kanal/game/t_3_3.webp",
           "size": 136374,
           "sha256": "b139533f02a7055307ab0f235494bacbb728aba353963d2fd55d2b13f057b492"
+        },
+        {
+          "path": "sahneler/amsterdam_kanal/scene_2048.webp",
+          "size": 1635372,
+          "sha256": "ef0cf98393246b647fd6573ac53d34579661692895b7899e96e3958328a608bb"
         },
         {
           "path": "sahneler/amsterdam_kanal/bg_blur.webp",
@@ -8986,13 +9091,13 @@
       "id": 8,
       "mode": "crowd",
       "thumb": "sahneler/meksika_fiesta/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_008.json",
-      "size": 7647385,
+      "size": 9221357,
       "files": [
         {
           "path": "levels/level_crowd_008.json",
@@ -9083,6 +9188,11 @@
           "path": "sahneler/meksika_fiesta/game/t_3_3.webp",
           "size": 118350,
           "sha256": "a74c2295c8967794bfb5d1b8dccffa128b57e7ff2d1af55209bdc70c44b236d6"
+        },
+        {
+          "path": "sahneler/meksika_fiesta/scene_2048.webp",
+          "size": 1573972,
+          "sha256": "6e7affb1df0790766ff0e339e1724712206f013ef1a5f6689b143c21a5ffbc5f"
         },
         {
           "path": "sahneler/meksika_fiesta/bg_blur.webp",
@@ -9266,13 +9376,13 @@
       "id": 9,
       "mode": "crowd",
       "thumb": "sahneler/baharat_pazari/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_009.json",
-      "size": 8041275,
+      "size": 9673447,
       "files": [
         {
           "path": "levels/level_crowd_009.json",
@@ -9363,6 +9473,11 @@
           "path": "sahneler/baharat_pazari/game/t_3_3.webp",
           "size": 164488,
           "sha256": "fdf3790600924fe461bdc0975fbe251b1ac9ac78b444cf2178315a4c00dab105"
+        },
+        {
+          "path": "sahneler/baharat_pazari/scene_2048.webp",
+          "size": 1632172,
+          "sha256": "821e71beb7ddceab95f70afb78eb8cb502af1565e13a6321393cde51bb1c73d9"
         },
         {
           "path": "sahneler/baharat_pazari/bg_blur.webp",
@@ -9560,13 +9675,13 @@
       "id": 10,
       "mode": "crowd",
       "thumb": "sahneler/satranc_kralligi/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_010.json",
-      "size": 5356772,
+      "size": 6681014,
       "files": [
         {
           "path": "levels/level_crowd_010.json",
@@ -9657,6 +9772,11 @@
           "path": "sahneler/satranc_kralligi/game/t_3_3.webp",
           "size": 113334,
           "sha256": "7f56628c90df19d3c463fba1d4f4278c2d6edcaa9b6a3deba9f99f1f5cbfc024"
+        },
+        {
+          "path": "sahneler/satranc_kralligi/scene_2048.webp",
+          "size": 1324242,
+          "sha256": "c7ef395f2e2d749b13e9d7e95c082b9ffea391dfd032c5bbb190d2d9f4b75021"
         },
         {
           "path": "sahneler/satranc_kralligi/bg_blur.webp",
@@ -9791,13 +9911,13 @@
       "id": 11,
       "mode": "crowd",
       "thumb": "sahneler/saat_kasabasi/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_011.json",
-      "size": 6451441,
+      "size": 7986471,
       "files": [
         {
           "path": "levels/level_crowd_011.json",
@@ -9888,6 +10008,11 @@
           "path": "sahneler/saat_kasabasi/game/t_3_3.webp",
           "size": 139570,
           "sha256": "d1007001ee8697e49e71edc16b1941260e8fb7e792cee55624ab8c5201e7a6c0"
+        },
+        {
+          "path": "sahneler/saat_kasabasi/scene_2048.webp",
+          "size": 1535030,
+          "sha256": "7fe1ad5ba9302e5d43b91037f387d39b2b156e12b2ebab50e96c0f9262a06e0c"
         },
         {
           "path": "sahneler/saat_kasabasi/bg_blur.webp",
@@ -10092,13 +10217,13 @@
       "id": 12,
       "mode": "crowd",
       "thumb": "sahneler/piyano_festivali/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_012.json",
-      "size": 5486913,
+      "size": 6548819,
       "files": [
         {
           "path": "levels/level_crowd_012.json",
@@ -10189,6 +10314,11 @@
           "path": "sahneler/piyano_festivali/game/t_3_3.webp",
           "size": 113214,
           "sha256": "bdd507beeff7dfabcb0c7fdef2d82e1f3af4069852501a5289c6b26231283fa6"
+        },
+        {
+          "path": "sahneler/piyano_festivali/scene_2048.webp",
+          "size": 1061906,
+          "sha256": "464779139dc82b8e20dfe5d4b815df38cc5a16bbc785192a5b94939d479d7082"
         },
         {
           "path": "sahneler/piyano_festivali/bg_blur.webp",
@@ -10393,13 +10523,13 @@
       "id": 13,
       "mode": "crowd",
       "thumb": "sahneler/buz_festivali/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_013.json",
-      "size": 6580556,
+      "size": 7958492,
       "files": [
         {
           "path": "levels/level_crowd_013.json",
@@ -10490,6 +10620,11 @@
           "path": "sahneler/buz_festivali/game/t_3_3.webp",
           "size": 152550,
           "sha256": "da0850ca550b4ef2fddc45f63673e4c56184a569d7653d30e2e40f86657a8ae2"
+        },
+        {
+          "path": "sahneler/buz_festivali/scene_2048.webp",
+          "size": 1377936,
+          "sha256": "770fba7d69a60d14ae087ac1e70eae7f12f4c10fc574b6801c4f8504ac1ae2f6"
         },
         {
           "path": "sahneler/buz_festivali/bg_blur.webp",
@@ -10701,13 +10836,13 @@
       "id": 14,
       "mode": "crowd",
       "thumb": "sahneler/atlas_liman/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_014.json",
-      "size": 6381964,
+      "size": 7665222,
       "files": [
         {
           "path": "levels/level_crowd_014.json",
@@ -10798,6 +10933,11 @@
           "path": "sahneler/atlas_liman/game/t_3_3.webp",
           "size": 142708,
           "sha256": "900b10e6c477ccb3b66da7e4b4acc71f054f7594c9548fd162151da03d31eee3"
+        },
+        {
+          "path": "sahneler/atlas_liman/scene_2048.webp",
+          "size": 1283258,
+          "sha256": "30dcb2f03e8b0b1c042248e281905c97e2cdc17a8c3f5e0a885c1c7e7abe1dec"
         },
         {
           "path": "sahneler/atlas_liman/bg_blur.webp",
@@ -11009,13 +11149,13 @@
       "id": 15,
       "mode": "crowd",
       "thumb": "sahneler/atlikarinca/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_015.json",
-      "size": 5372054,
+      "size": 6544610,
       "files": [
         {
           "path": "levels/level_crowd_015.json",
@@ -11106,6 +11246,11 @@
           "path": "sahneler/atlikarinca/game/t_3_3.webp",
           "size": 105990,
           "sha256": "f66f829e1e1e3666faa7d46c12fdce1f990358390f5205696215e0b2cd6de8db"
+        },
+        {
+          "path": "sahneler/atlikarinca/scene_2048.webp",
+          "size": 1172556,
+          "sha256": "6921a0e4d787c4a15946749c9ea3df1bb37de1021624765ba3bcece334591fec"
         },
         {
           "path": "sahneler/atlikarinca/bg_blur.webp",
@@ -11282,13 +11427,13 @@
       "id": 16,
       "mode": "crowd",
       "thumb": "sahneler/sahil_kayik/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_016.json",
-      "size": 7481620,
+      "size": 9149170,
       "files": [
         {
           "path": "levels/level_crowd_016.json",
@@ -11379,6 +11524,11 @@
           "path": "sahneler/sahil_kayik/game/t_3_3.webp",
           "size": 152174,
           "sha256": "4773521ff15bced62bc74a802f737215bd47b38b313e19ab494bc23af11920b8"
+        },
+        {
+          "path": "sahneler/sahil_kayik/scene_2048.webp",
+          "size": 1667550,
+          "sha256": "7a405128454cd261e5f934e392c748f05fcc0843e76bef319f237c6213cd355a"
         },
         {
           "path": "sahneler/sahil_kayik/bg_blur.webp",
@@ -11590,13 +11740,13 @@
       "id": 17,
       "mode": "crowd",
       "thumb": "sahneler/defile/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_crowd_017.json",
-      "size": 7127979,
+      "size": 8382993,
       "files": [
         {
           "path": "levels/level_crowd_017.json",
@@ -11687,6 +11837,11 @@
           "path": "sahneler/defile/game/t_3_3.webp",
           "size": 172122,
           "sha256": "cab50a396407a769774039791d795306fde68dbafba81d2fb8b75f40db1625a4"
+        },
+        {
+          "path": "sahneler/defile/scene_2048.webp",
+          "size": 1255014,
+          "sha256": "16b53ba492fa72fc5d672fcecde8f83398bc68bcbd16f5b87c3120bf81c73d86"
         },
         {
           "path": "sahneler/defile/bg_blur.webp",
@@ -13663,13 +13818,13 @@
       "id": 11,
       "mode": "lantern",
       "thumb": "sahneler/kale/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_011.json",
-      "size": 10675218,
+      "size": 11248754,
       "files": [
         {
           "path": "levels/level_lantern_011.json",
@@ -13700,6 +13855,11 @@
           "path": "sahneler/kale/tile_hi_2_0.webp",
           "size": 1964160,
           "sha256": "ff4fa8dac91703e665b5b9cefde1e6bb5266c25b85e751ac86c80ae5bc68af1a"
+        },
+        {
+          "path": "sahneler/kale/scene_2048.webp",
+          "size": 573536,
+          "sha256": "449fbeaac98aec7506e9398a7d77ec7b48d84966b59e36ee9c0d53bcddaa818b"
         },
         {
           "path": "sahneler/kale/bg_blur.webp",
@@ -13899,13 +14059,13 @@
       "id": 12,
       "mode": "lantern",
       "thumb": "sahneler/lunapark/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_012.json",
-      "size": 10350593,
+      "size": 10925191,
       "files": [
         {
           "path": "levels/level_lantern_012.json",
@@ -13936,6 +14096,11 @@
           "path": "sahneler/lunapark/tile_hi_2_0.webp",
           "size": 2142694,
           "sha256": "6ff0c1f975325f5068dfa840e15c5796789e51a4f221c3da7aa0c7d2b9234351"
+        },
+        {
+          "path": "sahneler/lunapark/scene_2048.webp",
+          "size": 574598,
+          "sha256": "079b423b60b8f00d51a00589855333c5b7b1c7e0f2b588c73f4734cf2bca6208"
         },
         {
           "path": "sahneler/lunapark/bg_blur.webp",
@@ -14135,13 +14300,13 @@
       "id": 13,
       "mode": "lantern",
       "thumb": "sahneler/batik_sehir/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_013.json",
-      "size": 11183579,
+      "size": 11776861,
       "files": [
         {
           "path": "levels/level_lantern_013.json",
@@ -14172,6 +14337,11 @@
           "path": "sahneler/batik_sehir/tile_hi_2_0.webp",
           "size": 2196596,
           "sha256": "35a5da927a7e87bc38a554859cc69ea756e4b8a5bea0169ec2834bfda83c3de8"
+        },
+        {
+          "path": "sahneler/batik_sehir/scene_2048.webp",
+          "size": 593282,
+          "sha256": "4504668f98308a591b0c0217175df2ec06434c8d012e3a906fbd53972b9fe686"
         },
         {
           "path": "sahneler/batik_sehir/bg_blur.webp",
@@ -14815,13 +14985,13 @@
       "id": 16,
       "mode": "lantern",
       "thumb": "sahneler/mantar_ormani/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_016.json",
-      "size": 5950318,
+      "size": 7168008,
       "files": [
         {
           "path": "levels/level_lantern_016.json",
@@ -14912,6 +15082,11 @@
           "path": "sahneler/mantar_ormani/game/t_3_3.webp",
           "size": 100356,
           "sha256": "5fbc63adf56ea0dbaa3eafb12866f285ad42e2dd0d60a43ce766d331b37aadec"
+        },
+        {
+          "path": "sahneler/mantar_ormani/scene_2048.webp",
+          "size": 1217690,
+          "sha256": "dfdb9ce6cf0941b015795838ab4a4fd3a4a1a460c23e8dd536cf514467b8237d"
         },
         {
           "path": "sahneler/mantar_ormani/bg_blur.webp",
@@ -15137,13 +15312,13 @@
       "id": 17,
       "mode": "lantern",
       "thumb": "sahneler/muzik_kutusu/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_017.json",
-      "size": 4383632,
+      "size": 5242172,
       "files": [
         {
           "path": "levels/level_lantern_017.json",
@@ -15234,6 +15409,11 @@
           "path": "sahneler/muzik_kutusu/game/t_3_3.webp",
           "size": 119602,
           "sha256": "a7d0cc13f3fda12a0b06f5aed6b745ba8d55b66f1d15a2f2e91a6a399e07adc8"
+        },
+        {
+          "path": "sahneler/muzik_kutusu/scene_2048.webp",
+          "size": 858540,
+          "sha256": "09dd37941235007fc9ccaa0209d0e9a65fbaf015685bed87ab3e68a872faadbf"
         },
         {
           "path": "sahneler/muzik_kutusu/bg_blur.webp",
@@ -15438,13 +15618,13 @@
       "id": 18,
       "mode": "lantern",
       "thumb": "sahneler/gemi_feneri/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_018.json",
-      "size": 5511545,
+      "size": 6539739,
       "files": [
         {
           "path": "levels/level_lantern_018.json",
@@ -15535,6 +15715,11 @@
           "path": "sahneler/gemi_feneri/game/t_3_3.webp",
           "size": 117606,
           "sha256": "f3a3367a25120c9cdb910f2f17d1d98a8ae7fe4fa34ae2673dfc5d4e398e5530"
+        },
+        {
+          "path": "sahneler/gemi_feneri/scene_2048.webp",
+          "size": 1028194,
+          "sha256": "8651323f1ab4787982bb212cdd2804b650d5875c184d14ff5896347fe1a87ec3"
         },
         {
           "path": "sahneler/gemi_feneri/bg_blur.webp",
@@ -15746,13 +15931,13 @@
       "id": 19,
       "mode": "lantern",
       "thumb": "sahneler/kitaplik/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_019.json",
-      "size": 4717630,
+      "size": 5562564,
       "files": [
         {
           "path": "levels/level_lantern_019.json",
@@ -15843,6 +16028,11 @@
           "path": "sahneler/kitaplik/game/t_3_3.webp",
           "size": 127890,
           "sha256": "3b85c1a3d39361590a5726a5d8c6f43173f8f35bef6bff14e10e2aeebbffd2c1"
+        },
+        {
+          "path": "sahneler/kitaplik/scene_2048.webp",
+          "size": 844934,
+          "sha256": "e2cee339d5466d936f4a5915bd6adc1a2905db743f10f7c6aa242c18caa80522"
         },
         {
           "path": "sahneler/kitaplik/bg_blur.webp",
@@ -16047,13 +16237,13 @@
       "id": 20,
       "mode": "lantern",
       "thumb": "sahneler/koi_kase/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_020.json",
-      "size": 6072216,
+      "size": 7484550,
       "files": [
         {
           "path": "levels/level_lantern_020.json",
@@ -16144,6 +16334,11 @@
           "path": "sahneler/koi_kase/game/t_3_3.webp",
           "size": 135680,
           "sha256": "b03daa08dc992b0df71014a5dd51d481e5dae0fe121c25275fa3a42ab169e490"
+        },
+        {
+          "path": "sahneler/koi_kase/scene_2048.webp",
+          "size": 1412334,
+          "sha256": "e66e3833acb14edfc525662e38e9ce0efa744ad3efdb66d4cb309d1910f45409"
         },
         {
           "path": "sahneler/koi_kase/bg_blur.webp",
@@ -16334,13 +16529,13 @@
       "id": 21,
       "mode": "lantern",
       "thumb": "sahneler/newyork_diorama/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_021.json",
-      "size": 6034213,
+      "size": 7045629,
       "files": [
         {
           "path": "levels/level_lantern_021.json",
@@ -16431,6 +16626,11 @@
           "path": "sahneler/newyork_diorama/game/t_3_3.webp",
           "size": 88298,
           "sha256": "12633ed118c8fb8bb782ce78b5b13c9e685ef940271ee5ba97fb18cb61770fbe"
+        },
+        {
+          "path": "sahneler/newyork_diorama/scene_2048.webp",
+          "size": 1011416,
+          "sha256": "d062478b8ce3ea3f7f1b1851b00d2fb02c7b0f996e2d64b88269f7bf5429aa61"
         },
         {
           "path": "sahneler/newyork_diorama/bg_blur.webp",
@@ -16670,13 +16870,13 @@
       "id": 22,
       "mode": "lantern",
       "thumb": "sahneler/atlas_sehir/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_lantern_022.json",
-      "size": 5680720,
+      "size": 6901842,
       "files": [
         {
           "path": "levels/level_lantern_022.json",
@@ -16767,6 +16967,11 @@
           "path": "sahneler/atlas_sehir/game/t_3_3.webp",
           "size": 154004,
           "sha256": "01cf08a4ebe3b74f0c0777e68ff7a3a190807f2ba5bf05470c95ce87c3165f7e"
+        },
+        {
+          "path": "sahneler/atlas_sehir/scene_2048.webp",
+          "size": 1221122,
+          "sha256": "a6353035bf24a912f11371c2b717d79d120b0161783c3b0778e383da92d69bc5"
         },
         {
           "path": "sahneler/atlas_sehir/bg_blur.webp",
@@ -17161,13 +17366,13 @@
       "id": 2,
       "mode": "oddone",
       "thumb": "sahneler/fiyort/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_002.json",
-      "size": 5069677,
+      "size": 6596663,
       "files": [
         {
           "path": "levels/level_oddone_002.json",
@@ -17218,6 +17423,11 @@
           "path": "sahneler/fiyort/game/t_3_1.webp",
           "size": 257686,
           "sha256": "b15a8cc2cfca7e1b70bb9cc400a089ab6ae5ea1be0097d66ce63fa07634070e9"
+        },
+        {
+          "path": "sahneler/fiyort/scene_2048.webp",
+          "size": 1526986,
+          "sha256": "23b9966ef973e23411d7c8e142db90438a41c08ef722f5517842dd4647028470"
         },
         {
           "path": "sahneler/fiyort/bg_blur.webp",
@@ -17352,13 +17562,13 @@
       "id": 3,
       "mode": "oddone",
       "thumb": "sahneler/yunan_ada/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_003.json",
-      "size": 6807675,
+      "size": 8386551,
       "files": [
         {
           "path": "levels/level_oddone_003.json",
@@ -17449,6 +17659,11 @@
           "path": "sahneler/yunan_ada/game/t_3_3.webp",
           "size": 202108,
           "sha256": "74b4d2d8f92d9df9fba6faad44d8b85b170f4de6b430189e152997338e8cf14f"
+        },
+        {
+          "path": "sahneler/yunan_ada/scene_2048.webp",
+          "size": 1578876,
+          "sha256": "4558d13437bc5f56ae8d6f780ab093a7dc574259fd94e394cb864a03031c462e"
         },
         {
           "path": "sahneler/yunan_ada/bg_blur.webp",
@@ -17590,13 +17805,13 @@
       "id": 4,
       "mode": "oddone",
       "thumb": "sahneler/vahsi_bati/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_004.json",
-      "size": 6581912,
+      "size": 8218672,
       "files": [
         {
           "path": "levels/level_oddone_004.json",
@@ -17687,6 +17902,11 @@
           "path": "sahneler/vahsi_bati/game/t_3_3.webp",
           "size": 207308,
           "sha256": "b3090cff4101783eb83c15000605326c53a1d478060a0034d6e76471f2426bf9"
+        },
+        {
+          "path": "sahneler/vahsi_bati/scene_2048.webp",
+          "size": 1636760,
+          "sha256": "dbbef20f663f2e67ae8a252201401ff3d2c6640d8fef3ea7e5cdadfcf8629b43"
         },
         {
           "path": "sahneler/vahsi_bati/bg_blur.webp",
@@ -17828,13 +18048,13 @@
       "id": 5,
       "mode": "oddone",
       "thumb": "sahneler/mercan_resif/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_005.json",
-      "size": 6758383,
+      "size": 8241849,
       "files": [
         {
           "path": "levels/level_oddone_005.json",
@@ -17925,6 +18145,11 @@
           "path": "sahneler/mercan_resif/game/t_3_3.webp",
           "size": 179094,
           "sha256": "9c61148d89e7ad61006442089faf3c5571d7fa7c26b6b4a45f3e04647f9852a6"
+        },
+        {
+          "path": "sahneler/mercan_resif/scene_2048.webp",
+          "size": 1483466,
+          "sha256": "877b8a7298afc98aade8c25f4e92f1933fa7c4640338a8cc7301527d1521e1ac"
         },
         {
           "path": "sahneler/mercan_resif/bg_blur.webp",
@@ -18052,13 +18277,13 @@
       "id": 6,
       "mode": "oddone",
       "thumb": "sahneler/ay_kolonisi/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_006.json",
-      "size": 5387923,
+      "size": 6661179,
       "files": [
         {
           "path": "levels/level_oddone_006.json",
@@ -18149,6 +18374,11 @@
           "path": "sahneler/ay_kolonisi/game/t_3_3.webp",
           "size": 102312,
           "sha256": "8ff9d261e0ce93fe54dd16ed97b3f42877f6446f4624b753fcf9385af78fb950"
+        },
+        {
+          "path": "sahneler/ay_kolonisi/scene_2048.webp",
+          "size": 1273256,
+          "sha256": "bb527c4a2ac7238936e4a8fc68d4afc653a63957bcbe46a65741fd8d88eff7a4"
         },
         {
           "path": "sahneler/ay_kolonisi/bg_blur.webp",
@@ -18283,13 +18513,13 @@
       "id": 7,
       "mode": "oddone",
       "thumb": "sahneler/popup_kitap/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_007.json",
-      "size": 5996337,
+      "size": 7313463,
       "files": [
         {
           "path": "levels/level_oddone_007.json",
@@ -18380,6 +18610,11 @@
           "path": "sahneler/popup_kitap/game/t_3_3.webp",
           "size": 116172,
           "sha256": "e09f88ccc089925126ae39dc1a56d7ace0089ed14c503c82a172cb1a2a6900ec"
+        },
+        {
+          "path": "sahneler/popup_kitap/scene_2048.webp",
+          "size": 1317126,
+          "sha256": "413bf8311abecce90d27d7199ce885724d78eb5cac0366c4d8f33716919666b0"
         },
         {
           "path": "sahneler/popup_kitap/bg_blur.webp",
@@ -18514,13 +18749,13 @@
       "id": 8,
       "mode": "oddone",
       "thumb": "sahneler/japon_koyu/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_008.json",
-      "size": 6343494,
+      "size": 7764496,
       "files": [
         {
           "path": "levels/level_oddone_008.json",
@@ -18611,6 +18846,11 @@
           "path": "sahneler/japon_koyu/game/t_3_3.webp",
           "size": 144874,
           "sha256": "0ded969339b4fa298511e5de5fe62cfaa4ae3987c5e8a0974f4ab728e5f2ec42"
+        },
+        {
+          "path": "sahneler/japon_koyu/scene_2048.webp",
+          "size": 1421002,
+          "sha256": "a0b6dda7e271d6283fd891c33aa8c323a684f05c2af0263ae9cfa8f939970c03"
         },
         {
           "path": "sahneler/japon_koyu/bg_blur.webp",
@@ -18766,13 +19006,13 @@
       "id": 9,
       "mode": "oddone",
       "thumb": "sahneler/antik_roma/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_009.json",
-      "size": 7017397,
+      "size": 8644875,
       "files": [
         {
           "path": "levels/level_oddone_009.json",
@@ -18863,6 +19103,11 @@
           "path": "sahneler/antik_roma/game/t_3_3.webp",
           "size": 168586,
           "sha256": "099090f954f1af18b54dc6a18b54060c666f42f3d07817d3ddcc705103e75dd6"
+        },
+        {
+          "path": "sahneler/antik_roma/scene_2048.webp",
+          "size": 1627478,
+          "sha256": "07101f0336000755f920aebb36f4b9cb9cbadf4e2209efe7d6e02a9a42f04021"
         },
         {
           "path": "sahneler/antik_roma/bg_blur.webp",
@@ -19011,13 +19256,13 @@
       "id": 10,
       "mode": "oddone",
       "thumb": "sahneler/agac_ev_koyu/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_010.json",
-      "size": 6514910,
+      "size": 8210628,
       "files": [
         {
           "path": "levels/level_oddone_010.json",
@@ -19108,6 +19353,11 @@
           "path": "sahneler/agac_ev_koyu/game/t_3_3.webp",
           "size": 161362,
           "sha256": "921a5b5bd155600a5cf83dea8cfcdf55203742a3caa34703462ce8e73853868a"
+        },
+        {
+          "path": "sahneler/agac_ev_koyu/scene_2048.webp",
+          "size": 1695718,
+          "sha256": "a36a0909de982c67e7fe50e5764c6c54ec164ebc0b9b0a1dc50ef53adc6b2ca1"
         },
         {
           "path": "sahneler/agac_ev_koyu/bg_blur.webp",
@@ -19235,13 +19485,13 @@
       "id": 11,
       "mode": "oddone",
       "thumb": "sahneler/kum_saati/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_011.json",
-      "size": 4921609,
+      "size": 6106753,
       "files": [
         {
           "path": "levels/level_oddone_011.json",
@@ -19332,6 +19582,11 @@
           "path": "sahneler/kum_saati/game/t_3_3.webp",
           "size": 131474,
           "sha256": "442b8a3f9dc3d7551459a9268fbadb9d66dcb181dad241e5ab481a47bd027d86"
+        },
+        {
+          "path": "sahneler/kum_saati/scene_2048.webp",
+          "size": 1185144,
+          "sha256": "551caf3e3211ce9598ff079b18ccd6d914db7baf76e98e1d102945afbcbc2fff"
         },
         {
           "path": "sahneler/kum_saati/bg_blur.webp",
@@ -19466,13 +19721,13 @@
       "id": 12,
       "mode": "oddone",
       "thumb": "sahneler/teleskop/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_012.json",
-      "size": 5094045,
+      "size": 6234777,
       "files": [
         {
           "path": "levels/level_oddone_012.json",
@@ -19563,6 +19818,11 @@
           "path": "sahneler/teleskop/game/t_3_3.webp",
           "size": 148414,
           "sha256": "c4803b2b31a51374f60ba146c5e2fb29405d0b3a6c9c439f0637117b3aa88901"
+        },
+        {
+          "path": "sahneler/teleskop/scene_2048.webp",
+          "size": 1140732,
+          "sha256": "a21acd1609400eb4743c8b72c50d941b48c36eb45c5090b99c904561b5aab059"
         },
         {
           "path": "sahneler/teleskop/bg_blur.webp",
@@ -19711,13 +19971,13 @@
       "id": 13,
       "mode": "oddone",
       "thumb": "sahneler/kaplumbaga_ada/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_013.json",
-      "size": 5932882,
+      "size": 7377084,
       "files": [
         {
           "path": "levels/level_oddone_013.json",
@@ -19808,6 +20068,11 @@
           "path": "sahneler/kaplumbaga_ada/game/t_3_3.webp",
           "size": 187346,
           "sha256": "93df36462237f68ec9a4e425811a4756b79614acdf4a9808fb44a86fe361284f"
+        },
+        {
+          "path": "sahneler/kaplumbaga_ada/scene_2048.webp",
+          "size": 1444202,
+          "sha256": "618a5ddeb234ef49b7eecaff3b412fe0a90c13167a02b7290c5a1e543d764b01"
         },
         {
           "path": "sahneler/kaplumbaga_ada/bg_blur.webp",
@@ -19956,13 +20221,13 @@
       "id": 14,
       "mode": "oddone",
       "thumb": "sahneler/kar_kuresi/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_014.json",
-      "size": 5144426,
+      "size": 6487900,
       "files": [
         {
           "path": "levels/level_oddone_014.json",
@@ -20033,6 +20298,11 @@
           "path": "sahneler/kar_kuresi/game/t_2_3.webp",
           "size": 173662,
           "sha256": "c3203bc262c690fe466916a548add792f4c447cf17eb92e6335d951e5afba738"
+        },
+        {
+          "path": "sahneler/kar_kuresi/scene_2048.webp",
+          "size": 1343474,
+          "sha256": "9b3d74ef215f25e3d290fb40b288dee77e151707567aa4c6d66bc1f92130c672"
         },
         {
           "path": "sahneler/kar_kuresi/bg_blur.webp",
@@ -20188,13 +20458,13 @@
       "id": 15,
       "mode": "oddone",
       "thumb": "sahneler/cep_saati_sehir/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_015.json",
-      "size": 6645276,
+      "size": 8312088,
       "files": [
         {
           "path": "levels/level_oddone_015.json",
@@ -20285,6 +20555,11 @@
           "path": "sahneler/cep_saati_sehir/game/t_3_3.webp",
           "size": 177528,
           "sha256": "60f60d379ef3c9f747f6bb2ebce433c5d4038a690faf84cfb082f00316fcc47b"
+        },
+        {
+          "path": "sahneler/cep_saati_sehir/scene_2048.webp",
+          "size": 1666812,
+          "sha256": "65c92be8251a411ed4beeaa62af02837b41f3c91fca0fcab8f43a556e76a3cb7"
         },
         {
           "path": "sahneler/cep_saati_sehir/bg_blur.webp",
@@ -20419,13 +20694,13 @@
       "id": 16,
       "mode": "oddone",
       "thumb": "sahneler/buzkiran/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
       ],
       "level": "levels/level_oddone_016.json",
-      "size": 4941318,
+      "size": 5943338,
       "files": [
         {
           "path": "levels/level_oddone_016.json",
@@ -20516,6 +20791,11 @@
           "path": "sahneler/buzkiran/game/t_3_3.webp",
           "size": 111706,
           "sha256": "bcf51d17c6396fc820c8c1a7212656b9afdd3190b785e7c76eedd01b65792b3c"
+        },
+        {
+          "path": "sahneler/buzkiran/scene_2048.webp",
+          "size": 1002020,
+          "sha256": "0d21dc22cf220f068e4c065cf0cb17ddb0ed43f4d5caa52bd51f4da14ffd0ba7"
         },
         {
           "path": "sahneler/buzkiran/bg_blur.webp",
