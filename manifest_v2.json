@@ -5,7 +5,7 @@
       "id": 1,
       "mode": "classic",
       "thumb": "sahneler/kitap/thumb.webp",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "level": "levels/level_001.json",
       "size": 6530501,
@@ -18,12 +18,16 @@
         {
           "path": "sahneler/kitap/scene.webp",
           "size": 3454858,
-          "sha256": "eb3a82c9903162bf6d1c1f8b907d231c4cd6deade2d6965f297a0fdff8c61b27"
+          "sha256": "eb3a82c9903162bf6d1c1f8b907d231c4cd6deade2d6965f297a0fdff8c61b27",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/kitap/scene_2048.webp",
           "size": 1030160,
-          "sha256": "fa1104b870747ce85e9226417902907abf5861bb7a1d1ba4d3654dfd0ed46ca2"
+          "sha256": "fa1104b870747ce85e9226417902907abf5861bb7a1d1ba4d3654dfd0ed46ca2",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/kitap/bg_blur.webp",
@@ -132,7 +136,7 @@
       "id": 2,
       "mode": "classic",
       "thumb": "sahneler/antikaci/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_002.json",
       "size": 6297193,
@@ -145,12 +149,16 @@
         {
           "path": "sahneler/antikaci/scene.webp",
           "size": 3269788,
-          "sha256": "ef9332c28be6014cc22309f21097a2546eb44cec139a23e22e0125855e80743d"
+          "sha256": "ef9332c28be6014cc22309f21097a2546eb44cec139a23e22e0125855e80743d",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/antikaci/scene_2048.webp",
           "size": 1097210,
-          "sha256": "b1e00ac3240ef857d77311bfa59c1ee014b06be55e45901d36747aa2a738224d"
+          "sha256": "b1e00ac3240ef857d77311bfa59c1ee014b06be55e45901d36747aa2a738224d",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/antikaci/bg_blur.webp",
@@ -294,7 +302,7 @@
       "id": 3,
       "mode": "classic",
       "thumb": "sahneler/fener/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_003.json",
       "size": 5455669,
@@ -307,12 +315,16 @@
         {
           "path": "sahneler/fener/scene.webp",
           "size": 2580014,
-          "sha256": "ae175f71b3a80350a4581c936e0b3dfad5bc12c64204cbe0c3ebdfd8fa5c3953"
+          "sha256": "ae175f71b3a80350a4581c936e0b3dfad5bc12c64204cbe0c3ebdfd8fa5c3953",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/fener/scene_2048.webp",
           "size": 858842,
-          "sha256": "b9268e2fe3dd4c3673aace2f3c7c624173aa4d8a83a3c57831a508a4cc09193d"
+          "sha256": "b9268e2fe3dd4c3673aace2f3c7c624173aa4d8a83a3c57831a508a4cc09193d",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/fener/bg_blur.webp",
@@ -475,7 +487,7 @@
       "id": 4,
       "mode": "classic",
       "thumb": "sahneler/gol_kesit/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_004.json",
       "size": 7674817,
@@ -488,12 +500,16 @@
         {
           "path": "sahneler/gol_kesit/scene.webp",
           "size": 3662402,
-          "sha256": "85de978b83dd50fae3248bb3fe1a4d77bfc7e6427b2c2666fef497efa2a0540c"
+          "sha256": "85de978b83dd50fae3248bb3fe1a4d77bfc7e6427b2c2666fef497efa2a0540c",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/gol_kesit/scene_2048.webp",
           "size": 1260758,
-          "sha256": "6554f070cbaa1f65c6bc4bcbe4bfb0feb498a3fb0f845aa4d57298c91643d3ec"
+          "sha256": "6554f070cbaa1f65c6bc4bcbe4bfb0feb498a3fb0f845aa4d57298c91643d3ec",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/gol_kesit/bg_blur.webp",
@@ -693,7 +709,7 @@
       "id": 5,
       "mode": "classic",
       "thumb": "sahneler/kule/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_005.json",
       "size": 5368257,
@@ -706,12 +722,16 @@
         {
           "path": "sahneler/kule/scene.webp",
           "size": 2525188,
-          "sha256": "fb6fbe1c12c3a093163684f2a846c7ecf4e977f2726f6d2f05a6bc3302a60955"
+          "sha256": "fb6fbe1c12c3a093163684f2a846c7ecf4e977f2726f6d2f05a6bc3302a60955",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/kule/scene_2048.webp",
           "size": 858672,
-          "sha256": "9863e3222116ca0962dc5c5e9be1a6c7ba240cd134540fe6eb1d51fc934594f8"
+          "sha256": "9863e3222116ca0962dc5c5e9be1a6c7ba240cd134540fe6eb1d51fc934594f8",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/kule/bg_blur.webp",
@@ -883,7 +903,7 @@
       "id": 6,
       "mode": "classic",
       "thumb": "sahneler/lizbon/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_006.json",
       "size": 7040328,
@@ -896,12 +916,16 @@
         {
           "path": "sahneler/lizbon/scene.webp",
           "size": 3014466,
-          "sha256": "7ea3fa02c0bd2d983dbcc7e0ac77e505e9091f892b150d31d7959c7c9ace6cda"
+          "sha256": "7ea3fa02c0bd2d983dbcc7e0ac77e505e9091f892b150d31d7959c7c9ace6cda",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/lizbon/scene_2048.webp",
           "size": 996726,
-          "sha256": "471c2bf0427f0d90c4c036da1a55dbbd4a2237cc040737138176c3ccd201c1bf"
+          "sha256": "471c2bf0427f0d90c4c036da1a55dbbd4a2237cc040737138176c3ccd201c1bf",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/lizbon/bg_blur.webp",
@@ -1101,7 +1125,7 @@
       "id": 7,
       "mode": "classic",
       "thumb": "sahneler/kis_kizak/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_007.json",
       "size": 7222847,
@@ -1114,12 +1138,16 @@
         {
           "path": "sahneler/kis_kizak/scene.webp",
           "size": 3470200,
-          "sha256": "250b7d9a28490f5c2f2b5f00c4575c302255fcaeee71b904989bad8e810c24b6"
+          "sha256": "250b7d9a28490f5c2f2b5f00c4575c302255fcaeee71b904989bad8e810c24b6",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/kis_kizak/scene_2048.webp",
           "size": 1222122,
-          "sha256": "54a1885e2e658bd50fcb92f420a5bae8647ee0aa2452cf3fdfec7f831824bda2"
+          "sha256": "54a1885e2e658bd50fcb92f420a5bae8647ee0aa2452cf3fdfec7f831824bda2",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/kis_kizak/bg_blur.webp",
@@ -1319,7 +1347,7 @@
       "id": 8,
       "mode": "classic",
       "thumb": "sahneler/gok_adalar/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_008.json",
       "size": 7708640,
@@ -1332,12 +1360,16 @@
         {
           "path": "sahneler/gok_adalar/scene.webp",
           "size": 3647840,
-          "sha256": "dcae68073b5599a67399c05ad50090466c7a31929b41f63c29964ed9571611ae"
+          "sha256": "dcae68073b5599a67399c05ad50090466c7a31929b41f63c29964ed9571611ae",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/gok_adalar/scene_2048.webp",
           "size": 1272134,
-          "sha256": "e3b34ce44783cc22895b1e7c2e4a07f13922d3c6b14a7205ef1f66d40b745dc7"
+          "sha256": "e3b34ce44783cc22895b1e7c2e4a07f13922d3c6b14a7205ef1f66d40b745dc7",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/gok_adalar/bg_blur.webp",
@@ -1563,7 +1595,7 @@
       "id": 9,
       "mode": "classic",
       "thumb": "sahneler/paris/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_009.json",
       "size": 7377393,
@@ -1576,12 +1608,16 @@
         {
           "path": "sahneler/paris/scene.webp",
           "size": 3470628,
-          "sha256": "50f52ef0d0135ccf423a06c02b71852021249542c800c26809bef82c12b6b450"
+          "sha256": "50f52ef0d0135ccf423a06c02b71852021249542c800c26809bef82c12b6b450",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/paris/scene_2048.webp",
           "size": 1241424,
-          "sha256": "03593aa54509d08e10945369176ce1461e686fd9b9e71db066cbae7ed9bb9a68"
+          "sha256": "03593aa54509d08e10945369176ce1461e686fd9b9e71db066cbae7ed9bb9a68",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/paris/bg_blur.webp",
@@ -1781,7 +1817,7 @@
       "id": 10,
       "mode": "classic",
       "thumb": "sahneler/venedik/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_classic_010.json",
       "size": 6427799,
@@ -1794,12 +1830,16 @@
         {
           "path": "sahneler/venedik/scene.webp",
           "size": 3285784,
-          "sha256": "2f68dc9b7ab622faccde25d50cd966814580905a91adbc5161bfc661979ebada"
+          "sha256": "2f68dc9b7ab622faccde25d50cd966814580905a91adbc5161bfc661979ebada",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/venedik/scene_2048.webp",
           "size": 1161914,
-          "sha256": "26738375d38efdacd7384b7998fd5d6056b5189e6e7086496a91d9d68827030b"
+          "sha256": "26738375d38efdacd7384b7998fd5d6056b5189e6e7086496a91d9d68827030b",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/venedik/bg_blur.webp",
@@ -1971,7 +2011,7 @@
       "id": 11,
       "mode": "classic",
       "thumb": "sahneler/kis_paten/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
@@ -2052,7 +2092,9 @@
         {
           "path": "sahneler/kis_paten/scene_2048.webp",
           "size": 258118,
-          "sha256": "b95fc0b2a3347cefd00c4d2cd37f241536031baee5bf60a1a1728a25e78163d9"
+          "sha256": "b95fc0b2a3347cefd00c4d2cd37f241536031baee5bf60a1a1728a25e78163d9",
+          "width": 682,
+          "height": 1023
         },
         {
           "path": "sahneler/kis_paten/bg_blur.webp",
@@ -2280,7 +2322,7 @@
       "id": 12,
       "mode": "classic",
       "thumb": "sahneler/botanik/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
@@ -2361,7 +2403,9 @@
         {
           "path": "sahneler/botanik/scene_2048.webp",
           "size": 331844,
-          "sha256": "ace60185cf8fa8ebb1429c6083f803e6da9a8b24a1c28cb79383c5f8c7cd9f6f"
+          "sha256": "ace60185cf8fa8ebb1429c6083f803e6da9a8b24a1c28cb79383c5f8c7cd9f6f",
+          "width": 682,
+          "height": 1023
         },
         {
           "path": "sahneler/botanik/bg_blur.webp",
@@ -2589,7 +2633,7 @@
       "id": 13,
       "mode": "classic",
       "thumb": "sahneler/gok_kapadokya/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
@@ -2670,7 +2714,9 @@
         {
           "path": "sahneler/gok_kapadokya/scene_2048.webp",
           "size": 297398,
-          "sha256": "5520538b35c2396f1fabea9ae69bae4ba490f464c5ebb29d52da00e4db7179c1"
+          "sha256": "5520538b35c2396f1fabea9ae69bae4ba490f464c5ebb29d52da00e4db7179c1",
+          "width": 682,
+          "height": 1023
         },
         {
           "path": "sahneler/gok_kapadokya/bg_blur.webp",
@@ -2912,7 +2958,7 @@
       "id": 14,
       "mode": "classic",
       "thumb": "sahneler/riad/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
@@ -2993,7 +3039,9 @@
         {
           "path": "sahneler/riad/scene_2048.webp",
           "size": 306690,
-          "sha256": "b33bf4b45190d5ddbcf39327b17bf8e1d18c32a4f04b886fdea893e90df59f15"
+          "sha256": "b33bf4b45190d5ddbcf39327b17bf8e1d18c32a4f04b886fdea893e90df59f15",
+          "width": 682,
+          "height": 1023
         },
         {
           "path": "sahneler/riad/bg_blur.webp",
@@ -3235,7 +3283,7 @@
       "id": 15,
       "mode": "classic",
       "thumb": "sahneler/kis_kutup/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
@@ -3316,7 +3364,9 @@
         {
           "path": "sahneler/kis_kutup/scene_2048.webp",
           "size": 271634,
-          "sha256": "b6fae20722b6dbed8bfc322a7248f02a1ada071b0c724f0ff5d80ec99422f21c"
+          "sha256": "b6fae20722b6dbed8bfc322a7248f02a1ada071b0c724f0ff5d80ec99422f21c",
+          "width": 682,
+          "height": 1023
         },
         {
           "path": "sahneler/kis_kutup/bg_blur.webp",
@@ -3502,7 +3552,7 @@
       "id": 16,
       "mode": "classic",
       "thumb": "sahneler/yuzen_pazar/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
@@ -3583,7 +3633,9 @@
         {
           "path": "sahneler/yuzen_pazar/scene_2048.webp",
           "size": 218020,
-          "sha256": "8dddb623b91885d4bc15e433dd2d3c0f2e892d6cdc8eb34835498984db289d27"
+          "sha256": "8dddb623b91885d4bc15e433dd2d3c0f2e892d6cdc8eb34835498984db289d27",
+          "width": 682,
+          "height": 1023
         },
         {
           "path": "sahneler/yuzen_pazar/bg_blur.webp",
@@ -3839,7 +3891,7 @@
       "id": 17,
       "mode": "classic",
       "thumb": "sahneler/raf_sehir/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "requires": [
         "tiledScene"
@@ -3920,7 +3972,9 @@
         {
           "path": "sahneler/raf_sehir/scene_2048.webp",
           "size": 266356,
-          "sha256": "570621abdb4060d213a5088e78399aceb97a69afa686ccd08f526f5903b8a472"
+          "sha256": "570621abdb4060d213a5088e78399aceb97a69afa686ccd08f526f5903b8a472",
+          "width": 682,
+          "height": 1023
         },
         {
           "path": "sahneler/raf_sehir/bg_blur.webp",
@@ -4176,7 +4230,7 @@
       "id": 18,
       "mode": "classic",
       "thumb": "sahneler/gokyuzu_limani/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -4277,7 +4331,9 @@
         {
           "path": "sahneler/gokyuzu_limani/scene_2048.webp",
           "size": 1245532,
-          "sha256": "f2d789c58910a0f1fed1c9b3c35a483509d13084c660ff5a3ea6fe277db80495"
+          "sha256": "f2d789c58910a0f1fed1c9b3c35a483509d13084c660ff5a3ea6fe277db80495",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/gokyuzu_limani/bg_blur.webp",
@@ -4517,7 +4573,7 @@
       "id": 19,
       "mode": "classic",
       "thumb": "sahneler/hazine_haritasi/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -4618,7 +4674,9 @@
         {
           "path": "sahneler/hazine_haritasi/scene_2048.webp",
           "size": 1418990,
-          "sha256": "7eb61239257a50bbf42fc1b71ca46e5690890eaeb5fc7d267732f33e658510cd"
+          "sha256": "7eb61239257a50bbf42fc1b71ca46e5690890eaeb5fc7d267732f33e658510cd",
+          "width": 2429,
+          "height": 2048
         },
         {
           "path": "sahneler/hazine_haritasi/bg_blur.webp",
@@ -4879,7 +4937,7 @@
       "id": 20,
       "mode": "classic",
       "thumb": "sahneler/cay_fincani/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -4980,7 +5038,9 @@
         {
           "path": "sahneler/cay_fincani/scene_2048.webp",
           "size": 1041170,
-          "sha256": "1df93af6f85ff11b58c319c823cc711925351a038850bd3247dc342b63462ccd"
+          "sha256": "1df93af6f85ff11b58c319c823cc711925351a038850bd3247dc342b63462ccd",
+          "width": 2125,
+          "height": 2048
         },
         {
           "path": "sahneler/cay_fincani/bg_blur.webp",
@@ -5192,7 +5252,7 @@
       "id": 21,
       "mode": "classic",
       "thumb": "sahneler/kus_kafesi/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -5293,7 +5353,9 @@
         {
           "path": "sahneler/kus_kafesi/scene_2048.webp",
           "size": 1442416,
-          "sha256": "dc9d539a8152bd2c7079d802a8f70336c43417f31f7a290535c1c33ef68d4b79"
+          "sha256": "dc9d539a8152bd2c7079d802a8f70336c43417f31f7a290535c1c33ef68d4b79",
+          "width": 2421,
+          "height": 2048
         },
         {
           "path": "sahneler/kus_kafesi/bg_blur.webp",
@@ -5575,7 +5637,7 @@
       "id": 22,
       "mode": "classic",
       "thumb": "sahneler/keman_kutusu/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -5676,7 +5738,9 @@
         {
           "path": "sahneler/keman_kutusu/scene_2048.webp",
           "size": 1005690,
-          "sha256": "4a00b5fccc642b26d6e459f6836356c65f2705a44fa1c921b6e9e04949afc67c"
+          "sha256": "4a00b5fccc642b26d6e459f6836356c65f2705a44fa1c921b6e9e04949afc67c",
+          "width": 1920,
+          "height": 2048
         },
         {
           "path": "sahneler/keman_kutusu/bg_blur.webp",
@@ -5937,7 +6001,7 @@
       "id": 23,
       "mode": "classic",
       "thumb": "sahneler/balkabagi_koy/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -6038,7 +6102,9 @@
         {
           "path": "sahneler/balkabagi_koy/scene_2048.webp",
           "size": 1621870,
-          "sha256": "8be92f1f6eead3f2b6b5c3f256a51d617659771b5a0351da4e5e4cc41f63445c"
+          "sha256": "8be92f1f6eead3f2b6b5c3f256a51d617659771b5a0351da4e5e4cc41f63445c",
+          "width": 2704,
+          "height": 2048
         },
         {
           "path": "sahneler/balkabagi_koy/bg_blur.webp",
@@ -6320,7 +6386,7 @@
       "id": 24,
       "mode": "classic",
       "thumb": "sahneler/istanbul_diorama/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -6421,7 +6487,9 @@
         {
           "path": "sahneler/istanbul_diorama/scene_2048.webp",
           "size": 1391252,
-          "sha256": "b8705448958ff43058098a972f97e8dd28cfb6fcf9caea0c3a65ca23e03e5d9d"
+          "sha256": "b8705448958ff43058098a972f97e8dd28cfb6fcf9caea0c3a65ca23e03e5d9d",
+          "width": 2704,
+          "height": 2048
         },
         {
           "path": "sahneler/istanbul_diorama/bg_blur.webp",
@@ -6689,7 +6757,7 @@
       "id": 25,
       "mode": "classic",
       "thumb": "sahneler/terraryum/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -6790,7 +6858,9 @@
         {
           "path": "sahneler/terraryum/scene_2048.webp",
           "size": 1208952,
-          "sha256": "0c9b996d3cdd47180510d424eb228d661da5432f01c9cf7b863856e6a43e6ee9"
+          "sha256": "0c9b996d3cdd47180510d424eb228d661da5432f01c9cf7b863856e6a43e6ee9",
+          "width": 2623,
+          "height": 2048
         },
         {
           "path": "sahneler/terraryum/bg_blur.webp",
@@ -7016,7 +7086,7 @@
       "id": 1,
       "mode": "closeup",
       "thumb": "sahneler/saatci/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_closeup_001.json",
       "size": 8010051,
@@ -7029,12 +7099,16 @@
         {
           "path": "sahneler/saatci/scene.webp",
           "size": 2535570,
-          "sha256": "cf6beb3e3c0f4f42c9ebf1b7161057bee5f7cf271e04338511800a16a0d8799e"
+          "sha256": "cf6beb3e3c0f4f42c9ebf1b7161057bee5f7cf271e04338511800a16a0d8799e",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/saatci/scene_2048.webp",
           "size": 885068,
-          "sha256": "69232c71a77b2e62b8b7cad86c0d705003c7c235a4fba6e04cbdc640f0fefde9"
+          "sha256": "69232c71a77b2e62b8b7cad86c0d705003c7c235a4fba6e04cbdc640f0fefde9",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/saatci/bg_blur.webp",
@@ -7303,7 +7377,7 @@
       "id": 1,
       "mode": "crowd",
       "thumb": "sahneler/festival/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_crowd_001.json",
       "size": 7981720,
@@ -7316,12 +7390,16 @@
         {
           "path": "sahneler/festival/scene.webp",
           "size": 4182888,
-          "sha256": "c7c43778372cc92a9cd244ff9df99a15721c3a7500c105fe589f3c82009425bc"
+          "sha256": "c7c43778372cc92a9cd244ff9df99a15721c3a7500c105fe589f3c82009425bc",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/festival/scene_2048.webp",
           "size": 1243268,
-          "sha256": "6e2e93076ba3f24df442ad771f0cded596e069164bfedd343c70f432daee3611"
+          "sha256": "6e2e93076ba3f24df442ad771f0cded596e069164bfedd343c70f432daee3611",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/festival/bg_blur.webp",
@@ -7465,7 +7543,7 @@
       "id": 2,
       "mode": "crowd",
       "thumb": "sahneler/sahil_iskele/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -7566,7 +7644,9 @@
         {
           "path": "sahneler/sahil_iskele/scene_2048.webp",
           "size": 1465526,
-          "sha256": "43277b38b793462848efe877253733a0cad9ee07d59eabe0548bae579d6fbca5"
+          "sha256": "43277b38b793462848efe877253733a0cad9ee07d59eabe0548bae579d6fbca5",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/sahil_iskele/bg_blur.webp",
@@ -7729,7 +7809,7 @@
       "id": 3,
       "mode": "crowd",
       "thumb": "sahneler/hasat_senligi/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -7830,7 +7910,9 @@
         {
           "path": "sahneler/hasat_senligi/scene_2048.webp",
           "size": 1567296,
-          "sha256": "0f9bbcebeb1bae02e60fc6728593ba2b8322c8350c2720b3068f3ee1595bff05"
+          "sha256": "0f9bbcebeb1bae02e60fc6728593ba2b8322c8350c2720b3068f3ee1595bff05",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/hasat_senligi/bg_blur.webp",
@@ -8000,7 +8082,7 @@
       "id": 4,
       "mode": "crowd",
       "thumb": "sahneler/sovalye_panayiri/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -8101,7 +8183,9 @@
         {
           "path": "sahneler/sovalye_panayiri/scene_2048.webp",
           "size": 1566014,
-          "sha256": "e77ec3f1e416c82c631c6819a1de7bd1e9473e47b5458a6ee00add8b233ce135"
+          "sha256": "e77ec3f1e416c82c631c6819a1de7bd1e9473e47b5458a6ee00add8b233ce135",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/sovalye_panayiri/bg_blur.webp",
@@ -8285,7 +8369,7 @@
       "id": 5,
       "mode": "crowd",
       "thumb": "sahneler/noel_pazari/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -8386,7 +8470,9 @@
         {
           "path": "sahneler/noel_pazari/scene_2048.webp",
           "size": 1634794,
-          "sha256": "e366d2cd2bc26ce4f5b6d2751f7eb7872a2ec6b8423cef41913c973116a0c053"
+          "sha256": "e366d2cd2bc26ce4f5b6d2751f7eb7872a2ec6b8423cef41913c973116a0c053",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/noel_pazari/bg_blur.webp",
@@ -8528,7 +8614,7 @@
       "id": 6,
       "mode": "crowd",
       "thumb": "sahneler/kayak_koyu/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -8629,7 +8715,9 @@
         {
           "path": "sahneler/kayak_koyu/scene_2048.webp",
           "size": 1526350,
-          "sha256": "d173ae32a3ccc577546a925444e827b6cd5f6108795f4bf9f058a3ccd2e654bd"
+          "sha256": "d173ae32a3ccc577546a925444e827b6cd5f6108795f4bf9f058a3ccd2e654bd",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/kayak_koyu/bg_blur.webp",
@@ -8792,7 +8880,7 @@
       "id": 7,
       "mode": "crowd",
       "thumb": "sahneler/amsterdam_kanal/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -8893,7 +8981,9 @@
         {
           "path": "sahneler/amsterdam_kanal/scene_2048.webp",
           "size": 1635372,
-          "sha256": "ef0cf98393246b647fd6573ac53d34579661692895b7899e96e3958328a608bb"
+          "sha256": "ef0cf98393246b647fd6573ac53d34579661692895b7899e96e3958328a608bb",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/amsterdam_kanal/bg_blur.webp",
@@ -9091,7 +9181,7 @@
       "id": 8,
       "mode": "crowd",
       "thumb": "sahneler/meksika_fiesta/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -9192,7 +9282,9 @@
         {
           "path": "sahneler/meksika_fiesta/scene_2048.webp",
           "size": 1573972,
-          "sha256": "6e7affb1df0790766ff0e339e1724712206f013ef1a5f6689b143c21a5ffbc5f"
+          "sha256": "6e7affb1df0790766ff0e339e1724712206f013ef1a5f6689b143c21a5ffbc5f",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/meksika_fiesta/bg_blur.webp",
@@ -9376,7 +9468,7 @@
       "id": 9,
       "mode": "crowd",
       "thumb": "sahneler/baharat_pazari/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -9477,7 +9569,9 @@
         {
           "path": "sahneler/baharat_pazari/scene_2048.webp",
           "size": 1632172,
-          "sha256": "821e71beb7ddceab95f70afb78eb8cb502af1565e13a6321393cde51bb1c73d9"
+          "sha256": "821e71beb7ddceab95f70afb78eb8cb502af1565e13a6321393cde51bb1c73d9",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/baharat_pazari/bg_blur.webp",
@@ -9675,7 +9769,7 @@
       "id": 10,
       "mode": "crowd",
       "thumb": "sahneler/satranc_kralligi/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -9776,7 +9870,9 @@
         {
           "path": "sahneler/satranc_kralligi/scene_2048.webp",
           "size": 1324242,
-          "sha256": "c7ef395f2e2d749b13e9d7e95c082b9ffea391dfd032c5bbb190d2d9f4b75021"
+          "sha256": "c7ef395f2e2d749b13e9d7e95c082b9ffea391dfd032c5bbb190d2d9f4b75021",
+          "width": 2491,
+          "height": 2048
         },
         {
           "path": "sahneler/satranc_kralligi/bg_blur.webp",
@@ -9911,7 +10007,7 @@
       "id": 11,
       "mode": "crowd",
       "thumb": "sahneler/saat_kasabasi/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -10012,7 +10108,9 @@
         {
           "path": "sahneler/saat_kasabasi/scene_2048.webp",
           "size": 1535030,
-          "sha256": "7fe1ad5ba9302e5d43b91037f387d39b2b156e12b2ebab50e96c0f9262a06e0c"
+          "sha256": "7fe1ad5ba9302e5d43b91037f387d39b2b156e12b2ebab50e96c0f9262a06e0c",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/saat_kasabasi/bg_blur.webp",
@@ -10217,7 +10315,7 @@
       "id": 12,
       "mode": "crowd",
       "thumb": "sahneler/piyano_festivali/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -10318,7 +10416,9 @@
         {
           "path": "sahneler/piyano_festivali/scene_2048.webp",
           "size": 1061906,
-          "sha256": "464779139dc82b8e20dfe5d4b815df38cc5a16bbc785192a5b94939d479d7082"
+          "sha256": "464779139dc82b8e20dfe5d4b815df38cc5a16bbc785192a5b94939d479d7082",
+          "width": 2219,
+          "height": 2048
         },
         {
           "path": "sahneler/piyano_festivali/bg_blur.webp",
@@ -10523,7 +10623,7 @@
       "id": 13,
       "mode": "crowd",
       "thumb": "sahneler/buz_festivali/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -10624,7 +10724,9 @@
         {
           "path": "sahneler/buz_festivali/scene_2048.webp",
           "size": 1377936,
-          "sha256": "770fba7d69a60d14ae087ac1e70eae7f12f4c10fc574b6801c4f8504ac1ae2f6"
+          "sha256": "770fba7d69a60d14ae087ac1e70eae7f12f4c10fc574b6801c4f8504ac1ae2f6",
+          "width": 2464,
+          "height": 2048
         },
         {
           "path": "sahneler/buz_festivali/bg_blur.webp",
@@ -10836,7 +10938,7 @@
       "id": 14,
       "mode": "crowd",
       "thumb": "sahneler/atlas_liman/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -10937,7 +11039,9 @@
         {
           "path": "sahneler/atlas_liman/scene_2048.webp",
           "size": 1283258,
-          "sha256": "30dcb2f03e8b0b1c042248e281905c97e2cdc17a8c3f5e0a885c1c7e7abe1dec"
+          "sha256": "30dcb2f03e8b0b1c042248e281905c97e2cdc17a8c3f5e0a885c1c7e7abe1dec",
+          "width": 2251,
+          "height": 2048
         },
         {
           "path": "sahneler/atlas_liman/bg_blur.webp",
@@ -11149,7 +11253,7 @@
       "id": 15,
       "mode": "crowd",
       "thumb": "sahneler/atlikarinca/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -11250,7 +11354,9 @@
         {
           "path": "sahneler/atlikarinca/scene_2048.webp",
           "size": 1172556,
-          "sha256": "6921a0e4d787c4a15946749c9ea3df1bb37de1021624765ba3bcece334591fec"
+          "sha256": "6921a0e4d787c4a15946749c9ea3df1bb37de1021624765ba3bcece334591fec",
+          "width": 2379,
+          "height": 2048
         },
         {
           "path": "sahneler/atlikarinca/bg_blur.webp",
@@ -11427,7 +11533,7 @@
       "id": 16,
       "mode": "crowd",
       "thumb": "sahneler/sahil_kayik/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -11528,7 +11634,9 @@
         {
           "path": "sahneler/sahil_kayik/scene_2048.webp",
           "size": 1667550,
-          "sha256": "7a405128454cd261e5f934e392c748f05fcc0843e76bef319f237c6213cd355a"
+          "sha256": "7a405128454cd261e5f934e392c748f05fcc0843e76bef319f237c6213cd355a",
+          "width": 2704,
+          "height": 2048
         },
         {
           "path": "sahneler/sahil_kayik/bg_blur.webp",
@@ -11740,7 +11848,7 @@
       "id": 17,
       "mode": "crowd",
       "thumb": "sahneler/defile/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -11841,7 +11949,9 @@
         {
           "path": "sahneler/defile/scene_2048.webp",
           "size": 1255014,
-          "sha256": "16b53ba492fa72fc5d672fcecde8f83398bc68bcbd16f5b87c3120bf81c73d86"
+          "sha256": "16b53ba492fa72fc5d672fcecde8f83398bc68bcbd16f5b87c3120bf81c73d86",
+          "width": 2485,
+          "height": 2048
         },
         {
           "path": "sahneler/defile/bg_blur.webp",
@@ -12046,7 +12156,7 @@
       "id": 1,
       "mode": "lantern",
       "thumb": "sahneler/gece_sokak/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_001.json",
       "size": 5558853,
@@ -12059,12 +12169,16 @@
         {
           "path": "sahneler/gece_sokak/scene.webp",
           "size": 2926964,
-          "sha256": "c239b61749d2f4a660185f28ed93a56dddd8e91d765cdf3185cc557cf6142ef4"
+          "sha256": "c239b61749d2f4a660185f28ed93a56dddd8e91d765cdf3185cc557cf6142ef4",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/gece_sokak/scene_2048.webp",
           "size": 969086,
-          "sha256": "ae87b335bd60b00f878e156ee2062684ff877039e9ecbc1860bf1a2fd5585c8a"
+          "sha256": "ae87b335bd60b00f878e156ee2062684ff877039e9ecbc1860bf1a2fd5585c8a",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/gece_sokak/bg_blur.webp",
@@ -12208,7 +12322,7 @@
       "id": 2,
       "mode": "lantern",
       "thumb": "sahneler/maden/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_002.json",
       "size": 7248631,
@@ -12221,12 +12335,16 @@
         {
           "path": "sahneler/maden/scene.webp",
           "size": 4180882,
-          "sha256": "19b0d84ac77c3a41ac1909835f0a70e5de56c67e43df71943c8e9082beebaa0c"
+          "sha256": "19b0d84ac77c3a41ac1909835f0a70e5de56c67e43df71943c8e9082beebaa0c",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/maden/scene_2048.webp",
           "size": 1240522,
-          "sha256": "7f16e612de78c277b37e5f809c6b357681f31e0aa86abd42e854512933d52194"
+          "sha256": "7f16e612de78c277b37e5f809c6b357681f31e0aa86abd42e854512933d52194",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/maden/bg_blur.webp",
@@ -12370,7 +12488,7 @@
       "id": 3,
       "mode": "lantern",
       "thumb": "sahneler/gemi/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_003.json",
       "size": 5559497,
@@ -12383,12 +12501,16 @@
         {
           "path": "sahneler/gemi/scene.webp",
           "size": 2847502,
-          "sha256": "cbd1f87c862ae3d3553995fceee4fb9b9b6e06a70a475ba78eecf8d435f31aba"
+          "sha256": "cbd1f87c862ae3d3553995fceee4fb9b9b6e06a70a475ba78eecf8d435f31aba",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/gemi/scene_2048.webp",
           "size": 979296,
-          "sha256": "3f73d5733ae3459984f522fd4dadec6b8060a041b71635d68c7a4a611f2c0ecb"
+          "sha256": "3f73d5733ae3459984f522fd4dadec6b8060a041b71635d68c7a4a611f2c0ecb",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/gemi/bg_blur.webp",
@@ -12532,7 +12654,7 @@
       "id": 4,
       "mode": "lantern",
       "thumb": "sahneler/fener_koy/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_004.json",
       "size": 6697001,
@@ -12545,12 +12667,16 @@
         {
           "path": "sahneler/fener_koy/scene.webp",
           "size": 3529304,
-          "sha256": "99b0ffeabe54f0d567b74cb329dc9e5ab8285c3d6055fb11222807625648e187"
+          "sha256": "99b0ffeabe54f0d567b74cb329dc9e5ab8285c3d6055fb11222807625648e187",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/fener_koy/scene_2048.webp",
           "size": 1162470,
-          "sha256": "5b255f8caa65d763d170294b8b11560e15901884b9a2add3cbadf4ba2132d801"
+          "sha256": "5b255f8caa65d763d170294b8b11560e15901884b9a2add3cbadf4ba2132d801",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/fener_koy/bg_blur.webp",
@@ -12734,7 +12860,7 @@
       "id": 5,
       "mode": "lantern",
       "thumb": "sahneler/kutuk/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_005.json",
       "size": 7447921,
@@ -12747,12 +12873,16 @@
         {
           "path": "sahneler/kutuk/scene.webp",
           "size": 4249052,
-          "sha256": "5404a1106136e7f2bb378f7a51c1ab9c7425ca6305c9d362d7f1a39d63e900c2"
+          "sha256": "5404a1106136e7f2bb378f7a51c1ab9c7425ca6305c9d362d7f1a39d63e900c2",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/kutuk/scene_2048.webp",
           "size": 1221318,
-          "sha256": "0e06789135014fbd0ae117b9289644233815632416856914beba319a44645061"
+          "sha256": "0e06789135014fbd0ae117b9289644233815632416856914beba319a44645061",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/kutuk/bg_blur.webp",
@@ -12896,7 +13026,7 @@
       "id": 6,
       "mode": "lantern",
       "thumb": "sahneler/firavun/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_006.json",
       "size": 6504137,
@@ -12909,12 +13039,16 @@
         {
           "path": "sahneler/firavun/scene.webp",
           "size": 3557324,
-          "sha256": "838aca3ab39129286245dcfa93907c4a817b9bd57707c50e78298a84231e2edd"
+          "sha256": "838aca3ab39129286245dcfa93907c4a817b9bd57707c50e78298a84231e2edd",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/firavun/scene_2048.webp",
           "size": 1207988,
-          "sha256": "134135667e02de33eff2c3d520300d6398756981c21c4b0d0fe1a51f4a619deb"
+          "sha256": "134135667e02de33eff2c3d520300d6398756981c21c4b0d0fe1a51f4a619deb",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/firavun/bg_blur.webp",
@@ -13086,7 +13220,7 @@
       "id": 7,
       "mode": "lantern",
       "thumb": "sahneler/korsan/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_007.json",
       "size": 6602190,
@@ -13099,12 +13233,16 @@
         {
           "path": "sahneler/korsan/scene.webp",
           "size": 3321982,
-          "sha256": "804e792feeac10ce2af35010ae6b56d309a78987b3ddd3d7c651ddfddbddfbb3"
+          "sha256": "804e792feeac10ce2af35010ae6b56d309a78987b3ddd3d7c651ddfddbddfbb3",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/korsan/scene_2048.webp",
           "size": 1171220,
-          "sha256": "2ca2112e5e575e095718fdf877412585b414f8e738f06733c220ca0d388d03a7"
+          "sha256": "2ca2112e5e575e095718fdf877412585b414f8e738f06733c220ca0d388d03a7",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/korsan/bg_blur.webp",
@@ -13276,7 +13414,7 @@
       "id": 8,
       "mode": "lantern",
       "thumb": "sahneler/muze/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_008.json",
       "size": 7339290,
@@ -13289,12 +13427,16 @@
         {
           "path": "sahneler/muze/scene.webp",
           "size": 3542076,
-          "sha256": "ce6516b632020758272b0f5f8ed019c736485d6e0cabffddc9c5d4c904af4bdc"
+          "sha256": "ce6516b632020758272b0f5f8ed019c736485d6e0cabffddc9c5d4c904af4bdc",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/muze/scene_2048.webp",
           "size": 1256802,
-          "sha256": "7d0d6f4c21458ff108385d425fb43c9106509eb076867f1eb33acd66c14fb84f"
+          "sha256": "7d0d6f4c21458ff108385d425fb43c9106509eb076867f1eb33acd66c14fb84f",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/muze/bg_blur.webp",
@@ -13466,7 +13608,7 @@
       "id": 9,
       "mode": "lantern",
       "thumb": "sahneler/buyucu/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_009.json",
       "size": 7450681,
@@ -13479,12 +13621,16 @@
         {
           "path": "sahneler/buyucu/scene.webp",
           "size": 3744992,
-          "sha256": "1d68dee010b8d013028ede2305f0edfd25da9b342e06e9d952546b1209c156f5"
+          "sha256": "1d68dee010b8d013028ede2305f0edfd25da9b342e06e9d952546b1209c156f5",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/buyucu/scene_2048.webp",
           "size": 1323396,
-          "sha256": "66031d8563abf7527c91376590118cb14280e718b6ce7786cde2e1ca1215d160"
+          "sha256": "66031d8563abf7527c91376590118cb14280e718b6ce7786cde2e1ca1215d160",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/buyucu/bg_blur.webp",
@@ -13656,7 +13802,7 @@
       "id": 10,
       "mode": "lantern",
       "thumb": "sahneler/istasyon/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "level": "levels/level_lantern_010.json",
       "size": 6395387,
@@ -13669,12 +13815,16 @@
         {
           "path": "sahneler/istasyon/scene.webp",
           "size": 3358202,
-          "sha256": "f50e182c5e6025f158d563c1b0966a7c1427f39b7c0221cb65aba25346992899"
+          "sha256": "f50e182c5e6025f158d563c1b0966a7c1427f39b7c0221cb65aba25346992899",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/istasyon/scene_2048.webp",
           "size": 1195462,
-          "sha256": "4a8e8b61ce2e412a4013b986f34d61ede09b28ff3120212c347ef10782b63645"
+          "sha256": "4a8e8b61ce2e412a4013b986f34d61ede09b28ff3120212c347ef10782b63645",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/istasyon/bg_blur.webp",
@@ -13818,7 +13968,7 @@
       "id": 11,
       "mode": "lantern",
       "thumb": "sahneler/kale/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -13859,7 +14009,9 @@
         {
           "path": "sahneler/kale/scene_2048.webp",
           "size": 573536,
-          "sha256": "449fbeaac98aec7506e9398a7d77ec7b48d84966b59e36ee9c0d53bcddaa818b"
+          "sha256": "449fbeaac98aec7506e9398a7d77ec7b48d84966b59e36ee9c0d53bcddaa818b",
+          "width": 817,
+          "height": 2048
         },
         {
           "path": "sahneler/kale/bg_blur.webp",
@@ -14059,7 +14211,7 @@
       "id": 12,
       "mode": "lantern",
       "thumb": "sahneler/lunapark/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -14100,7 +14252,9 @@
         {
           "path": "sahneler/lunapark/scene_2048.webp",
           "size": 574598,
-          "sha256": "079b423b60b8f00d51a00589855333c5b7b1c7e0f2b588c73f4734cf2bca6208"
+          "sha256": "079b423b60b8f00d51a00589855333c5b7b1c7e0f2b588c73f4734cf2bca6208",
+          "width": 786,
+          "height": 2048
         },
         {
           "path": "sahneler/lunapark/bg_blur.webp",
@@ -14300,7 +14454,7 @@
       "id": 13,
       "mode": "lantern",
       "thumb": "sahneler/batik_sehir/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -14341,7 +14495,9 @@
         {
           "path": "sahneler/batik_sehir/scene_2048.webp",
           "size": 593282,
-          "sha256": "4504668f98308a591b0c0217175df2ec06434c8d012e3a906fbd53972b9fe686"
+          "sha256": "4504668f98308a591b0c0217175df2ec06434c8d012e3a906fbd53972b9fe686",
+          "width": 809,
+          "height": 2048
         },
         {
           "path": "sahneler/batik_sehir/bg_blur.webp",
@@ -14541,7 +14697,7 @@
       "id": 14,
       "mode": "lantern",
       "thumb": "sahneler/londra/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -14557,7 +14713,9 @@
         {
           "path": "sahneler/londra/scene_2048.webp",
           "size": 1870652,
-          "sha256": "ff1eb012597932f61e19f6f4c358f7d1b22d600ca23f09ee5b050d72616c1f62"
+          "sha256": "ff1eb012597932f61e19f6f4c358f7d1b22d600ca23f09ee5b050d72616c1f62",
+          "width": 3370,
+          "height": 3072
         },
         {
           "path": "sahneler/londra/tile_hi_0_0.webp",
@@ -14777,7 +14935,7 @@
       "id": 15,
       "mode": "lantern",
       "thumb": "sahneler/japon_tapinak/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -14793,7 +14951,9 @@
         {
           "path": "sahneler/japon_tapinak/scene_2048.webp",
           "size": 2075388,
-          "sha256": "20ad17abc713dd8cf77c8bdd678aeddda254295393d02691e228d7f923241bd8"
+          "sha256": "20ad17abc713dd8cf77c8bdd678aeddda254295393d02691e228d7f923241bd8",
+          "width": 3360,
+          "height": 3072
         },
         {
           "path": "sahneler/japon_tapinak/tile_hi_0_0.webp",
@@ -14985,7 +15145,7 @@
       "id": 16,
       "mode": "lantern",
       "thumb": "sahneler/mantar_ormani/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -15086,7 +15246,9 @@
         {
           "path": "sahneler/mantar_ormani/scene_2048.webp",
           "size": 1217690,
-          "sha256": "dfdb9ce6cf0941b015795838ab4a4fd3a4a1a460c23e8dd536cf514467b8237d"
+          "sha256": "dfdb9ce6cf0941b015795838ab4a4fd3a4a1a460c23e8dd536cf514467b8237d",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/mantar_ormani/bg_blur.webp",
@@ -15312,7 +15474,7 @@
       "id": 17,
       "mode": "lantern",
       "thumb": "sahneler/muzik_kutusu/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -15413,7 +15575,9 @@
         {
           "path": "sahneler/muzik_kutusu/scene_2048.webp",
           "size": 858540,
-          "sha256": "09dd37941235007fc9ccaa0209d0e9a65fbaf015685bed87ab3e68a872faadbf"
+          "sha256": "09dd37941235007fc9ccaa0209d0e9a65fbaf015685bed87ab3e68a872faadbf",
+          "width": 2139,
+          "height": 2048
         },
         {
           "path": "sahneler/muzik_kutusu/bg_blur.webp",
@@ -15618,7 +15782,7 @@
       "id": 18,
       "mode": "lantern",
       "thumb": "sahneler/gemi_feneri/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -15719,7 +15883,9 @@
         {
           "path": "sahneler/gemi_feneri/scene_2048.webp",
           "size": 1028194,
-          "sha256": "8651323f1ab4787982bb212cdd2804b650d5875c184d14ff5896347fe1a87ec3"
+          "sha256": "8651323f1ab4787982bb212cdd2804b650d5875c184d14ff5896347fe1a87ec3",
+          "width": 2408,
+          "height": 2048
         },
         {
           "path": "sahneler/gemi_feneri/bg_blur.webp",
@@ -15931,7 +16097,7 @@
       "id": 19,
       "mode": "lantern",
       "thumb": "sahneler/kitaplik/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -16032,7 +16198,9 @@
         {
           "path": "sahneler/kitaplik/scene_2048.webp",
           "size": 844934,
-          "sha256": "e2cee339d5466d936f4a5915bd6adc1a2905db743f10f7c6aa242c18caa80522"
+          "sha256": "e2cee339d5466d936f4a5915bd6adc1a2905db743f10f7c6aa242c18caa80522",
+          "width": 2225,
+          "height": 2048
         },
         {
           "path": "sahneler/kitaplik/bg_blur.webp",
@@ -16237,7 +16405,7 @@
       "id": 20,
       "mode": "lantern",
       "thumb": "sahneler/koi_kase/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -16338,7 +16506,9 @@
         {
           "path": "sahneler/koi_kase/scene_2048.webp",
           "size": 1412334,
-          "sha256": "e66e3833acb14edfc525662e38e9ce0efa744ad3efdb66d4cb309d1910f45409"
+          "sha256": "e66e3833acb14edfc525662e38e9ce0efa744ad3efdb66d4cb309d1910f45409",
+          "width": 2704,
+          "height": 2048
         },
         {
           "path": "sahneler/koi_kase/bg_blur.webp",
@@ -16529,7 +16699,7 @@
       "id": 21,
       "mode": "lantern",
       "thumb": "sahneler/newyork_diorama/thumb.webp",
-      "version": 6,
+      "version": 7,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -16630,7 +16800,9 @@
         {
           "path": "sahneler/newyork_diorama/scene_2048.webp",
           "size": 1011416,
-          "sha256": "d062478b8ce3ea3f7f1b1851b00d2fb02c7b0f996e2d64b88269f7bf5429aa61"
+          "sha256": "d062478b8ce3ea3f7f1b1851b00d2fb02c7b0f996e2d64b88269f7bf5429aa61",
+          "width": 2385,
+          "height": 2048
         },
         {
           "path": "sahneler/newyork_diorama/bg_blur.webp",
@@ -16870,7 +17042,7 @@
       "id": 22,
       "mode": "lantern",
       "thumb": "sahneler/atlas_sehir/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -16971,7 +17143,9 @@
         {
           "path": "sahneler/atlas_sehir/scene_2048.webp",
           "size": 1221122,
-          "sha256": "a6353035bf24a912f11371c2b717d79d120b0161783c3b0778e383da92d69bc5"
+          "sha256": "a6353035bf24a912f11371c2b717d79d120b0161783c3b0778e383da92d69bc5",
+          "width": 2480,
+          "height": 2048
         },
         {
           "path": "sahneler/atlas_sehir/bg_blur.webp",
@@ -17232,7 +17406,7 @@
       "id": 1,
       "mode": "oddone",
       "thumb": "sahneler/balikci_limani/thumb.webp",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "level": "levels/level_oddone_001.json",
       "size": 7504450,
@@ -17245,12 +17419,16 @@
         {
           "path": "sahneler/balikci_limani/scene.webp",
           "size": 4692830,
-          "sha256": "ff487d3ff0863c1a168be13e4152e6c3393bfc3339c00da2ce9b3920e2ab3738"
+          "sha256": "ff487d3ff0863c1a168be13e4152e6c3393bfc3339c00da2ce9b3920e2ab3738",
+          "width": 4096,
+          "height": 6144
         },
         {
           "path": "sahneler/balikci_limani/scene_2048.webp",
           "size": 1409458,
-          "sha256": "263b019fddb5a8b4f9e7d1a338ffcc120d2d2986c9e1d490d35a76e98c24ad71"
+          "sha256": "263b019fddb5a8b4f9e7d1a338ffcc120d2d2986c9e1d490d35a76e98c24ad71",
+          "width": 2048,
+          "height": 3072
         },
         {
           "path": "sahneler/balikci_limani/bg_blur.webp",
@@ -17366,7 +17544,7 @@
       "id": 2,
       "mode": "oddone",
       "thumb": "sahneler/fiyort/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -17427,7 +17605,9 @@
         {
           "path": "sahneler/fiyort/scene_2048.webp",
           "size": 1526986,
-          "sha256": "23b9966ef973e23411d7c8e142db90438a41c08ef722f5517842dd4647028470"
+          "sha256": "23b9966ef973e23411d7c8e142db90438a41c08ef722f5517842dd4647028470",
+          "width": 1365,
+          "height": 3521
         },
         {
           "path": "sahneler/fiyort/bg_blur.webp",
@@ -17562,7 +17742,7 @@
       "id": 3,
       "mode": "oddone",
       "thumb": "sahneler/yunan_ada/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -17663,7 +17843,9 @@
         {
           "path": "sahneler/yunan_ada/scene_2048.webp",
           "size": 1578876,
-          "sha256": "4558d13437bc5f56ae8d6f780ab093a7dc574259fd94e394cb864a03031c462e"
+          "sha256": "4558d13437bc5f56ae8d6f780ab093a7dc574259fd94e394cb864a03031c462e",
+          "width": 2571,
+          "height": 2048
         },
         {
           "path": "sahneler/yunan_ada/bg_blur.webp",
@@ -17805,7 +17987,7 @@
       "id": 4,
       "mode": "oddone",
       "thumb": "sahneler/vahsi_bati/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -17906,7 +18088,9 @@
         {
           "path": "sahneler/vahsi_bati/scene_2048.webp",
           "size": 1636760,
-          "sha256": "dbbef20f663f2e67ae8a252201401ff3d2c6640d8fef3ea7e5cdadfcf8629b43"
+          "sha256": "dbbef20f663f2e67ae8a252201401ff3d2c6640d8fef3ea7e5cdadfcf8629b43",
+          "width": 2571,
+          "height": 2048
         },
         {
           "path": "sahneler/vahsi_bati/bg_blur.webp",
@@ -18048,7 +18232,7 @@
       "id": 5,
       "mode": "oddone",
       "thumb": "sahneler/mercan_resif/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -18149,7 +18333,9 @@
         {
           "path": "sahneler/mercan_resif/scene_2048.webp",
           "size": 1483466,
-          "sha256": "877b8a7298afc98aade8c25f4e92f1933fa7c4640338a8cc7301527d1521e1ac"
+          "sha256": "877b8a7298afc98aade8c25f4e92f1933fa7c4640338a8cc7301527d1521e1ac",
+          "width": 2571,
+          "height": 2048
         },
         {
           "path": "sahneler/mercan_resif/bg_blur.webp",
@@ -18277,7 +18463,7 @@
       "id": 6,
       "mode": "oddone",
       "thumb": "sahneler/ay_kolonisi/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -18378,7 +18564,9 @@
         {
           "path": "sahneler/ay_kolonisi/scene_2048.webp",
           "size": 1273256,
-          "sha256": "bb527c4a2ac7238936e4a8fc68d4afc653a63957bcbe46a65741fd8d88eff7a4"
+          "sha256": "bb527c4a2ac7238936e4a8fc68d4afc653a63957bcbe46a65741fd8d88eff7a4",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/ay_kolonisi/bg_blur.webp",
@@ -18513,7 +18701,7 @@
       "id": 7,
       "mode": "oddone",
       "thumb": "sahneler/popup_kitap/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -18614,7 +18802,9 @@
         {
           "path": "sahneler/popup_kitap/scene_2048.webp",
           "size": 1317126,
-          "sha256": "413bf8311abecce90d27d7199ce885724d78eb5cac0366c4d8f33716919666b0"
+          "sha256": "413bf8311abecce90d27d7199ce885724d78eb5cac0366c4d8f33716919666b0",
+          "width": 2496,
+          "height": 2048
         },
         {
           "path": "sahneler/popup_kitap/bg_blur.webp",
@@ -18749,7 +18939,7 @@
       "id": 8,
       "mode": "oddone",
       "thumb": "sahneler/japon_koyu/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -18850,7 +19040,9 @@
         {
           "path": "sahneler/japon_koyu/scene_2048.webp",
           "size": 1421002,
-          "sha256": "a0b6dda7e271d6283fd891c33aa8c323a684f05c2af0263ae9cfa8f939970c03"
+          "sha256": "a0b6dda7e271d6283fd891c33aa8c323a684f05c2af0263ae9cfa8f939970c03",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/japon_koyu/bg_blur.webp",
@@ -19006,7 +19198,7 @@
       "id": 9,
       "mode": "oddone",
       "thumb": "sahneler/antik_roma/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -19107,7 +19299,9 @@
         {
           "path": "sahneler/antik_roma/scene_2048.webp",
           "size": 1627478,
-          "sha256": "07101f0336000755f920aebb36f4b9cb9cbadf4e2209efe7d6e02a9a42f04021"
+          "sha256": "07101f0336000755f920aebb36f4b9cb9cbadf4e2209efe7d6e02a9a42f04021",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/antik_roma/bg_blur.webp",
@@ -19256,7 +19450,7 @@
       "id": 10,
       "mode": "oddone",
       "thumb": "sahneler/agac_ev_koyu/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -19357,7 +19551,9 @@
         {
           "path": "sahneler/agac_ev_koyu/scene_2048.webp",
           "size": 1695718,
-          "sha256": "a36a0909de982c67e7fe50e5764c6c54ec164ebc0b9b0a1dc50ef53adc6b2ca1"
+          "sha256": "a36a0909de982c67e7fe50e5764c6c54ec164ebc0b9b0a1dc50ef53adc6b2ca1",
+          "width": 2517,
+          "height": 2048
         },
         {
           "path": "sahneler/agac_ev_koyu/bg_blur.webp",
@@ -19485,7 +19681,7 @@
       "id": 11,
       "mode": "oddone",
       "thumb": "sahneler/kum_saati/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -19586,7 +19782,9 @@
         {
           "path": "sahneler/kum_saati/scene_2048.webp",
           "size": 1185144,
-          "sha256": "551caf3e3211ce9598ff079b18ccd6d914db7baf76e98e1d102945afbcbc2fff"
+          "sha256": "551caf3e3211ce9598ff079b18ccd6d914db7baf76e98e1d102945afbcbc2fff",
+          "width": 2424,
+          "height": 2048
         },
         {
           "path": "sahneler/kum_saati/bg_blur.webp",
@@ -19721,7 +19919,7 @@
       "id": 12,
       "mode": "oddone",
       "thumb": "sahneler/teleskop/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -19822,7 +20020,9 @@
         {
           "path": "sahneler/teleskop/scene_2048.webp",
           "size": 1140732,
-          "sha256": "a21acd1609400eb4743c8b72c50d941b48c36eb45c5090b99c904561b5aab059"
+          "sha256": "a21acd1609400eb4743c8b72c50d941b48c36eb45c5090b99c904561b5aab059",
+          "width": 2392,
+          "height": 2048
         },
         {
           "path": "sahneler/teleskop/bg_blur.webp",
@@ -19971,7 +20171,7 @@
       "id": 13,
       "mode": "oddone",
       "thumb": "sahneler/kaplumbaga_ada/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -20072,7 +20272,9 @@
         {
           "path": "sahneler/kaplumbaga_ada/scene_2048.webp",
           "size": 1444202,
-          "sha256": "618a5ddeb234ef49b7eecaff3b412fe0a90c13167a02b7290c5a1e543d764b01"
+          "sha256": "618a5ddeb234ef49b7eecaff3b412fe0a90c13167a02b7290c5a1e543d764b01",
+          "width": 2544,
+          "height": 2048
         },
         {
           "path": "sahneler/kaplumbaga_ada/bg_blur.webp",
@@ -20221,7 +20423,7 @@
       "id": 14,
       "mode": "oddone",
       "thumb": "sahneler/kar_kuresi/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -20302,7 +20504,9 @@
         {
           "path": "sahneler/kar_kuresi/scene_2048.webp",
           "size": 1343474,
-          "sha256": "9b3d74ef215f25e3d290fb40b288dee77e151707567aa4c6d66bc1f92130c672"
+          "sha256": "9b3d74ef215f25e3d290fb40b288dee77e151707567aa4c6d66bc1f92130c672",
+          "width": 3072,
+          "height": 2048
         },
         {
           "path": "sahneler/kar_kuresi/bg_blur.webp",
@@ -20458,7 +20662,7 @@
       "id": 15,
       "mode": "oddone",
       "thumb": "sahneler/cep_saati_sehir/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -20559,7 +20763,9 @@
         {
           "path": "sahneler/cep_saati_sehir/scene_2048.webp",
           "size": 1666812,
-          "sha256": "65c92be8251a411ed4beeaa62af02837b41f3c91fca0fcab8f43a556e76a3cb7"
+          "sha256": "65c92be8251a411ed4beeaa62af02837b41f3c91fca0fcab8f43a556e76a3cb7",
+          "width": 2704,
+          "height": 2048
         },
         {
           "path": "sahneler/cep_saati_sehir/bg_blur.webp",
@@ -20694,7 +20900,7 @@
       "id": 16,
       "mode": "oddone",
       "thumb": "sahneler/buzkiran/thumb.webp",
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene"
@@ -20795,7 +21001,9 @@
         {
           "path": "sahneler/buzkiran/scene_2048.webp",
           "size": 1002020,
-          "sha256": "0d21dc22cf220f068e4c065cf0cb17ddb0ed43f4d5caa52bd51f4da14ffd0ba7"
+          "sha256": "0d21dc22cf220f068e4c065cf0cb17ddb0ed43f4d5caa52bd51f4da14ffd0ba7",
+          "width": 2388,
+          "height": 2048
         },
         {
           "path": "sahneler/buzkiran/bg_blur.webp",
