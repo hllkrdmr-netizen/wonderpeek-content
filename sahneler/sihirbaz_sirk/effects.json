@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "scene": "sihirbaz_sirk",
+  "effects": [
+    { "type": "rays", "note": "spotlight from the tent's crown onto the ring", "from": [0.48, 0.06], "angle": 100, "width": 0.18, "length": 0.45, "color": "#e6d2ff", "opacity": 0.1, "sway": 2, "period": 11 },
+    { "type": "glow", "note": "bulb string under the tent, left", "at": [0.36, 0.08], "radius": 0.018, "color": "#ffe2a8", "period": 1.6, "strength": 0.45 },
+    { "type": "glow", "note": "bulb string under the tent, right", "at": [0.64, 0.12], "radius": 0.018, "color": "#ffe2a8", "period": 1.4, "strength": 0.45, "phase": 0.5 },
+    { "type": "glow", "note": "gallery lamp, left", "at": [0.11, 0.25], "radius": 0.016, "color": "#ffe2a8", "period": 1.8, "strength": 0.45, "phase": 0.2 },
+    { "type": "glow", "note": "gallery lamp, right", "at": [0.89, 0.35], "radius": 0.016, "color": "#ffe2a8", "period": 1.7, "strength": 0.45, "phase": 0.7 },
+    { "type": "glow", "note": "the crystal ball on the table", "at": [0.79, 0.69], "radius": 0.03, "color": "#e9e0ff", "period": 2.4, "strength": 0.35 },
+    { "type": "dust", "note": "glitter in the spotlight over the ring", "rect": [0.38, 0.08, 0.22, 0.4], "density": 0.4, "color": "#f2e6ff" }
+  ]
+}

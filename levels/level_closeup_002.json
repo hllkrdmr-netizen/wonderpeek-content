@@ -1,0 +1,394 @@
+{
+  "levelId": 2,
+  "sceneId": "buyucu_odasi",
+  "scene": "sahneler/buyucu_odasi/scene.webp",
+  "depth": "sahneler/buyucu_odasi/depth.png",
+  "mode": "closeup",
+  "objectCount": 8,
+  "timePerObjectSec": 22,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "mum",
+      "sprite": "nesneler/buyucu_odasi/mum.png",
+      "x": 0.285,
+      "y": 0.1123,
+      "height": 0.0154,
+      "brightness": 0.939,
+      "tint": [
+        1.086,
+        0.986,
+        0.927
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/buyucu_odasi/look/mum.png",
+        "pad": [
+          0.0625,
+          0.0,
+          0.0,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "gumus_zil",
+      "sprite": "nesneler/buyucu_odasi/gumus_zil.png",
+      "x": 0.235,
+      "y": 0.2374,
+      "height": 0.0152,
+      "brightness": 0.926,
+      "tint": [
+        1.017,
+        1.012,
+        0.971
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/buyucu_odasi/look/gumus_zil.png",
+        "pad": [
+          0.1562,
+          0.0,
+          0.0,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "cep_aynasi",
+      "sprite": "nesneler/buyucu_odasi/cep_aynasi.png",
+      "x": 0.735,
+      "y": 0.4214,
+      "height": 0.0172,
+      "brightness": 1.02,
+      "tint": [
+        0.972,
+        1.042,
+        0.986
+      ],
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/buyucu_odasi/look/cep_aynasi.png",
+        "pad": [
+          0.0784,
+          0.0,
+          0.0,
+          0.1404
+        ]
+      }
+    },
+    {
+      "id": "altin_iksir",
+      "sprite": "nesneler/buyucu_odasi/altin_iksir.png",
+      "x": 0.205,
+      "y": 0.3617,
+      "height": 0.0166,
+      "brightness": 0.908,
+      "tint": [
+        1.067,
+        0.986,
+        0.947
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/buyucu_odasi/look/altin_iksir.png",
+        "pad": [
+          0.1842,
+          0.0,
+          0.0,
+          0.1273
+        ]
+      }
+    },
+    {
+      "id": "deri_kese",
+      "sprite": "nesneler/buyucu_odasi/deri_kese.png",
+      "x": 0.44,
+      "y": 0.4462,
+      "height": 0.0175,
+      "brightness": 0.955,
+      "tint": [
+        1.116,
+        0.962,
+        0.923
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/buyucu_odasi/look/deri_kese.png",
+        "pad": [
+          0.1695,
+          0.0,
+          0.0,
+          0.1379
+        ]
+      }
+    },
+    {
+      "id": "uc_sikke",
+      "sprite": "nesneler/buyucu_odasi/uc_sikke.png",
+      "x": 0.36,
+      "y": 0.3785,
+      "height": 0.013,
+      "brightness": 0.987,
+      "tint": [
+        1.058,
+        0.995,
+        0.947
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/buyucu_odasi/look/uc_sikke.png",
+        "pad": [
+          0.1552,
+          0.0,
+          0.0,
+          0.1395
+        ]
+      }
+    },
+    {
+      "id": "anahtar_kirmizi",
+      "sprite": "nesneler/buyucu_odasi/anahtar_kirmizi.png",
+      "x": 0.37,
+      "y": 0.6789,
+      "height": 0.0223,
+      "brightness": 0.953,
+      "tint": [
+        1.071,
+        0.985,
+        0.944
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/buyucu_odasi/look/anahtar_kirmizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0676,
+          0.1351
+        ]
+      }
+    },
+    {
+      "id": "altin_kozalak",
+      "sprite": "nesneler/buyucu_odasi/altin_kozalak.png",
+      "x": 0.7,
+      "y": 0.5666,
+      "height": 0.0167,
+      "brightness": 1.02,
+      "tint": [
+        1.089,
+        0.981,
+        0.93
+      ],
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/buyucu_odasi/look/altin_kozalak.png",
+        "pad": [
+          0.0577,
+          0.0,
+          0.0,
+          0.1607
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.13,
+    "y": 0.12,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4087,
+    3325
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/buyucu_odasi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/buyucu_odasi/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_0_1.webp",
+        "rect": [
+          0.249572,
+          0.0,
+          0.25104,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_0_2.webp",
+        "rect": [
+          0.499633,
+          0.0,
+          0.250795,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_0_3.webp",
+        "rect": [
+          0.749449,
+          0.0,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249323,
+          0.250551,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_1_1.webp",
+        "rect": [
+          0.249572,
+          0.249323,
+          0.25104,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_1_2.webp",
+        "rect": [
+          0.499633,
+          0.249323,
+          0.250795,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_1_3.webp",
+        "rect": [
+          0.749449,
+          0.249323,
+          0.250551,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499248,
+          0.250551,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_2_1.webp",
+        "rect": [
+          0.249572,
+          0.499248,
+          0.25104,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_2_2.webp",
+        "rect": [
+          0.499633,
+          0.499248,
+          0.250795,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_2_3.webp",
+        "rect": [
+          0.749449,
+          0.499248,
+          0.250551,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749474,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_3_1.webp",
+        "rect": [
+          0.249572,
+          0.749474,
+          0.25104,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_3_2.webp",
+        "rect": [
+          0.499633,
+          0.749474,
+          0.250795,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/buyucu_odasi/game/t_3_3.webp",
+        "rect": [
+          0.749449,
+          0.749474,
+          0.250551,
+          0.250526
+        ]
+      }
+    ]
+  },
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.5,
+      0.45
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}

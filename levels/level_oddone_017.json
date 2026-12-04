@@ -1,0 +1,370 @@
+{
+  "levelId": 17,
+  "sceneId": "balina_sehir",
+  "scene": "sahneler/balina_sehir/scene.webp",
+  "depth": "sahneler/balina_sehir/depth.png",
+  "mode": "oddone",
+  "objectCount": 8,
+  "timePerObjectSec": 30,
+  "silhouetteCount": 3,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "uydu_canagi",
+      "sprite": "nesneler/balina_sehir/uydu_canagi.png",
+      "x": 0.785,
+      "y": 0.1305,
+      "height": 0.015,
+      "brightness": 0.994,
+      "tint": [
+        0.999,
+        0.988,
+        1.013
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/balina_sehir/look/uydu_canagi.png",
+        "pad": [
+          0.122,
+          0.0,
+          0.0,
+          0.1739
+        ]
+      }
+    },
+    {
+      "id": "yangin_muslugu",
+      "sprite": "nesneler/balina_sehir/yangin_muslugu.png",
+      "x": 0.585,
+      "y": 0.2725,
+      "height": 0.015,
+      "brightness": 0.896,
+      "tint": [
+        1.043,
+        0.989,
+        0.967
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/balina_sehir/look/yangin_muslugu.png",
+        "pad": [
+          0.0714,
+          0.0,
+          0.0357,
+          0.1739
+        ]
+      }
+    },
+    {
+      "id": "ofis_koltugu",
+      "sprite": "nesneler/balina_sehir/ofis_koltugu.png",
+      "x": 0.395,
+      "y": 0.5595,
+      "height": 0.035,
+      "brightness": 0.852,
+      "tint": [
+        1.037,
+        0.985,
+        0.978
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/balina_sehir/look/ofis_koltugu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1507,
+          0.1284
+        ]
+      }
+    },
+    {
+      "id": "mikrodalga",
+      "sprite": "nesneler/balina_sehir/mikrodalga.png",
+      "x": 0.64,
+      "y": 0.5325,
+      "height": 0.015,
+      "brightness": 0.936,
+      "tint": [
+        1.025,
+        0.99,
+        0.985
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/balina_sehir/look/mikrodalga.png",
+        "pad": [
+          0.1176,
+          0.0,
+          0.0,
+          0.1304
+        ]
+      }
+    },
+    {
+      "id": "scooter",
+      "sprite": "nesneler/balina_sehir/scooter.png",
+      "x": 0.585,
+      "y": 0.6075,
+      "height": 0.045,
+      "brightness": 0.861,
+      "tint": [
+        1.064,
+        0.992,
+        0.944
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/balina_sehir/look/scooter.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1214
+        ]
+      }
+    },
+    {
+      "id": "bahce_sandalyesi",
+      "sprite": "nesneler/balina_sehir/bahce_sandalyesi.png",
+      "x": 0.8,
+      "y": 0.613,
+      "height": 0.034,
+      "brightness": 0.895,
+      "tint": [
+        1.06,
+        0.991,
+        0.949
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/balina_sehir/look/bahce_sandalyesi.png",
+        "pad": [
+          0.2099,
+          0.0,
+          0.0,
+          0.1333
+        ]
+      }
+    },
+    {
+      "id": "trafik_lambasi",
+      "sprite": "nesneler/balina_sehir/trafik_lambasi.png",
+      "x": 0.33,
+      "y": 0.635,
+      "height": 0.09,
+      "brightness": 0.917,
+      "tint": [
+        1.025,
+        0.986,
+        0.989
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/balina_sehir/look/trafik_lambasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2302,
+          0.1219
+        ]
+      }
+    },
+    {
+      "id": "laptop",
+      "sprite": "nesneler/balina_sehir/laptop.png",
+      "x": 0.12,
+      "y": 0.736,
+      "height": 0.018,
+      "brightness": 0.863,
+      "tint": [
+        1.075,
+        0.987,
+        0.938
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/balina_sehir/look/laptop.png",
+        "pad": [
+          0.1143,
+          0.0,
+          0.0,
+          0.1607
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.5,
+    "y": 0.24,
+    "height": 0.012
+  },
+  "sceneSize": [
+    4093,
+    3100
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/balina_sehir/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/balina_sehir/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250428,
+          0.250645
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_0_1.webp",
+        "rect": [
+          0.24945,
+          0.0,
+          0.250916,
+          0.250645
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_0_2.webp",
+        "rect": [
+          0.499389,
+          0.0,
+          0.251161,
+          0.250645
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_0_3.webp",
+        "rect": [
+          0.749572,
+          0.0,
+          0.250428,
+          0.250645
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249355,
+          0.250428,
+          0.25129
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_1_1.webp",
+        "rect": [
+          0.24945,
+          0.249355,
+          0.250916,
+          0.25129
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_1_2.webp",
+        "rect": [
+          0.499389,
+          0.249355,
+          0.251161,
+          0.25129
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_1_3.webp",
+        "rect": [
+          0.749572,
+          0.249355,
+          0.250428,
+          0.25129
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499355,
+          0.250428,
+          0.25129
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_2_1.webp",
+        "rect": [
+          0.24945,
+          0.499355,
+          0.250916,
+          0.25129
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_2_2.webp",
+        "rect": [
+          0.499389,
+          0.499355,
+          0.251161,
+          0.25129
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_2_3.webp",
+        "rect": [
+          0.749572,
+          0.499355,
+          0.250428,
+          0.25129
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749355,
+          0.250428,
+          0.250645
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_3_1.webp",
+        "rect": [
+          0.24945,
+          0.749355,
+          0.250916,
+          0.250645
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_3_2.webp",
+        "rect": [
+          0.499389,
+          0.749355,
+          0.251161,
+          0.250645
+        ]
+      },
+      {
+        "path": "sahneler/balina_sehir/game/t_3_3.webp",
+        "rect": [
+          0.749572,
+          0.749355,
+          0.250428,
+          0.250645
+        ]
+      }
+    ]
+  }
+}

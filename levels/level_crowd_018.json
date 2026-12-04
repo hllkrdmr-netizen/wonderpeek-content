@@ -1,0 +1,534 @@
+{
+  "levelId": 18,
+  "sceneId": "sihirbaz_sirk",
+  "scene": "sahneler/sihirbaz_sirk/scene.webp",
+  "depth": "sahneler/sihirbaz_sirk/depth.png",
+  "mode": "crowd",
+  "objectCount": 12,
+  "timePerObjectSec": 24,
+  "silhouetteCount": 3,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "akrobat",
+      "sprite": "nesneler/sihirbaz_sirk/akrobat.png",
+      "x": 0.55,
+      "y": 0.1705,
+      "height": 0.095,
+      "brightness": 0.895,
+      "tint": [
+        1.12,
+        0.906,
+        0.944
+      ],
+      "shadow": 0.32,
+      "trayCrop": [
+        0.0523,
+        0.0,
+        0.8895,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/akrobat.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2102,
+          0.1194
+        ]
+      }
+    },
+    {
+      "id": "durbunlu_hanim",
+      "sprite": "nesneler/sihirbaz_sirk/durbunlu_hanim.png",
+      "x": 0.255,
+      "y": 0.235,
+      "height": 0.08,
+      "brightness": 0.896,
+      "tint": [
+        1.12,
+        0.935,
+        0.944
+      ],
+      "shadow": 0.32,
+      "trayCrop": [
+        0.0,
+        0.0,
+        1.0,
+        0.4051
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/durbunlu_hanim.png",
+        "pad": [
+          0.2453,
+          0.0,
+          0.0377,
+          0.1226
+        ]
+      }
+    },
+    {
+      "id": "alkislayan_dede",
+      "sprite": "nesneler/sihirbaz_sirk/alkislayan_dede.png",
+      "x": 0.61,
+      "y": 0.26,
+      "height": 0.05,
+      "brightness": 0.888,
+      "tint": [
+        1.12,
+        0.92,
+        0.956
+      ],
+      "shadow": 0.31,
+      "trayCrop": [
+        0.0,
+        0.0,
+        1.0,
+        0.3578
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/alkislayan_dede.png",
+        "pad": [
+          0.1207,
+          0.0,
+          0.2241,
+          0.1227
+        ]
+      }
+    },
+    {
+      "id": "pamuk_sekerli_cocuk",
+      "sprite": "nesneler/sihirbaz_sirk/pamuk_sekerli_cocuk.png",
+      "x": 0.135,
+      "y": 0.5075,
+      "height": 0.085,
+      "brightness": 0.997,
+      "tint": [
+        1.087,
+        0.972,
+        0.941
+      ],
+      "shadow": 0.37,
+      "trayCrop": [
+        0.0,
+        0.0,
+        1.0,
+        0.3323
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/pamuk_sekerli_cocuk.png",
+        "pad": [
+          0.1196,
+          0.0,
+          0.0217,
+          0.1191
+        ]
+      }
+    },
+    {
+      "id": "patlamisci",
+      "sprite": "nesneler/sihirbaz_sirk/patlamisci.png",
+      "x": 0.197,
+      "y": 0.5,
+      "height": 0.1,
+      "brightness": 1.011,
+      "tint": [
+        1.099,
+        0.972,
+        0.93
+      ],
+      "shadow": 0.38,
+      "trayCrop": [
+        0.0,
+        0.0,
+        0.9226,
+        0.448
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/patlamisci.png",
+        "pad": [
+          0.2848,
+          0.0,
+          0.0,
+          0.1227
+        ]
+      }
+    },
+    {
+      "id": "aslan_terbiyecisi",
+      "sprite": "nesneler/sihirbaz_sirk/aslan_terbiyecisi.png",
+      "x": 0.457,
+      "y": 0.5125,
+      "height": 0.115,
+      "brightness": 1.02,
+      "tint": [
+        1.086,
+        0.969,
+        0.945
+      ],
+      "shadow": 0.4,
+      "trayCrop": [
+        0.0853,
+        0.0,
+        0.7441,
+        0.4473
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/aslan_terbiyecisi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2,
+          0.1253
+        ]
+      }
+    },
+    {
+      "id": "ayakli_adam",
+      "sprite": "nesneler/sihirbaz_sirk/ayakli_adam.png",
+      "x": 0.585,
+      "y": 0.52,
+      "height": 0.14,
+      "brightness": 1.014,
+      "tint": [
+        1.088,
+        0.969,
+        0.942
+      ],
+      "shadow": 0.39,
+      "trayCrop": [
+        0.1127,
+        0.0,
+        0.7696,
+        0.4486
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/ayakli_adam.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2406,
+          0.1228
+        ]
+      }
+    },
+    {
+      "id": "balonlu_kiz",
+      "sprite": "nesneler/sihirbaz_sirk/balonlu_kiz.png",
+      "x": 0.7,
+      "y": 0.52,
+      "height": 0.07,
+      "brightness": 1.02,
+      "tint": [
+        1.091,
+        0.97,
+        0.939
+      ],
+      "shadow": 0.41,
+      "trayCrop": [
+        0.0,
+        0.0,
+        1.0,
+        0.4318
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/balonlu_kiz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.3131,
+          0.1272
+        ]
+      }
+    },
+    {
+      "id": "sahne_iscisi",
+      "sprite": "nesneler/sihirbaz_sirk/sahne_iscisi.png",
+      "x": 0.862,
+      "y": 0.54,
+      "height": 0.11,
+      "brightness": 0.922,
+      "tint": [
+        1.1,
+        0.953,
+        0.947
+      ],
+      "shadow": 0.33,
+      "trayCrop": [
+        0.037,
+        0.0,
+        0.836,
+        0.4489
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/sahne_iscisi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2694,
+          0.1226
+        ]
+      }
+    },
+    {
+      "id": "anonsci",
+      "sprite": "nesneler/sihirbaz_sirk/anonsci.png",
+      "x": 0.06,
+      "y": 0.5925,
+      "height": 0.125,
+      "brightness": 0.867,
+      "tint": [
+        1.09,
+        0.936,
+        0.974
+      ],
+      "shadow": 0.3,
+      "trayCrop": [
+        0.2414,
+        0.0,
+        0.6724,
+        0.4483
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/anonsci.png",
+        "pad": [
+          0.1287,
+          0.0,
+          0.0,
+          0.1201
+        ]
+      }
+    },
+    {
+      "id": "cicekli_palyaco",
+      "sprite": "nesneler/sihirbaz_sirk/cicekli_palyaco.png",
+      "x": 0.78,
+      "y": 0.6175,
+      "height": 0.125,
+      "brightness": 0.971,
+      "tint": [
+        1.102,
+        0.955,
+        0.943
+      ],
+      "shadow": 0.36,
+      "trayCrop": [
+        0.2115,
+        0.0,
+        0.5885,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/cicekli_palyaco.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1827,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "tuylu_yelpazeli",
+      "sprite": "nesneler/sihirbaz_sirk/tuylu_yelpazeli.png",
+      "x": 0.27,
+      "y": 0.6125,
+      "height": 0.125,
+      "brightness": 0.988,
+      "tint": [
+        1.104,
+        0.956,
+        0.94
+      ],
+      "shadow": 0.37,
+      "trayCrop": [
+        0.1014,
+        0.0,
+        0.7373,
+        0.4482
+      ],
+      "look": {
+        "sprite": "nesneler/sihirbaz_sirk/look/tuylu_yelpazeli.png",
+        "pad": [
+          0.2177,
+          0.0,
+          0.0,
+          0.1397
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.3,
+    "y": 0.12,
+    "height": 0.015
+  },
+  "sceneSize": [
+    4092,
+    3260
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/sihirbaz_sirk/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250489,
+          0.250613
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_0_1.webp",
+        "rect": [
+          0.249511,
+          0.0,
+          0.250978,
+          0.250613
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250978,
+          0.250613
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_0_3.webp",
+        "rect": [
+          0.749511,
+          0.0,
+          0.250489,
+          0.250613
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249387,
+          0.250489,
+          0.251227
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_1_1.webp",
+        "rect": [
+          0.249511,
+          0.249387,
+          0.250978,
+          0.251227
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249387,
+          0.250978,
+          0.251227
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_1_3.webp",
+        "rect": [
+          0.749511,
+          0.249387,
+          0.250489,
+          0.251227
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499387,
+          0.250489,
+          0.251227
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_2_1.webp",
+        "rect": [
+          0.249511,
+          0.499387,
+          0.250978,
+          0.251227
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499387,
+          0.250978,
+          0.251227
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_2_3.webp",
+        "rect": [
+          0.749511,
+          0.499387,
+          0.250489,
+          0.251227
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749387,
+          0.250489,
+          0.250613
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_3_1.webp",
+        "rect": [
+          0.249511,
+          0.749387,
+          0.250978,
+          0.250613
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749387,
+          0.250978,
+          0.250613
+        ]
+      },
+      {
+        "path": "sahneler/sihirbaz_sirk/game/t_3_3.webp",
+        "rect": [
+          0.749511,
+          0.749387,
+          0.250489,
+          0.250613
+        ]
+      }
+    ]
+  }
+}
