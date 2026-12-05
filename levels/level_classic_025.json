@@ -14,301 +14,301 @@
   "loseEnabled": true,
   "objects": [
     {
-      "id": "kask",
-      "sprite": "nesneler/terraryum/kask.png",
-      "x": 0.419,
-      "y": 0.2385,
-      "height": 0.013,
-      "brightness": 1.02,
+      "id": "ananas",
+      "sprite": "nesneler/terraryum/ananas.png",
+      "x": 0.88,
+      "y": 0.249,
+      "height": 0.012,
+      "brightness": 0.872,
       "tint": [
-        0.988,
-        1.01,
-        1.002
+        1.017,
+        1.007,
+        0.976
       ],
-      "shadow": 0.41,
+      "shadow": 0.3,
       "look": {
-        "sprite": "nesneler/terraryum/look/kask.png",
+        "sprite": "nesneler/terraryum/look/ananas.png",
         "pad": [
           0.0,
           0.0,
-          0.1404,
-          0.1429
+          0.2308,
+          0.1579
         ]
       }
     },
     {
-      "id": "halat",
-      "sprite": "nesneler/terraryum/halat.png",
-      "x": 0.829,
-      "y": 0.2514,
-      "height": 0.0131,
-      "brightness": 1.017,
+      "id": "mikroskop",
+      "sprite": "nesneler/terraryum/mikroskop.png",
+      "x": 0.49,
+      "y": 0.327,
+      "height": 0.012,
+      "brightness": 0.92,
       "tint": [
-        0.991,
-        1.008,
-        1.001
-      ],
-      "shadow": 0.39,
-      "look": {
-        "sprite": "nesneler/terraryum/look/halat.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.119
-        ]
-      }
-    },
-    {
-      "id": "sirt_cantasi",
-      "sprite": "nesneler/terraryum/sirt_cantasi.png",
-      "x": 0.675,
-      "y": 0.3687,
-      "height": 0.0145,
-      "brightness": 1.02,
-      "tint": [
-        0.99,
-        1.009,
-        1.001
-      ],
-      "shadow": 0.42,
-      "look": {
-        "sprite": "nesneler/terraryum/look/sirt_cantasi.png",
-        "pad": [
-          0.0227,
-          0.0,
-          0.0227,
-          0.1739
-        ]
-      }
-    },
-    {
-      "id": "numune_kavanozu",
-      "sprite": "nesneler/terraryum/numune_kavanozu.png",
-      "x": 0.57,
-      "y": 0.1998,
-      "height": 0.0104,
-      "brightness": 1.02,
-      "tint": [
-        0.985,
-        1.008,
-        1.007
-      ],
-      "shadow": 0.39,
-      "look": {
-        "sprite": "nesneler/terraryum/look/numune_kavanozu.png",
-        "pad": [
-          0.2,
-          0.0,
-          0.0,
-          0.1515
-        ]
-      }
-    },
-    {
-      "id": "mavi_kelebek",
-      "sprite": "nesneler/terraryum/mavi_kelebek.png",
-      "x": 0.474,
-      "y": 0.5169,
-      "height": 0.0163,
-      "brightness": 0.923,
-      "tint": [
-        0.989,
-        1.027,
-        0.985
+        0.998,
+        1.023,
+        0.979
       ],
       "shadow": 0.33,
       "look": {
-        "sprite": "nesneler/terraryum/look/mavi_kelebek.png",
+        "sprite": "nesneler/terraryum/look/mikroskop.png",
         "pad": [
           0.0,
           0.0,
-          0.0959,
-          0.1538
+          0.1304,
+          0.1579
         ]
       }
     },
     {
-      "id": "caydanlik",
-      "sprite": "nesneler/terraryum/caydanlik.png",
+      "id": "matara",
+      "sprite": "nesneler/terraryum/matara.png",
       "x": 0.3,
-      "y": 0.5162,
-      "height": 0.0135,
-      "brightness": 0.981,
+      "y": 0.514,
+      "height": 0.012,
+      "brightness": 0.982,
       "tint": [
-        0.989,
+        0.99,
         1.009,
         1.002
       ],
       "shadow": 0.36,
       "look": {
-        "sprite": "nesneler/terraryum/look/caydanlik.png",
+        "sprite": "nesneler/terraryum/look/matara.png",
         "pad": [
-          0.0244,
+          0.0286,
           0.0,
           0.0,
-          0.1628
+          0.1579
         ]
       }
     },
     {
-      "id": "kaplumbaga",
-      "sprite": "nesneler/terraryum/kaplumbaga.png",
-      "x": 0.73,
-      "y": 0.835,
+      "id": "saha_radyosu",
+      "sprite": "nesneler/terraryum/saha_radyosu.png",
+      "x": 0.68,
+      "y": 0.825,
       "height": 0.02,
-      "brightness": 0.919,
+      "brightness": 0.94,
       "tint": [
-        1.013,
-        1.022,
-        0.965
+        1.014,
+        1.019,
+        0.967
       ],
-      "shadow": 0.33,
+      "shadow": 0.34,
       "look": {
-        "sprite": "nesneler/terraryum/look/kaplumbaga.png",
+        "sprite": "nesneler/terraryum/look/saha_radyosu.png",
         "pad": [
           0.0,
           0.0,
           0.0,
+          0.1719
+        ]
+      }
+    },
+    {
+      "id": "arazi_durbunu",
+      "sprite": "nesneler/terraryum/arazi_durbunu.png",
+      "x": 0.1,
+      "y": 0.553,
+      "height": 0.014,
+      "brightness": 0.829,
+      "tint": [
+        1.006,
+        1.027,
+        0.967
+      ],
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/terraryum/look/arazi_durbunu.png",
+        "pad": [
+          0.1633,
+          0.0,
+          0.0,
+          0.1333
+        ]
+      }
+    },
+    {
+      "id": "muz",
+      "sprite": "nesneler/terraryum/muz.png",
+      "x": 0.2,
+      "y": 0.567,
+      "height": 0.016,
+      "brightness": 0.872,
+      "tint": [
+        1.022,
+        1.035,
+        0.943
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/terraryum/look/muz.png",
+        "pad": [
+          0.1186,
+          0.0,
+          0.0,
+          0.1373
+        ]
+      }
+    },
+    {
+      "id": "emaye_kupa",
+      "sprite": "nesneler/terraryum/emaye_kupa.png",
+      "x": 0.33,
+      "y": 0.8035,
+      "height": 0.013,
+      "brightness": 0.91,
+      "tint": [
+        1.011,
+        1.012,
+        0.977
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/terraryum/look/emaye_kupa.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1667
+        ]
+      }
+    },
+    {
+      "id": "kutu_fotograf_makinesi",
+      "sprite": "nesneler/terraryum/kutu_fotograf_makinesi.png",
+      "x": 0.15,
+      "y": 0.784,
+      "height": 0.022,
+      "brightness": 0.889,
+      "tint": [
+        1.02,
+        1.008,
+        0.972
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/terraryum/look/kutu_fotograf_makinesi.png",
+        "pad": [
+          0.0455,
+          0.0,
+          0.0,
+          0.1571
+        ]
+      }
+    },
+    {
+      "id": "yuruyus_botu",
+      "sprite": "nesneler/terraryum/yuruyus_botu.png",
+      "x": 0.44,
+      "y": 0.845,
+      "height": 0.02,
+      "brightness": 0.832,
+      "tint": [
+        1.025,
+        1.038,
+        0.936
+      ],
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/terraryum/look/yuruyus_botu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0411,
           0.1562
         ]
       }
     },
     {
-      "id": "kelebek_agi",
-      "sprite": "nesneler/terraryum/kelebek_agi.png",
-      "x": 0.1,
-      "y": 0.5489,
-      "height": 0.0222,
-      "brightness": 0.827,
+      "id": "uyku_rulosu",
+      "sprite": "nesneler/terraryum/uyku_rulosu.png",
+      "x": 0.3,
+      "y": 0.592,
+      "height": 0.016,
+      "brightness": 0.977,
       "tint": [
-        1.009,
-        1.028,
-        0.963
+        0.99,
+        1.011,
+        0.999
       ],
-      "shadow": 0.28,
+      "shadow": 0.36,
       "look": {
-        "sprite": "nesneler/terraryum/look/kelebek_agi.png",
+        "sprite": "nesneler/terraryum/look/uyku_rulosu.png",
         "pad": [
-          0.1833,
+          0.029,
           0.0,
           0.0,
-          0.1408
+          0.1569
         ]
       }
     },
     {
-      "id": "orkide",
-      "sprite": "nesneler/terraryum/orkide.png",
-      "x": 0.424,
-      "y": 0.5467,
-      "height": 0.0166,
-      "brightness": 0.893,
+      "id": "ilac_pompasi",
+      "sprite": "nesneler/terraryum/ilac_pompasi.png",
+      "x": 0.92,
+      "y": 0.81,
+      "height": 0.02,
+      "brightness": 0.898,
       "tint": [
-        0.99,
+        1.004,
+        1.026,
+        0.969
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/terraryum/look/ilac_pompasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0976,
+          0.1562
+        ]
+      }
+    },
+    {
+      "id": "cicek_presi",
+      "sprite": "nesneler/terraryum/cicek_presi.png",
+      "x": 0.275,
+      "y": 0.813,
+      "height": 0.014,
+      "brightness": 0.885,
+      "tint": [
         1.024,
-        0.987
+        1.016,
+        0.96
       ],
       "shadow": 0.31,
       "look": {
-        "sprite": "nesneler/terraryum/look/orkide.png",
+        "sprite": "nesneler/terraryum/look/cicek_presi.png",
         "pad": [
           0.0,
           0.0,
-          0.1569,
-          0.1509
+          0.0,
+          0.1556
         ]
       }
     },
     {
-      "id": "kano",
-      "sprite": "nesneler/terraryum/kano.png",
-      "x": 0.639,
-      "y": 0.8333,
-      "height": 0.0335,
-      "brightness": 0.961,
+      "id": "bahce_malasi",
+      "sprite": "nesneler/terraryum/bahce_malasi.png",
+      "x": 0.505,
+      "y": 0.845,
+      "height": 0.02,
+      "brightness": 0.78,
       "tint": [
-        0.999,
-        1.02,
-        0.982
+        1.014,
+        1.035,
+        0.95
       ],
-      "shadow": 0.35,
+      "shadow": 0.25,
       "look": {
-        "sprite": "nesneler/terraryum/look/kano.png",
+        "sprite": "nesneler/terraryum/look/bahce_malasi.png",
         "pad": [
-          0.0407,
+          0.0323,
           0.0,
           0.0,
-          0.1589
-        ]
-      }
-    },
-    {
-      "id": "teleskop",
-      "sprite": "nesneler/terraryum/teleskop.png",
-      "x": 0.5,
-      "y": 0.8217,
-      "height": 0.0265,
-      "brightness": 0.804,
-      "tint": [
-        1.015,
-        1.033,
-        0.952
-      ],
-      "shadow": 0.27,
-      "look": {
-        "sprite": "nesneler/terraryum/look/teleskop.png",
-        "pad": [
-          0.0548,
-          0.0,
-          0.0,
-          0.1529
-        ]
-      }
-    },
-    {
-      "id": "defter",
-      "sprite": "nesneler/terraryum/defter.png",
-      "x": 0.1,
-      "y": 0.7803,
-      "height": 0.0194,
-      "brightness": 0.989,
-      "tint": [
-        1.021,
-        1.01,
-        0.969
-      ],
-      "shadow": 0.37,
-      "look": {
-        "sprite": "nesneler/terraryum/look/defter.png",
-        "pad": [
-          0.0125,
-          0.0,
-          0.0,
-          0.1613
-        ]
-      }
-    },
-    {
-      "id": "hamak",
-      "sprite": "nesneler/terraryum/hamak.png",
-      "x": 0.234,
-      "y": 0.8019,
-      "height": 0.0262,
-      "brightness": 0.93,
-      "tint": [
-        1.022,
-        1.011,
-        0.967
-      ],
-      "shadow": 0.33,
-      "look": {
-        "sprite": "nesneler/terraryum/look/hamak.png",
-        "pad": [
-          0.0471,
-          0.0,
-          0.0,
-          0.1548
+          0.1562
         ]
       }
     }

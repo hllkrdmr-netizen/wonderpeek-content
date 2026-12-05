@@ -14,232 +14,232 @@
   "loseEnabled": true,
   "objects": [
     {
-      "id": "demlik",
-      "sprite": "nesneler/koi_kase/demlik.png",
-      "x": 0.92,
-      "y": 0.3015,
-      "height": 0.0271,
-      "brightness": 0.956,
+      "id": "sulama_kabi",
+      "sprite": "nesneler/koi_kase/sulama_kabi.png",
+      "x": 0.7,
+      "y": 0.28,
+      "height": 0.02,
+      "brightness": 0.93,
       "tint": [
-        1.087,
-        0.992,
-        0.921
+        1.056,
+        1.036,
+        0.908
       ],
-      "shadow": 0.35,
+      "shadow": 0.33,
       "look": {
-        "sprite": "nesneler/koi_kase/look/demlik.png",
+        "sprite": "nesneler/koi_kase/look/sulama_kabi.png",
         "pad": [
           0.0,
           0.0,
-          0.0122,
-          0.1667
+          0.0,
+          0.129
         ]
       }
     },
     {
-      "id": "yelpaze",
-      "sprite": "nesneler/koi_kase/yelpaze.png",
-      "x": 0.705,
-      "y": 0.2374,
-      "height": 0.0252,
-      "brightness": 0.899,
+      "id": "saman_supurge",
+      "sprite": "nesneler/koi_kase/saman_supurge.png",
+      "x": 0.8,
+      "y": 0.29,
+      "height": 0.05,
+      "brightness": 0.954,
       "tint": [
-        1.06,
-        1.02,
-        0.92
+        1.074,
+        1.007,
+        0.919
       ],
-      "shadow": 0.32,
+      "shadow": 0.35,
       "look": {
-        "sprite": "nesneler/koi_kase/look/yelpaze.png",
+        "sprite": "nesneler/koi_kase/look/saman_supurge.png",
         "pad": [
-          0.0331,
+          0.0203,
           0.0,
+          0.0068,
+          0.1226
+        ]
+      }
+    },
+    {
+      "id": "kokeshi",
+      "sprite": "nesneler/koi_kase/kokeshi.png",
+      "x": 0.415,
+      "y": 0.3855,
+      "height": 0.025,
+      "brightness": 0.89,
+      "tint": [
+        1.12,
+        0.932,
+        0.926
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/kokeshi.png",
+        "pad": [
+          0.05,
           0.0,
+          0.125,
           0.1282
         ]
       }
     },
     {
-      "id": "kurbaga",
-      "sprite": "nesneler/koi_kase/kurbaga.png",
-      "x": 0.63,
-      "y": 0.4838,
-      "height": 0.0324,
-      "brightness": 0.942,
+      "id": "tas_su_teknesi",
+      "sprite": "nesneler/koi_kase/tas_su_teknesi.png",
+      "x": 0.56,
+      "y": 0.487,
+      "height": 0.036,
+      "brightness": 0.83,
       "tint": [
-        1.063,
-        1.008,
-        0.929
+        1.088,
+        1.007,
+        0.905
       ],
-      "shadow": 0.34,
+      "shadow": 0.29,
       "look": {
-        "sprite": "nesneler/koi_kase/look/kurbaga.png",
+        "sprite": "nesneler/koi_kase/look/tas_su_teknesi.png",
         "pad": [
-          0.1571,
+          0.1852,
           0.0,
           0.0,
-          0.13
+          0.125
         ]
       }
     },
     {
-      "id": "koi",
-      "sprite": "nesneler/koi_kase/koi.png",
-      "x": 0.82,
-      "y": 0.5991,
-      "height": 0.0418,
-      "brightness": 0.948,
+      "id": "bambu_kepce",
+      "sprite": "nesneler/koi_kase/bambu_kepce.png",
+      "x": 0.655,
+      "y": 0.452,
+      "height": 0.028,
+      "brightness": 0.976,
       "tint": [
-        1.064,
-        1.005,
-        0.931
+        1.084,
+        0.999,
+        0.917
       ],
-      "shadow": 0.34,
+      "shadow": 0.36,
       "look": {
-        "sprite": "nesneler/koi_kase/look/koi.png",
+        "sprite": "nesneler/koi_kase/look/bambu_kepce.png",
         "pad": [
+          0.1683,
           0.0,
           0.0,
-          0.1844,
-          0.1231
+          0.1379
         ]
       }
     },
     {
-      "id": "ates_bocegi_kavanoz",
-      "sprite": "nesneler/koi_kase/ates_bocegi_kavanoz.png",
-      "x": 0.18,
-      "y": 0.5331,
-      "height": 0.0338,
-      "brightness": 0.863,
+      "id": "tahta_tabure",
+      "sprite": "nesneler/koi_kase/tahta_tabure.png",
+      "x": 0.95,
+      "y": 0.495,
+      "height": 0.06,
+      "brightness": 0.975,
+      "tint": [
+        1.085,
+        1.001,
+        0.914
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/tahta_tabure.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1229,
+          0.1237
+        ]
+      }
+    },
+    {
+      "id": "cay_kutusu",
+      "sprite": "nesneler/koi_kase/cay_kutusu.png",
+      "x": 0.14,
+      "y": 0.5055,
+      "height": 0.045,
+      "brightness": 0.881,
       "tint": [
         1.12,
-        1.021,
+        1.011,
         0.85
       ],
-      "shadow": 0.3,
+      "shadow": 0.31,
       "look": {
-        "sprite": "nesneler/koi_kase/look/ates_bocegi_kavanoz.png",
+        "sprite": "nesneler/koi_kase/look/cay_kutusu.png",
         "pad": [
           0.0,
           0.0,
-          0.1358,
+          0.1488,
           0.1429
         ]
       }
     },
     {
-      "id": "olta",
-      "sprite": "nesneler/koi_kase/olta.png",
-      "x": 0.1,
-      "y": 0.5323,
-      "height": 0.0453,
-      "brightness": 0.91,
+      "id": "bento_kutusu",
+      "sprite": "nesneler/koi_kase/bento_kutusu.png",
+      "x": 0.18,
+      "y": 0.59,
+      "height": 0.03,
+      "brightness": 0.881,
       "tint": [
-        1.12,
-        1.001,
-        0.865
-      ],
-      "shadow": 0.32,
-      "look": {
-        "sprite": "nesneler/koi_kase/look/olta.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.1056,
-          0.15
-        ]
-      }
-    },
-    {
-      "id": "ruzgar_cani",
-      "sprite": "nesneler/koi_kase/ruzgar_cani.png",
-      "x": 0.953,
-      "y": 0.4532,
-      "height": 0.0315,
-      "brightness": 0.93,
-      "tint": [
-        1.073,
-        0.994,
-        0.933
-      ],
-      "shadow": 0.33,
-      "look": {
-        "sprite": "nesneler/koi_kase/look/ruzgar_cani.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.2167,
-          0.1224
-        ]
-      }
-    },
-    {
-      "id": "kayik",
-      "sprite": "nesneler/koi_kase/kayik.png",
-      "x": 0.441,
-      "y": 0.4296,
-      "height": 0.0308,
-      "brightness": 0.856,
-      "tint": [
-        1.015,
-        0.978,
-        1.007
-      ],
-      "shadow": 0.3,
-      "look": {
-        "sprite": "nesneler/koi_kase/look/kayik.png",
-        "pad": [
-          0.0726,
-          0.0,
-          0.0,
-          0.1158
-        ]
-      }
-    },
-    {
-      "id": "nilufer",
-      "sprite": "nesneler/koi_kase/nilufer.png",
-      "x": 0.56,
-      "y": 0.6021,
-      "height": 0.0359,
-      "brightness": 0.919,
-      "tint": [
-        1.022,
-        0.995,
-        0.982
-      ],
-      "shadow": 0.33,
-      "look": {
-        "sprite": "nesneler/koi_kase/look/nilufer.png",
-        "pad": [
-          0.1133,
-          0.0,
-          0.0,
-          0.1261
-        ]
-      }
-    },
-    {
-      "id": "tas_fener",
-      "sprite": "nesneler/koi_kase/tas_fener.png",
-      "x": 0.17,
-      "y": 0.6169,
-      "height": 0.0363,
-      "brightness": 0.89,
-      "tint": [
-        1.091,
-        1.001,
-        0.908
+        1.099,
+        1.01,
+        0.891
       ],
       "shadow": 0.31,
       "look": {
-        "sprite": "nesneler/koi_kase/look/tas_fener.png",
+        "sprite": "nesneler/koi_kase/look/bento_kutusu.png",
         "pad": [
           0.0,
           0.0,
-          0.0455,
-          0.1504
+          0.0339,
+          0.1505
+        ]
+      }
+    },
+    {
+      "id": "samisen",
+      "sprite": "nesneler/koi_kase/samisen.png",
+      "x": 0.105,
+      "y": 0.6725,
+      "height": 0.055,
+      "brightness": 0.898,
+      "tint": [
+        1.117,
+        0.995,
+        0.888
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/samisen.png",
+        "pad": [
+          0.1617,
+          0.0,
+          0.0,
+          0.1353
+        ]
+      }
+    },
+    {
+      "id": "su_varili",
+      "sprite": "nesneler/koi_kase/su_varili.png",
+      "x": 0.92,
+      "y": 0.795,
+      "height": 0.05,
+      "brightness": 0.977,
+      "tint": [
+        1.081,
+        1.005,
+        0.914
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/koi_kase/look/su_varili.png",
+        "pad": [
+          0.0248,
+          0.0,
+          0.0,
+          0.129
         ]
       }
     }

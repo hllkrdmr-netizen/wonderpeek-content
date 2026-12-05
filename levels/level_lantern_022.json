@@ -4,7 +4,7 @@
   "scene": "sahneler/atlas_sehir/scene.webp",
   "depth": "sahneler/atlas_sehir/depth.png",
   "mode": "lantern",
-  "objectCount": 16,
+  "objectCount": 14,
   "timePerObjectSec": 20,
   "silhouetteCount": 4,
   "camouflage": "heavy",
@@ -14,370 +14,324 @@
   "loseEnabled": true,
   "objects": [
     {
-      "id": "kum_saati",
-      "sprite": "nesneler/atlas_sehir/kum_saati.png",
-      "x": 0.13,
-      "y": 0.2601,
-      "height": 0.0159,
-      "brightness": 1.011,
+      "id": "elma",
+      "sprite": "nesneler/atlas_sehir/elma.png",
+      "x": 0.11,
+      "y": 0.316,
+      "height": 0.048,
+      "brightness": 0.901,
       "tint": [
-        1.059,
-        0.997,
-        0.945
+        1.074,
+        0.994,
+        0.932
       ],
-      "shadow": 0.38,
+      "shadow": 0.32,
       "look": {
-        "sprite": "nesneler/atlas_sehir/look/kum_saati.png",
+        "sprite": "nesneler/atlas_sehir/look/elma.png",
         "pad": [
-          0.2258,
+          0.1933,
           0.0,
           0.0,
-          0.1481
+          0.0432
         ]
       }
     },
     {
-      "id": "pusula",
-      "sprite": "nesneler/atlas_sehir/pusula.png",
-      "x": 0.065,
-      "y": 0.4668,
-      "height": 0.0165,
-      "brightness": 0.855,
+      "id": "porselen_fincan",
+      "sprite": "nesneler/atlas_sehir/porselen_fincan.png",
+      "x": 0.04,
+      "y": 0.7025,
+      "height": 0.045,
+      "brightness": 0.873,
       "tint": [
-        1.089,
-        0.992,
-        0.918
-      ],
-      "shadow": 0.3,
-      "look": {
-        "sprite": "nesneler/atlas_sehir/look/pusula.png",
-        "pad": [
-          0.2045,
-          0.0,
-          0.0,
-          0.1429
-        ]
-      }
-    },
-    {
-      "id": "sandal",
-      "sprite": "nesneler/atlas_sehir/sandal.png",
-      "x": 0.4,
-      "y": 0.2075,
-      "height": 0.0151,
-      "brightness": 0.893,
-      "tint": [
-        1.007,
-        0.995,
-        0.997
+        1.074,
+        0.99,
+        0.936
       ],
       "shadow": 0.31,
       "look": {
-        "sprite": "nesneler/atlas_sehir/look/sandal.png",
+        "sprite": "nesneler/atlas_sehir/look/porselen_fincan.png",
         "pad": [
-          0.1379,
+          0.0613,
           0.0,
           0.0,
-          0.1373
+          0.1184
         ]
       }
     },
     {
-      "id": "anahtarlar",
-      "sprite": "nesneler/atlas_sehir/anahtarlar.png",
-      "x": 0.84,
-      "y": 0.1686,
-      "height": 0.0127,
-      "brightness": 1.01,
+      "id": "mektup_destesi",
+      "sprite": "nesneler/atlas_sehir/mektup_destesi.png",
+      "x": 0.545,
+      "y": 0.7195,
+      "height": 0.035,
+      "brightness": 1.016,
+      "tint": [
+        1.06,
+        0.995,
+        0.945
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/atlas_sehir/look/mektup_destesi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0245,
+          0.1525
+        ]
+      }
+    },
+    {
+      "id": "satranc_ati",
+      "sprite": "nesneler/atlas_sehir/satranc_ati.png",
+      "x": 0.61,
+      "y": 0.598,
+      "height": 0.07,
+      "brightness": 1.003,
+      "tint": [
+        1.028,
+        0.994,
+        0.977
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/atlas_sehir/look/satranc_ati.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2143,
+          0.1392
+        ]
+      }
+    },
+    {
+      "id": "muzik_kutusu",
+      "sprite": "nesneler/atlas_sehir/muzik_kutusu.png",
+      "x": 0.67,
+      "y": 0.625,
+      "height": 0.06,
+      "brightness": 1.006,
       "tint": [
         1.046,
-        1.0,
+        0.994,
+        0.96
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/atlas_sehir/look/muzik_kutusu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1156,
+          0.1478
+        ]
+      }
+    },
+    {
+      "id": "balerin_biblo",
+      "sprite": "nesneler/atlas_sehir/balerin_biblo.png",
+      "x": 0.75,
+      "y": 0.5925,
+      "height": 0.095,
+      "brightness": 0.969,
+      "tint": [
+        1.052,
+        0.994,
         0.954
-      ],
-      "shadow": 0.38,
-      "look": {
-        "sprite": "nesneler/atlas_sehir/look/anahtarlar.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0513,
-          0.1163
-        ]
-      }
-    },
-    {
-      "id": "gozluk",
-      "sprite": "nesneler/atlas_sehir/gozluk.png",
-      "x": 0.7,
-      "y": 0.6903,
-      "height": 0.0193,
-      "brightness": 0.841,
-      "tint": [
-        1.074,
-        0.992,
-        0.934
-      ],
-      "shadow": 0.29,
-      "look": {
-        "sprite": "nesneler/atlas_sehir/look/gozluk.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0992,
-          0.1385
-        ]
-      }
-    },
-    {
-      "id": "akcaagac_yapragi",
-      "sprite": "nesneler/atlas_sehir/akcaagac_yapragi.png",
-      "x": 0.156,
-      "y": 0.5959,
-      "height": 0.0181,
-      "brightness": 1.005,
-      "tint": [
-        1.061,
-        0.997,
-        0.943
-      ],
-      "shadow": 0.38,
-      "look": {
-        "sprite": "nesneler/atlas_sehir/look/akcaagac_yapragi.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1311
-        ]
-      }
-    },
-    {
-      "id": "hokka",
-      "sprite": "nesneler/atlas_sehir/hokka.png",
-      "x": 0.21,
-      "y": 0.4618,
-      "height": 0.0164,
-      "brightness": 0.981,
-      "tint": [
-        1.064,
-        0.991,
-        0.945
       ],
       "shadow": 0.36,
       "look": {
-        "sprite": "nesneler/atlas_sehir/look/hokka.png",
+        "sprite": "nesneler/atlas_sehir/look/balerin_biblo.png",
         "pad": [
-          0.0725,
           0.0,
           0.0,
-          0.1455
+          0.1602,
+          0.1495
         ]
       }
     },
     {
-      "id": "merdiven",
-      "sprite": "nesneler/atlas_sehir/merdiven.png",
-      "x": 0.92,
-      "y": 0.3613,
-      "height": 0.0173,
-      "brightness": 0.993,
+      "id": "sukulent",
+      "sprite": "nesneler/atlas_sehir/sukulent.png",
+      "x": 0.25,
+      "y": 0.7125,
+      "height": 0.065,
+      "brightness": 0.943,
       "tint": [
-        1.061,
-        1.003,
-        0.937
-      ],
-      "shadow": 0.37,
-      "look": {
-        "sprite": "nesneler/atlas_sehir/look/merdiven.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.2647,
-          0.1379
-        ]
-      }
-    },
-    {
-      "id": "mum",
-      "sprite": "nesneler/atlas_sehir/mum.png",
-      "x": 0.55,
-      "y": 0.4519,
-      "height": 0.0163,
-      "brightness": 0.964,
-      "tint": [
-        1.057,
-        0.995,
-        0.948
-      ],
-      "shadow": 0.35,
-      "look": {
-        "sprite": "nesneler/atlas_sehir/look/mum.png",
-        "pad": [
-          0.1429,
-          0.0,
-          0.0,
-          0.1455
-        ]
-      }
-    },
-    {
-      "id": "buyutec",
-      "sprite": "nesneler/atlas_sehir/buyutec.png",
-      "x": 0.738,
-      "y": 0.7649,
-      "height": 0.0203,
-      "brightness": 0.874,
-      "tint": [
-        1.065,
+        1.043,
         0.992,
-        0.942
+        0.965
       ],
-      "shadow": 0.31,
+      "shadow": 0.34,
       "look": {
-        "sprite": "nesneler/atlas_sehir/look/buyutec.png",
+        "sprite": "nesneler/atlas_sehir/look/sukulent.png",
         "pad": [
+          0.0269,
           0.0,
-          0.0,
-          0.1875,
-          0.1449
-        ]
-      }
-    },
-    {
-      "id": "muhur",
-      "sprite": "nesneler/atlas_sehir/muhur.png",
-      "x": 0.683,
-      "y": 0.5711,
-      "height": 0.0178,
-      "brightness": 0.965,
-      "tint": [
-        1.024,
-        0.994,
-        0.983
-      ],
-      "shadow": 0.35,
-      "look": {
-        "sprite": "nesneler/atlas_sehir/look/muhur.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.1224,
+          0.0269,
           0.15
         ]
       }
     },
     {
-      "id": "tuy_kalem",
-      "sprite": "nesneler/atlas_sehir/tuy_kalem.png",
-      "x": 0.3,
-      "y": 0.545,
-      "height": 0.02,
-      "brightness": 0.977,
+      "id": "mucevher_kutusu",
+      "sprite": "nesneler/atlas_sehir/mucevher_kutusu.png",
+      "x": 0.42,
+      "y": 0.7025,
+      "height": 0.065,
+      "brightness": 1.013,
       "tint": [
         1.048,
-        0.996,
-        0.957
+        0.994,
+        0.958
       ],
-      "shadow": 0.36,
+      "shadow": 0.39,
       "look": {
-        "sprite": "nesneler/atlas_sehir/look/tuy_kalem.png",
+        "sprite": "nesneler/atlas_sehir/look/mucevher_kutusu.png",
         "pad": [
+          0.131,
           0.0,
           0.0,
-          0.0893,
-          0.1324
+          0.1455
         ]
       }
     },
     {
-      "id": "kure",
-      "sprite": "nesneler/atlas_sehir/kure.png",
-      "x": 0.826,
-      "y": 0.6641,
-      "height": 0.0217,
-      "brightness": 0.897,
+      "id": "opera_durbunu",
+      "sprite": "nesneler/atlas_sehir/opera_durbunu.png",
+      "x": 0.765,
+      "y": 0.745,
+      "height": 0.08,
+      "brightness": 0.895,
       "tint": [
-        1.083,
+        1.073,
         0.993,
-        0.925
+        0.934
       ],
       "shadow": 0.32,
       "look": {
-        "sprite": "nesneler/atlas_sehir/look/kure.png",
+        "sprite": "nesneler/atlas_sehir/look/opera_durbunu.png",
         "pad": [
           0.0,
           0.0,
-          0.0192,
-          0.1507
+          0.0,
+          0.1407
         ]
       }
     },
     {
-      "id": "sekstant",
-      "sprite": "nesneler/atlas_sehir/sekstant.png",
-      "x": 0.11,
-      "y": 0.689,
-      "height": 0.0221,
-      "brightness": 0.988,
+      "id": "kurmali_fare",
+      "sprite": "nesneler/atlas_sehir/kurmali_fare.png",
+      "x": 0.335,
+      "y": 0.73,
+      "height": 0.04,
+      "brightness": 1.001,
       "tint": [
-        1.063,
-        0.993,
-        0.943
-      ],
-      "shadow": 0.37,
-      "look": {
-        "sprite": "nesneler/atlas_sehir/look/sekstant.png",
-        "pad": [
-          0.1818,
-          0.0,
-          0.0,
-          0.1333
-        ]
-      }
-    },
-    {
-      "id": "gaz_lambasi",
-      "sprite": "nesneler/atlas_sehir/gaz_lambasi.png",
-      "x": 0.55,
-      "y": 0.6344,
-      "height": 0.0213,
-      "brightness": 0.955,
-      "tint": [
-        1.024,
-        0.996,
-        0.98
-      ],
-      "shadow": 0.35,
-      "look": {
-        "sprite": "nesneler/atlas_sehir/look/gaz_lambasi.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.2444,
-          0.125
-        ]
-      }
-    },
-    {
-      "id": "harita_rulo",
-      "sprite": "nesneler/atlas_sehir/harita_rulo.png",
-      "x": 0.42,
-      "y": 0.6989,
-      "height": 0.0222,
-      "brightness": 1.0,
-      "tint": [
-        1.046,
-        0.995,
-        0.959
+        1.045,
+        0.99,
+        0.965
       ],
       "shadow": 0.38,
       "look": {
-        "sprite": "nesneler/atlas_sehir/look/harita_rulo.png",
+        "sprite": "nesneler/atlas_sehir/look/kurmali_fare.png",
         "pad": [
-          0.1264,
+          0.0632,
           0.0,
           0.0,
-          0.1467
+          0.1556
+        ]
+      }
+    },
+    {
+      "id": "el_zili",
+      "sprite": "nesneler/atlas_sehir/el_zili.png",
+      "x": 0.62,
+      "y": 0.815,
+      "height": 0.09,
+      "brightness": 0.962,
+      "tint": [
+        1.081,
+        0.993,
+        0.926
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/atlas_sehir/look/el_zili.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1925,
+          0.1447
+        ]
+      }
+    },
+    {
+      "id": "yun_eldiven",
+      "sprite": "nesneler/atlas_sehir/yun_eldiven.png",
+      "x": 0.53,
+      "y": 0.82,
+      "height": 0.08,
+      "brightness": 0.959,
+      "tint": [
+        1.078,
+        0.991,
+        0.931
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/atlas_sehir/look/yun_eldiven.png",
+        "pad": [
+          0.0797,
+          0.0,
+          0.0,
+          0.1519
+        ]
+      }
+    },
+    {
+      "id": "pergel",
+      "sprite": "nesneler/atlas_sehir/pergel.png",
+      "x": 0.96,
+      "y": 0.795,
+      "height": 0.12,
+      "brightness": 0.876,
+      "tint": [
+        1.078,
+        0.988,
+        0.934
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/atlas_sehir/look/pergel.png",
+        "pad": [
+          0.0173,
+          0.0,
+          0.1299,
+          0.1478
+        ]
+      }
+    },
+    {
+      "id": "kahve_degirmeni",
+      "sprite": "nesneler/atlas_sehir/kahve_degirmeni.png",
+      "x": 0.175,
+      "y": 0.66,
+      "height": 0.11,
+      "brightness": 0.963,
+      "tint": [
+        1.057,
+        0.993,
+        0.95
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/atlas_sehir/look/kahve_degirmeni.png",
+        "pad": [
+          0.1909,
+          0.0,
+          0.0,
+          0.1344
         ]
       }
     }

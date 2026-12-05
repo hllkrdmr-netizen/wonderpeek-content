@@ -14,324 +14,324 @@
   "loseEnabled": true,
   "objects": [
     {
-      "id": "cloche_sapka",
-      "sprite": "nesneler/newyork_diorama/cloche_sapka.png",
-      "x": 0.088,
-      "y": 0.1959,
-      "height": 0.0182,
-      "brightness": 0.956,
+      "id": "sapka_kutusu",
+      "sprite": "nesneler/newyork_diorama/sapka_kutusu.png",
+      "x": 0.93,
+      "y": 0.194,
+      "height": 0.016,
+      "brightness": 0.985,
       "tint": [
-        1.028,
-        0.995,
-        0.977
-      ],
-      "shadow": 0.35,
-      "look": {
-        "sprite": "nesneler/newyork_diorama/look/cloche_sapka.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1406
-        ]
-      }
-    },
-    {
-      "id": "kirmizi_semsiye",
-      "sprite": "nesneler/newyork_diorama/kirmizi_semsiye.png",
-      "x": 0.16,
-      "y": 0.2355,
-      "height": 0.0189,
-      "brightness": 0.969,
-      "tint": [
-        1.042,
-        0.999,
-        0.959
-      ],
-      "shadow": 0.36,
-      "look": {
-        "sprite": "nesneler/newyork_diorama/look/kirmizi_semsiye.png",
-        "pad": [
-          0.1111,
-          0.0,
-          0.0,
-          0.1364
-        ]
-      }
-    },
-    {
-      "id": "ipek_esarp",
-      "sprite": "nesneler/newyork_diorama/ipek_esarp.png",
-      "x": 0.929,
-      "y": 0.4437,
-      "height": 0.0225,
-      "brightness": 0.948,
-      "tint": [
-        1.022,
+        1.037,
         0.996,
-        0.982
+        0.967
       ],
-      "shadow": 0.34,
+      "shadow": 0.37,
       "look": {
-        "sprite": "nesneler/newyork_diorama/look/ipek_esarp.png",
+        "sprite": "nesneler/newyork_diorama/look/sapka_kutusu.png",
         "pad": [
           0.0,
           0.0,
           0.0,
-          0.1519
-        ]
-      }
-    },
-    {
-      "id": "teleskop",
-      "sprite": "nesneler/newyork_diorama/teleskop.png",
-      "x": 0.88,
-      "y": 0.2071,
-      "height": 0.0158,
-      "brightness": 1.007,
-      "tint": [
-        1.032,
-        0.995,
-        0.973
-      ],
-      "shadow": 0.38,
-      "look": {
-        "sprite": "nesneler/newyork_diorama/look/teleskop.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.1489,
           0.1429
         ]
       }
     },
     {
-      "id": "silindir_sapka",
-      "sprite": "nesneler/newyork_diorama/silindir_sapka.png",
-      "x": 0.893,
-      "y": 0.6222,
-      "height": 0.0256,
-      "brightness": 0.875,
+      "id": "tuy_yelpaze",
+      "sprite": "nesneler/newyork_diorama/tuy_yelpaze.png",
+      "x": 0.35,
+      "y": 0.844,
+      "height": 0.022,
+      "brightness": 0.963,
       "tint": [
-        0.983,
-        0.996,
-        1.021
-      ],
-      "shadow": 0.31,
-      "look": {
-        "sprite": "nesneler/newyork_diorama/look/silindir_sapka.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1556
-        ]
-      }
-    },
-    {
-      "id": "bavul",
-      "sprite": "nesneler/newyork_diorama/bavul.png",
-      "x": 0.75,
-      "y": 0.3743,
-      "height": 0.0213,
-      "brightness": 0.977,
-      "tint": [
-        1.029,
-        0.998,
-        0.972
-      ],
-      "shadow": 0.36,
-      "look": {
-        "sprite": "nesneler/newyork_diorama/look/bavul.png",
-        "pad": [
-          0.0235,
-          0.0,
-          0.0,
-          0.16
-        ]
-      }
-    },
-    {
-      "id": "limuzin",
-      "sprite": "nesneler/newyork_diorama/limuzin.png",
-      "x": 0.917,
-      "y": 0.5148,
-      "height": 0.0203,
-      "brightness": 0.96,
-      "tint": [
-        1.014,
-        0.993,
-        0.993
+        1.003,
+        0.99,
+        1.007
       ],
       "shadow": 0.35,
       "look": {
-        "sprite": "nesneler/newyork_diorama/look/limuzin.png",
+        "sprite": "nesneler/newyork_diorama/look/tuy_yelpaze.png",
         "pad": [
           0.0,
           0.0,
           0.0,
-          0.1549
+          0.1558
         ]
       }
     },
     {
-      "id": "fotograf_makinesi",
-      "sprite": "nesneler/newyork_diorama/fotograf_makinesi.png",
-      "x": 0.17,
-      "y": 0.4602,
-      "height": 0.0195,
-      "brightness": 0.896,
+      "id": "ukulele",
+      "sprite": "nesneler/newyork_diorama/ukulele.png",
+      "x": 0.865,
+      "y": 0.206,
+      "height": 0.018,
+      "brightness": 1.003,
       "tint": [
-        1.022,
+        1.042,
+        0.996,
+        0.963
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/newyork_diorama/look/ukulele.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1429,
+          0.1429
+        ]
+      }
+    },
+    {
+      "id": "boks_eldiveni",
+      "sprite": "nesneler/newyork_diorama/boks_eldiveni.png",
+      "x": 0.475,
+      "y": 0.418,
+      "height": 0.014,
+      "brightness": 1.017,
+      "tint": [
+        1.011,
+        1.001,
+        0.988
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/newyork_diorama/look/boks_eldiveni.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1136,
+          0.1633
+        ]
+      }
+    },
+    {
+      "id": "daktilo",
+      "sprite": "nesneler/newyork_diorama/daktilo.png",
+      "x": 0.195,
+      "y": 0.487,
+      "height": 0.016,
+      "brightness": 1.013,
+      "tint": [
+        1.023,
         0.994,
         0.983
       ],
-      "shadow": 0.32,
+      "shadow": 0.39,
       "look": {
-        "sprite": "nesneler/newyork_diorama/look/fotograf_makinesi.png",
+        "sprite": "nesneler/newyork_diorama/look/daktilo.png",
         "pad": [
-          0.1449,
+          0.129,
           0.0,
           0.0,
-          0.1449
+          0.1607
         ]
       }
     },
     {
-      "id": "istakoz",
-      "sprite": "nesneler/newyork_diorama/istakoz.png",
-      "x": 0.22,
-      "y": 0.7808,
-      "height": 0.0283,
-      "brightness": 0.9,
+      "id": "eski_telefon",
+      "sprite": "nesneler/newyork_diorama/eski_telefon.png",
+      "x": 0.215,
+      "y": 0.829,
+      "height": 0.022,
+      "brightness": 0.997,
       "tint": [
-        0.984,
-        0.992,
-        1.024
+        1.009,
+        0.995,
+        0.996
       ],
-      "shadow": 0.32,
+      "shadow": 0.37,
       "look": {
-        "sprite": "nesneler/newyork_diorama/look/istakoz.png",
+        "sprite": "nesneler/newyork_diorama/look/eski_telefon.png",
         "pad": [
-          0.1233,
+          0.1091,
           0.0,
           0.0,
-          0.1515
+          0.1558
         ]
       }
     },
     {
-      "id": "pervane",
-      "sprite": "nesneler/newyork_diorama/pervane.png",
-      "x": 0.78,
-      "y": 0.8254,
-      "height": 0.0291,
-      "brightness": 0.973,
+      "id": "parfum_sisesi",
+      "sprite": "nesneler/newyork_diorama/parfum_sisesi.png",
+      "x": 0.775,
+      "y": 0.842,
+      "height": 0.02,
+      "brightness": 0.986,
+      "tint": [
+        1.002,
+        0.998,
+        1.0
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/newyork_diorama/look/parfum_sisesi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1176,
+          0.1571
+        ]
+      }
+    },
+    {
+      "id": "paten",
+      "sprite": "nesneler/newyork_diorama/paten.png",
+      "x": 0.86,
+      "y": 0.495,
+      "height": 0.02,
+      "brightness": 1.013,
+      "tint": [
+        1.019,
+        0.997,
+        0.984
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/newyork_diorama/look/paten.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1127,
+          0.1571
+        ]
+      }
+    },
+    {
+      "id": "tenis_raketi",
+      "sprite": "nesneler/newyork_diorama/tenis_raketi.png",
+      "x": 0.665,
+      "y": 0.8325,
+      "height": 0.035,
+      "brightness": 1.004,
+      "tint": [
+        1.003,
+        0.995,
+        1.002
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/newyork_diorama/look/tenis_raketi.png",
+        "pad": [
+          0.0248,
+          0.0,
+          0.0,
+          0.1626
+        ]
+      }
+    },
+    {
+      "id": "dondurma_kupasi",
+      "sprite": "nesneler/newyork_diorama/dondurma_kupasi.png",
+      "x": 0.55,
+      "y": 0.422,
+      "height": 0.016,
+      "brightness": 0.991,
+      "tint": [
+        1.011,
+        1.003,
+        0.986
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/newyork_diorama/look/dondurma_kupasi.png",
+        "pad": [
+          0.0345,
+          0.0,
+          0.1379,
+          0.1607
+        ]
+      }
+    },
+    {
+      "id": "ahsap_radyo",
+      "sprite": "nesneler/newyork_diorama/ahsap_radyo.png",
+      "x": 0.275,
+      "y": 0.815,
+      "height": 0.03,
+      "brightness": 0.925,
       "tint": [
         1.0,
-        0.997,
-        1.003
+        0.986,
+        1.014
       ],
-      "shadow": 0.36,
+      "shadow": 0.33,
       "look": {
-        "sprite": "nesneler/newyork_diorama/look/pervane.png",
+        "sprite": "nesneler/newyork_diorama/look/ahsap_radyo.png",
         "pad": [
+          0.0737,
           0.0,
           0.0,
-          0.1154,
-          0.1569
+          0.1524
         ]
       }
     },
     {
-      "id": "kuyruklu_piyano",
-      "sprite": "nesneler/newyork_diorama/kuyruklu_piyano.png",
-      "x": 0.5,
-      "y": 0.8176,
-      "height": 0.0248,
-      "brightness": 0.937,
+      "id": "gramofon",
+      "sprite": "nesneler/newyork_diorama/gramofon.png",
+      "x": 0.42,
+      "y": 0.815,
+      "height": 0.04,
+      "brightness": 0.959,
+      "tint": [
+        0.985,
+        0.991,
+        1.024
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/newyork_diorama/look/gramofon.png",
+        "pad": [
+          0.0093,
+          0.0,
+          0.0654,
+          0.1489
+        ]
+      }
+    },
+    {
+      "id": "oyuncak_lokomotif",
+      "sprite": "nesneler/newyork_diorama/oyuncak_lokomotif.png",
+      "x": 0.855,
+      "y": 0.842,
+      "height": 0.016,
+      "brightness": 0.891,
+      "tint": [
+        0.995,
+        0.996,
+        1.009
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/newyork_diorama/look/oyuncak_lokomotif.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0571,
+          0.1607
+        ]
+      }
+    },
+    {
+      "id": "mikrofon",
+      "sprite": "nesneler/newyork_diorama/mikrofon.png",
+      "x": 0.545,
+      "y": 0.83,
+      "height": 0.02,
+      "brightness": 0.923,
       "tint": [
         0.999,
         0.989,
         1.012
       ],
-      "shadow": 0.34,
+      "shadow": 0.33,
       "look": {
-        "sprite": "nesneler/newyork_diorama/look/kuyruklu_piyano.png",
+        "sprite": "nesneler/newyork_diorama/look/mikrofon.png",
         "pad": [
-          0.038,
+          0.1515,
           0.0,
-          0.0,
-          0.1609
-        ]
-      }
-    },
-    {
-      "id": "istiridye",
-      "sprite": "nesneler/newyork_diorama/istiridye.png",
-      "x": 0.6,
-      "y": 0.8275,
-      "height": 0.0249,
-      "brightness": 0.998,
-      "tint": [
-        1.002,
-        0.996,
-        1.002
-      ],
-      "shadow": 0.38,
-      "look": {
-        "sprite": "nesneler/newyork_diorama/look/istiridye.png",
-        "pad": [
-          0.0667,
-          0.0,
-          0.0,
-          0.1591
-        ]
-      }
-    },
-    {
-      "id": "el_cantasi",
-      "sprite": "nesneler/newyork_diorama/el_cantasi.png",
-      "x": 0.4,
-      "y": 0.8226,
-      "height": 0.0249,
-      "brightness": 0.963,
-      "tint": [
-        0.985,
-        0.993,
-        1.023
-      ],
-      "shadow": 0.35,
-      "look": {
-        "sprite": "nesneler/newyork_diorama/look/el_cantasi.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.033,
-          0.1591
-        ]
-      }
-    },
-    {
-      "id": "inci_dizisi",
-      "sprite": "nesneler/newyork_diorama/inci_dizisi.png",
-      "x": 0.875,
-      "y": 0.7988,
-      "height": 0.0225,
-      "brightness": 0.938,
-      "tint": [
-        1.003,
-        0.989,
-        1.008
-      ],
-      "shadow": 0.34,
-      "look": {
-        "sprite": "nesneler/newyork_diorama/look/inci_dizisi.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0256,
-          0.1519
+          0.0606,
+          0.1571
         ]
       }
     }
