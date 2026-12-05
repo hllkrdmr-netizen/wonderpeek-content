@@ -1,0 +1,370 @@
+{
+  "levelId": 18,
+  "sceneId": "nar_sarayi",
+  "scene": "sahneler/nar_sarayi/scene.webp",
+  "depth": "sahneler/nar_sarayi/depth.png",
+  "mode": "oddone",
+  "objectCount": 8,
+  "timePerObjectSec": 30,
+  "silhouetteCount": 3,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "snowboard",
+      "sprite": "nesneler/nar_sarayi/snowboard.png",
+      "x": 0.115,
+      "y": 0.2525,
+      "height": 0.075,
+      "brightness": 0.89,
+      "tint": [
+        1.088,
+        0.975,
+        0.937
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/nar_sarayi/look/snowboard.png",
+        "pad": [
+          0.2636,
+          0.0,
+          0.0,
+          0.1211
+        ]
+      }
+    },
+    {
+      "id": "cim_bicme",
+      "sprite": "nesneler/nar_sarayi/cim_bicme.png",
+      "x": 0.55,
+      "y": 0.2525,
+      "height": 0.055,
+      "brightness": 0.927,
+      "tint": [
+        1.07,
+        0.966,
+        0.965
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/nar_sarayi/look/cim_bicme.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1268,
+          0.1223
+        ]
+      }
+    },
+    {
+      "id": "kosu_bandi",
+      "sprite": "nesneler/nar_sarayi/kosu_bandi.png",
+      "x": 0.873,
+      "y": 0.298,
+      "height": 0.074,
+      "brightness": 0.925,
+      "tint": [
+        1.074,
+        0.979,
+        0.947
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/nar_sarayi/look/kosu_bandi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1365,
+          0.1225
+        ]
+      }
+    },
+    {
+      "id": "elektrikli_supurge",
+      "sprite": "nesneler/nar_sarayi/elektrikli_supurge.png",
+      "x": 0.265,
+      "y": 0.455,
+      "height": 0.07,
+      "brightness": 0.96,
+      "tint": [
+        1.059,
+        0.986,
+        0.955
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/nar_sarayi/look/elektrikli_supurge.png",
+        "pad": [
+          0.186,
+          0.0,
+          0.0,
+          0.1255
+        ]
+      }
+    },
+    {
+      "id": "su_sebili",
+      "sprite": "nesneler/nar_sarayi/su_sebili.png",
+      "x": 0.83,
+      "y": 0.434,
+      "height": 0.09,
+      "brightness": 0.963,
+      "tint": [
+        1.048,
+        0.994,
+        0.958
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/nar_sarayi/look/su_sebili.png",
+        "pad": [
+          0.0088,
+          0.0,
+          0.3274,
+          0.1205
+        ]
+      }
+    },
+    {
+      "id": "yazici",
+      "sprite": "nesneler/nar_sarayi/yazici.png",
+      "x": 0.515,
+      "y": 0.5515,
+      "height": 0.027,
+      "brightness": 0.969,
+      "tint": [
+        1.082,
+        0.962,
+        0.956
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/nar_sarayi/look/yazici.png",
+        "pad": [
+          0.1359,
+          0.0,
+          0.0,
+          0.1196
+        ]
+      }
+    },
+    {
+      "id": "denizalti",
+      "sprite": "nesneler/nar_sarayi/denizalti.png",
+      "x": 0.575,
+      "y": 0.75,
+      "height": 0.04,
+      "brightness": 0.983,
+      "tint": [
+        1.063,
+        0.972,
+        0.965
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/nar_sarayi/look/denizalti.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0792,
+          0.1241
+        ]
+      }
+    },
+    {
+      "id": "trafik_bariyeri",
+      "sprite": "nesneler/nar_sarayi/trafik_bariyeri.png",
+      "x": 0.63,
+      "y": 0.815,
+      "height": 0.08,
+      "brightness": 0.98,
+      "tint": [
+        1.052,
+        0.976,
+        0.973
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/nar_sarayi/look/trafik_bariyeri.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1395,
+          0.1245
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.92,
+    "y": 0.12,
+    "height": 0.012
+  },
+  "sceneSize": [
+    4081,
+    3416
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/nar_sarayi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/nar_sarayi/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250429,
+          0.250585
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_0_1.webp",
+        "rect": [
+          0.249449,
+          0.0,
+          0.250919,
+          0.250585
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_0_2.webp",
+        "rect": [
+          0.499387,
+          0.0,
+          0.251164,
+          0.250585
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_0_3.webp",
+        "rect": [
+          0.749571,
+          0.0,
+          0.250429,
+          0.250585
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249415,
+          0.250429,
+          0.251171
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_1_1.webp",
+        "rect": [
+          0.249449,
+          0.249415,
+          0.250919,
+          0.251171
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_1_2.webp",
+        "rect": [
+          0.499387,
+          0.249415,
+          0.251164,
+          0.251171
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_1_3.webp",
+        "rect": [
+          0.749571,
+          0.249415,
+          0.250429,
+          0.251171
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499415,
+          0.250429,
+          0.251171
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_2_1.webp",
+        "rect": [
+          0.249449,
+          0.499415,
+          0.250919,
+          0.251171
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_2_2.webp",
+        "rect": [
+          0.499387,
+          0.499415,
+          0.251164,
+          0.251171
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_2_3.webp",
+        "rect": [
+          0.749571,
+          0.499415,
+          0.250429,
+          0.251171
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749415,
+          0.250429,
+          0.250585
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_3_1.webp",
+        "rect": [
+          0.249449,
+          0.749415,
+          0.250919,
+          0.250585
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_3_2.webp",
+        "rect": [
+          0.499387,
+          0.749415,
+          0.251164,
+          0.250585
+        ]
+      },
+      {
+        "path": "sahneler/nar_sarayi/game/t_3_3.webp",
+        "rect": [
+          0.749571,
+          0.749415,
+          0.250429,
+          0.250585
+        ]
+      }
+    ]
+  }
+}

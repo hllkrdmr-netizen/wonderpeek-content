@@ -1,0 +1,301 @@
+{
+  "levelId": 20,
+  "sceneId": "muzik_kutusu_venedik",
+  "scene": "sahneler/muzik_kutusu_venedik/scene.webp",
+  "depth": "sahneler/muzik_kutusu_venedik/depth.png",
+  "mode": "oddone",
+  "objectCount": 5,
+  "timePerObjectSec": 34,
+  "silhouetteCount": 2,
+  "camouflage": "light",
+  "objectScale": 1,
+  "isBreather": true,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "kutup_ayisi",
+      "sprite": "nesneler/muzik_kutusu_venedik/kutup_ayisi.png",
+      "x": 0.117,
+      "y": 0.339,
+      "height": 0.05,
+      "brightness": 0.974,
+      "tint": [
+        1.019,
+        0.987,
+        0.994
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu_venedik/look/kutup_ayisi.png",
+        "pad": [
+          0.125,
+          0.0,
+          0.0,
+          0.1266
+        ]
+      }
+    },
+    {
+      "id": "cadir",
+      "sprite": "nesneler/muzik_kutusu_venedik/cadir.png",
+      "x": 0.062,
+      "y": 0.329,
+      "height": 0.04,
+      "brightness": 0.936,
+      "tint": [
+        1.014,
+        0.986,
+        1.001
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu_venedik/look/cadir.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.127
+        ]
+      }
+    },
+    {
+      "id": "jet_ski",
+      "sprite": "nesneler/muzik_kutusu_venedik/jet_ski.png",
+      "x": 0.55,
+      "y": 0.625,
+      "height": 0.03,
+      "brightness": 0.977,
+      "tint": [
+        0.942,
+        1.015,
+        1.043
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu_venedik/look/jet_ski.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0128,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "icecek_otomati",
+      "sprite": "nesneler/muzik_kutusu_venedik/icecek_otomati.png",
+      "x": 0.828,
+      "y": 0.4575,
+      "height": 0.075,
+      "brightness": 1.009,
+      "tint": [
+        1.013,
+        0.993,
+        0.995
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu_venedik/look/icecek_otomati.png",
+        "pad": [
+          0.2449,
+          0.0,
+          0.0,
+          0.1266
+        ]
+      }
+    },
+    {
+      "id": "trampolin",
+      "sprite": "nesneler/muzik_kutusu_venedik/trampolin.png",
+      "x": 0.81,
+      "y": 0.6,
+      "height": 0.07,
+      "brightness": 0.998,
+      "tint": [
+        0.991,
+        0.994,
+        1.016
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu_venedik/look/trampolin.png",
+        "pad": [
+          0.1031,
+          0.0,
+          0.0,
+          0.1493
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.935,
+    "y": 0.125,
+    "height": 0.012
+  },
+  "sceneSize": [
+    4093,
+    3156
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250428,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_0_1.webp",
+        "rect": [
+          0.24945,
+          0.0,
+          0.250916,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_0_2.webp",
+        "rect": [
+          0.499389,
+          0.0,
+          0.251161,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_0_3.webp",
+        "rect": [
+          0.749572,
+          0.0,
+          0.250428,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_1_1.webp",
+        "rect": [
+          0.24945,
+          0.249366,
+          0.250916,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_1_2.webp",
+        "rect": [
+          0.499389,
+          0.249366,
+          0.251161,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_1_3.webp",
+        "rect": [
+          0.749572,
+          0.249366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_2_1.webp",
+        "rect": [
+          0.24945,
+          0.499366,
+          0.250916,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_2_2.webp",
+        "rect": [
+          0.499389,
+          0.499366,
+          0.251161,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_2_3.webp",
+        "rect": [
+          0.749572,
+          0.499366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749366,
+          0.250428,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_3_1.webp",
+        "rect": [
+          0.24945,
+          0.749366,
+          0.250916,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_3_2.webp",
+        "rect": [
+          0.499389,
+          0.749366,
+          0.251161,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/muzik_kutusu_venedik/game/t_3_3.webp",
+        "rect": [
+          0.749572,
+          0.749366,
+          0.250428,
+          0.250634
+        ]
+      }
+    ]
+  }
+}

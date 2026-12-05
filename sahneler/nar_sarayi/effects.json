@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "scene": "nar_sarayi",
+  "effects": [
+    { "type": "water", "note": "pomegranate-juice canal under the market arches (the gondola floats on it)", "polygon": [[0.44, 0.71], [0.56, 0.7], [0.72, 0.7], [0.72, 0.77], [0.6, 0.785], [0.47, 0.78], [0.44, 0.75]], "intensity": 0.3 },
+    { "type": "water", "note": "juice pool at the foot of the press", "polygon": [[0.36, 0.7], [0.44, 0.7], [0.44, 0.74], [0.38, 0.745]], "intensity": 0.3 },
+    { "type": "fountain", "note": "garden fountain behind the palace", "at": [0.525, 0.08], "count": 14, "direction": -90, "spread": 25, "speed": 0.03, "gravity": 0.6, "size": 0.002, "life": 0.8 },
+    { "type": "glow", "note": "lantern on the top-left balcony", "at": [0.17, 0.19], "radius": 0.014, "color": "#ffe2a8", "period": 1.8, "strength": 0.4 },
+    { "type": "glow", "note": "library lantern", "at": [0.81, 0.26], "radius": 0.014, "color": "#ffe2a8", "period": 1.6, "strength": 0.4, "phase": 0.4 },
+    { "type": "glow", "note": "lanterns over the musicians", "at": [0.18, 0.42], "radius": 0.016, "color": "#ffe2a8", "period": 2.0, "strength": 0.35, "phase": 0.2 },
+    { "type": "glow", "note": "market arcade lanterns", "at": [0.68, 0.53], "radius": 0.016, "color": "#ffe2a8", "period": 1.9, "strength": 0.35, "phase": 0.6 },
+    { "type": "splash", "note": "juice pouring from the press", "at": [0.39, 0.7], "direction": -90, "spread": 60, "speed": 0.02, "count": 8, "size": 0.0025 }
+  ]
+}

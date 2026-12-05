@@ -1,0 +1,370 @@
+{
+  "levelId": 21,
+  "sceneId": "basamakli_kuyu",
+  "scene": "sahneler/basamakli_kuyu/scene.webp",
+  "depth": "sahneler/basamakli_kuyu/depth.png",
+  "mode": "oddone",
+  "objectCount": 8,
+  "timePerObjectSec": 29,
+  "silhouetteCount": 3,
+  "camouflage": "heavy",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "kayak",
+      "sprite": "nesneler/basamakli_kuyu/kayak.png",
+      "x": 0.815,
+      "y": 0.232,
+      "height": 0.1,
+      "brightness": 0.919,
+      "tint": [
+        1.043,
+        0.983,
+        0.974
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/basamakli_kuyu/look/kayak.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0955,
+          0.1519
+        ]
+      }
+    },
+    {
+      "id": "dambil_rafi",
+      "sprite": "nesneler/basamakli_kuyu/dambil_rafi.png",
+      "x": 0.285,
+      "y": 0.1595,
+      "height": 0.045,
+      "brightness": 0.946,
+      "tint": [
+        1.047,
+        0.99,
+        0.963
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/basamakli_kuyu/look/dambil_rafi.png",
+        "pad": [
+          0.1753,
+          0.0,
+          0.0,
+          0.1268
+        ]
+      }
+    },
+    {
+      "id": "langirt_masasi",
+      "sprite": "nesneler/basamakli_kuyu/langirt_masasi.png",
+      "x": 0.265,
+      "y": 0.457,
+      "height": 0.042,
+      "brightness": 0.961,
+      "tint": [
+        1.053,
+        0.984,
+        0.963
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/basamakli_kuyu/look/langirt_masasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1635,
+          0.1278
+        ]
+      }
+    },
+    {
+      "id": "telefon_kulubesi",
+      "sprite": "nesneler/basamakli_kuyu/telefon_kulubesi.png",
+      "x": 0.672,
+      "y": 0.365,
+      "height": 0.13,
+      "brightness": 0.916,
+      "tint": [
+        1.028,
+        0.984,
+        0.987
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/basamakli_kuyu/look/telefon_kulubesi.png",
+        "pad": [
+          0.2185,
+          0.0,
+          0.0,
+          0.122
+        ]
+      }
+    },
+    {
+      "id": "bilardo_masasi",
+      "sprite": "nesneler/basamakli_kuyu/bilardo_masasi.png",
+      "x": 0.46,
+      "y": 0.386,
+      "height": 0.024,
+      "brightness": 0.944,
+      "tint": [
+        1.043,
+        0.98,
+        0.977
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/basamakli_kuyu/look/bilardo_masasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1619,
+          0.1447
+        ]
+      }
+    },
+    {
+      "id": "mikser",
+      "sprite": "nesneler/basamakli_kuyu/mikser.png",
+      "x": 0.772,
+      "y": 0.549,
+      "height": 0.022,
+      "brightness": 0.918,
+      "tint": [
+        1.042,
+        0.975,
+        0.982
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/basamakli_kuyu/look/mikser.png",
+        "pad": [
+          0.129,
+          0.0,
+          0.0,
+          0.1449
+        ]
+      }
+    },
+    {
+      "id": "amfi",
+      "sprite": "nesneler/basamakli_kuyu/amfi.png",
+      "x": 0.462,
+      "y": 0.6475,
+      "height": 0.025,
+      "brightness": 0.865,
+      "tint": [
+        1.01,
+        0.993,
+        0.997
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/basamakli_kuyu/look/amfi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1429,
+          0.1519
+        ]
+      }
+    },
+    {
+      "id": "yun_bere",
+      "sprite": "nesneler/basamakli_kuyu/yun_bere.png",
+      "x": 0.725,
+      "y": 0.7875,
+      "height": 0.015,
+      "brightness": 0.903,
+      "tint": [
+        0.952,
+        1.026,
+        1.023
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/basamakli_kuyu/look/yun_bere.png",
+        "pad": [
+          0.1579,
+          0.0,
+          0.0,
+          0.1277
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.62,
+    "y": 0.3,
+    "height": 0.01
+  },
+  "sceneSize": [
+    4093,
+    3156
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/basamakli_kuyu/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250428,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_0_1.webp",
+        "rect": [
+          0.24945,
+          0.0,
+          0.250916,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_0_2.webp",
+        "rect": [
+          0.499389,
+          0.0,
+          0.251161,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_0_3.webp",
+        "rect": [
+          0.749572,
+          0.0,
+          0.250428,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_1_1.webp",
+        "rect": [
+          0.24945,
+          0.249366,
+          0.250916,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_1_2.webp",
+        "rect": [
+          0.499389,
+          0.249366,
+          0.251161,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_1_3.webp",
+        "rect": [
+          0.749572,
+          0.249366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_2_1.webp",
+        "rect": [
+          0.24945,
+          0.499366,
+          0.250916,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_2_2.webp",
+        "rect": [
+          0.499389,
+          0.499366,
+          0.251161,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_2_3.webp",
+        "rect": [
+          0.749572,
+          0.499366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749366,
+          0.250428,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_3_1.webp",
+        "rect": [
+          0.24945,
+          0.749366,
+          0.250916,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_3_2.webp",
+        "rect": [
+          0.499389,
+          0.749366,
+          0.251161,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/basamakli_kuyu/game/t_3_3.webp",
+        "rect": [
+          0.749572,
+          0.749366,
+          0.250428,
+          0.250634
+        ]
+      }
+    ]
+  }
+}

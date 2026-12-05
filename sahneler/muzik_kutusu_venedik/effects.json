@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "scene": "muzik_kutusu_venedik",
+  "effects": [
+    { "type": "water", "note": "Grand Canal in the music box (the quays and steps left out)", "polygon": [[0.37, 0.45], [0.47, 0.44], [0.6, 0.43], [0.68, 0.42], [0.72, 0.47], [0.66, 0.5], [0.7, 0.58], [0.74, 0.6], [0.72, 0.66], [0.6, 0.68], [0.45, 0.67], [0.36, 0.64], [0.36, 0.55]], "intensity": 0.35 },
+    { "type": "water", "note": "far canal under the bridge", "polygon": [[0.64, 0.28], [0.74, 0.27], [0.75, 0.36], [0.66, 0.38], [0.63, 0.34]], "intensity": 0.3 },
+    { "type": "glow", "note": "fireworks glow, centre", "at": [0.45, 0.07], "radius": 0.06, "color": "#fff0e0", "period": 1.7, "strength": 0.3 },
+    { "type": "glow", "note": "fireworks glow, right", "at": [0.66, 0.06], "radius": 0.05, "color": "#ffe0f0", "period": 1.9, "strength": 0.3, "phase": 0.5 },
+    { "type": "glow", "note": "carousel lights", "at": [0.165, 0.17], "radius": 0.03, "color": "#ffe2a8", "period": 1.5, "strength": 0.35 },
+    { "type": "glow", "note": "ballroom chandeliers", "at": [0.5, 0.22], "radius": 0.03, "color": "#ffe9b8", "period": 2.2, "strength": 0.3, "phase": 0.3 },
+    { "type": "glow", "note": "street lamps on the left quay", "at": [0.22, 0.38], "radius": 0.014, "color": "#ffe2a8", "period": 1.6, "strength": 0.4, "phase": 0.6 }
+  ]
+}

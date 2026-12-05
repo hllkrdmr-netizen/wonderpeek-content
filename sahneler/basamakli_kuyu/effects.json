@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "scene": "basamakli_kuyu",
+  "effects": [
+    { "type": "water", "note": "the stepwell pool (the flower boat on the right left out)", "polygon": [[0.32, 0.69], [0.42, 0.68], [0.52, 0.66], [0.68, 0.66], [0.74, 0.7], [0.7, 0.76], [0.69, 0.83], [0.6, 0.86], [0.4, 0.86], [0.32, 0.8]], "intensity": 0.35 },
+    { "type": "splash", "note": "water slide into the pool", "at": [0.76, 0.73], "direction": -90, "spread": 60, "speed": 0.03, "count": 10, "size": 0.003 },
+    { "type": "splash", "note": "diving boy", "at": [0.33, 0.8], "direction": -90, "spread": 70, "speed": 0.03, "count": 10, "size": 0.003 },
+    { "type": "glow", "note": "big silver lantern, front left", "at": [0.06, 0.73], "radius": 0.03, "color": "#ffe2a8", "period": 1.8, "strength": 0.4 },
+    { "type": "glow", "note": "lantern in the musicians' alcove", "at": [0.66, 0.39], "radius": 0.012, "color": "#ffe2a8", "period": 1.6, "strength": 0.35, "phase": 0.5 }
+  ]
+}

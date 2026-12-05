@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "scene": "fiyort_koyu",
+  "effects": [
+    { "type": "water", "note": "open fjord between the jetties and the right shore (the rowboats and the boathouse jetty left out)", "polygon": [[0.45, 0.5], [0.62, 0.5], [0.66, 0.56], [0.62, 0.6], [0.5, 0.61], [0.45, 0.58]], "intensity": 0.35 },
+    { "type": "water", "note": "fjord in front, below the rowboats", "polygon": [[0.45, 0.66], [0.66, 0.62], [0.75, 0.66], [0.8, 0.74], [0.3, 0.75], [0.3, 0.71], [0.45, 0.7]], "intensity": 0.35 },
+    { "type": "glow", "note": "aurora shimmer, left", "at": [0.4, 0.08], "radius": 0.12, "color": "#6bffc8", "period": 2.2, "strength": 0.2 },
+    { "type": "glow", "note": "aurora shimmer, right", "at": [0.62, 0.1], "radius": 0.12, "color": "#b98bff", "period": 2.0, "strength": 0.2, "phase": 0.5 },
+    { "type": "glow", "note": "blacksmith's forge", "at": [0.13, 0.55], "radius": 0.02, "color": "#ffb060", "period": 1.2, "strength": 0.45 },
+    { "type": "glow", "note": "carver's campfire", "at": [0.805, 0.58], "radius": 0.016, "color": "#ffb060", "period": 1.1, "strength": 0.45, "phase": 0.3 },
+    { "type": "glow", "note": "beacon on the lookout tower", "at": [0.865, 0.14], "radius": 0.014, "color": "#ffc070", "period": 1.5, "strength": 0.45, "phase": 0.6 },
+    { "type": "smoke", "note": "smoke from the campfire", "at": [0.805, 0.57], "count": 6, "rise": 0.05, "drift": 0.012, "size": 0.01, "opacity": 0.25 },
+    { "type": "splash", "note": "killer whale breaking the surface", "at": [0.58, 0.6], "direction": -90, "spread": 60, "speed": 0.03, "count": 10, "size": 0.003 }
+  ]
+}
