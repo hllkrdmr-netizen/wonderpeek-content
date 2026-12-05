@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "scene": "sualti_tunel",
+  "effects": [
+    { "type": "rays", "note": "sunlight shafts through the water above the manta", "from": [0.36, 0.0], "angle": 100, "width": 0.16, "length": 0.36, "color": "#d8f2ff", "opacity": 0.09, "sway": 2, "period": 13 },
+    { "type": "rays", "note": "sunlight shafts over the whale shark, right", "from": [0.72, 0.0], "angle": 95, "width": 0.14, "length": 0.3, "color": "#d8f2ff", "opacity": 0.08, "sway": 2, "period": 11 },
+    { "type": "dust", "note": "plankton drifting in the aquarium water, left", "rect": [0.02, 0.1, 0.2, 0.25], "density": 0.3, "color": "#e8f8ff" },
+    { "type": "dust", "note": "plankton drifting in the aquarium water above the tunnel", "rect": [0.4, 0.12, 0.35, 0.18], "density": 0.3, "color": "#e8f8ff" },
+    { "type": "glow", "note": "big jellyfish, left", "at": [0.045, 0.2], "radius": 0.022, "color": "#e6d4ff", "period": 2.6, "strength": 0.4 },
+    { "type": "glow", "note": "jellyfish, top right", "at": [0.955, 0.055], "radius": 0.018, "color": "#e6d4ff", "period": 2.2, "strength": 0.4, "phase": 0.4 },
+    { "type": "glow", "note": "jellyfish over the tunnel, middle", "at": [0.535, 0.2], "radius": 0.012, "color": "#e6d4ff", "period": 2.4, "strength": 0.35, "phase": 0.7 },
+    { "type": "glow", "note": "small jellyfish by the left tunnel arch", "at": [0.27, 0.335], "radius": 0.01, "color": "#e6d4ff", "period": 2.0, "strength": 0.35, "phase": 0.2 }
+  ]
+}

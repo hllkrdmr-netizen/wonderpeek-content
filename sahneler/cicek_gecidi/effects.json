@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "scene": "cicek_gecidi",
+  "effects": [
+    { "type": "rays", "note": "sun shafts through the gap between the buildings, over the swan float", "from": [0.55, 0.0], "angle": 105, "width": 0.16, "length": 0.42, "color": "#fff4dc", "opacity": 0.08, "sway": 2, "period": 12 },
+    { "type": "rays", "note": "sun through the orchid tree, right", "from": [0.86, 0.0], "angle": 112, "width": 0.12, "length": 0.34, "color": "#fff1e0", "opacity": 0.07, "sway": 2, "period": 14 },
+    { "type": "dust", "note": "pollen / glitter in the sunlit air over the street", "rect": [0.4, 0.05, 0.35, 0.35], "density": 0.3, "color": "#ffeef6" },
+    { "type": "glow", "note": "silver sheen on the swan float's crown", "at": [0.6, 0.235], "radius": 0.018, "color": "#f4f0ff", "period": 2.2, "strength": 0.3 },
+    { "type": "glow", "note": "the snare drum's silver shell", "at": [0.34, 0.515], "radius": 0.012, "color": "#f4f4ff", "period": 2.0, "strength": 0.3, "phase": 0.7 }
+  ]
+}

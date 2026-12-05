@@ -1,0 +1,534 @@
+{
+  "levelId": 24,
+  "sceneId": "cicek_gecidi",
+  "scene": "sahneler/cicek_gecidi/scene.webp",
+  "depth": "sahneler/cicek_gecidi/depth.png",
+  "mode": "crowd",
+  "objectCount": 12,
+  "timePerObjectSec": 23,
+  "silhouetteCount": 4,
+  "camouflage": "heavy",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "mendilli_nine",
+      "sprite": "nesneler/cicek_gecidi/mendilli_nine.png",
+      "x": 0.236,
+      "y": 0.687,
+      "height": 0.18,
+      "brightness": 0.908,
+      "tint": [
+        1.017,
+        0.975,
+        1.008
+      ],
+      "shadow": 0.32,
+      "trayCrop": [
+        0.0917,
+        0.0,
+        0.6594,
+        0.4494
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/mendilli_nine.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1215
+        ]
+      }
+    },
+    {
+      "id": "bayrakli_cocuk",
+      "sprite": "nesneler/cicek_gecidi/bayrakli_cocuk.png",
+      "x": 0.321,
+      "y": 0.6895,
+      "height": 0.175,
+      "brightness": 0.926,
+      "tint": [
+        1.006,
+        0.983,
+        1.011
+      ],
+      "shadow": 0.33,
+      "trayCrop": [
+        0.0,
+        0.0,
+        0.9064,
+        0.448
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/bayrakli_cocuk.png",
+        "pad": [
+          0.2564,
+          0.0,
+          0.0,
+          0.1214
+        ]
+      }
+    },
+    {
+      "id": "ruzgar_gulu_cocuk",
+      "sprite": "nesneler/cicek_gecidi/ruzgar_gulu_cocuk.png",
+      "x": 0.313,
+      "y": 0.5285,
+      "height": 0.143,
+      "brightness": 0.909,
+      "tint": [
+        1.002,
+        0.984,
+        1.014
+      ],
+      "shadow": 0.32,
+      "trayCrop": [
+        0.0529,
+        0.0,
+        0.8413,
+        0.4479
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/ruzgar_gulu_cocuk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1175
+        ]
+      }
+    },
+    {
+      "id": "papatyali_dede",
+      "sprite": "nesneler/cicek_gecidi/papatyali_dede.png",
+      "x": 0.505,
+      "y": 0.481,
+      "height": 0.128,
+      "brightness": 0.961,
+      "tint": [
+        1.0,
+        0.984,
+        1.016
+      ],
+      "shadow": 0.35,
+      "trayCrop": [
+        0.0567,
+        0.0,
+        0.8144,
+        0.4489
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/papatyali_dede.png",
+        "pad": [
+          0.1435,
+          0.0,
+          0.0,
+          0.1262
+        ]
+      }
+    },
+    {
+      "id": "gorevli_ve_kiz",
+      "sprite": "nesneler/cicek_gecidi/gorevli_ve_kiz.png",
+      "x": 0.588,
+      "y": 0.51,
+      "height": 0.16,
+      "brightness": 0.973,
+      "tint": [
+        0.996,
+        0.987,
+        1.017
+      ],
+      "shadow": 0.36,
+      "trayCrop": [
+        0.0847,
+        0.0,
+        0.621,
+        0.449
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/gorevli_ve_kiz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1366
+        ]
+      }
+    },
+    {
+      "id": "patenli_kiz",
+      "sprite": "nesneler/cicek_gecidi/patenli_kiz.png",
+      "x": 0.69,
+      "y": 0.755,
+      "height": 0.19,
+      "brightness": 0.973,
+      "tint": [
+        1.008,
+        0.979,
+        1.013
+      ],
+      "shadow": 0.36,
+      "trayCrop": [
+        0.0596,
+        0.0,
+        0.6972,
+        0.4484
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/patenli_kiz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.228,
+          0.1333
+        ]
+      }
+    },
+    {
+      "id": "cupcakeli_kiz",
+      "sprite": "nesneler/cicek_gecidi/cupcakeli_kiz.png",
+      "x": 0.585,
+      "y": 0.7375,
+      "height": 0.185,
+      "brightness": 0.977,
+      "tint": [
+        1.004,
+        0.98,
+        1.016
+      ],
+      "shadow": 0.36,
+      "trayCrop": [
+        0.0773,
+        0.0,
+        0.7182,
+        0.4476
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/cupcakeli_kiz.png",
+        "pad": [
+          0.0522,
+          0.0,
+          0.0742,
+          0.1233
+        ]
+      }
+    },
+    {
+      "id": "ortancali_hanim",
+      "sprite": "nesneler/cicek_gecidi/ortancali_hanim.png",
+      "x": 0.672,
+      "y": 0.475,
+      "height": 0.12,
+      "brightness": 0.967,
+      "tint": [
+        0.994,
+        0.987,
+        1.019
+      ],
+      "shadow": 0.36,
+      "trayCrop": [
+        0.09,
+        0.0,
+        0.7251,
+        0.4474
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/ortancali_hanim.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2436,
+          0.1293
+        ]
+      }
+    },
+    {
+      "id": "palyaco",
+      "sprite": "nesneler/cicek_gecidi/palyaco.png",
+      "x": 0.757,
+      "y": 0.431,
+      "height": 0.068,
+      "brightness": 0.948,
+      "tint": [
+        0.997,
+        0.99,
+        1.013
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.1687,
+        0.0,
+        0.6091,
+        0.4485
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/palyaco.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2215,
+          0.1256
+        ]
+      }
+    },
+    {
+      "id": "cicek_vazolu_bahcivan",
+      "sprite": "nesneler/cicek_gecidi/cicek_vazolu_bahcivan.png",
+      "x": 0.812,
+      "y": 0.5065,
+      "height": 0.157,
+      "brightness": 0.952,
+      "tint": [
+        1.011,
+        0.987,
+        1.002
+      ],
+      "shadow": 0.35,
+      "trayCrop": [
+        0.0867,
+        0.0,
+        0.8265,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/cicek_vazolu_bahcivan.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2481,
+          0.1212
+        ]
+      }
+    },
+    {
+      "id": "ugur_bocegi_cocuk",
+      "sprite": "nesneler/cicek_gecidi/ugur_bocegi_cocuk.png",
+      "x": 0.795,
+      "y": 0.7425,
+      "height": 0.185,
+      "brightness": 0.952,
+      "tint": [
+        1.021,
+        0.976,
+        1.003
+      ],
+      "shadow": 0.35,
+      "trayCrop": [
+        0.1195,
+        0.0,
+        0.6454,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/ugur_bocegi_cocuk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1794,
+          0.1336
+        ]
+      }
+    },
+    {
+      "id": "duduklu_kiz",
+      "sprite": "nesneler/cicek_gecidi/duduklu_kiz.png",
+      "x": 0.485,
+      "y": 0.76,
+      "height": 0.19,
+      "brightness": 0.964,
+      "tint": [
+        1.004,
+        0.983,
+        1.013
+      ],
+      "shadow": 0.35,
+      "trayCrop": [
+        0.0886,
+        0.0,
+        0.6245,
+        0.4471
+      ],
+      "look": {
+        "sprite": "nesneler/cicek_gecidi/look/duduklu_kiz.png",
+        "pad": [
+          0.1748,
+          0.0,
+          0.0,
+          0.1217
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.06,
+    "y": 0.27,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4093,
+    3156
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/cicek_gecidi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/cicek_gecidi/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250428,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_0_1.webp",
+        "rect": [
+          0.24945,
+          0.0,
+          0.250916,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_0_2.webp",
+        "rect": [
+          0.499389,
+          0.0,
+          0.251161,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_0_3.webp",
+        "rect": [
+          0.749572,
+          0.0,
+          0.250428,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_1_1.webp",
+        "rect": [
+          0.24945,
+          0.249366,
+          0.250916,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_1_2.webp",
+        "rect": [
+          0.499389,
+          0.249366,
+          0.251161,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_1_3.webp",
+        "rect": [
+          0.749572,
+          0.249366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_2_1.webp",
+        "rect": [
+          0.24945,
+          0.499366,
+          0.250916,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_2_2.webp",
+        "rect": [
+          0.499389,
+          0.499366,
+          0.251161,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_2_3.webp",
+        "rect": [
+          0.749572,
+          0.499366,
+          0.250428,
+          0.251267
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749366,
+          0.250428,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_3_1.webp",
+        "rect": [
+          0.24945,
+          0.749366,
+          0.250916,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_3_2.webp",
+        "rect": [
+          0.499389,
+          0.749366,
+          0.251161,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/cicek_gecidi/game/t_3_3.webp",
+        "rect": [
+          0.749572,
+          0.749366,
+          0.250428,
+          0.250634
+        ]
+      }
+    ]
+  }
+}
