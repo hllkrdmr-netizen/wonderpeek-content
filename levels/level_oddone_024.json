@@ -1,0 +1,370 @@
+{
+  "levelId": 24,
+  "sceneId": "safari_kampi",
+  "scene": "sahneler/safari_kampi/scene.webp",
+  "depth": "sahneler/safari_kampi/depth.png",
+  "mode": "oddone",
+  "objectCount": 8,
+  "timePerObjectSec": 29,
+  "silhouetteCount": 3,
+  "camouflage": "heavy",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "espresso_makinesi",
+      "sprite": "nesneler/safari_kampi/espresso_makinesi.png",
+      "x": 0.105,
+      "y": 0.307,
+      "height": 0.022,
+      "brightness": 0.883,
+      "tint": [
+        1.038,
+        1.011,
+        0.951
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/safari_kampi/look/espresso_makinesi.png",
+        "pad": [
+          0.1875,
+          0.0,
+          0.0,
+          0.1286
+        ]
+      }
+    },
+    {
+      "id": "guguklu_saat",
+      "sprite": "nesneler/safari_kampi/guguklu_saat.png",
+      "x": 0.672,
+      "y": 0.327,
+      "height": 0.04,
+      "brightness": 0.962,
+      "tint": [
+        1.008,
+        1.024,
+        0.968
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/safari_kampi/look/guguklu_saat.png",
+        "pad": [
+          0.0638,
+          0.0,
+          0.0319,
+          0.1575
+        ]
+      }
+    },
+    {
+      "id": "buzdolabi",
+      "sprite": "nesneler/safari_kampi/buzdolabi.png",
+      "x": 0.41,
+      "y": 0.3375,
+      "height": 0.075,
+      "brightness": 0.966,
+      "tint": [
+        0.999,
+        1.026,
+        0.976
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/safari_kampi/look/buzdolabi.png",
+        "pad": [
+          0.1538,
+          0.0,
+          0.0,
+          0.1471
+        ]
+      }
+    },
+    {
+      "id": "trompet",
+      "sprite": "nesneler/safari_kampi/trompet.png",
+      "x": 0.3,
+      "y": 0.3665,
+      "height": 0.015,
+      "brightness": 0.902,
+      "tint": [
+        1.043,
+        1.028,
+        0.929
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/safari_kampi/look/trompet.png",
+        "pad": [
+          0.1013,
+          0.0,
+          0.0,
+          0.1458
+        ]
+      }
+    },
+    {
+      "id": "kuvet",
+      "sprite": "nesneler/safari_kampi/kuvet.png",
+      "x": 0.75,
+      "y": 0.531,
+      "height": 0.048,
+      "brightness": 0.951,
+      "tint": [
+        1.005,
+        1.022,
+        0.973
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/safari_kampi/look/kuvet.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0455,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "bebek_arabasi",
+      "sprite": "nesneler/safari_kampi/bebek_arabasi.png",
+      "x": 0.62,
+      "y": 0.57,
+      "height": 0.09,
+      "brightness": 0.968,
+      "tint": [
+        0.997,
+        1.021,
+        0.982
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/safari_kampi/look/bebek_arabasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1787,
+          0.1364
+        ]
+      }
+    },
+    {
+      "id": "bowling",
+      "sprite": "nesneler/safari_kampi/bowling.png",
+      "x": 0.87,
+      "y": 0.67,
+      "height": 0.05,
+      "brightness": 0.935,
+      "tint": [
+        1.033,
+        1.013,
+        0.953
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/safari_kampi/look/bowling.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0759,
+          0.1509
+        ]
+      }
+    },
+    {
+      "id": "dikis_makinesi",
+      "sprite": "nesneler/safari_kampi/dikis_makinesi.png",
+      "x": 0.262,
+      "y": 0.83,
+      "height": 0.05,
+      "brightness": 0.942,
+      "tint": [
+        0.983,
+        1.014,
+        1.003
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/safari_kampi/look/dikis_makinesi.png",
+        "pad": [
+          0.1472,
+          0.0,
+          0.0,
+          0.1384
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.205,
+    "y": 0.2,
+    "height": 0.01
+  },
+  "sceneSize": [
+    4086,
+    3173
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/safari_kampi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/safari_kampi/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_0_1.webp",
+        "rect": [
+          0.249633,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_0_3.webp",
+        "rect": [
+          0.749388,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_1_1.webp",
+        "rect": [
+          0.249633,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_1_3.webp",
+        "rect": [
+          0.749388,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_2_1.webp",
+        "rect": [
+          0.249633,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_2_3.webp",
+        "rect": [
+          0.749388,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_3_1.webp",
+        "rect": [
+          0.249633,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/safari_kampi/game/t_3_3.webp",
+        "rect": [
+          0.749388,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      }
+    ]
+  }
+}

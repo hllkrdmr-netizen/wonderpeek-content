@@ -1,0 +1,370 @@
+{
+  "levelId": 22,
+  "sceneId": "lagun_koyu",
+  "scene": "sahneler/lagun_koyu/scene.webp",
+  "depth": "sahneler/lagun_koyu/depth.png",
+  "mode": "oddone",
+  "objectCount": 8,
+  "timePerObjectSec": 29,
+  "silhouetteCount": 3,
+  "camouflage": "heavy",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "radyator",
+      "sprite": "nesneler/lagun_koyu/radyator.png",
+      "x": 0.82,
+      "y": 0.247,
+      "height": 0.04,
+      "brightness": 0.937,
+      "tint": [
+        1.015,
+        1.007,
+        0.978
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/lagun_koyu/look/radyator.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1024
+        ]
+      }
+    },
+    {
+      "id": "dunya_kuresi",
+      "sprite": "nesneler/lagun_koyu/dunya_kuresi.png",
+      "x": 0.181,
+      "y": 0.8125,
+      "height": 0.075,
+      "brightness": 0.917,
+      "tint": [
+        0.917,
+        1.046,
+        1.037
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/lagun_koyu/look/dunya_kuresi.png",
+        "pad": [
+          0.0473,
+          0.0,
+          0.0,
+          0.1218
+        ]
+      }
+    },
+    {
+      "id": "caydanlik",
+      "sprite": "nesneler/lagun_koyu/caydanlik.png",
+      "x": 0.455,
+      "y": 0.7435,
+      "height": 0.045,
+      "brightness": 0.909,
+      "tint": [
+        0.974,
+        1.024,
+        1.002
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/lagun_koyu/look/caydanlik.png",
+        "pad": [
+          0.1831,
+          0.0,
+          0.0,
+          0.1259
+        ]
+      }
+    },
+    {
+      "id": "cello",
+      "sprite": "nesneler/lagun_koyu/cello.png",
+      "x": 0.3,
+      "y": 0.306,
+      "height": 0.078,
+      "brightness": 0.96,
+      "tint": [
+        1.012,
+        1.01,
+        0.978
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/lagun_koyu/look/cello.png",
+        "pad": [
+          0.2065,
+          0.0,
+          0.0,
+          0.1377
+        ]
+      }
+    },
+    {
+      "id": "bahce_cucesi",
+      "sprite": "nesneler/lagun_koyu/bahce_cucesi.png",
+      "x": 0.205,
+      "y": 0.335,
+      "height": 0.03,
+      "brightness": 0.933,
+      "tint": [
+        1.055,
+        1.003,
+        0.941
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/lagun_koyu/look/bahce_cucesi.png",
+        "pad": [
+          0.2553,
+          0.0,
+          0.0,
+          0.1368
+        ]
+      }
+    },
+    {
+      "id": "el_arabasi",
+      "sprite": "nesneler/lagun_koyu/el_arabasi.png",
+      "x": 0.842,
+      "y": 0.37,
+      "height": 0.05,
+      "brightness": 0.948,
+      "tint": [
+        1.013,
+        1.003,
+        0.984
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/lagun_koyu/look/el_arabasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1333,
+          0.1258
+        ]
+      }
+    },
+    {
+      "id": "kar_kuregi",
+      "sprite": "nesneler/lagun_koyu/kar_kuregi.png",
+      "x": 0.345,
+      "y": 0.365,
+      "height": 0.08,
+      "brightness": 0.959,
+      "tint": [
+        0.982,
+        1.019,
+        0.999
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/lagun_koyu/look/kar_kuregi.png",
+        "pad": [
+          0.1935,
+          0.0,
+          0.0,
+          0.1457
+        ]
+      }
+    },
+    {
+      "id": "kupa",
+      "sprite": "nesneler/lagun_koyu/kupa.png",
+      "x": 0.553,
+      "y": 0.394,
+      "height": 0.028,
+      "brightness": 1.012,
+      "tint": [
+        0.922,
+        1.021,
+        1.057
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/lagun_koyu/look/kupa.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1026,
+          0.1573
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.575,
+    "y": 0.275,
+    "height": 0.012
+  },
+  "sceneSize": [
+    4086,
+    3173
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/lagun_koyu/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/lagun_koyu/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_0_1.webp",
+        "rect": [
+          0.249633,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_0_3.webp",
+        "rect": [
+          0.749388,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_1_1.webp",
+        "rect": [
+          0.249633,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_1_3.webp",
+        "rect": [
+          0.749388,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_2_1.webp",
+        "rect": [
+          0.249633,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_2_3.webp",
+        "rect": [
+          0.749388,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_3_1.webp",
+        "rect": [
+          0.249633,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/lagun_koyu/game/t_3_3.webp",
+        "rect": [
+          0.749388,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      }
+    ]
+  }
+}

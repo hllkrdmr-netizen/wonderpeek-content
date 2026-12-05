@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "scene": "pirinc_teras",
+  "effects": [
+    { "type": "water", "note": "calm pool where the net is thrown (the river rocks left out)", "polygon": [[0.55, 0.58], [0.68, 0.57], [0.8, 0.6], [0.82, 0.66], [0.75, 0.7], [0.6, 0.72], [0.55, 0.68], [0.53, 0.62]], "intensity": 0.35 },
+    { "type": "water", "note": "fish pond in front of the children", "polygon": [[0.55, 0.835], [0.75, 0.825], [0.85, 0.845], [0.85, 0.9], [0.55, 0.9]], "intensity": 0.3 },
+    { "type": "splash", "note": "the thrown net hitting the water", "at": [0.73, 0.64], "direction": -90, "spread": 70, "speed": 0.03, "count": 12, "size": 0.003 },
+    { "type": "splash", "note": "water wheel outflow", "at": [0.34, 0.55], "direction": -90, "spread": 60, "speed": 0.025, "count": 8, "size": 0.0025 },
+    { "type": "dust", "note": "mist at the waterfalls", "rect": [0.58, 0.14, 0.1, 0.08], "density": 0.3, "color": "#ffffff" }
+  ]
+}

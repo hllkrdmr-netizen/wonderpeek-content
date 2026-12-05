@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "scene": "zeplin_kesit",
+  "effects": [
+    { "type": "glow", "note": "crystal chandelier over the ballroom", "at": [0.655, 0.31], "radius": 0.03, "color": "#ffe9b8", "period": 2.4, "strength": 0.35 },
+    { "type": "glow", "note": "ceiling lamp over the lounge", "at": [0.42, 0.29], "radius": 0.02, "color": "#ffe2a8", "period": 2.0, "strength": 0.3, "phase": 0.3 },
+    { "type": "glow", "note": "ceiling lamp over the orchestra", "at": [0.78, 0.295], "radius": 0.02, "color": "#ffe2a8", "period": 2.1, "strength": 0.3, "phase": 0.6 },
+    { "type": "glow", "note": "library reading lamp", "at": [0.195, 0.51], "radius": 0.014, "color": "#ffe2a8", "period": 1.8, "strength": 0.35, "phase": 0.2 },
+    { "type": "glow", "note": "lantern under the hull, left", "at": [0.135, 0.665], "radius": 0.014, "color": "#ffe2a8", "period": 1.6, "strength": 0.4, "phase": 0.5 },
+    { "type": "smoke", "note": "steam from the kitchen pot", "at": [0.255, 0.665], "count": 5, "rise": 0.03, "drift": 0.01, "size": 0.008, "opacity": 0.22 },
+    { "type": "fountain", "note": "winter-garden fountain", "at": [0.745, 0.545], "count": 12, "direction": -90, "spread": 25, "speed": 0.02, "gravity": 0.6, "size": 0.0018, "life": 0.7 },
+    { "type": "dust", "note": "cloud mist drifting under the airship", "rect": [0.0, 0.8, 1.0, 0.15], "density": 0.25, "color": "#ffffff" }
+  ]
+}

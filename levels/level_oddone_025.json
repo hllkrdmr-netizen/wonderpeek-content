@@ -1,0 +1,324 @@
+{
+  "levelId": 25,
+  "sceneId": "zeplin_kesit",
+  "scene": "sahneler/zeplin_kesit/scene.webp",
+  "depth": "sahneler/zeplin_kesit/depth.png",
+  "mode": "oddone",
+  "objectCount": 6,
+  "timePerObjectSec": 34,
+  "silhouetteCount": 2,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": true,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "saman_balyasi",
+      "sprite": "nesneler/zeplin_kesit/saman_balyasi.png",
+      "x": 0.27,
+      "y": 0.247,
+      "height": 0.018,
+      "brightness": 0.934,
+      "tint": [
+        1.029,
+        0.993,
+        0.979
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/zeplin_kesit/look/saman_balyasi.png",
+        "pad": [
+          0.1512,
+          0.0,
+          0.0,
+          0.1404
+        ]
+      }
+    },
+    {
+      "id": "kar_motosikleti",
+      "sprite": "nesneler/zeplin_kesit/kar_motosikleti.png",
+      "x": 0.805,
+      "y": 0.234,
+      "height": 0.044,
+      "brightness": 0.934,
+      "tint": [
+        1.035,
+        0.99,
+        0.976
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/zeplin_kesit/look/kar_motosikleti.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1111,
+          0.1214
+        ]
+      }
+    },
+    {
+      "id": "basketbol_potasi",
+      "sprite": "nesneler/zeplin_kesit/basketbol_potasi.png",
+      "x": 0.245,
+      "y": 0.4035,
+      "height": 0.085,
+      "brightness": 0.889,
+      "tint": [
+        1.034,
+        0.993,
+        0.973
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/zeplin_kesit/look/basketbol_potasi.png",
+        "pad": [
+          0.2443,
+          0.0,
+          0.0,
+          0.137
+        ]
+      }
+    },
+    {
+      "id": "mangal",
+      "sprite": "nesneler/zeplin_kesit/mangal.png",
+      "x": 0.39,
+      "y": 0.568,
+      "height": 0.058,
+      "brightness": 0.925,
+      "tint": [
+        1.059,
+        0.996,
+        0.945
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/zeplin_kesit/look/mangal.png",
+        "pad": [
+          0.0796,
+          0.0,
+          0.0442,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "ors",
+      "sprite": "nesneler/zeplin_kesit/ors.png",
+      "x": 0.575,
+      "y": 0.708,
+      "height": 0.02,
+      "brightness": 0.886,
+      "tint": [
+        1.06,
+        0.998,
+        0.943
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/zeplin_kesit/look/ors.png",
+        "pad": [
+          0.1413,
+          0.0,
+          0.0,
+          0.127
+        ]
+      }
+    },
+    {
+      "id": "bahce_hortumu",
+      "sprite": "nesneler/zeplin_kesit/bahce_hortumu.png",
+      "x": 0.69,
+      "y": 0.633,
+      "height": 0.034,
+      "brightness": 0.906,
+      "tint": [
+        1.05,
+        0.995,
+        0.955
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/zeplin_kesit/look/bahce_hortumu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1828,
+          0.1296
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.835,
+    "y": 0.525,
+    "height": 0.012
+  },
+  "sceneSize": [
+    4086,
+    3173
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/zeplin_kesit/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/zeplin_kesit/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_0_1.webp",
+        "rect": [
+          0.249633,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_0_3.webp",
+        "rect": [
+          0.749388,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_1_1.webp",
+        "rect": [
+          0.249633,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_1_3.webp",
+        "rect": [
+          0.749388,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_2_1.webp",
+        "rect": [
+          0.249633,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_2_3.webp",
+        "rect": [
+          0.749388,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_3_1.webp",
+        "rect": [
+          0.249633,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/zeplin_kesit/game/t_3_3.webp",
+        "rect": [
+          0.749388,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      }
+    ]
+  }
+}

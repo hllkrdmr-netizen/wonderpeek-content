@@ -1,0 +1,370 @@
+{
+  "levelId": 23,
+  "sceneId": "pirinc_teras",
+  "scene": "sahneler/pirinc_teras/scene.webp",
+  "depth": "sahneler/pirinc_teras/depth.png",
+  "mode": "oddone",
+  "objectCount": 8,
+  "timePerObjectSec": 29,
+  "silhouetteCount": 3,
+  "camouflage": "heavy",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "arp",
+      "sprite": "nesneler/pirinc_teras/arp.png",
+      "x": 0.135,
+      "y": 0.2905,
+      "height": 0.075,
+      "brightness": 0.908,
+      "tint": [
+        1.048,
+        1.014,
+        0.938
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/pirinc_teras/look/arp.png",
+        "pad": [
+          0.2431,
+          0.0,
+          0.0,
+          0.1218
+        ]
+      }
+    },
+    {
+      "id": "sallanan_at",
+      "sprite": "nesneler/pirinc_teras/sallanan_at.png",
+      "x": 0.77,
+      "y": 0.291,
+      "height": 0.032,
+      "brightness": 0.898,
+      "tint": [
+        1.014,
+        1.071,
+        0.915
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/pirinc_teras/look/sallanan_at.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0748,
+          0.1471
+        ]
+      }
+    },
+    {
+      "id": "berber_koltugu",
+      "sprite": "nesneler/pirinc_teras/berber_koltugu.png",
+      "x": 0.56,
+      "y": 0.398,
+      "height": 0.04,
+      "brightness": 0.932,
+      "tint": [
+        0.968,
+        1.022,
+        1.01
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/pirinc_teras/look/berber_koltugu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1852,
+          0.1417
+        ]
+      }
+    },
+    {
+      "id": "ksilofon",
+      "sprite": "nesneler/pirinc_teras/ksilofon.png",
+      "x": 0.515,
+      "y": 0.517,
+      "height": 0.02,
+      "brightness": 0.957,
+      "tint": [
+        0.969,
+        1.018,
+        1.013
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/pirinc_teras/look/ksilofon.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1165,
+          0.127
+        ]
+      }
+    },
+    {
+      "id": "boks_torbasi",
+      "sprite": "nesneler/pirinc_teras/boks_torbasi.png",
+      "x": 0.322,
+      "y": 0.412,
+      "height": 0.07,
+      "brightness": 0.926,
+      "tint": [
+        1.025,
+        1.026,
+        0.949
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/pirinc_teras/look/boks_torbasi.png",
+        "pad": [
+          0.3333,
+          0.0,
+          0.0694,
+          0.1396
+        ]
+      }
+    },
+    {
+      "id": "metronom",
+      "sprite": "nesneler/pirinc_teras/metronom.png",
+      "x": 0.91,
+      "y": 0.7835,
+      "height": 0.033,
+      "brightness": 0.946,
+      "tint": [
+        1.054,
+        1.002,
+        0.945
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/pirinc_teras/look/metronom.png",
+        "pad": [
+          0.0143,
+          0.0,
+          0.0857,
+          0.1619
+        ]
+      }
+    },
+    {
+      "id": "mikroskop",
+      "sprite": "nesneler/pirinc_teras/mikroskop.png",
+      "x": 0.845,
+      "y": 0.7575,
+      "height": 0.045,
+      "brightness": 0.948,
+      "tint": [
+        1.057,
+        1.016,
+        0.926
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/pirinc_teras/look/mikroskop.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1477,
+          0.1259
+        ]
+      }
+    },
+    {
+      "id": "pogo_cubugu",
+      "sprite": "nesneler/pirinc_teras/pogo_cubugu.png",
+      "x": 0.4,
+      "y": 0.416,
+      "height": 0.042,
+      "brightness": 0.991,
+      "tint": [
+        0.978,
+        1.015,
+        1.007
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/pirinc_teras/look/pogo_cubugu.png",
+        "pad": [
+          0.1857,
+          0.0,
+          0.0,
+          0.1504
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.135,
+    "y": 0.125,
+    "height": 0.01
+  },
+  "sceneSize": [
+    4086,
+    3173
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/pirinc_teras/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/pirinc_teras/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_0_1.webp",
+        "rect": [
+          0.249633,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_0_3.webp",
+        "rect": [
+          0.749388,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_1_1.webp",
+        "rect": [
+          0.249633,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_1_3.webp",
+        "rect": [
+          0.749388,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_2_1.webp",
+        "rect": [
+          0.249633,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_2_3.webp",
+        "rect": [
+          0.749388,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_3_1.webp",
+        "rect": [
+          0.249633,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/pirinc_teras/game/t_3_3.webp",
+        "rect": [
+          0.749388,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      }
+    ]
+  }
+}

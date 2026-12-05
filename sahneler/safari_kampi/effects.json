@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "scene": "safari_kampi",
+  "effects": [
+    { "type": "water", "note": "waterhole (the mud banks, the pelicans' sandbank, the crocodile's bank and the turtle's log left out)", "polygon": [[0.03, 0.7], [0.25, 0.69], [0.33, 0.655], [0.36, 0.565], [0.47, 0.55], [0.66, 0.55], [0.75, 0.56], [0.7, 0.585], [0.56, 0.6], [0.54, 0.635], [0.8, 0.635], [0.84, 0.66], [0.7, 0.72], [0.58, 0.755], [0.56, 0.81], [0.92, 0.81], [0.93, 0.99], [0.33, 0.99], [0.3, 0.82], [0.03, 0.8]], "intensity": 0.35 },
+    { "type": "water", "note": "shallows where the flamingos wade", "polygon": [[0.44, 0.475], [0.86, 0.475], [0.86, 0.5], [0.44, 0.5]], "intensity": 0.3 },
+    { "type": "smoke", "note": "smoke from the chef's grill", "at": [0.565, 0.31], "count": 6, "rise": 0.05, "drift": 0.015, "size": 0.012, "opacity": 0.25 },
+    { "type": "splash", "note": "the elephant calf's trunk spray", "at": [0.17, 0.42], "direction": -60, "spread": 50, "speed": 0.03, "count": 10, "size": 0.003 },
+    { "type": "splash", "note": "ostriches splashing through the shallows", "at": [0.53, 0.4], "direction": -90, "spread": 60, "speed": 0.025, "count": 8, "size": 0.0025 },
+    { "type": "dust", "note": "light rain shower over the far plain", "rect": [0.68, 0.18, 0.08, 0.1], "density": 0.3, "color": "#ffffff" }
+  ]
+}

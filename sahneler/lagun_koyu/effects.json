@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "scene": "lagun_koyu",
+  "effects": [
+    { "type": "water", "note": "lagoon surface in front of the jetties (the dog's boat, the rowing boat and the paddleboard left out)", "polygon": [[0.0, 0.44], [0.21, 0.44], [0.37, 0.435], [0.37, 0.37], [0.525, 0.37], [0.525, 0.425], [0.66, 0.425], [0.66, 0.43], [0.98, 0.43], [0.98, 0.49], [0.0, 0.49]], "intensity": 0.35 },
+    { "type": "rays", "note": "sun shafts under the surface", "from": [0.45, 0.5], "angle": 100, "width": 0.2, "length": 0.28, "color": "#e8fbff", "opacity": 0.07, "sway": 2, "period": 12 },
+    { "type": "splash", "note": "spray at the foot of the slide", "at": [0.88, 0.45], "direction": -90, "spread": 70, "speed": 0.035, "count": 10, "size": 0.003 },
+    { "type": "dust", "note": "bubbles rising from the reef", "rect": [0.2, 0.55, 0.6, 0.25], "density": 0.25, "color": "#e8fbff" },
+    { "type": "glow", "note": "the pearl in the giant clam", "at": [0.663, 0.79], "radius": 0.012, "color": "#fff6e8", "period": 2.2, "strength": 0.35 }
+  ]
+}
