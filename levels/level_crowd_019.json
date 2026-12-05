@@ -4,7 +4,7 @@
   "scene": "sahneler/sualti_tunel/scene.webp",
   "depth": "sahneler/sualti_tunel/depth.png",
   "mode": "crowd",
-  "objectCount": 13,
+  "objectCount": 12,
   "timePerObjectSec": 24,
   "silhouetteCount": 3,
   "camouflage": "medium",
@@ -242,35 +242,6 @@
           0.0,
           0.1021,
           0.123
-        ]
-      }
-    },
-    {
-      "id": "baloncuk_kiz",
-      "sprite": "nesneler/sualti_tunel/baloncuk_kiz.png",
-      "x": 0.258,
-      "y": 0.755,
-      "height": 0.21,
-      "brightness": 0.945,
-      "tint": [
-        0.982,
-        0.992,
-        1.026
-      ],
-      "shadow": 0.34,
-      "trayCrop": [
-        0.1059,
-        0.0,
-        0.6398,
-        0.4481
-      ],
-      "look": {
-        "sprite": "nesneler/sualti_tunel/look/baloncuk_kiz.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1221
         ]
       }
     },

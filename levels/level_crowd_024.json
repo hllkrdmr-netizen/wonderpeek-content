@@ -4,44 +4,15 @@
   "scene": "sahneler/cicek_gecidi/scene.webp",
   "depth": "sahneler/cicek_gecidi/depth.png",
   "mode": "crowd",
-  "objectCount": 12,
+  "objectCount": 9,
   "timePerObjectSec": 23,
-  "silhouetteCount": 4,
+  "silhouetteCount": 3,
   "camouflage": "heavy",
   "objectScale": 1,
   "isBreather": false,
   "wrongTapPenaltySec": 0,
   "loseEnabled": true,
   "objects": [
-    {
-      "id": "mendilli_nine",
-      "sprite": "nesneler/cicek_gecidi/mendilli_nine.png",
-      "x": 0.236,
-      "y": 0.687,
-      "height": 0.18,
-      "brightness": 0.908,
-      "tint": [
-        1.017,
-        0.975,
-        1.008
-      ],
-      "shadow": 0.32,
-      "trayCrop": [
-        0.0917,
-        0.0,
-        0.6594,
-        0.4494
-      ],
-      "look": {
-        "sprite": "nesneler/cicek_gecidi/look/mendilli_nine.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1215
-        ]
-      }
-    },
     {
       "id": "bayrakli_cocuk",
       "sprite": "nesneler/cicek_gecidi/bayrakli_cocuk.png",
@@ -161,16 +132,16 @@
     {
       "id": "patenli_kiz",
       "sprite": "nesneler/cicek_gecidi/patenli_kiz.png",
-      "x": 0.69,
-      "y": 0.755,
-      "height": 0.19,
-      "brightness": 0.973,
+      "x": 0.235,
+      "y": 0.6905,
+      "height": 0.175,
+      "brightness": 0.908,
       "tint": [
-        1.008,
-        0.979,
-        1.013
+        1.017,
+        0.975,
+        1.008
       ],
-      "shadow": 0.36,
+      "shadow": 0.32,
       "trayCrop": [
         0.0596,
         0.0,
@@ -182,37 +153,8 @@
         "pad": [
           0.0,
           0.0,
-          0.228,
-          0.1333
-        ]
-      }
-    },
-    {
-      "id": "cupcakeli_kiz",
-      "sprite": "nesneler/cicek_gecidi/cupcakeli_kiz.png",
-      "x": 0.585,
-      "y": 0.7375,
-      "height": 0.185,
-      "brightness": 0.977,
-      "tint": [
-        1.004,
-        0.98,
-        1.016
-      ],
-      "shadow": 0.36,
-      "trayCrop": [
-        0.0773,
-        0.0,
-        0.7182,
-        0.4476
-      ],
-      "look": {
-        "sprite": "nesneler/cicek_gecidi/look/cupcakeli_kiz.png",
-        "pad": [
-          0.0522,
           0.0,
-          0.0742,
-          0.1233
+          0.1214
         ]
       }
     },
@@ -304,45 +246,16 @@
       }
     },
     {
-      "id": "ugur_bocegi_cocuk",
-      "sprite": "nesneler/cicek_gecidi/ugur_bocegi_cocuk.png",
-      "x": 0.795,
-      "y": 0.7425,
-      "height": 0.185,
-      "brightness": 0.952,
-      "tint": [
-        1.021,
-        0.976,
-        1.003
-      ],
-      "shadow": 0.35,
-      "trayCrop": [
-        0.1195,
-        0.0,
-        0.6454,
-        0.45
-      ],
-      "look": {
-        "sprite": "nesneler/cicek_gecidi/look/ugur_bocegi_cocuk.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.1794,
-          0.1336
-        ]
-      }
-    },
-    {
       "id": "duduklu_kiz",
       "sprite": "nesneler/cicek_gecidi/duduklu_kiz.png",
-      "x": 0.485,
+      "x": 0.735,
       "y": 0.76,
       "height": 0.19,
-      "brightness": 0.964,
+      "brightness": 0.962,
       "tint": [
-        1.004,
-        0.983,
-        1.013
+        1.014,
+        0.978,
+        1.009
       ],
       "shadow": 0.35,
       "trayCrop": [
@@ -354,10 +267,10 @@
       "look": {
         "sprite": "nesneler/cicek_gecidi/look/duduklu_kiz.png",
         "pad": [
-          0.1748,
           0.0,
           0.0,
-          0.1217
+          0.0699,
+          0.1333
         ]
       }
     }
