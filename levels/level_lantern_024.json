@@ -14,150 +14,173 @@
   "loseEnabled": true,
   "objects": [
     {
-      "id": "teleskop",
-      "sprite": "nesneler/col_kervan/teleskop.png",
+      "id": "harita_parsomeni",
+      "sprite": "nesneler/col_kervan/harita_parsomeni.png",
       "x": 0.835,
-      "y": 0.245,
-      "height": 0.04,
-      "brightness": 0.939,
-      "tint": [
-        0.966,
-        0.96,
-        1.074
-      ],
-      "shadow": 0.34,
-      "look": {
-        "sprite": "nesneler/col_kervan/look/teleskop.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0654,
-          0.124
-        ]
-      }
-    },
-    {
-      "id": "sandik",
-      "sprite": "nesneler/col_kervan/sandik.png",
-      "x": 0.375,
-      "y": 0.315,
-      "height": 0.02,
-      "brightness": 1.001,
-      "tint": [
-        0.952,
-        0.944,
-        1.103
-      ],
-      "shadow": 0.38,
-      "look": {
-        "sprite": "nesneler/col_kervan/look/sandik.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0238,
-          0.1385
-        ]
-      }
-    },
-    {
-      "id": "halat",
-      "sprite": "nesneler/col_kervan/halat.png",
-      "x": 0.68,
-      "y": 0.326,
+      "y": 0.256,
       "height": 0.018,
-      "brightness": 1.002,
+      "brightness": 1.008,
       "tint": [
-        0.954,
-        0.942,
-        1.104
+        0.969,
+        0.96,
+        1.07
       ],
       "shadow": 0.38,
       "look": {
-        "sprite": "nesneler/col_kervan/look/halat.png",
+        "sprite": "nesneler/col_kervan/look/harita_parsomeni.png",
         "pad": [
-          0.0137,
           0.0,
           0.0,
+          0.0263,
           0.1379
         ]
       }
     },
     {
-      "id": "testi",
-      "sprite": "nesneler/col_kervan/testi.png",
-      "x": 0.165,
-      "y": 0.28,
+      "id": "su_tulumu",
+      "sprite": "nesneler/col_kervan/su_tulumu.png",
+      "x": 0.375,
+      "y": 0.315,
       "height": 0.02,
-      "brightness": 0.938,
+      "brightness": 0.995,
       "tint": [
-        0.951,
+        0.948,
         0.943,
-        1.105
+        1.109
       ],
-      "shadow": 0.34,
+      "shadow": 0.37,
       "look": {
-        "sprite": "nesneler/col_kervan/look/testi.png",
+        "sprite": "nesneler/col_kervan/look/su_tulumu.png",
         "pad": [
-          0.0213,
           0.0,
-          0.0213,
+          0.0,
+          0.0448,
           0.1385
         ]
       }
     },
     {
-      "id": "baharat_cuvali",
-      "sprite": "nesneler/col_kervan/baharat_cuvali.png",
-      "x": 0.225,
-      "y": 0.542,
-      "height": 0.036,
-      "brightness": 1.02,
+      "id": "kus_kafesi",
+      "sprite": "nesneler/col_kervan/kus_kafesi.png",
+      "x": 0.68,
+      "y": 0.325,
+      "height": 0.02,
+      "brightness": 1.004,
       "tint": [
-        0.993,
-        0.955,
-        1.052
+        0.952,
+        0.941,
+        1.107
       ],
-      "shadow": 0.4,
+      "shadow": 0.38,
       "look": {
-        "sprite": "nesneler/col_kervan/look/baharat_cuvali.png",
+        "sprite": "nesneler/col_kervan/look/kus_kafesi.png",
         "pad": [
-          0.1438,
+          0.075,
           0.0,
-          0.0,
-          0.1466
+          0.05,
+          0.1385
         ]
       }
     },
     {
-      "id": "ibrik",
-      "sprite": "nesneler/col_kervan/ibrik.png",
-      "x": 0.365,
-      "y": 0.5195,
-      "height": 0.021,
+      "id": "samdan",
+      "sprite": "nesneler/col_kervan/samdan.png",
+      "x": 0.165,
+      "y": 0.28,
+      "height": 0.02,
+      "brightness": 0.938,
+      "tint": [
+        0.952,
+        0.944,
+        1.104
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/col_kervan/look/samdan.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0189,
+          0.1385
+        ]
+      }
+    },
+    {
+      "id": "havan",
+      "sprite": "nesneler/col_kervan/havan.png",
+      "x": 0.205,
+      "y": 0.555,
+      "height": 0.02,
       "brightness": 1.02,
       "tint": [
-        1.004,
-        0.96,
-        1.035
+        0.992,
+        0.955,
+        1.053
       ],
       "shadow": 0.42,
       "look": {
-        "sprite": "nesneler/col_kervan/look/ibrik.png",
+        "sprite": "nesneler/col_kervan/look/havan.png",
+        "pad": [
+          0.18,
+          0.0,
+          0.0,
+          0.1538
+        ]
+      }
+    },
+    {
+      "id": "terazi",
+      "sprite": "nesneler/col_kervan/terazi.png",
+      "x": 0.142,
+      "y": 0.518,
+      "height": 0.024,
+      "brightness": 0.975,
+      "tint": [
+        1.011,
+        0.965,
+        1.024
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/col_kervan/look/terazi.png",
+        "pad": [
+          0.1566,
+          0.0,
+          0.0,
+          0.141
+        ]
+      }
+    },
+    {
+      "id": "nar_kasesi",
+      "sprite": "nesneler/col_kervan/nar_kasesi.png",
+      "x": 0.365,
+      "y": 0.521,
+      "height": 0.018,
+      "brightness": 1.02,
+      "tint": [
+        1.006,
+        0.961,
+        1.033
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/col_kervan/look/nar_kasesi.png",
         "pad": [
           0.0,
           0.0,
           0.2,
-          0.1324
+          0.1379
         ]
       }
     },
     {
-      "id": "hurma_sepeti",
-      "sprite": "nesneler/col_kervan/hurma_sepeti.png",
+      "id": "altin_kesesi",
+      "sprite": "nesneler/col_kervan/altin_kesesi.png",
       "x": 0.52,
-      "y": 0.566,
-      "height": 0.018,
-      "brightness": 0.94,
+      "y": 0.565,
+      "height": 0.02,
+      "brightness": 0.941,
       "tint": [
         0.985,
         0.949,
@@ -165,9 +188,32 @@
       ],
       "shadow": 0.34,
       "look": {
-        "sprite": "nesneler/col_kervan/look/hurma_sepeti.png",
+        "sprite": "nesneler/col_kervan/look/altin_kesesi.png",
         "pad": [
           0.0,
+          0.0,
+          0.0,
+          0.1692
+        ]
+      }
+    },
+    {
+      "id": "cay_tepsisi",
+      "sprite": "nesneler/col_kervan/cay_tepsisi.png",
+      "x": 0.62,
+      "y": 0.556,
+      "height": 0.018,
+      "brightness": 1.015,
+      "tint": [
+        0.999,
+        0.952,
+        1.049
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/col_kervan/look/cay_tepsisi.png",
+        "pad": [
+          0.1075,
           0.0,
           0.0,
           0.1552
@@ -175,209 +221,163 @@
       }
     },
     {
-      "id": "saz",
-      "sprite": "nesneler/col_kervan/saz.png",
-      "x": 0.77,
-      "y": 0.538,
-      "height": 0.054,
-      "brightness": 1.02,
-      "tint": [
-        0.987,
-        0.951,
-        1.062
-      ],
-      "shadow": 0.42,
-      "look": {
-        "sprite": "nesneler/col_kervan/look/saz.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.2025,
-          0.1257
-        ]
-      }
-    },
-    {
-      "id": "ors",
-      "sprite": "nesneler/col_kervan/ors.png",
+      "id": "abakus",
+      "sprite": "nesneler/col_kervan/abakus.png",
       "x": 0.915,
-      "y": 0.451,
-      "height": 0.018,
-      "brightness": 0.962,
+      "y": 0.45,
+      "height": 0.02,
+      "brightness": 0.966,
       "tint": [
-        0.995,
-        0.963,
-        1.042
+        0.997,
+        0.964,
+        1.04
       ],
-      "shadow": 0.35,
+      "shadow": 0.36,
       "look": {
-        "sprite": "nesneler/col_kervan/look/ors.png",
+        "sprite": "nesneler/col_kervan/look/abakus.png",
         "pad": [
           0.0,
           0.0,
-          0.0972,
-          0.1379
+          0.1045,
+          0.1385
         ]
       }
     },
     {
-      "id": "def",
-      "sprite": "nesneler/col_kervan/def.png",
-      "x": 0.84,
-      "y": 0.489,
-      "height": 0.022,
+      "id": "tavla",
+      "sprite": "nesneler/col_kervan/tavla.png",
+      "x": 0.795,
+      "y": 0.52,
+      "height": 0.02,
       "brightness": 1.02,
       "tint": [
-        0.985,
-        0.959,
-        1.056
+        0.994,
+        0.956,
+        1.05
       ],
-      "shadow": 0.42,
+      "shadow": 0.41,
       "look": {
-        "sprite": "nesneler/col_kervan/look/def.png",
+        "sprite": "nesneler/col_kervan/look/tavla.png",
         "pad": [
           0.0,
           0.0,
-          0.1304,
-          0.1268
+          0.0968,
+          0.1385
         ]
       }
     },
     {
-      "id": "eyer",
-      "sprite": "nesneler/col_kervan/eyer.png",
+      "id": "sandalet",
+      "sprite": "nesneler/col_kervan/sandalet.png",
       "x": 0.2,
-      "y": 0.76,
-      "height": 0.08,
-      "brightness": 0.992,
+      "y": 0.785,
+      "height": 0.03,
+      "brightness": 0.979,
       "tint": [
-        0.974,
-        0.943,
-        1.083
+        0.959,
+        0.932,
+        1.108
       ],
-      "shadow": 0.37,
+      "shadow": 0.36,
       "look": {
-        "sprite": "nesneler/col_kervan/look/eyer.png",
+        "sprite": "nesneler/col_kervan/look/sandalet.png",
         "pad": [
-          0.1498,
+          0.127,
           0.0,
           0.0,
-          0.1429
+          0.1443
         ]
       }
     },
     {
-      "id": "heybe",
-      "sprite": "nesneler/col_kervan/heybe.png",
+      "id": "hasir_yelpaze",
+      "sprite": "nesneler/col_kervan/hasir_yelpaze.png",
       "x": 0.09,
-      "y": 0.7975,
-      "height": 0.065,
-      "brightness": 0.911,
+      "y": 0.805,
+      "height": 0.05,
+      "brightness": 0.912,
       "tint": [
-        0.963,
-        0.933,
-        1.104
+        0.952,
+        0.928,
+        1.12
       ],
       "shadow": 0.32,
       "look": {
-        "sprite": "nesneler/col_kervan/look/heybe.png",
+        "sprite": "nesneler/col_kervan/look/hasir_yelpaze.png",
         "pad": [
-          0.125,
+          0.1288,
           0.0,
           0.0,
-          0.1429
+          0.142
         ]
       }
     },
     {
-      "id": "fener",
-      "sprite": "nesneler/col_kervan/fener.png",
+      "id": "el_aynasi",
+      "sprite": "nesneler/col_kervan/el_aynasi.png",
       "x": 0.47,
-      "y": 0.7625,
-      "height": 0.055,
+      "y": 0.765,
+      "height": 0.04,
       "brightness": 1.02,
       "tint": [
-        0.961,
+        0.964,
         0.933,
-        1.106
+        1.103
       ],
       "shadow": 0.42,
       "look": {
-        "sprite": "nesneler/col_kervan/look/fener.png",
+        "sprite": "nesneler/col_kervan/look/el_aynasi.png",
         "pad": [
           0.0,
           0.0,
-          0.25,
-          0.1461
+          0.2055,
+          0.155
         ]
       }
     },
     {
-      "id": "hali",
-      "sprite": "nesneler/col_kervan/hali.png",
-      "x": 0.62,
-      "y": 0.755,
-      "height": 0.05,
-      "brightness": 1.014,
-      "tint": [
-        0.974,
-        0.941,
-        1.084
-      ],
-      "shadow": 0.39,
-      "look": {
-        "sprite": "nesneler/col_kervan/look/hali.png",
-        "pad": [
-          0.037,
-          0.0,
-          0.0,
-          0.1543
-        ]
-      }
-    },
-    {
-      "id": "usturlap",
-      "sprite": "nesneler/col_kervan/usturlap.png",
+      "id": "yun_igi",
+      "sprite": "nesneler/col_kervan/yun_igi.png",
       "x": 0.78,
-      "y": 0.745,
-      "height": 0.03,
-      "brightness": 1.02,
-      "tint": [
-        0.958,
-        0.934,
-        1.108
-      ],
-      "shadow": 0.42,
-      "look": {
-        "sprite": "nesneler/col_kervan/look/usturlap.png",
-        "pad": [
-          0.0658,
-          0.0,
-          0.0,
-          0.1546
-        ]
-      }
-    },
-    {
-      "id": "caydanlik",
-      "sprite": "nesneler/col_kervan/caydanlik.png",
-      "x": 0.95,
       "y": 0.74,
       "height": 0.04,
       "brightness": 1.02,
       "tint": [
-        0.957,
-        0.927,
-        1.116
+        0.963,
+        0.936,
+        1.101
       ],
       "shadow": 0.41,
       "look": {
-        "sprite": "nesneler/col_kervan/look/caydanlik.png",
+        "sprite": "nesneler/col_kervan/look/yun_igi.png",
+        "pad": [
+          0.0964,
+          0.0,
+          0.0361,
+          0.155
+        ]
+      }
+    },
+    {
+      "id": "tabak_yigini",
+      "sprite": "nesneler/col_kervan/tabak_yigini.png",
+      "x": 0.95,
+      "y": 0.7475,
+      "height": 0.025,
+      "brightness": 1.02,
+      "tint": [
+        0.956,
+        0.925,
+        1.119
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/col_kervan/look/tabak_yigini.png",
         "pad": [
           0.0,
           0.0,
-          0.0488,
-          0.1628
+          0.0189,
+          0.1605
         ]
       }
     }
