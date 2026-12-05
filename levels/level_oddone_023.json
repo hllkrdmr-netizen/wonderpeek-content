@@ -177,23 +177,23 @@
     {
       "id": "pogo_cubugu",
       "sprite": "nesneler/pirinc_teras/pogo_cubugu.png",
-      "x": 0.4,
+      "x": 0.41,
       "y": 0.416,
       "height": 0.042,
-      "brightness": 0.991,
+      "brightness": 0.997,
       "tint": [
-        0.978,
-        1.015,
-        1.007
+        0.974,
+        1.014,
+        1.012
       ],
       "shadow": 0.37,
       "look": {
         "sprite": "nesneler/pirinc_teras/look/pogo_cubugu.png",
         "pad": [
-          0.1857,
+          0.1392,
           0.0,
           0.0,
-          0.1504
+          0.1579
         ]
       }
     }
