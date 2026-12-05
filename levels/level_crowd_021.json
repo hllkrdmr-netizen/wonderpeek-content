@@ -219,16 +219,16 @@
     {
       "id": "ucakli_cocuk",
       "sprite": "nesneler/kitap_saray/ucakli_cocuk.png",
-      "x": 0.885,
-      "y": 0.52,
-      "height": 0.07,
-      "brightness": 1.01,
+      "x": 0.395,
+      "y": 0.4675,
+      "height": 0.075,
+      "brightness": 0.992,
       "tint": [
-        1.035,
-        1.0,
-        0.965
+        1.026,
+        1.001,
+        0.973
       ],
-      "shadow": 0.38,
+      "shadow": 0.37,
       "trayCrop": [
         0.0566,
         0.0,
@@ -238,10 +238,10 @@
       "look": {
         "sprite": "nesneler/kitap_saray/look/ucakli_cocuk.png",
         "pad": [
+          0.1022,
           0.0,
-          0.0,
-          0.2344,
-          0.125
+          0.0365,
+          0.1255
         ]
       }
     },

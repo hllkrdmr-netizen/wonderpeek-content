@@ -133,15 +133,15 @@
       "id": "prenses",
       "sprite": "nesneler/cizme_koyu/prenses.png",
       "x": 0.545,
-      "y": 0.4205,
-      "height": 0.095,
-      "brightness": 0.997,
+      "y": 0.4255,
+      "height": 0.085,
+      "brightness": 0.999,
       "tint": [
-        1.008,
+        1.007,
         1.005,
-        0.987
+        0.988
       ],
-      "shadow": 0.37,
+      "shadow": 0.38,
       "trayCrop": [
         0.1352,
         0.0,
@@ -151,10 +151,10 @@
       "look": {
         "sprite": "nesneler/cizme_koyu/look/prenses.png",
         "pad": [
-          0.1336,
+          0.134,
           0.0,
           0.0,
-          0.1506
+          0.1505
         ]
       }
     },
@@ -277,16 +277,16 @@
     {
       "id": "cember_cocuk",
       "sprite": "nesneler/cizme_koyu/cember_cocuk.png",
-      "x": 0.89,
-      "y": 0.565,
-      "height": 0.11,
-      "brightness": 0.941,
+      "x": 0.835,
+      "y": 0.795,
+      "height": 0.12,
+      "brightness": 0.958,
       "tint": [
-        1.025,
-        1.006,
-        0.969
+        1.017,
+        1.011,
+        0.972
       ],
-      "shadow": 0.34,
+      "shadow": 0.35,
       "trayCrop": [
         0.1406,
         0.0,
@@ -296,10 +296,10 @@
       "look": {
         "sprite": "nesneler/cizme_koyu/look/cember_cocuk.png",
         "pad": [
-          0.1478,
           0.0,
           0.0,
-          0.144
+          0.0,
+          0.1094
         ]
       }
     }

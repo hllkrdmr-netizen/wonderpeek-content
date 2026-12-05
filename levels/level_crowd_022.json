@@ -17,13 +17,13 @@
       "id": "pandomimci",
       "sprite": "nesneler/parfum_lavanta/pandomimci.png",
       "x": 0.25,
-      "y": 0.2295,
-      "height": 0.095,
+      "y": 0.2485,
+      "height": 0.057,
       "brightness": 0.948,
       "tint": [
-        1.027,
-        0.987,
-        0.986
+        1.026,
+        0.989,
+        0.984
       ],
       "shadow": 0.34,
       "trayCrop": [
@@ -35,10 +35,10 @@
       "look": {
         "sprite": "nesneler/parfum_lavanta/look/pandomimci.png",
         "pad": [
-          0.2279,
+          0.2326,
           0.0,
           0.0,
-          0.1284
+          0.1224
         ]
       }
     },
