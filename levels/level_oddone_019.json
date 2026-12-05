@@ -109,22 +109,22 @@
       "id": "kanguru",
       "sprite": "nesneler/fiyort_koyu/kanguru.png",
       "x": 0.82,
-      "y": 0.445,
-      "height": 0.09,
-      "brightness": 1.014,
+      "y": 0.4562,
+      "height": 0.0675,
+      "brightness": 1.02,
       "tint": [
-        0.99,
+        0.982,
         0.997,
-        1.012
+        1.021
       ],
-      "shadow": 0.39,
+      "shadow": 0.4,
       "look": {
         "sprite": "nesneler/fiyort_koyu/look/kanguru.png",
         "pad": [
-          0.197,
+          0.1931,
           0.0,
           0.0,
-          0.1246
+          0.1261
         ]
       }
     },
