@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "scene": "radyo_sehir",
+  "effects": [
+    { "type": "glow", "note": "radio-wave rings over the antenna", "at": [0.41, 0.12], "radius": 0.06, "color": "#5fe6ff", "period": 2.0, "strength": 0.3 },
+    { "type": "glow", "note": "purple tube tower, left", "at": [0.2, 0.17], "radius": 0.03, "color": "#c27bff", "period": 1.8, "strength": 0.3, "phase": 0.3 },
+    { "type": "glow", "note": "tube towers, right", "at": [0.8, 0.15], "radius": 0.04, "color": "#c27bff", "period": 1.9, "strength": 0.3, "phase": 0.6 },
+    { "type": "glow", "note": "theatre marquee lights", "at": [0.73, 0.38], "radius": 0.04, "color": "#ffe2a8", "period": 1.4, "strength": 0.35 },
+    { "type": "glow", "note": "the desk lamp", "at": [0.7, 0.75], "radius": 0.05, "color": "#ffd38a", "period": 2.6, "strength": 0.25, "phase": 0.2 },
+    { "type": "glow", "note": "street lamps", "at": [0.24, 0.42], "radius": 0.014, "color": "#6fe8ff", "period": 1.7, "strength": 0.35, "phase": 0.4 }
+  ]
+}

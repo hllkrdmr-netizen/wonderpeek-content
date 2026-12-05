@@ -1,0 +1,492 @@
+{
+  "levelId": 25,
+  "sceneId": "radyo_sehir",
+  "scene": "sahneler/radyo_sehir/scene.webp",
+  "depth": "sahneler/radyo_sehir/depth.png",
+  "mode": "lantern",
+  "objectCount": 13,
+  "timePerObjectSec": 24,
+  "silhouetteCount": 4,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": true,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "radyo_lambasi",
+      "sprite": "nesneler/radyo_sehir/radyo_lambasi.png",
+      "x": 0.78,
+      "y": 0.26,
+      "height": 0.05,
+      "brightness": 0.99,
+      "tint": [
+        0.986,
+        0.965,
+        1.049
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/radyo_lambasi.png",
+        "pad": [
+          0.1304,
+          0.0,
+          0.1449,
+          0.128
+        ]
+      }
+    },
+    {
+      "id": "kagit_fener",
+      "sprite": "nesneler/radyo_sehir/kagit_fener.png",
+      "x": 0.338,
+      "y": 0.286,
+      "height": 0.018,
+      "brightness": 0.98,
+      "tint": [
+        1.007,
+        0.931,
+        1.062
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/kagit_fener.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0976,
+          0.1356
+        ]
+      }
+    },
+    {
+      "id": "tramvay",
+      "sprite": "nesneler/radyo_sehir/tramvay.png",
+      "x": 0.595,
+      "y": 0.53,
+      "height": 0.07,
+      "brightness": 1.013,
+      "tint": [
+        0.977,
+        0.982,
+        1.04
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/tramvay.png",
+        "pad": [
+          0.0605,
+          0.0,
+          0.0,
+          0.1528
+        ]
+      }
+    },
+    {
+      "id": "semsiye",
+      "sprite": "nesneler/radyo_sehir/semsiye.png",
+      "x": 0.86,
+      "y": 0.5675,
+      "height": 0.035,
+      "brightness": 1.016,
+      "tint": [
+        1.022,
+        0.962,
+        1.016
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/semsiye.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0952,
+          0.1565
+        ]
+      }
+    },
+    {
+      "id": "kum_saati",
+      "sprite": "nesneler/radyo_sehir/kum_saati.png",
+      "x": 0.385,
+      "y": 0.7,
+      "height": 0.09,
+      "brightness": 0.916,
+      "tint": [
+        1.052,
+        0.975,
+        0.973
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/kum_saati.png",
+        "pad": [
+          0.1176,
+          0.0,
+          0.0294,
+          0.122
+        ]
+      }
+    },
+    {
+      "id": "fotograf_makinesi",
+      "sprite": "nesneler/radyo_sehir/fotograf_makinesi.png",
+      "x": 0.63,
+      "y": 0.71,
+      "height": 0.09,
+      "brightness": 0.913,
+      "tint": [
+        1.064,
+        0.973,
+        0.963
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/fotograf_makinesi.png",
+        "pad": [
+          0.0702,
+          0.0,
+          0.0,
+          0.122
+        ]
+      }
+    },
+    {
+      "id": "teneke_robot",
+      "sprite": "nesneler/radyo_sehir/teneke_robot.png",
+      "x": 0.815,
+      "y": 0.78,
+      "height": 0.09,
+      "brightness": 0.977,
+      "tint": [
+        1.045,
+        0.99,
+        0.965
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/teneke_robot.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1905,
+          0.122
+        ]
+      }
+    },
+    {
+      "id": "masa_zili",
+      "sprite": "nesneler/radyo_sehir/masa_zili.png",
+      "x": 0.965,
+      "y": 0.8175,
+      "height": 0.045,
+      "brightness": 0.78,
+      "tint": [
+        0.997,
+        0.985,
+        1.018
+      ],
+      "shadow": 0.26,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/masa_zili.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.183,
+          0.1156
+        ]
+      }
+    },
+    {
+      "id": "murekkep_sisesi",
+      "sprite": "nesneler/radyo_sehir/murekkep_sisesi.png",
+      "x": 0.235,
+      "y": 0.835,
+      "height": 0.04,
+      "brightness": 0.986,
+      "tint": [
+        1.035,
+        0.986,
+        0.979
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/murekkep_sisesi.png",
+        "pad": [
+          0.1604,
+          0.0,
+          0.0,
+          0.145
+        ]
+      }
+    },
+    {
+      "id": "muhur",
+      "sprite": "nesneler/radyo_sehir/muhur.png",
+      "x": 0.172,
+      "y": 0.835,
+      "height": 0.05,
+      "brightness": 0.786,
+      "tint": [
+        1.053,
+        0.983,
+        0.965
+      ],
+      "shadow": 0.27,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/muhur.png",
+        "pad": [
+          0.15,
+          0.0,
+          0.0,
+          0.1402
+        ]
+      }
+    },
+    {
+      "id": "pusula",
+      "sprite": "nesneler/radyo_sehir/pusula.png",
+      "x": 0.97,
+      "y": 0.74,
+      "height": 0.05,
+      "brightness": 0.78,
+      "tint": [
+        1.028,
+        0.976,
+        0.996
+      ],
+      "shadow": 0.25,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/pusula.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1832,
+          0.1341
+        ]
+      }
+    },
+    {
+      "id": "buyutec",
+      "sprite": "nesneler/radyo_sehir/buyutec.png",
+      "x": 0.3,
+      "y": 0.705,
+      "height": 0.07,
+      "brightness": 0.919,
+      "tint": [
+        1.059,
+        0.973,
+        0.968
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/buyutec.png",
+        "pad": [
+          0.1754,
+          0.0,
+          0.0,
+          0.1223
+        ]
+      }
+    },
+    {
+      "id": "diyapazon",
+      "sprite": "nesneler/radyo_sehir/diyapazon.png",
+      "x": 0.615,
+      "y": 0.8,
+      "height": 0.07,
+      "brightness": 0.93,
+      "tint": [
+        1.017,
+        0.983,
+        1.0
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/radyo_sehir/look/diyapazon.png",
+        "pad": [
+          0.2447,
+          0.0,
+          0.0213,
+          0.1223
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.12,
+    "y": 0.36,
+    "height": 0.012
+  },
+  "sceneSize": [
+    4095,
+    3276
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/radyo_sehir/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/radyo_sehir/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250549,
+          0.250611
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_0_1.webp",
+        "rect": [
+          0.249573,
+          0.0,
+          0.251038,
+          0.250611
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_0_2.webp",
+        "rect": [
+          0.499634,
+          0.0,
+          0.250794,
+          0.250611
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_0_3.webp",
+        "rect": [
+          0.749451,
+          0.0,
+          0.250549,
+          0.250611
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249389,
+          0.250549,
+          0.251221
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_1_1.webp",
+        "rect": [
+          0.249573,
+          0.249389,
+          0.251038,
+          0.251221
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_1_2.webp",
+        "rect": [
+          0.499634,
+          0.249389,
+          0.250794,
+          0.251221
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_1_3.webp",
+        "rect": [
+          0.749451,
+          0.249389,
+          0.250549,
+          0.251221
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499389,
+          0.250549,
+          0.251221
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_2_1.webp",
+        "rect": [
+          0.249573,
+          0.499389,
+          0.251038,
+          0.251221
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_2_2.webp",
+        "rect": [
+          0.499634,
+          0.499389,
+          0.250794,
+          0.251221
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_2_3.webp",
+        "rect": [
+          0.749451,
+          0.499389,
+          0.250549,
+          0.251221
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749389,
+          0.250549,
+          0.250611
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_3_1.webp",
+        "rect": [
+          0.249573,
+          0.749389,
+          0.251038,
+          0.250611
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_3_2.webp",
+        "rect": [
+          0.499634,
+          0.749389,
+          0.250794,
+          0.250611
+        ]
+      },
+      {
+        "path": "sahneler/radyo_sehir/game/t_3_3.webp",
+        "rect": [
+          0.749451,
+          0.749389,
+          0.250549,
+          0.250611
+        ]
+      }
+    ]
+  },
+  "lantern": {
+    "radius": 0.2,
+    "start": [
+      0.5,
+      0.5
+    ]
+  }
+}
