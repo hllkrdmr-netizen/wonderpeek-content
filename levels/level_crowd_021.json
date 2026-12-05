@@ -1,0 +1,563 @@
+{
+  "levelId": 21,
+  "sceneId": "kitap_saray",
+  "scene": "sahneler/kitap_saray/scene.webp",
+  "depth": "sahneler/kitap_saray/depth.png",
+  "mode": "crowd",
+  "objectCount": 13,
+  "timePerObjectSec": 23,
+  "silhouetteCount": 4,
+  "camouflage": "heavy",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "opera_sanatcisi",
+      "sprite": "nesneler/kitap_saray/opera_sanatcisi.png",
+      "x": 0.728,
+      "y": 0.2725,
+      "height": 0.075,
+      "brightness": 0.932,
+      "tint": [
+        1.049,
+        1.007,
+        0.943
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.1825,
+        0.0,
+        0.573,
+        0.4499
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/opera_sanatcisi.png",
+        "pad": [
+          0.0442,
+          0.0,
+          0.0166,
+          0.1255
+        ]
+      }
+    },
+    {
+      "id": "bebekli_kiz",
+      "sprite": "nesneler/kitap_saray/bebekli_kiz.png",
+      "x": 0.628,
+      "y": 0.28,
+      "height": 0.06,
+      "brightness": 0.957,
+      "tint": [
+        1.051,
+        1.0,
+        0.949
+      ],
+      "shadow": 0.35,
+      "trayCrop": [
+        0.0493,
+        0.0,
+        0.7488,
+        0.4484
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/bebekli_kiz.png",
+        "pad": [
+          0.0631,
+          0.0,
+          0.0721,
+          0.1243
+        ]
+      }
+    },
+    {
+      "id": "kutuphaneci",
+      "sprite": "nesneler/kitap_saray/kutuphaneci.png",
+      "x": 0.16,
+      "y": 0.2975,
+      "height": 0.075,
+      "brightness": 0.982,
+      "tint": [
+        1.049,
+        1.002,
+        0.949
+      ],
+      "shadow": 0.37,
+      "trayCrop": [
+        0.1782,
+        0.0,
+        0.7673,
+        0.4493
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/kutuphaneci.png",
+        "pad": [
+          0.1926,
+          0.0,
+          0.0,
+          0.1255
+        ]
+      }
+    },
+    {
+      "id": "gokbilimci",
+      "sprite": "nesneler/kitap_saray/gokbilimci.png",
+      "x": 0.21,
+      "y": 0.2525,
+      "height": 0.075,
+      "brightness": 0.993,
+      "tint": [
+        1.039,
+        1.0,
+        0.961
+      ],
+      "shadow": 0.37,
+      "trayCrop": [
+        0.1174,
+        0.0,
+        0.6194,
+        0.4474
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/gokbilimci.png",
+        "pad": [
+          0.1078,
+          0.0,
+          0.0,
+          0.1255
+        ]
+      }
+    },
+    {
+      "id": "kelebek_agli_kiz",
+      "sprite": "nesneler/kitap_saray/kelebek_agli_kiz.png",
+      "x": 0.752,
+      "y": 0.3975,
+      "height": 0.065,
+      "brightness": 1.004,
+      "tint": [
+        1.031,
+        1.005,
+        0.964
+      ],
+      "shadow": 0.38,
+      "trayCrop": [
+        0.0874,
+        0.0,
+        0.7427,
+        0.4474
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/kelebek_agli_kiz.png",
+        "pad": [
+          0.1074,
+          0.0,
+          0.0331,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "kopekli_hanim",
+      "sprite": "nesneler/kitap_saray/kopekli_hanim.png",
+      "x": 0.163,
+      "y": 0.4175,
+      "height": 0.075,
+      "brightness": 0.972,
+      "tint": [
+        1.045,
+        1.003,
+        0.953
+      ],
+      "shadow": 0.36,
+      "trayCrop": [
+        0.0966,
+        0.0,
+        0.7826,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/kopekli_hanim.png",
+        "pad": [
+          0.218,
+          0.0,
+          0.0,
+          0.1255
+        ]
+      }
+    },
+    {
+      "id": "sihirbaz",
+      "sprite": "nesneler/kitap_saray/sihirbaz.png",
+      "x": 0.8,
+      "y": 0.51,
+      "height": 0.09,
+      "brightness": 0.994,
+      "tint": [
+        1.035,
+        1.003,
+        0.962
+      ],
+      "shadow": 0.37,
+      "trayCrop": [
+        0.05,
+        0.0,
+        0.8,
+        0.4494
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/sihirbaz.png",
+        "pad": [
+          0.0192,
+          0.0,
+          0.1474,
+          0.1227
+        ]
+      }
+    },
+    {
+      "id": "ucakli_cocuk",
+      "sprite": "nesneler/kitap_saray/ucakli_cocuk.png",
+      "x": 0.885,
+      "y": 0.52,
+      "height": 0.07,
+      "brightness": 1.01,
+      "tint": [
+        1.035,
+        1.0,
+        0.965
+      ],
+      "shadow": 0.38,
+      "trayCrop": [
+        0.0566,
+        0.0,
+        0.7547,
+        0.4482
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/ucakli_cocuk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2344,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "cello_cantali_genc",
+      "sprite": "nesneler/kitap_saray/cello_cantali_genc.png",
+      "x": 0.53,
+      "y": 0.51,
+      "height": 0.11,
+      "brightness": 0.977,
+      "tint": [
+        1.037,
+        1.002,
+        0.961
+      ],
+      "shadow": 0.36,
+      "trayCrop": [
+        0.0,
+        0.0,
+        0.9818,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/cello_cantali_genc.png",
+        "pad": [
+          0.1032,
+          0.0,
+          0.129,
+          0.1239
+        ]
+      }
+    },
+    {
+      "id": "kayikli_cocuk",
+      "sprite": "nesneler/kitap_saray/kayikli_cocuk.png",
+      "x": 0.52,
+      "y": 0.6175,
+      "height": 0.095,
+      "brightness": 1.0,
+      "tint": [
+        1.024,
+        1.004,
+        0.972
+      ],
+      "shadow": 0.38,
+      "trayCrop": [
+        0.011,
+        0.0,
+        0.8462,
+        0.449
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/kayikli_cocuk.png",
+        "pad": [
+          0.1097,
+          0.0,
+          0.0,
+          0.1229
+        ]
+      }
+    },
+    {
+      "id": "kureli_bilgin",
+      "sprite": "nesneler/kitap_saray/kureli_bilgin.png",
+      "x": 0.45,
+      "y": 0.595,
+      "height": 0.14,
+      "brightness": 1.008,
+      "tint": [
+        1.026,
+        1.003,
+        0.971
+      ],
+      "shadow": 0.38,
+      "trayCrop": [
+        0.0448,
+        0.0,
+        0.806,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/kureli_bilgin.png",
+        "pad": [
+          0.0498,
+          0.0,
+          0.1162,
+          0.123
+        ]
+      }
+    },
+    {
+      "id": "baca_temizleyici",
+      "sprite": "nesneler/kitap_saray/baca_temizleyici.png",
+      "x": 0.82,
+      "y": 0.63,
+      "height": 0.1,
+      "brightness": 1.015,
+      "tint": [
+        1.024,
+        1.003,
+        0.973
+      ],
+      "shadow": 0.39,
+      "trayCrop": [
+        0.0597,
+        0.0,
+        0.7612,
+        0.4474
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/baca_temizleyici.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2155,
+          0.1364
+        ]
+      }
+    },
+    {
+      "id": "monokllu_beyefendi",
+      "sprite": "nesneler/kitap_saray/monokllu_beyefendi.png",
+      "x": 0.305,
+      "y": 0.315,
+      "height": 0.06,
+      "brightness": 0.851,
+      "tint": [
+        1.072,
+        0.999,
+        0.929
+      ],
+      "shadow": 0.3,
+      "trayCrop": [
+        0.0333,
+        0.0,
+        0.8889,
+        0.4482
+      ],
+      "look": {
+        "sprite": "nesneler/kitap_saray/look/monokllu_beyefendi.png",
+        "pad": [
+          0.0538,
+          0.0,
+          0.129,
+          0.1189
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.917,
+    "y": 0.3,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4088,
+    3081
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/kitap_saray/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/kitap_saray/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250489,
+          0.250568
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_0_1.webp",
+        "rect": [
+          0.249511,
+          0.0,
+          0.250978,
+          0.250568
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250978,
+          0.250568
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_0_3.webp",
+        "rect": [
+          0.749511,
+          0.0,
+          0.250489,
+          0.250568
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.24927,
+          0.250489,
+          0.251217
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_1_1.webp",
+        "rect": [
+          0.249511,
+          0.24927,
+          0.250978,
+          0.251217
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.24927,
+          0.250978,
+          0.251217
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_1_3.webp",
+        "rect": [
+          0.749511,
+          0.24927,
+          0.250489,
+          0.251217
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499189,
+          0.250489,
+          0.251542
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_2_1.webp",
+        "rect": [
+          0.249511,
+          0.499189,
+          0.250978,
+          0.251542
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499189,
+          0.250978,
+          0.251542
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_2_3.webp",
+        "rect": [
+          0.749511,
+          0.499189,
+          0.250489,
+          0.251542
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749432,
+          0.250489,
+          0.250568
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_3_1.webp",
+        "rect": [
+          0.249511,
+          0.749432,
+          0.250978,
+          0.250568
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749432,
+          0.250978,
+          0.250568
+        ]
+      },
+      {
+        "path": "sahneler/kitap_saray/game/t_3_3.webp",
+        "rect": [
+          0.749511,
+          0.749432,
+          0.250489,
+          0.250568
+        ]
+      }
+    ]
+  }
+}

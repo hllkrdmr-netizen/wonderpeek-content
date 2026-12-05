@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "scene": "cizme_koyu",
+  "effects": [
+    { "type": "rays", "note": "sun shafts through the oak canopy over the path", "from": [0.47, 0.0], "angle": 100, "width": 0.16, "length": 0.42, "color": "#fff1cf", "opacity": 0.1, "sway": 2, "period": 12 },
+    { "type": "dust", "note": "pollen in the sun shafts", "rect": [0.38, 0.08, 0.2, 0.3], "density": 0.35, "color": "#fff3d6" },
+    { "type": "smoke", "note": "chimney of the blue shoe house", "at": [0.776, 0.07], "count": 6, "rise": 0.06, "drift": 0.012, "size": 0.016, "opacity": 0.18, "life": 4 },
+    { "type": "glow", "note": "lantern maker's lanterns", "at": [0.735, 0.42], "radius": 0.016, "color": "#ffd99a", "period": 1.7, "strength": 0.45 },
+    { "type": "glow", "note": "bakery window", "at": [0.775, 0.29], "radius": 0.02, "color": "#ffdca0", "period": 2.2, "strength": 0.35, "phase": 0.4 },
+    { "type": "glow", "note": "left boot's lit window", "at": [0.25, 0.4], "radius": 0.018, "color": "#ffd99a", "period": 2.0, "strength": 0.35, "phase": 0.7 },
+    { "type": "splash", "note": "spray under the water wheel", "at": [0.3, 0.6], "direction": -90, "spread": 60, "speed": 0.03, "count": 8, "size": 0.003 },
+    { "type": "splash", "note": "foam at the little falls by the swan boat", "at": [0.6, 0.73], "direction": -90, "spread": 70, "speed": 0.03, "count": 8, "size": 0.003 },
+    { "type": "water", "note": "stream pool below the footbridge", "polygon": [[0.37, 0.79], [0.42, 0.78], [0.46, 0.8], [0.49, 0.86], [0.47, 0.95], [0.42, 0.95], [0.4, 0.87]], "intensity": 0.35 }
+  ]
+}

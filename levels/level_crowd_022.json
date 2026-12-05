@@ -1,0 +1,563 @@
+{
+  "levelId": 22,
+  "sceneId": "parfum_lavanta",
+  "scene": "sahneler/parfum_lavanta/scene.webp",
+  "depth": "sahneler/parfum_lavanta/depth.png",
+  "mode": "crowd",
+  "objectCount": 13,
+  "timePerObjectSec": 23,
+  "silhouetteCount": 4,
+  "camouflage": "heavy",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "pandomimci",
+      "sprite": "nesneler/parfum_lavanta/pandomimci.png",
+      "x": 0.25,
+      "y": 0.2295,
+      "height": 0.095,
+      "brightness": 0.948,
+      "tint": [
+        1.027,
+        0.987,
+        0.986
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.1509,
+        0.0,
+        0.681,
+        0.4489
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/pandomimci.png",
+        "pad": [
+          0.2279,
+          0.0,
+          0.0,
+          0.1284
+        ]
+      }
+    },
+    {
+      "id": "scooterli_postaci",
+      "sprite": "nesneler/parfum_lavanta/scooterli_postaci.png",
+      "x": 0.155,
+      "y": 0.325,
+      "height": 0.09,
+      "brightness": 0.943,
+      "tint": [
+        1.026,
+        0.985,
+        0.989
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.0087,
+        0.0,
+        0.6957,
+        0.4494
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/scooterli_postaci.png",
+        "pad": [
+          0.195,
+          0.0,
+          0.0,
+          0.123
+        ]
+      }
+    },
+    {
+      "id": "kazli_coban_kiz",
+      "sprite": "nesneler/parfum_lavanta/kazli_coban_kiz.png",
+      "x": 0.7,
+      "y": 0.15,
+      "height": 0.05,
+      "brightness": 0.943,
+      "tint": [
+        1.015,
+        0.976,
+        1.008
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.0357,
+        0.0,
+        0.8061,
+        0.4476
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/kazli_coban_kiz.png",
+        "pad": [
+          0.0737,
+          0.0,
+          0.0947,
+          0.1512
+        ]
+      }
+    },
+    {
+      "id": "makaronlu_kiz",
+      "sprite": "nesneler/parfum_lavanta/makaronlu_kiz.png",
+      "x": 0.37,
+      "y": 0.26,
+      "height": 0.09,
+      "brightness": 0.945,
+      "tint": [
+        1.029,
+        0.981,
+        0.99
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.0841,
+        0.0,
+        0.7336,
+        0.4499
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/makaronlu_kiz.png",
+        "pad": [
+          0.0421,
+          0.0,
+          0.0842,
+          0.1521
+        ]
+      }
+    },
+    {
+      "id": "gitarli_genc",
+      "sprite": "nesneler/parfum_lavanta/gitarli_genc.png",
+      "x": 0.795,
+      "y": 0.22,
+      "height": 0.11,
+      "brightness": 0.96,
+      "tint": [
+        1.027,
+        0.976,
+        0.997
+      ],
+      "shadow": 0.35,
+      "trayCrop": [
+        0.0109,
+        0.0,
+        0.8804,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/gitarli_genc.png",
+        "pad": [
+          0.0104,
+          0.0,
+          0.1813,
+          0.1481
+        ]
+      }
+    },
+    {
+      "id": "gulcu",
+      "sprite": "nesneler/parfum_lavanta/gulcu.png",
+      "x": 0.785,
+      "y": 0.395,
+      "height": 0.1,
+      "brightness": 0.942,
+      "tint": [
+        1.029,
+        0.982,
+        0.989
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.1394,
+        0.0,
+        0.6335,
+        0.4479
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/gulcu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2263,
+          0.1221
+        ]
+      }
+    },
+    {
+      "id": "balli_kiz",
+      "sprite": "nesneler/parfum_lavanta/balli_kiz.png",
+      "x": 0.515,
+      "y": 0.4375,
+      "height": 0.085,
+      "brightness": 0.935,
+      "tint": [
+        1.028,
+        0.975,
+        0.997
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.0856,
+        0.0,
+        0.8235,
+        0.449
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/balli_kiz.png",
+        "pad": [
+          0.1321,
+          0.0,
+          0.0314,
+          0.1233
+        ]
+      }
+    },
+    {
+      "id": "sulama_kizi",
+      "sprite": "nesneler/parfum_lavanta/sulama_kizi.png",
+      "x": 0.875,
+      "y": 0.465,
+      "height": 0.09,
+      "brightness": 0.934,
+      "tint": [
+        1.029,
+        0.985,
+        0.986
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.0,
+        0.0,
+        0.6667,
+        0.4477
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/sulama_kizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1538,
+          0.123
+        ]
+      }
+    },
+    {
+      "id": "firinci",
+      "sprite": "nesneler/parfum_lavanta/firinci.png",
+      "x": 0.035,
+      "y": 0.3325,
+      "height": 0.095,
+      "brightness": 0.924,
+      "tint": [
+        1.031,
+        0.982,
+        0.987
+      ],
+      "shadow": 0.33,
+      "trayCrop": [
+        0.0428,
+        0.0,
+        0.861,
+        0.4497
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/firinci.png",
+        "pad": [
+          0.1696,
+          0.0,
+          0.0117,
+          0.1223
+        ]
+      }
+    },
+    {
+      "id": "el_arabali_bahcivan",
+      "sprite": "nesneler/parfum_lavanta/el_arabali_bahcivan.png",
+      "x": 0.475,
+      "y": 0.5925,
+      "height": 0.135,
+      "brightness": 0.94,
+      "tint": [
+        1.03,
+        0.983,
+        0.987
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.1,
+        0.0,
+        0.5714,
+        0.4482
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/el_arabali_bahcivan.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2143,
+          0.1228
+        ]
+      }
+    },
+    {
+      "id": "tavsanli_kiz",
+      "sprite": "nesneler/parfum_lavanta/tavsanli_kiz.png",
+      "x": 0.615,
+      "y": 0.6525,
+      "height": 0.085,
+      "brightness": 0.933,
+      "tint": [
+        1.028,
+        0.985,
+        0.987
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.1045,
+        0.0,
+        0.4366,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/tavsanli_kiz.png",
+        "pad": [
+          0.1661,
+          0.0,
+          0.0,
+          0.1233
+        ]
+      }
+    },
+    {
+      "id": "peynirci",
+      "sprite": "nesneler/parfum_lavanta/peynirci.png",
+      "x": 0.89,
+      "y": 0.685,
+      "height": 0.16,
+      "brightness": 0.945,
+      "tint": [
+        1.022,
+        0.982,
+        0.996
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.1288,
+        0.0,
+        0.6953,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/peynirci.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2331,
+          0.1218
+        ]
+      }
+    },
+    {
+      "id": "kayikli_cocuk",
+      "sprite": "nesneler/parfum_lavanta/kayikli_cocuk.png",
+      "x": 0.765,
+      "y": 0.74,
+      "height": 0.13,
+      "brightness": 0.944,
+      "tint": [
+        1.023,
+        0.981,
+        0.996
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.0,
+        0.0,
+        0.9091,
+        0.4482
+      ],
+      "look": {
+        "sprite": "nesneler/parfum_lavanta/look/kayikli_cocuk.png",
+        "pad": [
+          0.0682,
+          0.0,
+          0.1364,
+          0.1499
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.205,
+    "y": 0.105,
+    "height": 0.015
+  },
+  "sceneSize": [
+    4096,
+    3438
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/parfum_lavanta/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/parfum_lavanta/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250488,
+          0.250727
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_0_1.webp",
+        "rect": [
+          0.249512,
+          0.0,
+          0.250977,
+          0.250727
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_0_2.webp",
+        "rect": [
+          0.499512,
+          0.0,
+          0.250977,
+          0.250727
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_0_3.webp",
+        "rect": [
+          0.749512,
+          0.0,
+          0.250488,
+          0.250727
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249564,
+          0.250488,
+          0.251018
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_1_1.webp",
+        "rect": [
+          0.249512,
+          0.249564,
+          0.250977,
+          0.251018
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_1_2.webp",
+        "rect": [
+          0.499512,
+          0.249564,
+          0.250977,
+          0.251018
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_1_3.webp",
+        "rect": [
+          0.749512,
+          0.249564,
+          0.250488,
+          0.251018
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499418,
+          0.250488,
+          0.251018
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_2_1.webp",
+        "rect": [
+          0.249512,
+          0.499418,
+          0.250977,
+          0.251018
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_2_2.webp",
+        "rect": [
+          0.499512,
+          0.499418,
+          0.250977,
+          0.251018
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_2_3.webp",
+        "rect": [
+          0.749512,
+          0.499418,
+          0.250488,
+          0.251018
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749273,
+          0.250488,
+          0.250727
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_3_1.webp",
+        "rect": [
+          0.249512,
+          0.749273,
+          0.250977,
+          0.250727
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_3_2.webp",
+        "rect": [
+          0.499512,
+          0.749273,
+          0.250977,
+          0.250727
+        ]
+      },
+      {
+        "path": "sahneler/parfum_lavanta/game/t_3_3.webp",
+        "rect": [
+          0.749512,
+          0.749273,
+          0.250488,
+          0.250727
+        ]
+      }
+    ]
+  }
+}

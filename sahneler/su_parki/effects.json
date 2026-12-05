@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "scene": "su_parki",
+  "effects": [
+    { "type": "rays", "note": "bright midday sun over the slides", "from": [0.5, 0.0], "angle": 100, "width": 0.18, "length": 0.4, "color": "#fff6dc", "opacity": 0.08, "sway": 2, "period": 13 },
+    { "type": "splash", "note": "spray at the teal slide outlet", "at": [0.25, 0.31], "direction": -90, "spread": 70, "speed": 0.035, "count": 10, "size": 0.003 },
+    { "type": "splash", "note": "spray at the pink slide outlet", "at": [0.36, 0.3], "direction": -90, "spread": 70, "speed": 0.035, "count": 10, "size": 0.003 },
+    { "type": "splash", "note": "spray at the green and red slide outlets", "at": [0.56, 0.3], "direction": -90, "spread": 70, "speed": 0.035, "count": 10, "size": 0.003 },
+    { "type": "splash", "note": "spray at the speed slide bottom", "at": [0.655, 0.27], "direction": -90, "spread": 60, "speed": 0.04, "count": 10, "size": 0.003 },
+    { "type": "splash", "note": "surf ride wave crest", "at": [0.78, 0.32], "direction": -100, "spread": 60, "speed": 0.03, "count": 10, "size": 0.003 },
+    { "type": "fountain", "note": "splash pad bucket fountain", "at": [0.76, 0.15], "count": 18, "direction": -90, "spread": 30, "speed": 0.05, "gravity": 0.6, "size": 0.0025, "life": 0.9 },
+    { "type": "fountain", "note": "pirate play tower water spout", "at": [0.46, 0.06], "count": 14, "direction": -90, "spread": 30, "speed": 0.04, "gravity": 0.6, "size": 0.0025, "life": 0.8 },
+    { "type": "water", "note": "wave pool (shore at the right, railing in front)", "polygon": [[0.16, 0.36], [0.24, 0.32], [0.45, 0.31], [0.62, 0.31], [0.67, 0.35], [0.7, 0.39], [0.725, 0.44], [0.735, 0.5], [0.74, 0.56], [0.725, 0.62], [0.69, 0.67], [0.6, 0.7], [0.45, 0.66], [0.33, 0.6], [0.24, 0.58], [0.165, 0.55], [0.155, 0.46]], "intensity": 0.35 },
+    { "type": "water", "note": "lazy river behind the slides", "polygon": [[0.52, 0.12], [0.6, 0.13], [0.62, 0.17], [0.58, 0.19], [0.52, 0.17]], "intensity": 0.3 }
+  ]
+}

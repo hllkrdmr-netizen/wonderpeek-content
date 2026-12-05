@@ -1,0 +1,476 @@
+{
+  "levelId": 25,
+  "sceneId": "su_parki",
+  "scene": "sahneler/su_parki/scene.webp",
+  "depth": "sahneler/su_parki/depth.png",
+  "mode": "crowd",
+  "objectCount": 10,
+  "timePerObjectSec": 27,
+  "silhouetteCount": 3,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": true,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "hindistancevizi_satici",
+      "sprite": "nesneler/su_parki/hindistancevizi_satici.png",
+      "x": 0.13,
+      "y": 0.2255,
+      "height": 0.045,
+      "brightness": 0.903,
+      "tint": [
+        1.013,
+        1.013,
+        0.975
+      ],
+      "shadow": 0.32,
+      "trayCrop": [
+        0.1089,
+        0.0,
+        0.6532,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/su_parki/look/hindistancevizi_satici.png",
+        "pad": [
+          0.0918,
+          0.0,
+          0.0,
+          0.1189
+        ]
+      }
+    },
+    {
+      "id": "kopekbaligi_bereli_cocuk",
+      "sprite": "nesneler/su_parki/kopekbaligi_bereli_cocuk.png",
+      "x": 0.41,
+      "y": 0.2745,
+      "height": 0.055,
+      "brightness": 0.942,
+      "tint": [
+        1.014,
+        1.021,
+        0.965
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.0,
+        0.0,
+        0.8216,
+        0.4484
+      ],
+      "look": {
+        "sprite": "nesneler/su_parki/look/kopekbaligi_bereli_cocuk.png",
+        "pad": [
+          0.1579,
+          0.0,
+          0.0,
+          0.1257
+        ]
+      }
+    },
+    {
+      "id": "paletli_cocuk",
+      "sprite": "nesneler/su_parki/paletli_cocuk.png",
+      "x": 0.49,
+      "y": 0.2725,
+      "height": 0.055,
+      "brightness": 0.955,
+      "tint": [
+        1.0,
+        1.043,
+        0.957
+      ],
+      "shadow": 0.35,
+      "trayCrop": [
+        0.1737,
+        0.0,
+        0.5676,
+        0.4482
+      ],
+      "look": {
+        "sprite": "nesneler/su_parki/look/paletli_cocuk.png",
+        "pad": [
+          0.058,
+          0.0,
+          0.0072,
+          0.1257
+        ]
+      }
+    },
+    {
+      "id": "bodyboardlu_genc",
+      "sprite": "nesneler/su_parki/bodyboardlu_genc.png",
+      "x": 0.618,
+      "y": 0.2645,
+      "height": 0.065,
+      "brightness": 0.972,
+      "tint": [
+        0.996,
+        1.001,
+        1.002
+      ],
+      "shadow": 0.36,
+      "trayCrop": [
+        0.0,
+        0.0,
+        0.8804,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/su_parki/look/bodyboardlu_genc.png",
+        "pad": [
+          0.0952,
+          0.0,
+          0.0952,
+          0.1214
+        ]
+      }
+    },
+    {
+      "id": "havlu_turbanli_kiz",
+      "sprite": "nesneler/su_parki/havlu_turbanli_kiz.png",
+      "x": 0.962,
+      "y": 0.3425,
+      "height": 0.085,
+      "brightness": 0.952,
+      "tint": [
+        1.027,
+        1.004,
+        0.969
+      ],
+      "shadow": 0.35,
+      "trayCrop": [
+        0.0,
+        0.0,
+        0.9257,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/su_parki/look/havlu_turbanli_kiz.png",
+        "pad": [
+          0.0916,
+          0.0,
+          0.1221,
+          0.1222
+        ]
+      }
+    },
+    {
+      "id": "yengec_eldivenli_cocuk",
+      "sprite": "nesneler/su_parki/yengec_eldivenli_cocuk.png",
+      "x": 0.815,
+      "y": 0.46,
+      "height": 0.07,
+      "brightness": 1.012,
+      "tint": [
+        0.999,
+        1.002,
+        0.999
+      ],
+      "shadow": 0.38,
+      "trayCrop": [
+        0.1356,
+        0.0,
+        0.6864,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/su_parki/look/yengec_eldivenli_cocuk.png",
+        "pad": [
+          0.137,
+          0.0,
+          0.0,
+          0.1261
+        ]
+      }
+    },
+    {
+      "id": "yunus_maskot",
+      "sprite": "nesneler/su_parki/yunus_maskot.png",
+      "x": 0.825,
+      "y": 0.5575,
+      "height": 0.105,
+      "brightness": 1.009,
+      "tint": [
+        1.004,
+        1.005,
+        0.991
+      ],
+      "shadow": 0.38,
+      "trayCrop": [
+        0.2047,
+        0.0,
+        0.5827,
+        0.4471
+      ],
+      "look": {
+        "sprite": "nesneler/su_parki/look/yunus_maskot.png",
+        "pad": [
+          0.0938,
+          0.0,
+          0.0,
+          0.1532
+        ]
+      }
+    },
+    {
+      "id": "deniz_kizi_kiz",
+      "sprite": "nesneler/su_parki/deniz_kizi_kiz.png",
+      "x": 0.748,
+      "y": 0.6475,
+      "height": 0.065,
+      "brightness": 1.001,
+      "tint": [
+        0.999,
+        1.01,
+        0.991
+      ],
+      "shadow": 0.38,
+      "trayCrop": [
+        0.0544,
+        0.0,
+        0.5816,
+        0.4484
+      ],
+      "look": {
+        "sprite": "nesneler/su_parki/look/deniz_kizi_kiz.png",
+        "pad": [
+          0.0881,
+          0.0,
+          0.0,
+          0.1505
+        ]
+      }
+    },
+    {
+      "id": "baloncuk_ufleyen_kiz",
+      "sprite": "nesneler/su_parki/baloncuk_ufleyen_kiz.png",
+      "x": 0.06,
+      "y": 0.76,
+      "height": 0.2,
+      "brightness": 0.921,
+      "tint": [
+        1.05,
+        0.993,
+        0.957
+      ],
+      "shadow": 0.33,
+      "trayCrop": [
+        0.1005,
+        0.0,
+        0.7538,
+        0.4478
+      ],
+      "look": {
+        "sprite": "nesneler/su_parki/look/baloncuk_ufleyen_kiz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0186,
+          0.1496
+        ]
+      }
+    },
+    {
+      "id": "deniz_kabuklu_kiz",
+      "sprite": "nesneler/su_parki/deniz_kabuklu_kiz.png",
+      "x": 0.33,
+      "y": 0.75,
+      "height": 0.22,
+      "brightness": 0.934,
+      "tint": [
+        1.013,
+        1.006,
+        0.981
+      ],
+      "shadow": 0.34,
+      "trayCrop": [
+        0.0707,
+        0.0,
+        0.8804,
+        0.45
+      ],
+      "look": {
+        "sprite": "nesneler/su_parki/look/deniz_kabuklu_kiz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0644,
+          0.1504
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.27,
+    "y": 0.105,
+    "height": 0.015
+  },
+  "sceneSize": [
+    4086,
+    3173
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/su_parki/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/su_parki/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_0_1.webp",
+        "rect": [
+          0.249633,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_0_3.webp",
+        "rect": [
+          0.749388,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_1_1.webp",
+        "rect": [
+          0.249633,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_1_3.webp",
+        "rect": [
+          0.749388,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_2_1.webp",
+        "rect": [
+          0.249633,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_2_3.webp",
+        "rect": [
+          0.749388,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_3_1.webp",
+        "rect": [
+          0.249633,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/su_parki/game/t_3_3.webp",
+        "rect": [
+          0.749388,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      }
+    ]
+  }
+}

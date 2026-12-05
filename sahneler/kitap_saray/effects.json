@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "scene": "kitap_saray",
+  "effects": [
+    { "type": "rays", "note": "warm light falling from the stage chandelier through the proscenium onto the grand stair", "from": [0.36, 0.25], "angle": 95, "width": 0.12, "length": 0.3, "color": "#ffe6b8", "opacity": 0.08, "sway": 2, "period": 12 },
+    { "type": "dust", "note": "motes in the stage light over the grand stair", "rect": [0.29, 0.26, 0.14, 0.24], "density": 0.3, "color": "#fff0d0" },
+    { "type": "glow", "note": "stage chandelier", "at": [0.355, 0.28], "radius": 0.024, "color": "#ffdca0", "period": 2.2, "strength": 0.4 },
+    { "type": "glow", "note": "piano room chandelier", "at": [0.685, 0.21], "radius": 0.018, "color": "#ffdca0", "period": 2.0, "strength": 0.35, "phase": 0.3 },
+    { "type": "glow", "note": "grand stair lantern, left", "at": [0.262, 0.585], "radius": 0.014, "color": "#ffd99a", "period": 1.7, "strength": 0.45, "phase": 0.1 },
+    { "type": "glow", "note": "grand stair lantern, right", "at": [0.444, 0.555], "radius": 0.014, "color": "#ffd99a", "period": 1.9, "strength": 0.45, "phase": 0.6 },
+    { "type": "glow", "note": "right stair lantern by the cafe", "at": [0.552, 0.445], "radius": 0.014, "color": "#ffd99a", "period": 1.8, "strength": 0.45, "phase": 0.4 },
+    { "type": "glow", "note": "garden terrace wall lamp", "at": [0.776, 0.465], "radius": 0.012, "color": "#ffd99a", "period": 2.1, "strength": 0.4, "phase": 0.8 },
+    { "type": "glow", "note": "moon in the tall library window", "at": [0.155, 0.07], "radius": 0.016, "color": "#e6eeff", "period": 3.0, "strength": 0.3 },
+    { "type": "fountain", "note": "the plaza fountain's top spout", "at": [0.725, 0.552], "direction": -90, "spread": 28, "speed": 0.05, "gravity": 0.55, "count": 18, "life": 0.9, "size": 0.0025 },
+    { "type": "splash", "note": "spray where the fountain tiers pour into the basin", "at": [0.725, 0.63], "direction": -90, "spread": 70, "speed": 0.025, "count": 8, "size": 0.0025 },
+    { "type": "water", "note": "fountain basin pool (inside the rim only)", "polygon": [[0.668, 0.634], [0.7, 0.626], [0.76, 0.626], [0.795, 0.634], [0.78, 0.646], [0.7, 0.647]], "intensity": 0.3 }
+  ]
+}
