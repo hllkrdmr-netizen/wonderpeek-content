@@ -4,7 +4,7 @@
   "scene": "sahneler/keman_kutusu/scene.webp",
   "depth": "sahneler/keman_kutusu/depth.png",
   "mode": "classic",
-  "objectCount": 16,
+  "objectCount": 14,
   "timePerObjectSec": 12,
   "silhouetteCount": 4,
   "camouflage": "heavy",
@@ -14,370 +14,324 @@
   "loseEnabled": true,
   "objects": [
     {
-      "id": "gul",
-      "sprite": "nesneler/keman_kutusu/gul.png",
-      "x": 0.124,
-      "y": 0.431,
-      "height": 0.0119,
-      "brightness": 1.019,
+      "id": "ayakli_saat",
+      "sprite": "nesneler/keman_kutusu/ayakli_saat.png",
+      "x": 0.285,
+      "y": 0.249,
+      "height": 0.042,
+      "brightness": 0.997,
       "tint": [
-        1.103,
-        0.994,
-        0.903
+        1.097,
+        0.988,
+        0.915
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/ayakli_saat.png",
+        "pad": [
+          0.1045,
+          0.0,
+          0.209,
+          0.1221
+        ]
+      }
+    },
+    {
+      "id": "boy_aynasi",
+      "sprite": "nesneler/keman_kutusu/boy_aynasi.png",
+      "x": 0.313,
+      "y": 0.319,
+      "height": 0.042,
+      "brightness": 1.02,
+      "tint": [
+        1.097,
+        0.987,
+        0.916
       ],
       "shadow": 0.39,
       "look": {
-        "sprite": "nesneler/keman_kutusu/look/gul.png",
+        "sprite": "nesneler/keman_kutusu/look/boy_aynasi.png",
         "pad": [
-          0.1731,
+          0.0351,
           0.0,
-          0.0,
-          0.1224
+          0.0789,
+          0.1279
         ]
       }
     },
     {
-      "id": "silindir_sapka",
-      "sprite": "nesneler/keman_kutusu/silindir_sapka.png",
-      "x": 0.403,
-      "y": 0.2476,
-      "height": 0.0107,
-      "brightness": 0.985,
+      "id": "pizza_firini",
+      "sprite": "nesneler/keman_kutusu/pizza_firini.png",
+      "x": 0.755,
+      "y": 0.319,
+      "height": 0.018,
+      "brightness": 1.02,
       "tint": [
-        0.998,
-        1.002,
-        1.0
-      ],
-      "shadow": 0.37,
-      "look": {
-        "sprite": "nesneler/keman_kutusu/look/silindir_sapka.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0185,
-          0.1364
-        ]
-      }
-    },
-    {
-      "id": "nota_sehpasi",
-      "sprite": "nesneler/keman_kutusu/nota_sehpasi.png",
-      "x": 0.47,
-      "y": 0.3482,
-      "height": 0.0137,
-      "brightness": 0.967,
-      "tint": [
-        1.12,
-        1.015,
-        0.864
-      ],
-      "shadow": 0.36,
-      "look": {
-        "sprite": "nesneler/keman_kutusu/look/nota_sehpasi.png",
-        "pad": [
-          0.0588,
-          0.0,
-          0.0882,
-          0.1429
-        ]
-      }
-    },
-    {
-      "id": "yelpaze",
-      "sprite": "nesneler/keman_kutusu/yelpaze.png",
-      "x": 0.923,
-      "y": 0.2317,
-      "height": 0.0106,
-      "brightness": 0.99,
-      "tint": [
-        1.063,
+        1.081,
         0.99,
-        0.947
+        0.929
       ],
-      "shadow": 0.37,
+      "shadow": 0.41,
       "look": {
-        "sprite": "nesneler/keman_kutusu/look/yelpaze.png",
+        "sprite": "nesneler/keman_kutusu/look/pizza_firini.png",
         "pad": [
+          0.0156,
           0.0,
-          0.0,
-          0.0,
-          0.1163
+          0.0156,
+          0.1351
         ]
       }
     },
     {
-      "id": "trompet",
-      "sprite": "nesneler/keman_kutusu/trompet.png",
-      "x": 0.45,
-      "y": 0.5138,
-      "height": 0.0125,
-      "brightness": 0.971,
+      "id": "tas_kuyu",
+      "sprite": "nesneler/keman_kutusu/tas_kuyu.png",
+      "x": 0.893,
+      "y": 0.2885,
+      "height": 0.019,
+      "brightness": 1.019,
       "tint": [
-        1.102,
-        0.973,
-        0.925
+        1.054,
+        1.002,
+        0.944
       ],
-      "shadow": 0.36,
+      "shadow": 0.39,
       "look": {
-        "sprite": "nesneler/keman_kutusu/look/trompet.png",
+        "sprite": "nesneler/keman_kutusu/look/tas_kuyu.png",
         "pad": [
           0.0,
           0.0,
-          0.0,
-          0.1569
+          0.1111,
+          0.1282
         ]
       }
     },
     {
-      "id": "menekse",
-      "sprite": "nesneler/keman_kutusu/menekse.png",
-      "x": 0.24,
-      "y": 0.3304,
-      "height": 0.0113,
-      "brightness": 0.955,
+      "id": "el_arabasi",
+      "sprite": "nesneler/keman_kutusu/el_arabasi.png",
+      "x": 0.717,
+      "y": 0.6695,
+      "height": 0.013,
+      "brightness": 1.02,
       "tint": [
-        1.101,
-        0.972,
-        0.927
+        1.061,
+        0.993,
+        0.946
       ],
-      "shadow": 0.35,
+      "shadow": 0.41,
       "look": {
-        "sprite": "nesneler/keman_kutusu/look/menekse.png",
+        "sprite": "nesneler/keman_kutusu/look/el_arabasi.png",
         "pad": [
-          0.025,
           0.0,
-          0.05,
+          0.0,
+          0.0,
+          0.1698
+        ]
+      }
+    },
+    {
+      "id": "kadife_koltuk",
+      "sprite": "nesneler/keman_kutusu/kadife_koltuk.png",
+      "x": 0.447,
+      "y": 0.362,
+      "height": 0.018,
+      "brightness": 1.011,
+      "tint": [
+        1.095,
+        1.003,
+        0.902
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/kadife_koltuk.png",
+        "pad": [
+          0.0317,
+          0.0,
+          0.0159,
+          0.1351
+        ]
+      }
+    },
+    {
+      "id": "film_projektoru",
+      "sprite": "nesneler/keman_kutusu/film_projektoru.png",
+      "x": 0.586,
+      "y": 0.362,
+      "height": 0.022,
+      "brightness": 1.02,
+      "tint": [
+        1.062,
+        1.001,
+        0.937
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/film_projektoru.png",
+        "pad": [
+          0.037,
+          0.0,
+          0.1111,
+          0.1222
+        ]
+      }
+    },
+    {
+      "id": "sepetli_bisiklet",
+      "sprite": "nesneler/keman_kutusu/sepetli_bisiklet.png",
+      "x": 0.855,
+      "y": 0.414,
+      "height": 0.028,
+      "brightness": 1.02,
+      "tint": [
+        1.097,
+        0.992,
+        0.91
+      ],
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/sepetli_bisiklet.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1185,
           0.1304
         ]
       }
     },
     {
-      "id": "kruvasan_tabak",
-      "sprite": "nesneler/keman_kutusu/kruvasan_tabak.png",
-      "x": 0.85,
-      "y": 0.5237,
-      "height": 0.0125,
-      "brightness": 0.998,
+      "id": "basamak_tabure",
+      "sprite": "nesneler/keman_kutusu/basamak_tabure.png",
+      "x": 0.65,
+      "y": 0.596,
+      "height": 0.016,
+      "brightness": 1.019,
       "tint": [
-        1.11,
-        0.987,
-        0.903
-      ],
-      "shadow": 0.38,
-      "look": {
-        "sprite": "nesneler/keman_kutusu/look/kruvasan_tabak.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.1507,
-          0.1373
-        ]
-      }
-    },
-    {
-      "id": "recine",
-      "sprite": "nesneler/keman_kutusu/recine.png",
-      "x": 0.83,
-      "y": 0.4147,
-      "height": 0.0106,
-      "brightness": 0.973,
-      "tint": [
-        1.111,
-        0.99,
-        0.899
-      ],
-      "shadow": 0.36,
-      "look": {
-        "sprite": "nesneler/keman_kutusu/look/recine.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0926,
-          0.1163
-        ]
-      }
-    },
-    {
-      "id": "sokak_lambasi",
-      "sprite": "nesneler/keman_kutusu/sokak_lambasi.png",
-      "x": 0.3,
-      "y": 0.5498,
-      "height": 0.0204,
-      "brightness": 1.02,
-      "tint": [
-        1.066,
-        0.989,
-        0.945
-      ],
-      "shadow": 0.41,
-      "look": {
-        "sprite": "nesneler/keman_kutusu/look/sokak_lambasi.png",
-        "pad": [
-          0.0345,
-          0.0,
-          0.3448,
-          0.1429
-        ]
-      }
-    },
-    {
-      "id": "diyapazon",
-      "sprite": "nesneler/keman_kutusu/diyapazon.png",
-      "x": 0.67,
-      "y": 0.4888,
-      "height": 0.0123,
-      "brightness": 1.02,
-      "tint": [
-        1.111,
-        0.992,
-        0.897
-      ],
-      "shadow": 0.41,
-      "look": {
-        "sprite": "nesneler/keman_kutusu/look/diyapazon.png",
-        "pad": [
-          0.1212,
-          0.0,
-          0.0,
-          0.16
-        ]
-      }
-    },
-    {
-      "id": "keman_yayi",
-      "sprite": "nesneler/keman_kutusu/keman_yayi.png",
-      "x": 0.196,
-      "y": 0.6669,
-      "height": 0.0162,
-      "brightness": 1.02,
-      "tint": [
-        1.097,
-        0.972,
+        1.073,
+        0.995,
         0.932
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/basamak_tabure.png",
+        "pad": [
+          0.0455,
+          0.0,
+          0.0,
+          0.1667
+        ]
+      }
+    },
+    {
+      "id": "sut_gugumu",
+      "sprite": "nesneler/keman_kutusu/sut_gugumu.png",
+      "x": 0.421,
+      "y": 0.483,
+      "height": 0.016,
+      "brightness": 1.02,
+      "tint": [
+        1.043,
+        0.993,
+        0.963
       ],
       "shadow": 0.4,
       "look": {
-        "sprite": "nesneler/keman_kutusu/look/keman_yayi.png",
+        "sprite": "nesneler/keman_kutusu/look/sut_gugumu.png",
         "pad": [
           0.0,
           0.0,
-          0.0,
-          0.1515
+          0.15,
+          0.1667
         ]
       }
     },
     {
-      "id": "cep_saati",
-      "sprite": "nesneler/keman_kutusu/cep_saati.png",
-      "x": 0.085,
-      "y": 0.6317,
-      "height": 0.0106,
+      "id": "espresso_makinesi",
+      "sprite": "nesneler/keman_kutusu/espresso_makinesi.png",
+      "x": 0.325,
+      "y": 0.6615,
+      "height": 0.025,
       "brightness": 1.02,
       "tint": [
-        1.092,
-        0.992,
-        0.916
-      ],
-      "shadow": 0.41,
-      "look": {
-        "sprite": "nesneler/keman_kutusu/look/cep_saati.png",
-        "pad": [
-          0.1579,
-          0.0,
-          0.0,
-          0.1395
-        ]
-      }
-    },
-    {
-      "id": "opera_durbunu",
-      "sprite": "nesneler/keman_kutusu/opera_durbunu.png",
-      "x": 0.724,
-      "y": 0.6786,
-      "height": 0.0108,
-      "brightness": 1.02,
-      "tint": [
-        1.053,
-        0.994,
-        0.954
-      ],
-      "shadow": 0.42,
-      "look": {
-        "sprite": "nesneler/keman_kutusu/look/opera_durbunu.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1818
-        ]
-      }
-    },
-    {
-      "id": "gondol",
-      "sprite": "nesneler/keman_kutusu/gondol.png",
-      "x": 0.416,
-      "y": 0.699,
-      "height": 0.0219,
-      "brightness": 1.02,
-      "tint": [
-        1.022,
-        1.01,
-        0.968
+        1.058,
+        0.998,
+        0.944
       ],
       "shadow": 0.39,
       "look": {
-        "sprite": "nesneler/keman_kutusu/look/gondol.png",
+        "sprite": "nesneler/keman_kutusu/look/espresso_makinesi.png",
         "pad": [
           0.0,
           0.0,
-          0.0687,
-          0.1556
+          0.1395,
+          0.1569
         ]
       }
     },
     {
-      "id": "anahtar",
-      "sprite": "nesneler/keman_kutusu/anahtar.png",
-      "x": 0.805,
-      "y": 0.6467,
-      "height": 0.0107,
+      "id": "piknik_sepeti",
+      "sprite": "nesneler/keman_kutusu/piknik_sepeti.png",
+      "x": 0.305,
+      "y": 0.742,
+      "height": 0.02,
       "brightness": 1.02,
       "tint": [
-        1.074,
-        0.989,
-        0.937
+        1.046,
+        0.99,
+        0.964
       ],
-      "shadow": 0.42,
+      "shadow": 0.4,
       "look": {
-        "sprite": "nesneler/keman_kutusu/look/anahtar.png",
+        "sprite": "nesneler/keman_kutusu/look/piknik_sepeti.png",
         "pad": [
           0.0,
           0.0,
-          0.075,
-          0.1818
+          0.0112,
+          0.0854
         ]
       }
     },
     {
-      "id": "metronom",
-      "sprite": "nesneler/keman_kutusu/metronom.png",
-      "x": 0.961,
-      "y": 0.5237,
-      "height": 0.0125,
-      "brightness": 1.02,
+      "id": "sovale",
+      "sprite": "nesneler/keman_kutusu/sovale.png",
+      "x": 0.226,
+      "y": 0.726,
+      "height": 0.032,
+      "brightness": 1.018,
       "tint": [
-        1.077,
+        1.064,
         0.985,
-        0.938
+        0.952
       ],
       "shadow": 0.39,
       "look": {
-        "sprite": "nesneler/keman_kutusu/look/metronom.png",
+        "sprite": "nesneler/keman_kutusu/look/sovale.png",
+        "pad": [
+          0.1392,
+          0.0,
+          0.0127,
+          0.1603
+        ]
+      }
+    },
+    {
+      "id": "kopek_sepeti",
+      "sprite": "nesneler/keman_kutusu/kopek_sepeti.png",
+      "x": 0.803,
+      "y": 0.644,
+      "height": 0.016,
+      "brightness": 1.02,
+      "tint": [
+        1.078,
+        0.99,
+        0.932
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/keman_kutusu/look/kopek_sepeti.png",
         "pad": [
           0.0,
           0.0,
-          0.0,
-          0.1373
+          0.0306,
+          0.1667
         ]
       }
     }
