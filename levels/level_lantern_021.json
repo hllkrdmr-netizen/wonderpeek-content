@@ -177,23 +177,23 @@
     {
       "id": "paten",
       "sprite": "nesneler/newyork_diorama/paten.png",
-      "x": 0.86,
-      "y": 0.495,
+      "x": 0.1,
+      "y": 0.493,
       "height": 0.02,
-      "brightness": 1.013,
+      "brightness": 0.924,
       "tint": [
-        1.019,
-        0.997,
-        0.984
+        1.026,
+        0.996,
+        0.979
       ],
-      "shadow": 0.39,
+      "shadow": 0.33,
       "look": {
         "sprite": "nesneler/newyork_diorama/look/paten.png",
         "pad": [
+          0.1408,
           0.0,
           0.0,
-          0.1127,
-          0.1571
+          0.1429
         ]
       }
     },

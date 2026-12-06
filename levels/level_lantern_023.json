@@ -315,22 +315,22 @@
     {
       "id": "demlik",
       "sprite": "nesneler/kanyon_fener/demlik.png",
-      "x": 0.18,
-      "y": 0.658,
+      "x": 0.19,
+      "y": 0.671,
       "height": 0.014,
-      "brightness": 0.953,
+      "brightness": 0.987,
       "tint": [
-        1.009,
-        0.983,
-        1.009
+        1.007,
+        0.986,
+        1.007
       ],
-      "shadow": 0.35,
+      "shadow": 0.37,
       "look": {
         "sprite": "nesneler/kanyon_fener/look/demlik.png",
         "pad": [
           0.0,
           0.0,
-          0.0741,
+          0.0926,
           0.1778
         ]
       }

@@ -62,23 +62,23 @@
     {
       "id": "kokeshi",
       "sprite": "nesneler/koi_kase/kokeshi.png",
-      "x": 0.415,
-      "y": 0.3855,
-      "height": 0.025,
-      "brightness": 0.89,
+      "x": 0.075,
+      "y": 0.5205,
+      "height": 0.045,
+      "brightness": 0.959,
       "tint": [
         1.12,
-        0.932,
-        0.926
+        0.993,
+        0.88
       ],
-      "shadow": 0.31,
+      "shadow": 0.35,
       "look": {
         "sprite": "nesneler/koi_kase/look/kokeshi.png",
         "pad": [
-          0.05,
           0.0,
-          0.125,
-          0.1282
+          0.0,
+          0.2083,
+          0.15
         ]
       }
     },
