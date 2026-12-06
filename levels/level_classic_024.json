@@ -14,370 +14,370 @@
   "loseEnabled": true,
   "objects": [
     {
-      "id": "kedi",
-      "sprite": "nesneler/istanbul_diorama/kedi.png",
-      "x": 0.117,
-      "y": 0.2398,
-      "height": 0.0123,
-      "brightness": 0.962,
-      "tint": [
-        1.049,
-        0.98,
-        0.971
-      ],
-      "shadow": 0.35,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/kedi.png",
-        "pad": [
-          0.069,
-          0.0,
-          0.0,
-          0.1316
-        ]
-      }
-    },
-    {
-      "id": "marti",
-      "sprite": "nesneler/istanbul_diorama/marti.png",
-      "x": 0.56,
-      "y": 0.2301,
-      "height": 0.0098,
-      "brightness": 1.014,
-      "tint": [
-        1.059,
-        0.961,
-        0.98
-      ],
-      "shadow": 0.39,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/marti.png",
-        "pad": [
-          0.0303,
-          0.0,
-          0.0,
-          0.1333
-        ]
-      }
-    },
-    {
-      "id": "cay_bardagi",
-      "sprite": "nesneler/istanbul_diorama/cay_bardagi.png",
-      "x": 0.3,
-      "y": 0.3252,
-      "height": 0.0097,
-      "brightness": 0.988,
-      "tint": [
-        1.093,
-        0.979,
-        0.928
-      ],
-      "shadow": 0.37,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/cay_bardagi.png",
-        "pad": [
-          0.0645,
-          0.0,
-          0.0,
-          0.1333
-        ]
-      }
-    },
-    {
-      "id": "simit",
-      "sprite": "nesneler/istanbul_diorama/simit.png",
-      "x": 0.14,
-      "y": 0.463,
-      "height": 0.0101,
+      "id": "hali_tezgahi",
+      "sprite": "nesneler/istanbul_diorama/hali_tezgahi.png",
+      "x": 0.905,
+      "y": 0.331,
+      "height": 0.022,
       "brightness": 1.02,
       "tint": [
-        1.058,
-        0.988,
-        0.953
+        1.046,
+        0.985,
+        0.969
       ],
-      "shadow": 0.4,
+      "shadow": 0.42,
       "look": {
-        "sprite": "nesneler/istanbul_diorama/look/simit.png",
+        "sprite": "nesneler/istanbul_diorama/look/hali_tezgahi.png",
         "pad": [
-          0.1765,
           0.0,
           0.0,
-          0.129
+          0.0141,
+          0.1324
         ]
       }
     },
     {
-      "id": "sokak_lambasi",
-      "sprite": "nesneler/istanbul_diorama/sokak_lambasi.png",
-      "x": 0.62,
-      "y": 0.4523,
-      "height": 0.0154,
+      "id": "posta_kutusu",
+      "sprite": "nesneler/istanbul_diorama/posta_kutusu.png",
+      "x": 0.965,
+      "y": 0.3315,
+      "height": 0.021,
       "brightness": 1.02,
       "tint": [
-        1.049,
-        0.986,
-        0.965
-      ],
-      "shadow": 0.39,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/sokak_lambasi.png",
-        "pad": [
-          0.2353,
-          0.0,
-          0.1176,
-          0.1667
-        ]
-      }
-    },
-    {
-      "id": "tramvay",
-      "sprite": "nesneler/istanbul_diorama/tramvay.png",
-      "x": 0.794,
-      "y": 0.4383,
-      "height": 0.0134,
-      "brightness": 1.02,
-      "tint": [
-        1.029,
+        0.97,
         0.982,
-        0.989
+        1.048
       ],
       "shadow": 0.42,
       "look": {
-        "sprite": "nesneler/istanbul_diorama/look/tramvay.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0526,
-          0.1667
-        ]
-      }
-    },
-    {
-      "id": "bisiklet",
-      "sprite": "nesneler/istanbul_diorama/bisiklet.png",
-      "x": 0.258,
-      "y": 0.4901,
-      "height": 0.0138,
-      "brightness": 0.95,
-      "tint": [
-        1.055,
-        0.99,
-        0.956
-      ],
-      "shadow": 0.35,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/bisiklet.png",
-        "pad": [
-          0.0526,
-          0.0,
-          0.0,
-          0.1395
-        ]
-      }
-    },
-    {
-      "id": "can_simidi",
-      "sprite": "nesneler/istanbul_diorama/can_simidi.png",
-      "x": 0.719,
-      "y": 0.505,
-      "height": 0.01,
-      "brightness": 1.02,
-      "tint": [
-        1.009,
-        0.988,
-        1.003
-      ],
-      "shadow": 0.42,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/can_simidi.png",
-        "pad": [
-          0.0312,
-          0.0,
-          0.0,
-          0.1613
-        ]
-      }
-    },
-    {
-      "id": "balik_agi",
-      "sprite": "nesneler/istanbul_diorama/balik_agi.png",
-      "x": 0.372,
-      "y": 0.5259,
-      "height": 0.0121,
-      "brightness": 0.928,
-      "tint": [
-        1.017,
-        0.997,
-        0.987
-      ],
-      "shadow": 0.33,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/balik_agi.png",
-        "pad": [
-          0.0811,
-          0.0,
-          0.0,
-          0.1579
-        ]
-      }
-    },
-    {
-      "id": "kaplumbaga",
-      "sprite": "nesneler/istanbul_diorama/kaplumbaga.png",
-      "x": 0.884,
-      "y": 0.5279,
-      "height": 0.0101,
-      "brightness": 1.02,
-      "tint": [
-        1.007,
-        0.988,
-        1.005
-      ],
-      "shadow": 0.42,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/kaplumbaga.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1613
-        ]
-      }
-    },
-    {
-      "id": "capa",
-      "sprite": "nesneler/istanbul_diorama/capa.png",
-      "x": 0.52,
-      "y": 0.7917,
-      "height": 0.0166,
-      "brightness": 0.996,
-      "tint": [
-        1.017,
-        0.987,
-        0.996
-      ],
-      "shadow": 0.37,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/capa.png",
-        "pad": [
-          0.0256,
-          0.0,
-          0.0513,
-          0.1569
-        ]
-      }
-    },
-    {
-      "id": "hazine_sandigi",
-      "sprite": "nesneler/istanbul_diorama/hazine_sandigi.png",
-      "x": 0.3,
-      "y": 0.8028,
-      "height": 0.0143,
-      "brightness": 0.863,
-      "tint": [
-        0.961,
-        1.045,
-        0.994
-      ],
-      "shadow": 0.3,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/hazine_sandigi.png",
-        "pad": [
-          0.0185,
-          0.0,
-          0.0,
-          0.1591
-        ]
-      }
-    },
-    {
-      "id": "dalgic_kaski",
-      "sprite": "nesneler/istanbul_diorama/dalgic_kaski.png",
-      "x": 0.74,
-      "y": 0.8028,
-      "height": 0.0143,
-      "brightness": 0.956,
-      "tint": [
-        0.953,
-        1.028,
-        1.019
-      ],
-      "shadow": 0.35,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/dalgic_kaski.png",
-        "pad": [
-          0.0286,
-          0.0,
-          0.0571,
-          0.1591
-        ]
-      }
-    },
-    {
-      "id": "amfora",
-      "sprite": "nesneler/istanbul_diorama/amfora.png",
-      "x": 0.1,
-      "y": 0.7917,
-      "height": 0.0166,
-      "brightness": 0.863,
-      "tint": [
-        1.12,
-        0.935,
-        0.942
-      ],
-      "shadow": 0.3,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/amfora.png",
-        "pad": [
-          0.0606,
-          0.0,
-          0.0606,
-          0.1569
-        ]
-      }
-    },
-    {
-      "id": "denizanasi",
-      "sprite": "nesneler/istanbul_diorama/denizanasi.png",
-      "x": 0.35,
-      "y": 0.6833,
-      "height": 0.0134,
-      "brightness": 0.937,
-      "tint": [
-        0.85,
-        1.071,
-        1.082
-      ],
-      "shadow": 0.34,
-      "look": {
-        "sprite": "nesneler/istanbul_diorama/look/denizanasi.png",
+        "sprite": "nesneler/istanbul_diorama/look/posta_kutusu.png",
         "pad": [
           0.0938,
           0.0,
-          0.0,
-          0.1667
+          0.125,
+          0.1385
         ]
       }
     },
     {
-      "id": "denizyildizi",
-      "sprite": "nesneler/istanbul_diorama/denizyildizi.png",
-      "x": 0.45,
-      "y": 0.809,
-      "height": 0.012,
-      "brightness": 0.967,
+      "id": "mermer_cesme",
+      "sprite": "nesneler/istanbul_diorama/mermer_cesme.png",
+      "x": 0.325,
+      "y": 0.3825,
+      "height": 0.035,
+      "brightness": 0.986,
       "tint": [
-        0.95,
-        1.045,
-        1.004
+        1.066,
+        0.983,
+        0.951
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/mermer_cesme.png",
+        "pad": [
+          0.1892,
+          0.0,
+          0.0,
+          0.1284
+        ]
+      }
+    },
+    {
+      "id": "dikis_makinesi",
+      "sprite": "nesneler/istanbul_diorama/dikis_makinesi.png",
+      "x": 0.372,
+      "y": 0.417,
+      "height": 0.032,
+      "brightness": 0.978,
+      "tint": [
+        1.071,
+        0.971,
+        0.959
       ],
       "shadow": 0.36,
       "look": {
-        "sprite": "nesneler/istanbul_diorama/look/denizyildizi.png",
+        "sprite": "nesneler/istanbul_diorama/look/dikis_makinesi.png",
+        "pad": [
+          0.1591,
+          0.0,
+          0.0,
+          0.1414
+        ]
+      }
+    },
+    {
+      "id": "ayakli_kafes",
+      "sprite": "nesneler/istanbul_diorama/ayakli_kafes.png",
+      "x": 0.312,
+      "y": 0.47,
+      "height": 0.04,
+      "brightness": 1.018,
+      "tint": [
+        1.034,
+        0.987,
+        0.979
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/ayakli_kafes.png",
+        "pad": [
+          0.1724,
+          0.0,
+          0.069,
+          0.1532
+        ]
+      }
+    },
+    {
+      "id": "gugum",
+      "sprite": "nesneler/istanbul_diorama/gugum.png",
+      "x": 0.225,
+      "y": 0.4895,
+      "height": 0.015,
+      "brightness": 0.95,
+      "tint": [
+        1.065,
+        0.988,
+        0.946
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/gugum.png",
+        "pad": [
+          0.1515,
+          0.0,
+          0.0,
+          0.1522
+        ]
+      }
+    },
+    {
+      "id": "bakir_kazan",
+      "sprite": "nesneler/istanbul_diorama/bakir_kazan.png",
+      "x": 0.27,
+      "y": 0.543,
+      "height": 0.026,
+      "brightness": 0.945,
+      "tint": [
+        1.015,
+        0.993,
+        0.992
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/bakir_kazan.png",
+        "pad": [
+          0.0488,
+          0.0,
+          0.0,
+          0.1481
+        ]
+      }
+    },
+    {
+      "id": "davul",
+      "sprite": "nesneler/istanbul_diorama/davul.png",
+      "x": 0.335,
+      "y": 0.536,
+      "height": 0.03,
+      "brightness": 0.932,
+      "tint": [
+        1.001,
+        0.992,
+        1.007
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/davul.png",
+        "pad": [
+          0.0667,
+          0.0,
+          0.0,
+          0.1505
+        ]
+      }
+    },
+    {
+      "id": "kilim_minder",
+      "sprite": "nesneler/istanbul_diorama/kilim_minder.png",
+      "x": 0.112,
+      "y": 0.6,
+      "height": 0.012,
+      "brightness": 1.013,
+      "tint": [
+        1.037,
+        0.995,
+        0.968
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/kilim_minder.png",
+        "pad": [
+          0.1176,
+          0.0,
+          0.0,
+          0.1622
+        ]
+      }
+    },
+    {
+      "id": "rulo_kilim",
+      "sprite": "nesneler/istanbul_diorama/rulo_kilim.png",
+      "x": 0.54,
+      "y": 0.4595,
+      "height": 0.035,
+      "brightness": 1.011,
+      "tint": [
+        1.036,
+        0.984,
+        0.98
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/rulo_kilim.png",
+        "pad": [
+          0.2069,
+          0.0,
+          0.0,
+          0.1468
+        ]
+      }
+    },
+    {
+      "id": "limon_saksisi",
+      "sprite": "nesneler/istanbul_diorama/limon_saksisi.png",
+      "x": 0.595,
+      "y": 0.47,
+      "height": 0.05,
+      "brightness": 0.993,
+      "tint": [
+        1.048,
+        0.983,
+        0.969
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/limon_saksisi.png",
+        "pad": [
+          0.0781,
+          0.0,
+          0.0,
+          0.1548
+        ]
+      }
+    },
+    {
+      "id": "cikrik",
+      "sprite": "nesneler/istanbul_diorama/cikrik.png",
+      "x": 0.757,
+      "y": 0.4025,
+      "height": 0.045,
+      "brightness": 1.02,
+      "tint": [
+        1.045,
+        0.985,
+        0.97
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/cikrik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0547,
+          0.1571
+        ]
+      }
+    },
+    {
+      "id": "tas_dibek",
+      "sprite": "nesneler/istanbul_diorama/tas_dibek.png",
+      "x": 0.76,
+      "y": 0.5,
+      "height": 0.03,
+      "brightness": 1.02,
+      "tint": [
+        1.043,
+        0.977,
+        0.98
+      ],
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/tas_dibek.png",
+        "pad": [
+          0.0411,
+          0.0,
+          0.0274,
+          0.1613
+        ]
+      }
+    },
+    {
+      "id": "semaver",
+      "sprite": "nesneler/istanbul_diorama/semaver.png",
+      "x": 0.715,
+      "y": 0.545,
+      "height": 0.03,
+      "brightness": 1.02,
+      "tint": [
+        1.018,
+        0.988,
+        0.994
+      ],
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/semaver.png",
+        "pad": [
+          0.0597,
+          0.0,
+          0.0448,
+          0.1613
+        ]
+      }
+    },
+    {
+      "id": "pazar_terazisi",
+      "sprite": "nesneler/istanbul_diorama/pazar_terazisi.png",
+      "x": 0.885,
+      "y": 0.5175,
+      "height": 0.035,
+      "brightness": 1.02,
+      "tint": [
+        1.017,
+        0.989,
+        0.994
+      ],
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/pazar_terazisi.png",
         "pad": [
           0.0,
           0.0,
           0.0,
-          0.1622
+          0.1376
+        ]
+      }
+    },
+    {
+      "id": "besik",
+      "sprite": "nesneler/istanbul_diorama/besik.png",
+      "x": 0.935,
+      "y": 0.485,
+      "height": 0.04,
+      "brightness": 1.02,
+      "tint": [
+        1.033,
+        0.991,
+        0.976
+      ],
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/istanbul_diorama/look/besik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0207,
+          0.1613
         ]
       }
     }
