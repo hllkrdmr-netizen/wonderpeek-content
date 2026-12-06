@@ -269,23 +269,23 @@
     {
       "id": "gumus_ayna",
       "sprite": "nesneler/muzik_kutusu/gumus_ayna.png",
-      "x": 0.89,
-      "y": 0.7475,
+      "x": 0.93,
+      "y": 0.7525,
       "height": 0.045,
-      "brightness": 0.78,
+      "brightness": 0.809,
       "tint": [
         1.12,
-        0.964,
-        0.902
+        0.965,
+        0.911
       ],
-      "shadow": 0.26,
+      "shadow": 0.28,
       "look": {
         "sprite": "nesneler/muzik_kutusu/look/gumus_ayna.png",
         "pad": [
           0.0,
           0.0,
-          0.1667,
-          0.1364
+          0.0,
+          0.1136
         ]
       }
     }

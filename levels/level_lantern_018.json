@@ -201,22 +201,22 @@
       "id": "pusula_dolabi",
       "sprite": "nesneler/gemi_feneri/pusula_dolabi.png",
       "x": 0.665,
-      "y": 0.421,
-      "height": 0.042,
-      "brightness": 0.965,
+      "y": 0.431,
+      "height": 0.028,
+      "brightness": 0.959,
       "tint": [
-        1.098,
+        1.107,
         0.991,
-        0.91
+        0.901
       ],
       "shadow": 0.35,
       "look": {
         "sprite": "nesneler/gemi_feneri/look/pusula_dolabi.png",
         "pad": [
-          0.181,
+          0.1857,
           0.0,
           0.0,
-          0.1233
+          0.1237
         ]
       }
     },
