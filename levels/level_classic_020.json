@@ -16,23 +16,23 @@
     {
       "id": "ruzgar_gulu",
       "sprite": "nesneler/cay_fincani/ruzgar_gulu.png",
-      "x": 0.744,
-      "y": 0.138,
+      "x": 0.902,
+      "y": 0.293,
       "height": 0.012,
-      "brightness": 0.935,
+      "brightness": 0.855,
       "tint": [
-        1.078,
-        0.987,
-        0.935
+        1.086,
+        1.004,
+        0.91
       ],
-      "shadow": 0.34,
+      "shadow": 0.3,
       "look": {
         "sprite": "nesneler/cay_fincani/look/ruzgar_gulu.png",
         "pad": [
           0.0,
           0.0,
-          0.0,
-          0.1064
+          0.1389,
+          0.1277
         ]
       }
     },
