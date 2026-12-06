@@ -246,23 +246,23 @@
     {
       "id": "espresso_makinesi",
       "sprite": "nesneler/keman_kutusu/espresso_makinesi.png",
-      "x": 0.325,
-      "y": 0.6615,
-      "height": 0.025,
-      "brightness": 1.02,
+      "x": 0.265,
+      "y": 0.611,
+      "height": 0.022,
+      "brightness": 1.004,
       "tint": [
-        1.058,
-        0.998,
-        0.944
+        1.081,
+        0.995,
+        0.924
       ],
-      "shadow": 0.39,
+      "shadow": 0.38,
       "look": {
         "sprite": "nesneler/keman_kutusu/look/espresso_makinesi.png",
         "pad": [
+          0.0267,
           0.0,
-          0.0,
-          0.1395,
-          0.1569
+          0.0133,
+          0.1556
         ]
       }
     },
