@@ -129,29 +129,6 @@
       }
     },
     {
-      "id": "salyangoz",
-      "sprite": "nesneler/mantar_ormani/salyangoz.png",
-      "x": 0.189,
-      "y": 0.4751,
-      "height": 0.0197,
-      "brightness": 0.843,
-      "tint": [
-        1.058,
-        0.99,
-        0.952
-      ],
-      "shadow": 0.29,
-      "look": {
-        "sprite": "nesneler/mantar_ormani/look/salyangoz.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.1364,
-          0.1364
-        ]
-      }
-    },
-    {
       "id": "yuksuk_saksi",
       "sprite": "nesneler/mantar_ormani/yuksuk_saksi.png",
       "x": 0.529,
@@ -198,52 +175,6 @@
       }
     },
     {
-      "id": "cikrik",
-      "sprite": "nesneler/mantar_ormani/cikrik.png",
-      "x": 0.374,
-      "y": 0.7734,
-      "height": 0.0311,
-      "brightness": 0.905,
-      "tint": [
-        1.098,
-        1.007,
-        0.895
-      ],
-      "shadow": 0.32,
-      "look": {
-        "sprite": "nesneler/mantar_ormani/look/cikrik.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1553
-        ]
-      }
-    },
-    {
-      "id": "ceviz_kayik",
-      "sprite": "nesneler/mantar_ormani/ceviz_kayik.png",
-      "x": 0.57,
-      "y": 0.8339,
-      "height": 0.0323,
-      "brightness": 0.836,
-      "tint": [
-        1.087,
-        0.997,
-        0.917
-      ],
-      "shadow": 0.29,
-      "look": {
-        "sprite": "nesneler/mantar_ormani/look/ceviz_kayik.png",
-        "pad": [
-          0.1546,
-          0.0,
-          0.0,
-          0.1402
-        ]
-      }
-    },
-    {
       "id": "gumus_tac",
       "sprite": "nesneler/mantar_ormani/gumus_tac.png",
       "x": 0.46,
@@ -267,29 +198,6 @@
       }
     },
     {
-      "id": "mavi_kelebek",
-      "sprite": "nesneler/mantar_ormani/mavi_kelebek.png",
-      "x": 0.518,
-      "y": 0.7866,
-      "height": 0.0208,
-      "brightness": 0.898,
-      "tint": [
-        1.061,
-        1.033,
-        0.906
-      ],
-      "shadow": 0.32,
-      "look": {
-        "sprite": "nesneler/mantar_ormani/look/mavi_kelebek.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0104,
-          0.1594
-        ]
-      }
-    },
-    {
       "id": "pirinc_zil",
       "sprite": "nesneler/mantar_ormani/pirinc_zil.png",
       "x": 0.89,
@@ -309,6 +217,98 @@
           0.0,
           0.0423,
           0.1585
+        ]
+      }
+    },
+    {
+      "id": "orman_meyvesi_sepeti",
+      "sprite": "nesneler/mantar_ormani/orman_meyvesi_sepeti.png",
+      "x": 0.56,
+      "y": 0.7525,
+      "height": 0.025,
+      "brightness": 0.978,
+      "tint": [
+        1.082,
+        0.998,
+        0.92
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/orman_meyvesi_sepeti.png",
+        "pad": [
+          0.0444,
+          0.0,
+          0.0,
+          0.1566
+        ]
+      }
+    },
+    {
+      "id": "ceviz_el_arabasi",
+      "sprite": "nesneler/mantar_ormani/ceviz_el_arabasi.png",
+      "x": 0.375,
+      "y": 0.78,
+      "height": 0.04,
+      "brightness": 0.954,
+      "tint": [
+        1.097,
+        1.017,
+        0.887
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/ceviz_el_arabasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "tahta_arp",
+      "sprite": "nesneler/mantar_ormani/tahta_arp.png",
+      "x": 0.205,
+      "y": 0.4225,
+      "height": 0.045,
+      "brightness": 0.901,
+      "tint": [
+        1.063,
+        0.986,
+        0.951
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/tahta_arp.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2056,
+          0.12
+        ]
+      }
+    },
+    {
+      "id": "palamut_demlik",
+      "sprite": "nesneler/mantar_ormani/palamut_demlik.png",
+      "x": 0.65,
+      "y": 0.715,
+      "height": 0.02,
+      "brightness": 0.879,
+      "tint": [
+        1.002,
+        1.02,
+        0.978
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/mantar_ormani/look/palamut_demlik.png",
+        "pad": [
+          0.1711,
+          0.0,
+          0.0,
+          0.1364
         ]
       }
     }

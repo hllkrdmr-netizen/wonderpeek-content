@@ -14,278 +14,278 @@
   "loseEnabled": true,
   "objects": [
     {
-      "id": "kurma_anahtari",
-      "sprite": "nesneler/muzik_kutusu/kurma_anahtari.png",
-      "x": 0.95,
-      "y": 0.259,
-      "height": 0.0221,
-      "brightness": 0.818,
+      "id": "calar_saat",
+      "sprite": "nesneler/muzik_kutusu/calar_saat.png",
+      "x": 0.975,
+      "y": 0.265,
+      "height": 0.03,
+      "brightness": 0.847,
       "tint": [
-        1.031,
-        0.98,
-        0.989
-      ],
-      "shadow": 0.28,
-      "look": {
-        "sprite": "nesneler/muzik_kutusu/look/kurma_anahtari.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0753,
-          0.1163
-        ]
-      }
-    },
-    {
-      "id": "topac",
-      "sprite": "nesneler/muzik_kutusu/topac.png",
-      "x": 0.91,
-      "y": 0.3501,
-      "height": 0.0239,
-      "brightness": 0.829,
-      "tint": [
-        1.054,
-        0.974,
-        0.973
+        1.068,
+        0.976,
+        0.956
       ],
       "shadow": 0.29,
       "look": {
-        "sprite": "nesneler/muzik_kutusu/look/topac.png",
+        "sprite": "nesneler/muzik_kutusu/look/calar_saat.png",
         "pad": [
           0.0,
           0.0,
-          0.1471,
-          0.1183
+          0.0723,
+          0.1282
         ]
       }
     },
     {
-      "id": "kaleydoskop",
-      "sprite": "nesneler/muzik_kutusu/kaleydoskop.png",
-      "x": 0.69,
-      "y": 0.1972,
-      "height": 0.0156,
-      "brightness": 0.867,
+      "id": "murekkep_hokka",
+      "sprite": "nesneler/muzik_kutusu/murekkep_hokka.png",
+      "x": 0.1,
+      "y": 0.41,
+      "height": 0.03,
+      "brightness": 0.874,
       "tint": [
-        1.12,
-        0.982,
-        0.889
+        1.08,
+        0.979,
+        0.941
       ],
-      "shadow": 0.3,
+      "shadow": 0.31,
       "look": {
-        "sprite": "nesneler/muzik_kutusu/look/kaleydoskop.png",
+        "sprite": "nesneler/muzik_kutusu/look/murekkep_hokka.png",
         "pad": [
+          0.1975,
           0.0,
           0.0,
-          0.0824,
-          0.1311
+          0.1282
         ]
       }
     },
     {
-      "id": "oyuncak_ayi",
-      "sprite": "nesneler/muzik_kutusu/oyuncak_ayi.png",
-      "x": 0.13,
-      "y": 0.4025,
-      "height": 0.0249,
-      "brightness": 0.897,
+      "id": "oyuncak_ucak",
+      "sprite": "nesneler/muzik_kutusu/oyuncak_ucak.png",
+      "x": 0.93,
+      "y": 0.336,
+      "height": 0.036,
+      "brightness": 0.79,
       "tint": [
-        1.053,
-        0.983,
-        0.964
-      ],
-      "shadow": 0.32,
-      "look": {
-        "sprite": "nesneler/muzik_kutusu/look/oyuncak_ayi.png",
-        "pad": [
-          0.1772,
-          0.0,
-          0.0,
-          0.1237
-        ]
-      }
-    },
-    {
-      "id": "sallanan_at",
-      "sprite": "nesneler/muzik_kutusu/sallanan_at.png",
-      "x": 0.045,
-      "y": 0.4986,
-      "height": 0.0268,
-      "brightness": 0.84,
-      "tint": [
-        1.06,
-        0.982,
-        0.958
-      ],
-      "shadow": 0.29,
-      "look": {
-        "sprite": "nesneler/muzik_kutusu/look/sallanan_at.png",
-        "pad": [
-          0.168,
-          0.0,
-          0.0,
-          0.1238
-        ]
-      }
-    },
-    {
-      "id": "kutudan_cikan_ay",
-      "sprite": "nesneler/muzik_kutusu/kutudan_cikan_ay.png",
-      "x": 0.039,
-      "y": 0.7491,
-      "height": 0.0318,
-      "brightness": 0.828,
-      "tint": [
-        1.083,
-        0.982,
-        0.935
-      ],
-      "shadow": 0.28,
-      "look": {
-        "sprite": "nesneler/muzik_kutusu/look/kutudan_cikan_ay.png",
-        "pad": [
-          0.1238,
-          0.0,
-          0.0,
-          0.121
-        ]
-      }
-    },
-    {
-      "id": "mizika",
-      "sprite": "nesneler/muzik_kutusu/mizika.png",
-      "x": 0.13,
-      "y": 0.8097,
-      "height": 0.0247,
-      "brightness": 0.791,
-      "tint": [
-        1.112,
-        0.978,
-        0.91
+        1.096,
+        0.971,
+        0.933
       ],
       "shadow": 0.27,
       "look": {
-        "sprite": "nesneler/muzik_kutusu/look/mizika.png",
+        "sprite": "nesneler/muzik_kutusu/look/oyuncak_ucak.png",
         "pad": [
-          0.0865,
           0.0,
           0.0,
-          0.1237
+          0.0597,
+          0.1206
         ]
       }
     },
     {
-      "id": "balerin",
-      "sprite": "nesneler/muzik_kutusu/balerin.png",
-      "x": 0.36,
-      "y": 0.8234,
-      "height": 0.0333,
-      "brightness": 0.829,
-      "tint": [
-        1.12,
-        0.965,
-        0.869
-      ],
-      "shadow": 0.29,
-      "look": {
-        "sprite": "nesneler/muzik_kutusu/look/balerin.png",
-        "pad": [
-          0.0488,
-          0.0,
-          0.061,
-          0.1538
-        ]
-      }
-    },
-    {
-      "id": "oyuncak_asker",
-      "sprite": "nesneler/muzik_kutusu/oyuncak_asker.png",
-      "x": 0.52,
-      "y": 0.8253,
-      "height": 0.0333,
-      "brightness": 0.909,
-      "tint": [
-        1.12,
-        0.963,
-        0.872
-      ],
-      "shadow": 0.32,
-      "look": {
-        "sprite": "nesneler/muzik_kutusu/look/oyuncak_asker.png",
-        "pad": [
-          0.1591,
-          0.0,
-          0.1818,
-          0.1538
-        ]
-      }
-    },
-    {
-      "id": "parfum_sisesi",
-      "sprite": "nesneler/muzik_kutusu/parfum_sisesi.png",
-      "x": 0.64,
-      "y": 0.8333,
-      "height": 0.0335,
-      "brightness": 0.853,
+      "id": "durbun",
+      "sprite": "nesneler/muzik_kutusu/durbun.png",
+      "x": 0.44,
+      "y": 0.834,
+      "height": 0.022,
+      "brightness": 0.863,
       "tint": [
         1.12,
         0.964,
-        0.85
+        0.877
       ],
       "shadow": 0.3,
       "look": {
-        "sprite": "nesneler/muzik_kutusu/look/parfum_sisesi.png",
+        "sprite": "nesneler/muzik_kutusu/look/durbun.png",
         "pad": [
-          0.0217,
           0.0,
-          0.0652,
-          0.1527
+          0.0,
+          0.0,
+          0.1628
         ]
       }
     },
     {
-      "id": "oyuncak_tren",
-      "sprite": "nesneler/muzik_kutusu/oyuncak_tren.png",
-      "x": 0.83,
-      "y": 0.8125,
-      "height": 0.033,
-      "brightness": 0.847,
+      "id": "dikis_kutusu",
+      "sprite": "nesneler/muzik_kutusu/dikis_kutusu.png",
+      "x": 0.045,
+      "y": 0.497,
+      "height": 0.03,
+      "brightness": 0.834,
       "tint": [
-        1.12,
-        0.963,
-        0.887
+        1.062,
+        0.982,
+        0.956
       ],
       "shadow": 0.29,
       "look": {
-        "sprite": "nesneler/muzik_kutusu/look/oyuncak_tren.png",
+        "sprite": "nesneler/muzik_kutusu/look/dikis_kutusu.png",
         "pad": [
+          0.1789,
           0.0,
           0.0,
-          0.0432,
-          0.124
+          0.1282
         ]
       }
     },
     {
-      "id": "samdan",
-      "sprite": "nesneler/muzik_kutusu/samdan.png",
-      "x": 0.885,
-      "y": 0.757,
-      "height": 0.032,
+      "id": "porselen_cay_seti",
+      "sprite": "nesneler/muzik_kutusu/porselen_cay_seti.png",
+      "x": 0.815,
+      "y": 0.827,
+      "height": 0.036,
+      "brightness": 0.869,
+      "tint": [
+        1.12,
+        0.961,
+        0.874
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/porselen_cay_seti.png",
+        "pad": [
+          0.1038,
+          0.0,
+          0.0,
+          0.1206
+        ]
+      }
+    },
+    {
+      "id": "porselen_kugu",
+      "sprite": "nesneler/muzik_kutusu/porselen_kugu.png",
+      "x": 0.039,
+      "y": 0.75,
+      "height": 0.03,
+      "brightness": 0.834,
+      "tint": [
+        1.087,
+        0.982,
+        0.931
+      ],
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/porselen_kugu.png",
+        "pad": [
+          0.1083,
+          0.0,
+          0.0,
+          0.1282
+        ]
+      }
+    },
+    {
+      "id": "kar_kuresi",
+      "sprite": "nesneler/muzik_kutusu/kar_kuresi.png",
+      "x": 0.36,
+      "y": 0.825,
+      "height": 0.03,
+      "brightness": 0.825,
+      "tint": [
+        1.12,
+        0.963,
+        0.871
+      ],
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/kar_kuresi.png",
+        "pad": [
+          0.01,
+          0.0,
+          0.03,
+          0.1538
+        ]
+      }
+    },
+    {
+      "id": "dantel_yelpaze",
+      "sprite": "nesneler/muzik_kutusu/dantel_yelpaze.png",
+      "x": 0.2,
+      "y": 0.8175,
+      "height": 0.025,
       "brightness": 0.78,
       "tint": [
         1.12,
-        0.962,
-        0.886
+        0.965,
+        0.906
       ],
-      "shadow": 0.25,
+      "shadow": 0.26,
       "look": {
-        "sprite": "nesneler/muzik_kutusu/look/samdan.png",
+        "sprite": "nesneler/muzik_kutusu/look/dantel_yelpaze.png",
+        "pad": [
+          0.0927,
+          0.0,
+          0.0,
+          0.1531
+        ]
+      }
+    },
+    {
+      "id": "gumus_firca",
+      "sprite": "nesneler/muzik_kutusu/gumus_firca.png",
+      "x": 0.52,
+      "y": 0.8295,
+      "height": 0.025,
+      "brightness": 0.927,
+      "tint": [
+        1.12,
+        0.967,
+        0.873
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/gumus_firca.png",
         "pad": [
           0.0,
           0.0,
-          0.2198,
-          0.128
+          0.0,
+          0.1531
+        ]
+      }
+    },
+    {
+      "id": "mekanik_kus_kafesi",
+      "sprite": "nesneler/muzik_kutusu/mekanik_kus_kafesi.png",
+      "x": 0.64,
+      "y": 0.83,
+      "height": 0.04,
+      "brightness": 0.835,
+      "tint": [
+        1.12,
+        0.962,
+        0.85
+      ],
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/mekanik_kus_kafesi.png",
+        "pad": [
+          0.0179,
+          0.0,
+          0.0536,
+          0.1474
+        ]
+      }
+    },
+    {
+      "id": "gumus_ayna",
+      "sprite": "nesneler/muzik_kutusu/gumus_ayna.png",
+      "x": 0.89,
+      "y": 0.7475,
+      "height": 0.045,
+      "brightness": 0.78,
+      "tint": [
+        1.12,
+        0.964,
+        0.902
+      ],
+      "shadow": 0.26,
+      "look": {
+        "sprite": "nesneler/muzik_kutusu/look/gumus_ayna.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1667,
+          0.1364
         ]
       }
     }

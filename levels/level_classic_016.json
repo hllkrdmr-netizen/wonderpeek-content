@@ -4,7 +4,7 @@
   "scene": "sahneler/yuzen_pazar/scene.webp",
   "depth": "sahneler/yuzen_pazar/depth.png",
   "mode": "classic",
-  "objectCount": 16,
+  "objectCount": 13,
   "timePerObjectSec": 12,
   "silhouetteCount": 3,
   "camouflage": "medium",
@@ -83,29 +83,6 @@
       }
     },
     {
-      "id": "purple_scarf",
-      "sprite": "nesneler/yuzen_pazar/purple_scarf.png",
-      "x": 0.92,
-      "y": 0.2858,
-      "height": 0.0125,
-      "brightness": 0.867,
-      "tint": [
-        1.068,
-        0.998,
-        0.934
-      ],
-      "shadow": 0.3,
-      "look": {
-        "sprite": "nesneler/yuzen_pazar/look/purple_scarf.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.1538,
-          0.1373
-        ]
-      }
-    },
-    {
       "id": "sling_bag",
       "sprite": "nesneler/yuzen_pazar/sling_bag.png",
       "x": 0.12,
@@ -175,29 +152,6 @@
       }
     },
     {
-      "id": "bamboo_steamer",
-      "sprite": "nesneler/yuzen_pazar/bamboo_steamer.png",
-      "x": 0.723,
-      "y": 0.5273,
-      "height": 0.0154,
-      "brightness": 0.98,
-      "tint": [
-        1.027,
-        0.998,
-        0.975
-      ],
-      "shadow": 0.36,
-      "look": {
-        "sprite": "nesneler/yuzen_pazar/look/bamboo_steamer.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1429
-        ]
-      }
-    },
-    {
       "id": "tiffin_carrier",
       "sprite": "nesneler/yuzen_pazar/tiffin_carrier.png",
       "x": 0.863,
@@ -221,52 +175,6 @@
       }
     },
     {
-      "id": "iron_wok",
-      "sprite": "nesneler/yuzen_pazar/iron_wok.png",
-      "x": 0.303,
-      "y": 0.5563,
-      "height": 0.0174,
-      "brightness": 0.918,
-      "tint": [
-        1.049,
-        0.996,
-        0.954
-      ],
-      "shadow": 0.33,
-      "look": {
-        "sprite": "nesneler/yuzen_pazar/look/iron_wok.png",
-        "pad": [
-          0.0619,
-          0.0,
-          0.0,
-          0.1268
-        ]
-      }
-    },
-    {
-      "id": "mangosteens",
-      "sprite": "nesneler/yuzen_pazar/mangosteens.png",
-      "x": 0.336,
-      "y": 0.6262,
-      "height": 0.0155,
-      "brightness": 0.915,
-      "tint": [
-        1.089,
-        0.987,
-        0.923
-      ],
-      "shadow": 0.33,
-      "look": {
-        "sprite": "nesneler/yuzen_pazar/look/mangosteens.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.127
-        ]
-      }
-    },
-    {
       "id": "painted_fish",
       "sprite": "nesneler/yuzen_pazar/painted_fish.png",
       "x": 0.7,
@@ -286,29 +194,6 @@
           0.0,
           0.0,
           0.1266
-        ]
-      }
-    },
-    {
-      "id": "coconut_drink",
-      "sprite": "nesneler/yuzen_pazar/coconut_drink.png",
-      "x": 0.08,
-      "y": 0.7644,
-      "height": 0.0211,
-      "brightness": 0.947,
-      "tint": [
-        1.086,
-        0.984,
-        0.93
-      ],
-      "shadow": 0.34,
-      "look": {
-        "sprite": "nesneler/yuzen_pazar/look/coconut_drink.png",
-        "pad": [
-          0.12,
-          0.0,
-          0.0,
-          0.1512
         ]
       }
     },
@@ -359,25 +244,71 @@
       }
     },
     {
-      "id": "pellet_drum",
-      "sprite": "nesneler/yuzen_pazar/pellet_drum.png",
-      "x": 0.3,
-      "y": 0.705,
-      "height": 0.0201,
-      "brightness": 1.02,
+      "id": "fil_heykeli",
+      "sprite": "nesneler/yuzen_pazar/fil_heykeli.png",
+      "x": 0.65,
+      "y": 0.4385,
+      "height": 0.033,
+      "brightness": 0.974,
       "tint": [
-        1.097,
-        1.01,
-        0.893
+        1.043,
+        0.998,
+        0.959
       ],
-      "shadow": 0.39,
+      "shadow": 0.36,
       "look": {
-        "sprite": "nesneler/yuzen_pazar/look/pellet_drum.png",
+        "sprite": "nesneler/yuzen_pazar/look/fil_heykeli.png",
         "pad": [
           0.0,
           0.0,
-          0.1932,
-          0.1341
+          0.0929,
+          0.1556
+        ]
+      }
+    },
+    {
+      "id": "durian",
+      "sprite": "nesneler/yuzen_pazar/durian.png",
+      "x": 0.6,
+      "y": 0.58,
+      "height": 0.06,
+      "brightness": 0.935,
+      "tint": [
+        1.04,
+        0.999,
+        0.96
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/durian.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1667,
+          0.1423
+        ]
+      }
+    },
+    {
+      "id": "palmiye_yelpaze",
+      "sprite": "nesneler/yuzen_pazar/palmiye_yelpaze.png",
+      "x": 0.235,
+      "y": 0.37,
+      "height": 0.05,
+      "brightness": 0.93,
+      "tint": [
+        1.058,
+        0.992,
+        0.951
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/yuzen_pazar/look/palmiye_yelpaze.png",
+        "pad": [
+          0.1436,
+          0.0,
+          0.0,
+          0.1317
         ]
       }
     }

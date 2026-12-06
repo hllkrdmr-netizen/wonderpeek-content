@@ -14,121 +14,6 @@
   "loseEnabled": true,
   "objects": [
     {
-      "id": "samovar",
-      "sprite": "nesneler/kis_paten/samovar.png",
-      "x": 0.23,
-      "y": 0.204,
-      "height": 0.018,
-      "brightness": 0.925,
-      "tint": [
-        1.1,
-        0.98,
-        0.92
-      ],
-      "shadow": 0.33,
-      "look": {
-        "sprite": "nesneler/kis_paten/look/samovar.png",
-        "pad": [
-          0.0962,
-          0.0,
-          0.0,
-          0.1486
-        ]
-      }
-    },
-    {
-      "id": "velvet_muff",
-      "sprite": "nesneler/kis_paten/velvet_muff.png",
-      "x": 0.36,
-      "y": 0.1516,
-      "height": 0.0128,
-      "brightness": 1.02,
-      "tint": [
-        1.052,
-        0.976,
-        0.973
-      ],
-      "shadow": 0.4,
-      "look": {
-        "sprite": "nesneler/kis_paten/look/velvet_muff.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0299,
-          0.1538
-        ]
-      }
-    },
-    {
-      "id": "knit_hat",
-      "sprite": "nesneler/kis_paten/knit_hat.png",
-      "x": 0.47,
-      "y": 0.2033,
-      "height": 0.0134,
-      "brightness": 0.975,
-      "tint": [
-        1.033,
-        0.982,
-        0.984
-      ],
-      "shadow": 0.36,
-      "look": {
-        "sprite": "nesneler/kis_paten/look/knit_hat.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.1957,
-          0.1455
-        ]
-      }
-    },
-    {
-      "id": "hot_cocoa",
-      "sprite": "nesneler/kis_paten/hot_cocoa.png",
-      "x": 0.6,
-      "y": 0.177,
-      "height": 0.012,
-      "brightness": 0.931,
-      "tint": [
-        1.096,
-        0.976,
-        0.929
-      ],
-      "shadow": 0.33,
-      "look": {
-        "sprite": "nesneler/kis_paten/look/hot_cocoa.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.1818,
-          0.1224
-        ]
-      }
-    },
-    {
-      "id": "toy_drum",
-      "sprite": "nesneler/kis_paten/toy_drum.png",
-      "x": 0.69,
-      "y": 0.3262,
-      "height": 0.0175,
-      "brightness": 0.971,
-      "tint": [
-        1.044,
-        0.984,
-        0.972
-      ],
-      "shadow": 0.36,
-      "look": {
-        "sprite": "nesneler/kis_paten/look/toy_drum.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.1549,
-          0.125
-        ]
-      }
-    },
-    {
       "id": "nutcracker",
       "sprite": "nesneler/kis_paten/nutcracker.png",
       "x": 0.849,
@@ -244,75 +129,6 @@
       }
     },
     {
-      "id": "serving_cloche",
-      "sprite": "nesneler/kis_paten/serving_cloche.png",
-      "x": 0.732,
-      "y": 0.635,
-      "height": 0.0221,
-      "brightness": 0.926,
-      "tint": [
-        1.08,
-        0.982,
-        0.939
-      ],
-      "shadow": 0.33,
-      "look": {
-        "sprite": "nesneler/kis_paten/look/serving_cloche.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1222
-        ]
-      }
-    },
-    {
-      "id": "gingerbread_house",
-      "sprite": "nesneler/kis_paten/gingerbread_house.png",
-      "x": 0.486,
-      "y": 0.6014,
-      "height": 0.0232,
-      "brightness": 0.927,
-      "tint": [
-        1.062,
-        0.985,
-        0.953
-      ],
-      "shadow": 0.33,
-      "look": {
-        "sprite": "nesneler/kis_paten/look/gingerbread_house.png",
-        "pad": [
-          0.0,
-          0.0,
-          0.0,
-          0.1263
-        ]
-      }
-    },
-    {
-      "id": "silver_harp",
-      "sprite": "nesneler/kis_paten/silver_harp.png",
-      "x": 0.57,
-      "y": 0.649,
-      "height": 0.032,
-      "brightness": 0.946,
-      "tint": [
-        1.049,
-        0.984,
-        0.967
-      ],
-      "shadow": 0.34,
-      "look": {
-        "sprite": "nesneler/kis_paten/look/silver_harp.png",
-        "pad": [
-          0.141,
-          0.0,
-          0.0,
-          0.1221
-        ]
-      }
-    },
-    {
       "id": "bicycle",
       "sprite": "nesneler/kis_paten/bicycle.png",
       "x": 0.136,
@@ -332,6 +148,190 @@
           0.0,
           0.1316,
           0.12
+        ]
+      }
+    },
+    {
+      "id": "kar_ayakkabisi",
+      "sprite": "nesneler/kis_paten/kar_ayakkabisi.png",
+      "x": 0.36,
+      "y": 0.1505,
+      "height": 0.015,
+      "brightness": 1.02,
+      "tint": [
+        1.053,
+        0.975,
+        0.972
+      ],
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/kis_paten/look/kar_ayakkabisi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.08,
+          0.1475
+        ]
+      }
+    },
+    {
+      "id": "kurklu_bot",
+      "sprite": "nesneler/kis_paten/kurklu_bot.png",
+      "x": 0.23,
+      "y": 0.2063,
+      "height": 0.0135,
+      "brightness": 0.917,
+      "tint": [
+        1.11,
+        0.983,
+        0.907
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/kis_paten/look/kurklu_bot.png",
+        "pad": [
+          0.0526,
+          0.0,
+          0.0,
+          0.1636
+        ]
+      }
+    },
+    {
+      "id": "zil_kayisi",
+      "sprite": "nesneler/kis_paten/zil_kayisi.png",
+      "x": 0.43,
+      "y": 0.6755,
+      "height": 0.025,
+      "brightness": 0.902,
+      "tint": [
+        1.075,
+        0.982,
+        0.943
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/kis_paten/look/zil_kayisi.png",
+        "pad": [
+          0.1583,
+          0.0,
+          0.0,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "kayak_takimi",
+      "sprite": "nesneler/kis_paten/kayak_takimi.png",
+      "x": 0.65,
+      "y": 0.295,
+      "height": 0.07,
+      "brightness": 0.968,
+      "tint": [
+        1.039,
+        0.983,
+        0.978
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/kis_paten/look/kayak_takimi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1273,
+          0.1254
+        ]
+      }
+    },
+    {
+      "id": "el_isitici",
+      "sprite": "nesneler/kis_paten/el_isitici.png",
+      "x": 0.625,
+      "y": 0.554,
+      "height": 0.022,
+      "brightness": 0.909,
+      "tint": [
+        1.107,
+        0.981,
+        0.912
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/kis_paten/look/el_isitici.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1717,
+          0.1222
+        ]
+      }
+    },
+    {
+      "id": "kardan_adam_kavanoz",
+      "sprite": "nesneler/kis_paten/kardan_adam_kavanoz.png",
+      "x": 0.491,
+      "y": 0.6015,
+      "height": 0.023,
+      "brightness": 0.93,
+      "tint": [
+        1.061,
+        0.985,
+        0.954
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/kis_paten/look/kardan_adam_kavanoz.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1277
+        ]
+      }
+    },
+    {
+      "id": "oyuncak_geyik",
+      "sprite": "nesneler/kis_paten/oyuncak_geyik.png",
+      "x": 0.57,
+      "y": 0.65,
+      "height": 0.03,
+      "brightness": 0.95,
+      "tint": [
+        1.047,
+        0.984,
+        0.969
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/kis_paten/look/oyuncak_geyik.png",
+        "pad": [
+          0.1058,
+          0.0,
+          0.0,
+          0.1301
+        ]
+      }
+    },
+    {
+      "id": "hediye_kutusu",
+      "sprite": "nesneler/kis_paten/hediye_kutusu.png",
+      "x": 0.732,
+      "y": 0.6359,
+      "height": 0.0301,
+      "brightness": 0.917,
+      "tint": [
+        1.083,
+        0.981,
+        0.936
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/kis_paten/look/hediye_kutusu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.122
         ]
       }
     }
