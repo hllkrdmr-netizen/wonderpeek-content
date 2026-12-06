@@ -1,0 +1,394 @@
+{
+  "levelId": 3,
+  "sceneId": "oyuncakci",
+  "scene": "sahneler/oyuncakci/scene.webp",
+  "depth": "sahneler/oyuncakci/depth.png",
+  "mode": "closeup",
+  "objectCount": 8,
+  "timePerObjectSec": 22,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "pusula",
+      "sprite": "nesneler/oyuncakci/pusula.png",
+      "x": 0.215,
+      "y": 0.1365,
+      "height": 0.015,
+      "brightness": 0.873,
+      "tint": [
+        1.12,
+        0.982,
+        0.883
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/oyuncakci/look/pusula.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1591,
+          0.12
+        ]
+      }
+    },
+    {
+      "id": "kupa_top",
+      "sprite": "nesneler/oyuncakci/kupa_top.png",
+      "x": 0.87,
+      "y": 0.1335,
+      "height": 0.017,
+      "brightness": 1.02,
+      "tint": [
+        1.105,
+        1.0,
+        0.895
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/oyuncakci/look/kupa_top.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1951,
+          0.1404
+        ]
+      }
+    },
+    {
+      "id": "orgu_fare",
+      "sprite": "nesneler/oyuncakci/orgu_fare.png",
+      "x": 0.405,
+      "y": 0.352,
+      "height": 0.016,
+      "brightness": 0.876,
+      "tint": [
+        1.12,
+        0.977,
+        0.871
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/oyuncakci/look/orgu_fare.png",
+        "pad": [
+          0.1778,
+          0.0,
+          0.0,
+          0.1321
+        ]
+      }
+    },
+    {
+      "id": "yuksuk",
+      "sprite": "nesneler/oyuncakci/yuksuk.png",
+      "x": 0.842,
+      "y": 0.3485,
+      "height": 0.013,
+      "brightness": 0.796,
+      "tint": [
+        1.12,
+        0.975,
+        0.865
+      ],
+      "shadow": 0.27,
+      "look": {
+        "sprite": "nesneler/oyuncakci/look/yuksuk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1707,
+          0.1163
+        ]
+      }
+    },
+    {
+      "id": "mizika",
+      "sprite": "nesneler/oyuncakci/mizika.png",
+      "x": 0.925,
+      "y": 0.3485,
+      "height": 0.011,
+      "brightness": 0.891,
+      "tint": [
+        1.12,
+        0.971,
+        0.876
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/oyuncakci/look/mizika.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1167,
+          0.1351
+        ]
+      }
+    },
+    {
+      "id": "kopuk_sisesi",
+      "sprite": "nesneler/oyuncakci/kopuk_sisesi.png",
+      "x": 0.165,
+      "y": 0.655,
+      "height": 0.02,
+      "brightness": 0.951,
+      "tint": [
+        1.12,
+        0.983,
+        0.889
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/oyuncakci/look/kopuk_sisesi.png",
+        "pad": [
+          0.0492,
+          0.0,
+          0.0,
+          0.1667
+        ]
+      }
+    },
+    {
+      "id": "ugur_bocegi",
+      "sprite": "nesneler/oyuncakci/ugur_bocegi.png",
+      "x": 0.35,
+      "y": 0.601,
+      "height": 0.018,
+      "brightness": 1.004,
+      "tint": [
+        1.103,
+        0.972,
+        0.924
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/oyuncakci/look/ugur_bocegi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1622,
+          0.1333
+        ]
+      }
+    },
+    {
+      "id": "origami_turna",
+      "sprite": "nesneler/oyuncakci/origami_turna.png",
+      "x": 0.6,
+      "y": 0.544,
+      "height": 0.018,
+      "brightness": 0.99,
+      "tint": [
+        1.108,
+        0.987,
+        0.905
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/oyuncakci/look/origami_turna.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0147,
+          0.15
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.205,
+    "y": 0.575,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4087,
+    3325
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/oyuncakci/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/oyuncakci/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_0_1.webp",
+        "rect": [
+          0.249572,
+          0.0,
+          0.25104,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_0_2.webp",
+        "rect": [
+          0.499633,
+          0.0,
+          0.250795,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_0_3.webp",
+        "rect": [
+          0.749449,
+          0.0,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249323,
+          0.250551,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_1_1.webp",
+        "rect": [
+          0.249572,
+          0.249323,
+          0.25104,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_1_2.webp",
+        "rect": [
+          0.499633,
+          0.249323,
+          0.250795,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_1_3.webp",
+        "rect": [
+          0.749449,
+          0.249323,
+          0.250551,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499248,
+          0.250551,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_2_1.webp",
+        "rect": [
+          0.249572,
+          0.499248,
+          0.25104,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_2_2.webp",
+        "rect": [
+          0.499633,
+          0.499248,
+          0.250795,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_2_3.webp",
+        "rect": [
+          0.749449,
+          0.499248,
+          0.250551,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749474,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_3_1.webp",
+        "rect": [
+          0.249572,
+          0.749474,
+          0.25104,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_3_2.webp",
+        "rect": [
+          0.499633,
+          0.749474,
+          0.250795,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/oyuncakci/game/t_3_3.webp",
+        "rect": [
+          0.749449,
+          0.749474,
+          0.250551,
+          0.250526
+        ]
+      }
+    ]
+  },
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.5,
+      0.45
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}

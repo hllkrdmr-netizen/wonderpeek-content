@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "scene": "oyuncakci",
+  "effects": [
+    { "type": "rays", "note": "afternoon sun through the arched window", "from": [0.49, 0.1], "angle": 110, "width": 0.14, "length": 0.45, "color": "#ffe4b0", "opacity": 0.08, "sway": 2, "period": 12 },
+    { "type": "glow", "note": "Tiffany lamp, left", "at": [0.06, 0.29], "radius": 0.035, "color": "#ffd08a", "period": 2.2, "strength": 0.35 },
+    { "type": "glow", "note": "Tiffany lamp by the window", "at": [0.51, 0.27], "radius": 0.03, "color": "#ffd08a", "period": 2.6, "strength": 0.35, "phase": 0.4 },
+    { "type": "glow", "note": "brass desk lamp over the back desk", "at": [0.31, 0.315], "radius": 0.025, "color": "#ffe2a8", "period": 1.8, "strength": 0.4, "phase": 0.2 },
+    { "type": "glow", "note": "brass lamp over the cash register", "at": [0.71, 0.36], "radius": 0.025, "color": "#ffe2a8", "period": 1.9, "strength": 0.4, "phase": 0.6 },
+    { "type": "dust", "note": "dust motes in the sunbeam", "rect": [0.38, 0.12, 0.22, 0.4], "density": 0.4, "color": "#fff0d0" }
+  ]
+}
