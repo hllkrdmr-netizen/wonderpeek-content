@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "scene": "apartman_kesiti",
+  "effects": [
+    { "type": "rays", "note": "warm evening light through the observatory skylight", "from": [0.5, 0.09], "angle": 105, "width": 0.08, "length": 0.08, "color": "#ffe2a8", "opacity": 0.07, "sway": 2, "period": 12 },
+    { "type": "glow", "note": "Tiffany lamp, painter's studio", "at": [0.172, 0.2], "radius": 0.022, "color": "#ffd890", "period": 2.2, "strength": 0.35 },
+    { "type": "glow", "note": "green banker's lamp, library", "at": [0.19, 0.356], "radius": 0.02, "color": "#ffe8a0", "period": 2.6, "strength": 0.35, "phase": 0.3 },
+    { "type": "glow", "note": "chandelier, music room", "at": [0.475, 0.325], "radius": 0.022, "color": "#ffe2a8", "period": 1.9, "strength": 0.4, "phase": 0.6 },
+    { "type": "glow", "note": "pendant lamp, kitchen", "at": [0.43, 0.588], "radius": 0.02, "color": "#ffd890", "period": 2.1, "strength": 0.35, "phase": 0.2 },
+    { "type": "glow", "note": "candle shop", "at": [0.88, 0.3], "radius": 0.025, "color": "#ffcf80", "period": 1.5, "strength": 0.4, "phase": 0.5 },
+    { "type": "glow", "note": "Tiffany lamp, sewing room", "at": [0.865, 0.4], "radius": 0.02, "color": "#ffd890", "period": 2.4, "strength": 0.35, "phase": 0.8 },
+    { "type": "glow", "note": "lit windows of the right stair tower", "at": [0.605, 0.46], "radius": 0.02, "color": "#ffcf80", "period": 3.0, "strength": 0.3, "phase": 0.1 },
+    { "type": "dust", "note": "light dust in the stairwell", "rect": [0.27, 0.2, 0.08, 0.45], "density": 0.3, "color": "#fff0d0" }
+  ]
+}

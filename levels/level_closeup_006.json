@@ -1,0 +1,443 @@
+{
+  "levelId": 6,
+  "sceneId": "apartman_kesiti",
+  "scene": "sahneler/apartman_kesiti/scene.webp",
+  "depth": "sahneler/apartman_kesiti/depth.png",
+  "mode": "closeup",
+  "objectCount": 9,
+  "timePerObjectSec": 21,
+  "silhouetteCount": 0,
+  "camouflage": "light",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "eldiven",
+      "sprite": "nesneler/apartman_kesiti/eldiven.png",
+      "x": 0.165,
+      "y": 0.4168,
+      "height": 0.0124,
+      "brightness": 0.876,
+      "tint": [
+        1.118,
+        0.975,
+        0.907
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/apartman_kesiti/look/eldiven.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.087,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "buyutec",
+      "sprite": "nesneler/apartman_kesiti/buyutec.png",
+      "x": 0.415,
+      "y": 0.4074,
+      "height": 0.0152,
+      "brightness": 0.937,
+      "tint": [
+        1.11,
+        0.976,
+        0.914
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/apartman_kesiti/look/buyutec.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0984,
+          0.1525
+        ]
+      }
+    },
+    {
+      "id": "orgu_civciv",
+      "sprite": "nesneler/apartman_kesiti/orgu_civciv.png",
+      "x": 0.5,
+      "y": 0.6889,
+      "height": 0.0123,
+      "brightness": 0.97,
+      "tint": [
+        1.112,
+        0.978,
+        0.91
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/apartman_kesiti/look/orgu_civciv.png",
+        "pad": [
+          0.0513,
+          0.0,
+          0.0,
+          0.1277
+        ]
+      }
+    },
+    {
+      "id": "altin_iplik",
+      "sprite": "nesneler/apartman_kesiti/altin_iplik.png",
+      "x": 0.755,
+      "y": 0.6096,
+      "height": 0.0128,
+      "brightness": 0.928,
+      "tint": [
+        1.089,
+        1.001,
+        0.909
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/apartman_kesiti/look/altin_iplik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1795,
+          0.1429
+        ]
+      }
+    },
+    {
+      "id": "bale_ayakkabisi",
+      "sprite": "nesneler/apartman_kesiti/bale_ayakkabisi.png",
+      "x": 0.11,
+      "y": 0.6883,
+      "height": 0.0134,
+      "brightness": 1.02,
+      "tint": [
+        1.032,
+        0.982,
+        0.986
+      ],
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/apartman_kesiti/look/bale_ayakkabisi.png",
+        "pad": [
+          0.093,
+          0.0,
+          0.0,
+          0.1346
+        ]
+      }
+    },
+    {
+      "id": "semsiye",
+      "sprite": "nesneler/apartman_kesiti/semsiye.png",
+      "x": 0.21,
+      "y": 0.2872,
+      "height": 0.0176,
+      "brightness": 0.971,
+      "tint": [
+        1.088,
+        0.986,
+        0.927
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/apartman_kesiti/look/semsiye.png",
+        "pad": [
+          0.0968,
+          0.0,
+          0.129,
+          0.1618
+        ]
+      }
+    },
+    {
+      "id": "kurdeleli_anahtar",
+      "sprite": "nesneler/apartman_kesiti/kurdeleli_anahtar.png",
+      "x": 0.45,
+      "y": 0.1409,
+      "height": 0.0142,
+      "brightness": 0.845,
+      "tint": [
+        1.08,
+        0.982,
+        0.938
+      ],
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/apartman_kesiti/look/kurdeleli_anahtar.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1509,
+          0.1273
+        ]
+      }
+    },
+    {
+      "id": "kozalak",
+      "sprite": "nesneler/apartman_kesiti/kozalak.png",
+      "x": 0.745,
+      "y": 0.36,
+      "height": 0.012,
+      "brightness": 0.902,
+      "tint": [
+        1.099,
+        0.996,
+        0.905
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/apartman_kesiti/look/kozalak.png",
+        "pad": [
+          0.16,
+          0.0,
+          0.0,
+          0.1304
+        ]
+      }
+    },
+    {
+      "id": "yuksuk_yesil",
+      "sprite": "nesneler/apartman_kesiti/yuksuk_yesil.png",
+      "x": 0.868,
+      "y": 0.4442,
+      "height": 0.0116,
+      "brightness": 1.005,
+      "tint": [
+        1.102,
+        0.993,
+        0.905
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/apartman_kesiti/look/yuksuk_yesil.png",
+        "pad": [
+          0.2,
+          0.0,
+          0.0,
+          0.1556
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.47,
+    "y": 0.555,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4093,
+    3857
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/apartman_kesiti/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/apartman_kesiti/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250428,
+          0.250454
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_0_1.webp",
+        "rect": [
+          0.24945,
+          0.0,
+          0.250916,
+          0.250454
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_0_2.webp",
+        "rect": [
+          0.499389,
+          0.0,
+          0.251161,
+          0.250454
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_0_3.webp",
+        "rect": [
+          0.749572,
+          0.0,
+          0.250428,
+          0.250454
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249417,
+          0.250428,
+          0.250972
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_1_1.webp",
+        "rect": [
+          0.24945,
+          0.249417,
+          0.250916,
+          0.250972
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_1_2.webp",
+        "rect": [
+          0.499389,
+          0.249417,
+          0.251161,
+          0.250972
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_1_3.webp",
+        "rect": [
+          0.749572,
+          0.249417,
+          0.250428,
+          0.250972
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499352,
+          0.250428,
+          0.251232
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_2_1.webp",
+        "rect": [
+          0.24945,
+          0.499352,
+          0.250916,
+          0.251232
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_2_2.webp",
+        "rect": [
+          0.499389,
+          0.499352,
+          0.251161,
+          0.251232
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_2_3.webp",
+        "rect": [
+          0.749572,
+          0.499352,
+          0.250428,
+          0.251232
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749546,
+          0.250428,
+          0.250454
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_3_1.webp",
+        "rect": [
+          0.24945,
+          0.749546,
+          0.250916,
+          0.250454
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_3_2.webp",
+        "rect": [
+          0.499389,
+          0.749546,
+          0.251161,
+          0.250454
+        ]
+      },
+      {
+        "path": "sahneler/apartman_kesiti/game/t_3_3.webp",
+        "rect": [
+          0.749572,
+          0.749546,
+          0.250428,
+          0.250454
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_yuksuk_mor",
+      "sprite": "nesneler/apartman_kesiti/ikiz_yuksuk_mor.png",
+      "x": 0.87,
+      "y": 0.2372,
+      "height": 0.0117,
+      "brightness": 0.873,
+      "tint": [
+        1.119,
+        0.986,
+        0.895
+      ],
+      "shadow": 0.31,
+      "of": "yuksuk_yesil",
+      "look": {
+        "sprite": "nesneler/apartman_kesiti/look/ikiz_yuksuk_mor.png",
+        "pad": [
+          0.0857,
+          0.0,
+          0.0,
+          0.1556
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.3,
+      0.45
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}
