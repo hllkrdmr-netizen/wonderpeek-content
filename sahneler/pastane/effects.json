@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "scene": "pastane",
+  "effects": [
+    { "type": "rays", "note": "morning sun through the arched window", "from": [0.5, 0.1], "angle": 105, "width": 0.14, "length": 0.45, "color": "#ffe4b0", "opacity": 0.08, "sway": 2, "period": 12 },
+    { "type": "glow", "note": "big glass pendant lamp, left", "at": [0.288, 0.085], "radius": 0.035, "color": "#ffd890", "period": 2.2, "strength": 0.35 },
+    { "type": "glow", "note": "small glass pendant over the alcove", "at": [0.378, 0.13], "radius": 0.028, "color": "#ffd890", "period": 2.6, "strength": 0.35, "phase": 0.4 },
+    { "type": "glow", "note": "glass pendant by the jam cabinet", "at": [0.655, 0.105], "radius": 0.028, "color": "#ffe2a8", "period": 1.9, "strength": 0.35, "phase": 0.2 },
+    { "type": "glow", "note": "glass pendant, right", "at": [0.745, 0.075], "radius": 0.03, "color": "#ffe2a8", "period": 2.1, "strength": 0.35, "phase": 0.6 },
+    { "type": "dust", "note": "flour dust in the sunbeam", "rect": [0.42, 0.12, 0.2, 0.4], "density": 0.4, "color": "#fff4dc" }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "levelId": 4,
+  "sceneId": "pastane",
+  "scene": "sahneler/pastane/scene.webp",
+  "depth": "sahneler/pastane/depth.png",
+  "mode": "closeup",
+  "objectCount": 9,
+  "timePerObjectSec": 21,
+  "silhouetteCount": 0,
+  "camouflage": "light",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "tarcin_demeti",
+      "sprite": "nesneler/pastane/tarcin_demeti.png",
+      "x": 0.452,
+      "y": 0.4452,
+      "height": 0.0136,
+      "brightness": 1.002,
+      "tint": [
+        1.079,
+        0.989,
+        0.932
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/pastane/look/tarcin_demeti.png",
+        "pad": [
+          0.1034,
+          0.0,
+          0.0,
+          0.1556
+        ]
+      }
+    },
+    {
+      "id": "yildiz_kalip",
+      "sprite": "nesneler/pastane/yildiz_kalip.png",
+      "x": 0.4,
+      "y": 0.6833,
+      "height": 0.0134,
+      "brightness": 0.995,
+      "tint": [
+        1.086,
+        0.978,
+        0.935
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/pastane/look/yildiz_kalip.png",
+        "pad": [
+          0.0217,
+          0.0,
+          0.0,
+          0.1333
+        ]
+      }
+    },
+    {
+      "id": "kahve_degirmeni",
+      "sprite": "nesneler/pastane/kahve_degirmeni.png",
+      "x": 0.93,
+      "y": 0.4781,
+      "height": 0.0199,
+      "brightness": 0.906,
+      "tint": [
+        1.104,
+        0.984,
+        0.912
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/pastane/look/kahve_degirmeni.png",
+        "pad": [
+          0.0851,
+          0.0,
+          0.0213,
+          0.1364
+        ]
+      }
+    },
+    {
+      "id": "kurdele_makarasi",
+      "sprite": "nesneler/pastane/kurdele_makarasi.png",
+      "x": 0.69,
+      "y": 0.5931,
+      "height": 0.0138,
+      "brightness": 0.922,
+      "tint": [
+        1.102,
+        0.982,
+        0.917
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/pastane/look/kurdele_makarasi.png",
+        "pad": [
+          0.1556,
+          0.0,
+          0.0,
+          0.1304
+        ]
+      }
+    },
+    {
+      "id": "seker_masasi",
+      "sprite": "nesneler/pastane/seker_masasi.png",
+      "x": 0.25,
+      "y": 0.6305,
+      "height": 0.013,
+      "brightness": 1.014,
+      "tint": [
+        1.063,
+        1.0,
+        0.938
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/pastane/look/seker_masasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1481,
+          0.1163
+        ]
+      }
+    },
+    {
+      "id": "hamur_carki",
+      "sprite": "nesneler/pastane/hamur_carki.png",
+      "x": 0.037,
+      "y": 0.1166,
+      "height": 0.0147,
+      "brightness": 0.889,
+      "tint": [
+        1.103,
+        0.996,
+        0.901
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/pastane/look/hamur_carki.png",
+        "pad": [
+          0.025,
+          0.0,
+          0.025,
+          0.1224
+        ]
+      }
+    },
+    {
+      "id": "tereyagi_kalibi",
+      "sprite": "nesneler/pastane/tereyagi_kalibi.png",
+      "x": 0.255,
+      "y": 0.2081,
+      "height": 0.0158,
+      "brightness": 0.881,
+      "tint": [
+        1.12,
+        0.98,
+        0.883
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/pastane/look/tereyagi_kalibi.png",
+        "pad": [
+          0.1754,
+          0.0,
+          0.0,
+          0.1321
+        ]
+      }
+    },
+    {
+      "id": "limon",
+      "sprite": "nesneler/pastane/limon.png",
+      "x": 0.943,
+      "y": 0.1238,
+      "height": 0.0124,
+      "brightness": 0.886,
+      "tint": [
+        1.103,
+        1.01,
+        0.887
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/pastane/look/limon.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1176,
+          0.122
+        ]
+      }
+    },
+    {
+      "id": "bal_kasigi",
+      "sprite": "nesneler/pastane/bal_kasigi.png",
+      "x": 0.512,
+      "y": 0.3756,
+      "height": 0.0149,
+      "brightness": 0.935,
+      "tint": [
+        1.095,
+        0.991,
+        0.914
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/pastane/look/bal_kasigi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.14,
+          0.16
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.318,
+    "y": 0.452,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4087,
+    3325
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/pastane/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/pastane/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_0_1.webp",
+        "rect": [
+          0.249572,
+          0.0,
+          0.25104,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_0_2.webp",
+        "rect": [
+          0.499633,
+          0.0,
+          0.250795,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_0_3.webp",
+        "rect": [
+          0.749449,
+          0.0,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249323,
+          0.250551,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_1_1.webp",
+        "rect": [
+          0.249572,
+          0.249323,
+          0.25104,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_1_2.webp",
+        "rect": [
+          0.499633,
+          0.249323,
+          0.250795,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_1_3.webp",
+        "rect": [
+          0.749449,
+          0.249323,
+          0.250551,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499248,
+          0.250551,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_2_1.webp",
+        "rect": [
+          0.249572,
+          0.499248,
+          0.25104,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_2_2.webp",
+        "rect": [
+          0.499633,
+          0.499248,
+          0.250795,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_2_3.webp",
+        "rect": [
+          0.749449,
+          0.499248,
+          0.250551,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749474,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_3_1.webp",
+        "rect": [
+          0.249572,
+          0.749474,
+          0.25104,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_3_2.webp",
+        "rect": [
+          0.499633,
+          0.749474,
+          0.250795,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/pastane/game/t_3_3.webp",
+        "rect": [
+          0.749449,
+          0.749474,
+          0.250551,
+          0.250526
+        ]
+      }
+    ]
+  },
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.6,
+      0.22
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}
