@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "scene": "ressam_atolyesi",
+  "effects": [
+    { "type": "rays", "note": "sun through the left roof glazing", "from": [0.22, 0.06], "angle": 65, "width": 0.14, "length": 0.45, "color": "#ffe8b8", "opacity": 0.08, "sway": 2, "period": 12 },
+    { "type": "rays", "note": "sun through the right roof glazing", "from": [0.8, 0.05], "angle": 115, "width": 0.12, "length": 0.4, "color": "#ffe8b8", "opacity": 0.07, "sway": 2, "period": 13 },
+    { "type": "glow", "note": "big pink paper lantern, left", "at": [0.43, 0.065], "radius": 0.035, "color": "#ffc8b0", "period": 2.4, "strength": 0.35 },
+    { "type": "glow", "note": "big pink paper lantern, right", "at": [0.58, 0.07], "radius": 0.035, "color": "#ffc8b0", "period": 2.7, "strength": 0.35, "phase": 0.4 },
+    { "type": "glow", "note": "yellow paper lantern", "at": [0.36, 0.13], "radius": 0.025, "color": "#ffd890", "period": 2.0, "strength": 0.4, "phase": 0.2 },
+    { "type": "glow", "note": "white paper lantern by the door", "at": [0.645, 0.125], "radius": 0.025, "color": "#ffe8c0", "period": 2.2, "strength": 0.35, "phase": 0.6 },
+    { "type": "dust", "note": "dust motes in the sunbeams", "rect": [0.18, 0.1, 0.5, 0.4], "density": 0.4, "color": "#fff0d0" }
+  ]
+}
