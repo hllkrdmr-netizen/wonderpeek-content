@@ -37,29 +37,6 @@
       }
     },
     {
-      "id": "yildiz_kalip",
-      "sprite": "nesneler/pastane/yildiz_kalip.png",
-      "x": 0.4,
-      "y": 0.6833,
-      "height": 0.0134,
-      "brightness": 0.995,
-      "tint": [
-        1.086,
-        0.978,
-        0.935
-      ],
-      "shadow": 0.37,
-      "look": {
-        "sprite": "nesneler/pastane/look/yildiz_kalip.png",
-        "pad": [
-          0.0217,
-          0.0,
-          0.0,
-          0.1333
-        ]
-      }
-    },
-    {
       "id": "kahve_degirmeni",
       "sprite": "nesneler/pastane/kahve_degirmeni.png",
       "x": 0.93,
@@ -217,6 +194,29 @@
           0.0,
           0.14,
           0.16
+        ]
+      }
+    },
+    {
+      "id": "yildiz_kalip",
+      "sprite": "nesneler/pastane/yildiz_kalip.png",
+      "x": 0.629,
+      "y": 0.5418,
+      "height": 0.0123,
+      "brightness": 0.895,
+      "tint": [
+        1.116,
+        0.979,
+        0.905
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/pastane/look/yildiz_kalip.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.119,
+          0.122
         ]
       }
     }
