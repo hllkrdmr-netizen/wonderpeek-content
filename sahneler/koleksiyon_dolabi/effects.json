@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "scene": "koleksiyon_dolabi",
+  "effects": [
+    { "type": "rays", "note": "moonlight beam through the arched window", "from": [0.04, 0.08], "angle": 40, "width": 0.14, "length": 0.45, "color": "#cfe0ff", "opacity": 0.08, "sway": 2, "period": 14 },
+    { "type": "glow", "note": "treehouse lantern, forest drawer", "at": [0.188, 0.243], "radius": 0.016, "color": "#ffd890", "period": 2.2, "strength": 0.35 },
+    { "type": "glow", "note": "forest lantern by the rope bridge", "at": [0.265, 0.318], "radius": 0.015, "color": "#ffd890", "period": 2.6, "strength": 0.35, "phase": 0.4 },
+    { "type": "glow", "note": "lit chalet windows, snow village", "at": [0.47, 0.285], "radius": 0.02, "color": "#ffcf80", "period": 3.0, "strength": 0.3, "phase": 0.2 },
+    { "type": "glow", "note": "lighthouse lantern room", "at": [0.7, 0.395], "radius": 0.022, "color": "#ffe2a8", "period": 1.8, "strength": 0.45, "phase": 0.6 },
+    { "type": "glow", "note": "hanging basket lantern over the desert", "at": [0.553, 0.41], "radius": 0.016, "color": "#ffd890", "period": 2.4, "strength": 0.35, "phase": 0.8 },
+    { "type": "glow", "note": "funfair big top string lights", "at": [0.86, 0.445], "radius": 0.03, "color": "#ffd890", "period": 1.6, "strength": 0.4, "phase": 0.1 },
+    { "type": "glow", "note": "carousel lights", "at": [0.925, 0.468], "radius": 0.022, "color": "#ffe2a8", "period": 1.4, "strength": 0.4, "phase": 0.5 },
+    { "type": "glow", "note": "bazaar lanterns", "at": [0.4, 0.66], "radius": 0.03, "color": "#ffcf80", "period": 2.0, "strength": 0.4, "phase": 0.3 },
+    { "type": "glow", "note": "bazaar lanterns, gate side", "at": [0.31, 0.675], "radius": 0.025, "color": "#ffcf80", "period": 2.3, "strength": 0.35, "phase": 0.7 },
+    { "type": "glow", "note": "lavender path lamp", "at": [0.623, 0.648], "radius": 0.015, "color": "#ffe2a8", "period": 2.5, "strength": 0.35, "phase": 0.9 },
+    { "type": "dust", "note": "hot spring steam", "rect": [0.84, 0.19, 0.1, 0.12], "density": 0.5, "color": "#ffffff" },
+    { "type": "water", "note": "forest stream", "polygon": [[0.24, 0.33], [0.27, 0.33], [0.26, 0.37], [0.23, 0.37]], "intensity": 0.45 },
+    { "type": "water", "note": "aquarium waterfall pool and surface", "polygon": [[0.06, 0.47], [0.3, 0.47], [0.31, 0.5], [0.06, 0.5]], "intensity": 0.5 },
+    { "type": "water", "note": "lighthouse sea", "polygon": [[0.56, 0.42], [0.66, 0.42], [0.67, 0.5], [0.58, 0.52], [0.56, 0.5]], "intensity": 0.5 },
+    { "type": "water", "note": "hot spring pool", "polygon": [[0.81, 0.32], [0.9, 0.32], [0.9, 0.345], [0.81, 0.345]], "intensity": 0.45 },
+    { "type": "water", "note": "desert oasis", "polygon": [[0.37, 0.455], [0.4, 0.455], [0.4, 0.468], [0.37, 0.468]], "intensity": 0.4 }
+  ]
+}
