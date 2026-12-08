@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "scene": "opera",
+  "effects": [
+    { "type": "glow", "note": "great chandelier, crystal body", "at": [0.447, 0.12], "radius": 0.07, "color": "#fff2c8", "period": 3.2, "strength": 0.3 },
+    { "type": "glow", "note": "great chandelier, candle ring", "at": [0.447, 0.065], "radius": 0.05, "color": "#ffd890", "period": 1.6, "strength": 0.35, "phase": 0.4 },
+    { "type": "dust", "note": "crystal glints around the chandelier", "rect": [0.36, 0.03, 0.18, 0.19], "density": 0.4, "color": "#ffffff", "size": 0.002 },
+    { "type": "glow", "note": "sconce, upper-left box", "at": [0.135, 0.105], "radius": 0.02, "color": "#ffd890", "period": 1.5, "strength": 0.4, "phase": 0.1 },
+    { "type": "glow", "note": "sconce, left gallery", "at": [0.215, 0.155], "radius": 0.018, "color": "#ffd890", "period": 1.8, "strength": 0.4, "phase": 0.6 },
+    { "type": "glow", "note": "sconce, upper-right box", "at": [0.86, 0.105], "radius": 0.02, "color": "#ffd890", "period": 1.7, "strength": 0.4, "phase": 0.3 },
+    { "type": "glow", "note": "sconce, right gallery", "at": [0.775, 0.165], "radius": 0.018, "color": "#ffd890", "period": 1.4, "strength": 0.4, "phase": 0.8 },
+    { "type": "glow", "note": "candelabra on the left middle tier front", "at": [0.19, 0.44], "radius": 0.022, "color": "#ffd890", "period": 2.0, "strength": 0.35, "phase": 0.2 },
+    { "type": "glow", "note": "candelabra on the right middle tier front", "at": [0.80, 0.44], "radius": 0.022, "color": "#ffd890", "period": 1.9, "strength": 0.35, "phase": 0.7 },
+    { "type": "glow", "note": "the usher's candelabrum", "at": [0.79, 0.505], "radius": 0.018, "color": "#ffc870", "period": 1.3, "strength": 0.45, "phase": 0.5 },
+    { "type": "glow", "note": "sconce, left lower tier", "at": [0.21, 0.675], "radius": 0.018, "color": "#ffd890", "period": 1.6, "strength": 0.4, "phase": 0.9 },
+    { "type": "glow", "note": "sconce, right lower tier", "at": [0.78, 0.665], "radius": 0.018, "color": "#ffd890", "period": 1.7, "strength": 0.4, "phase": 0.4 },
+    { "type": "rays", "note": "stage light from the proscenium arch onto the dancers", "from": [0.5, 0.27], "angle": 90, "width": 0.2, "length": 0.23, "color": "#fff1c4", "opacity": 0.07, "sway": 1, "period": 14 },
+    { "type": "dust", "note": "light dust in the stage light", "rect": [0.38, 0.28, 0.24, 0.19], "density": 0.3, "color": "#fff0d0" }
+  ]
+}

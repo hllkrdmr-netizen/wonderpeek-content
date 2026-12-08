@@ -1,0 +1,466 @@
+{
+  "levelId": 13,
+  "sceneId": "opera",
+  "scene": "sahneler/opera/scene.webp",
+  "depth": "sahneler/opera/depth.png",
+  "mode": "closeup",
+  "objectCount": 10,
+  "timePerObjectSec": 24,
+  "silhouetteCount": 2,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "gong",
+      "sprite": "nesneler/opera/gong.png",
+      "x": 0.383,
+      "y": 0.4685,
+      "height": 0.021,
+      "brightness": 1.0,
+      "tint": [
+        1.024,
+        0.999,
+        0.977
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/opera/look/gong.png",
+        "pad": [
+          0.0175,
+          0.0,
+          0.0351,
+          0.1642
+        ]
+      }
+    },
+    {
+      "id": "kadife_yastik",
+      "sprite": "nesneler/opera/kadife_yastik.png",
+      "x": 0.448,
+      "y": 0.473,
+      "height": 0.012,
+      "brightness": 1.02,
+      "tint": [
+        1.001,
+        0.997,
+        1.002
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/opera/look/kadife_yastik.png",
+        "pad": [
+          0.0185,
+          0.0,
+          0.0,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "soytari_sapkasi",
+      "sprite": "nesneler/opera/soytari_sapkasi.png",
+      "x": 0.506,
+      "y": 0.473,
+      "height": 0.012,
+      "brightness": 1.02,
+      "tint": [
+        0.994,
+        0.997,
+        1.009
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/opera/look/soytari_sapkasi.png",
+        "pad": [
+          0.0455,
+          0.0,
+          0.0,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "sahne_spotu",
+      "sprite": "nesneler/opera/sahne_spotu.png",
+      "x": 0.661,
+      "y": 0.393,
+      "height": 0.016,
+      "brightness": 0.966,
+      "tint": [
+        1.045,
+        0.994,
+        0.961
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/opera/look/sahne_spotu.png",
+        "pad": [
+          0.2333,
+          0.0,
+          0.0,
+          0.1373
+        ]
+      }
+    },
+    {
+      "id": "maske_kirmizi",
+      "sprite": "nesneler/opera/maske_kirmizi.png",
+      "x": 0.803,
+      "y": 0.222,
+      "height": 0.012,
+      "brightness": 1.011,
+      "tint": [
+        1.053,
+        0.998,
+        0.949
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/opera/look/maske_kirmizi.png",
+        "pad": [
+          0.0256,
+          0.0,
+          0.0,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "kus_kafesi",
+      "sprite": "nesneler/opera/kus_kafesi.png",
+      "x": 0.8,
+      "y": 0.341,
+      "height": 0.018,
+      "brightness": 1.005,
+      "tint": [
+        1.054,
+        0.997,
+        0.95
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/opera/look/kus_kafesi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2353,
+          0.1404
+        ]
+      }
+    },
+    {
+      "id": "parfum_puskurtucu",
+      "sprite": "nesneler/opera/parfum_puskurtucu.png",
+      "x": 0.731,
+      "y": 0.515,
+      "height": 0.012,
+      "brightness": 0.95,
+      "tint": [
+        1.046,
+        0.997,
+        0.957
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/opera/look/parfum_puskurtucu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0294,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "mucevher_yumurta",
+      "sprite": "nesneler/opera/mucevher_yumurta.png",
+      "x": 0.261,
+      "y": 0.273,
+      "height": 0.012,
+      "brightness": 0.908,
+      "tint": [
+        1.05,
+        0.994,
+        0.956
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/opera/look/mucevher_yumurta.png",
+        "pad": [
+          0.0455,
+          0.0,
+          0.0455,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "el_zili",
+      "sprite": "nesneler/opera/el_zili.png",
+      "x": 0.263,
+      "y": 0.523,
+      "height": 0.012,
+      "brightness": 0.941,
+      "tint": [
+        1.05,
+        0.999,
+        0.951
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/opera/look/el_zili.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2105,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "metronom",
+      "sprite": "nesneler/opera/metronom.png",
+      "x": 0.15,
+      "y": 0.617,
+      "height": 0.02,
+      "brightness": 1.02,
+      "tint": [
+        1.049,
+        1.0,
+        0.952
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/opera/look/metronom.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0889,
+          0.1719
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.077,
+    "y": 0.336,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4092,
+    3184
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/opera/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/opera/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250489,
+          0.250628
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_0_1.webp",
+        "rect": [
+          0.249511,
+          0.0,
+          0.250978,
+          0.250628
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250978,
+          0.250628
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_0_3.webp",
+        "rect": [
+          0.749511,
+          0.0,
+          0.250489,
+          0.250628
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249372,
+          0.250489,
+          0.251256
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_1_1.webp",
+        "rect": [
+          0.249511,
+          0.249372,
+          0.250978,
+          0.251256
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249372,
+          0.250978,
+          0.251256
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_1_3.webp",
+        "rect": [
+          0.749511,
+          0.249372,
+          0.250489,
+          0.251256
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499372,
+          0.250489,
+          0.251256
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_2_1.webp",
+        "rect": [
+          0.249511,
+          0.499372,
+          0.250978,
+          0.251256
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499372,
+          0.250978,
+          0.251256
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_2_3.webp",
+        "rect": [
+          0.749511,
+          0.499372,
+          0.250489,
+          0.251256
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749372,
+          0.250489,
+          0.250628
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_3_1.webp",
+        "rect": [
+          0.249511,
+          0.749372,
+          0.250978,
+          0.250628
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749372,
+          0.250978,
+          0.250628
+        ]
+      },
+      {
+        "path": "sahneler/opera/game/t_3_3.webp",
+        "rect": [
+          0.749511,
+          0.749372,
+          0.250489,
+          0.250628
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_maske_mavi",
+      "sprite": "nesneler/opera/ikiz_maske_mavi.png",
+      "x": 0.936,
+      "y": 0.334,
+      "height": 0.014,
+      "brightness": 1.007,
+      "tint": [
+        1.045,
+        0.995,
+        0.96
+      ],
+      "shadow": 0.38,
+      "of": "maske_kirmizi",
+      "look": {
+        "sprite": "nesneler/opera/look/ikiz_maske_mavi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0652,
+          0.1778
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.5,
+      0.25
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}
