@@ -177,46 +177,46 @@
     {
       "id": "yangin_musluk",
       "sprite": "nesneler/daktilo_sehir/yangin_musluk.png",
-      "x": 0.315,
-      "y": 0.184,
-      "height": 0.012,
+      "x": 0.303,
+      "y": 0.1487,
+      "height": 0.0145,
       "brightness": 1.02,
       "tint": [
-        1.026,
-        0.993,
-        0.981
+        1.044,
+        0.989,
+        0.968
       ],
       "shadow": 0.42,
       "look": {
         "sprite": "nesneler/daktilo_sehir/look/yangin_musluk.png",
         "pad": [
-          0.1538,
+          0.129,
           0.0,
-          0.0385,
-          0.1333
+          0.0645,
+          0.1455
         ]
       }
     },
     {
       "id": "sallanan_sandalye",
       "sprite": "nesneler/daktilo_sehir/sallanan_sandalye.png",
-      "x": 0.41,
-      "y": 0.2185,
-      "height": 0.013,
+      "x": 0.405,
+      "y": 0.176,
+      "height": 0.016,
       "brightness": 1.02,
       "tint": [
-        1.023,
-        0.994,
-        0.983
+        1.045,
+        0.999,
+        0.956
       ],
-      "shadow": 0.42,
+      "shadow": 0.41,
       "look": {
         "sprite": "nesneler/daktilo_sehir/look/sallanan_sandalye.png",
         "pad": [
           0.0,
           0.0,
-          0.225,
-          0.1224
+          0.1429,
+          0.1333
         ]
       }
     },
