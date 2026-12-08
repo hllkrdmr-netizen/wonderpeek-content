@@ -1,0 +1,407 @@
+{
+  "levelId": 7,
+  "sceneId": "bavul_dunyasi",
+  "scene": "sahneler/bavul_dunyasi/scene.webp",
+  "depth": "sahneler/bavul_dunyasi/depth.png",
+  "mode": "closeup",
+  "objectCount": 9,
+  "timePerObjectSec": 21,
+  "silhouetteCount": 0,
+  "camouflage": "light",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "radyo",
+      "sprite": "nesneler/bavul_dunyasi/radyo.png",
+      "x": 0.12,
+      "y": 0.539,
+      "height": 0.014,
+      "brightness": 0.872,
+      "tint": [
+        1.12,
+        0.945,
+        0.876
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/bavul_dunyasi/look/radyo.png",
+        "pad": [
+          0.1429,
+          0.0,
+          0.0,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "akordeon",
+      "sprite": "nesneler/bavul_dunyasi/akordeon.png",
+      "x": 0.166,
+      "y": 0.6547,
+      "height": 0.0145,
+      "brightness": 1.017,
+      "tint": [
+        1.103,
+        0.987,
+        0.91
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/bavul_dunyasi/look/akordeon.png",
+        "pad": [
+          0.12,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
+    },
+    {
+      "id": "hasir_sapka",
+      "sprite": "nesneler/bavul_dunyasi/hasir_sapka.png",
+      "x": 0.331,
+      "y": 0.6717,
+      "height": 0.0146,
+      "brightness": 1.018,
+      "tint": [
+        1.039,
+        1.009,
+        0.952
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/bavul_dunyasi/look/hasir_sapka.png",
+        "pad": [
+          0.0164,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
+    },
+    {
+      "id": "gramofon",
+      "sprite": "nesneler/bavul_dunyasi/gramofon.png",
+      "x": 0.385,
+      "y": 0.6721,
+      "height": 0.0139,
+      "brightness": 1.02,
+      "tint": [
+        1.105,
+        0.991,
+        0.904
+      ],
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/bavul_dunyasi/look/gramofon.png",
+        "pad": [
+          0.0323,
+          0.0,
+          0.0323,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "marakas",
+      "sprite": "nesneler/bavul_dunyasi/marakas.png",
+      "x": 0.435,
+      "y": 0.5809,
+      "height": 0.0142,
+      "brightness": 1.006,
+      "tint": [
+        1.088,
+        0.999,
+        0.913
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/bavul_dunyasi/look/marakas.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1429,
+          0.1282
+        ]
+      }
+    },
+    {
+      "id": "oyuncak_araba_kirmizi",
+      "sprite": "nesneler/bavul_dunyasi/oyuncak_araba_kirmizi.png",
+      "x": 0.618,
+      "y": 0.4036,
+      "height": 0.0127,
+      "brightness": 0.966,
+      "tint": [
+        1.072,
+        1.01,
+        0.918
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/bavul_dunyasi/look/oyuncak_araba_kirmizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1429
+        ]
+      }
+    },
+    {
+      "id": "yagmur_cizmesi",
+      "sprite": "nesneler/bavul_dunyasi/yagmur_cizmesi.png",
+      "x": 0.706,
+      "y": 0.4306,
+      "height": 0.0128,
+      "brightness": 0.986,
+      "tint": [
+        1.087,
+        1.015,
+        0.897
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/bavul_dunyasi/look/yagmur_cizmesi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0625,
+          0.1429
+        ]
+      }
+    },
+    {
+      "id": "kum_kovasi",
+      "sprite": "nesneler/bavul_dunyasi/kum_kovasi.png",
+      "x": 0.705,
+      "y": 0.7256,
+      "height": 0.0149,
+      "brightness": 1.02,
+      "tint": [
+        1.062,
+        1.001,
+        0.936
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/bavul_dunyasi/look/kum_kovasi.png",
+        "pad": [
+          0.0323,
+          0.0,
+          0.0645,
+          0.1707
+        ]
+      }
+    },
+    {
+      "id": "dondurma",
+      "sprite": "nesneler/bavul_dunyasi/dondurma.png",
+      "x": 0.752,
+      "y": 0.7206,
+      "height": 0.0148,
+      "brightness": 1.02,
+      "tint": [
+        1.055,
+        1.002,
+        0.942
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/bavul_dunyasi/look/dondurma.png",
+        "pad": [
+          0.05,
+          0.0,
+          0.2,
+          0.15
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.465,
+    "y": 0.44,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4095,
+    2730
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/bavul_dunyasi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250549,
+          0.334066
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_0_1.webp",
+        "rect": [
+          0.249573,
+          0.0,
+          0.251038,
+          0.334066
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_0_2.webp",
+        "rect": [
+          0.499634,
+          0.0,
+          0.250794,
+          0.334066
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_0_3.webp",
+        "rect": [
+          0.749451,
+          0.0,
+          0.250549,
+          0.334066
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.332601,
+          0.250549,
+          0.334799
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_1_1.webp",
+        "rect": [
+          0.249573,
+          0.332601,
+          0.251038,
+          0.334799
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_1_2.webp",
+        "rect": [
+          0.499634,
+          0.332601,
+          0.250794,
+          0.334799
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_1_3.webp",
+        "rect": [
+          0.749451,
+          0.332601,
+          0.250549,
+          0.334799
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.665934,
+          0.250549,
+          0.334066
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_2_1.webp",
+        "rect": [
+          0.249573,
+          0.665934,
+          0.251038,
+          0.334066
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_2_2.webp",
+        "rect": [
+          0.499634,
+          0.665934,
+          0.250794,
+          0.334066
+        ]
+      },
+      {
+        "path": "sahneler/bavul_dunyasi/game/t_2_3.webp",
+        "rect": [
+          0.749451,
+          0.665934,
+          0.250549,
+          0.334066
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_oyuncak_araba_mavi",
+      "sprite": "nesneler/bavul_dunyasi/ikiz_oyuncak_araba_mavi.png",
+      "x": 0.75,
+      "y": 0.3885,
+      "height": 0.011,
+      "brightness": 1.019,
+      "tint": [
+        1.08,
+        1.007,
+        0.913
+      ],
+      "shadow": 0.39,
+      "of": "oyuncak_araba_kirmizi",
+      "look": {
+        "sprite": "nesneler/bavul_dunyasi/look/ikiz_oyuncak_araba_mavi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0444,
+          0.1333
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 1.7,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.52,
+      0.42
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "scene": "bavul_dunyasi",
+  "effects": [
+    { "type": "rays", "note": "sunset light through the train window, over the open suitcase", "from": [0.05, 0.12], "angle": 30, "width": 0.16, "length": 0.55, "color": "#ffc890", "opacity": 0.08, "sway": 2, "period": 13 },
+    { "type": "glow", "note": "lighthouse lantern room", "at": [0.905, 0.575], "radius": 0.025, "color": "#ffd890", "period": 2.0, "strength": 0.45 },
+    { "type": "glow", "note": "hot-air balloon basket lantern", "at": [0.335, 0.375], "radius": 0.02, "color": "#ffd890", "period": 2.4, "strength": 0.35, "phase": 0.3 },
+    { "type": "glow", "note": "library wall lamp", "at": [0.155, 0.478], "radius": 0.018, "color": "#ffe2a8", "period": 2.6, "strength": 0.35, "phase": 0.5 },
+    { "type": "glow", "note": "café wall lamp", "at": [0.06, 0.59], "radius": 0.018, "color": "#ffd890", "period": 2.2, "strength": 0.35, "phase": 0.7 },
+    { "type": "glow", "note": "bedroom lamp", "at": [0.265, 0.715], "radius": 0.016, "color": "#ffd890", "period": 2.8, "strength": 0.3, "phase": 0.2 },
+    { "type": "glow", "note": "study nook lamp in the lid", "at": [0.825, 0.29], "radius": 0.02, "color": "#ffe2a8", "period": 2.5, "strength": 0.35, "phase": 0.9 },
+    { "type": "glow", "note": "lit station hall", "at": [0.47, 0.535], "radius": 0.022, "color": "#ffcf80", "period": 3.0, "strength": 0.3, "phase": 0.4 },
+    { "type": "glow", "note": "harbour street lamp by the flower basket", "at": [0.47, 0.725], "radius": 0.016, "color": "#ffd890", "period": 1.9, "strength": 0.35, "phase": 0.6 },
+    { "type": "water", "note": "harbour basin left of the jetty, under the stone bridge", "polygon": [[0.27, 0.635], [0.31, 0.635], [0.315, 0.665], [0.305, 0.7], [0.3, 0.74], [0.26, 0.74], [0.265, 0.7]], "intensity": 0.45 },
+    { "type": "water", "note": "harbour water in front of the jetty and the quay, the rowing boats", "polygon": [[0.3, 0.705], [0.4, 0.7], [0.44, 0.72], [0.44, 0.745], [0.3, 0.745]], "intensity": 0.45 },
+    { "type": "water", "note": "bay under the waterfalls, the sailing boat", "polygon": [[0.74, 0.62], [0.85, 0.615], [0.86, 0.655], [0.8, 0.69], [0.77, 0.69], [0.745, 0.665]], "intensity": 0.5 },
+    { "type": "water", "note": "lagoon by the beach and the small sailing boat", "polygon": [[0.8, 0.725], [0.86, 0.715], [0.9, 0.74], [0.8, 0.745]], "intensity": 0.45 }
+  ]
+}
