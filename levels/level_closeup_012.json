@@ -16,23 +16,23 @@
     {
       "id": "davul",
       "sprite": "nesneler/daktilo_sehir/davul.png",
-      "x": 0.29,
-      "y": 0.1492,
-      "height": 0.0116,
-      "brightness": 1.02,
+      "x": 0.365,
+      "y": 0.652,
+      "height": 0.012,
+      "brightness": 0.782,
       "tint": [
-        1.035,
-        0.991,
-        0.974
+        1.107,
+        0.983,
+        0.91
       ],
-      "shadow": 0.42,
+      "shadow": 0.27,
       "look": {
         "sprite": "nesneler/daktilo_sehir/look/davul.png",
         "pad": [
-          0.087,
           0.0,
           0.0,
-          0.1364
+          0.0,
+          0.1556
         ]
       }
     },
@@ -62,46 +62,46 @@
     {
       "id": "oyuncak_tekne",
       "sprite": "nesneler/daktilo_sehir/oyuncak_tekne.png",
-      "x": 0.445,
-      "y": 0.1901,
-      "height": 0.0118,
-      "brightness": 1.02,
+      "x": 0.625,
+      "y": 0.652,
+      "height": 0.012,
+      "brightness": 0.921,
       "tint": [
-        1.044,
-        0.992,
-        0.964
+        1.07,
+        1.0,
+        0.93
       ],
-      "shadow": 0.41,
+      "shadow": 0.33,
       "look": {
         "sprite": "nesneler/daktilo_sehir/look/oyuncak_tekne.png",
         "pad": [
+          0.1515,
           0.0,
           0.0,
-          0.1875,
-          0.1364
+          0.1556
         ]
       }
     },
     {
       "id": "silindir_sapka",
       "sprite": "nesneler/daktilo_sehir/silindir_sapka.png",
-      "x": 0.895,
-      "y": 0.1153,
-      "height": 0.0115,
+      "x": 0.81,
+      "y": 0.654,
+      "height": 0.012,
       "brightness": 1.02,
       "tint": [
-        1.04,
-        1.0,
-        0.96
+        1.044,
+        0.995,
+        0.962
       ],
-      "shadow": 0.41,
+      "shadow": 0.4,
       "look": {
         "sprite": "nesneler/daktilo_sehir/look/silindir_sapka.png",
         "pad": [
           0.0,
           0.0,
-          0.0741,
-          0.1163
+          0.0351,
+          0.1778
         ]
       }
     },
@@ -177,60 +177,60 @@
     {
       "id": "yangin_musluk",
       "sprite": "nesneler/daktilo_sehir/yangin_musluk.png",
-      "x": 0.365,
-      "y": 0.6512,
-      "height": 0.0136,
-      "brightness": 0.798,
+      "x": 0.315,
+      "y": 0.184,
+      "height": 0.012,
+      "brightness": 1.02,
       "tint": [
-        1.1,
-        0.983,
-        0.917
+        1.026,
+        0.993,
+        0.981
       ],
-      "shadow": 0.27,
+      "shadow": 0.42,
       "look": {
         "sprite": "nesneler/daktilo_sehir/look/yangin_musluk.png",
         "pad": [
-          0.069,
+          0.1538,
           0.0,
-          0.069,
-          0.1569
+          0.0385,
+          0.1333
         ]
       }
     },
     {
       "id": "sallanan_sandalye",
       "sprite": "nesneler/daktilo_sehir/sallanan_sandalye.png",
-      "x": 0.625,
-      "y": 0.6512,
-      "height": 0.0136,
-      "brightness": 0.927,
+      "x": 0.41,
+      "y": 0.2185,
+      "height": 0.013,
+      "brightness": 1.02,
       "tint": [
-        1.067,
-        0.999,
-        0.934
+        1.023,
+        0.994,
+        0.983
       ],
-      "shadow": 0.33,
+      "shadow": 0.42,
       "look": {
         "sprite": "nesneler/daktilo_sehir/look/sallanan_sandalye.png",
         "pad": [
-          0.119,
           0.0,
           0.0,
-          0.1569
+          0.225,
+          0.1224
         ]
       }
     },
     {
       "id": "bebek_arabasi",
       "sprite": "nesneler/daktilo_sehir/bebek_arabasi.png",
-      "x": 0.81,
-      "y": 0.6532,
-      "height": 0.0136,
+      "x": 0.895,
+      "y": 0.114,
+      "height": 0.014,
       "brightness": 1.02,
       "tint": [
-        1.043,
-        0.995,
-        0.962
+        1.042,
+        0.999,
+        0.959
       ],
       "shadow": 0.4,
       "look": {
@@ -238,8 +238,8 @@
         "pad": [
           0.0,
           0.0,
-          0.04,
-          0.1569
+          0.0962,
+          0.1321
         ]
       }
     }
