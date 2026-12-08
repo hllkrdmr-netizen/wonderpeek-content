@@ -1,0 +1,348 @@
+{
+  "levelId": 10,
+  "sceneId": "sise_gemi",
+  "scene": "sahneler/sise_gemi/scene.webp",
+  "depth": "sahneler/sise_gemi/depth.png",
+  "mode": "closeup",
+  "objectCount": 6,
+  "timePerObjectSec": 25,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": true,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "yengec",
+      "sprite": "nesneler/sise_gemi/yengec.png",
+      "x": 0.872,
+      "y": 0.2726,
+      "height": 0.0127,
+      "brightness": 0.943,
+      "tint": [
+        1.06,
+        0.998,
+        0.942
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/sise_gemi/look/yengec.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1061,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "papagan",
+      "sprite": "nesneler/sise_gemi/papagan.png",
+      "x": 0.221,
+      "y": 0.3165,
+      "height": 0.0129,
+      "brightness": 1.02,
+      "tint": [
+        1.035,
+        1.004,
+        0.962
+      ],
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/sise_gemi/look/papagan.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1667,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "dumen",
+      "sprite": "nesneler/sise_gemi/dumen.png",
+      "x": 0.418,
+      "y": 0.3505,
+      "height": 0.013,
+      "brightness": 0.911,
+      "tint": [
+        1.105,
+        0.981,
+        0.914
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/sise_gemi/look/dumen.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.15,
+          0.122
+        ]
+      }
+    },
+    {
+      "id": "hazine_sandigi",
+      "sprite": "nesneler/sise_gemi/hazine_sandigi.png",
+      "x": 0.817,
+      "y": 0.3914,
+      "height": 0.0132,
+      "brightness": 0.936,
+      "tint": [
+        1.051,
+        0.999,
+        0.95
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/sise_gemi/look/hazine_sandigi.png",
+        "pad": [
+          0.1351,
+          0.0,
+          0.0,
+          0.122
+        ]
+      }
+    },
+    {
+      "id": "sekstant",
+      "sprite": "nesneler/sise_gemi/sekstant.png",
+      "x": 0.31,
+      "y": 0.599,
+      "height": 0.0141,
+      "brightness": 0.935,
+      "tint": [
+        1.076,
+        1.002,
+        0.923
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/sise_gemi/look/sekstant.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.12,
+          0.1364
+        ]
+      }
+    },
+    {
+      "id": "gemi_cani",
+      "sprite": "nesneler/sise_gemi/gemi_cani.png",
+      "x": 0.505,
+      "y": 0.6169,
+      "height": 0.0142,
+      "brightness": 0.912,
+      "tint": [
+        1.12,
+        0.991,
+        0.885
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/sise_gemi/look/gemi_cani.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0938,
+          0.1591
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.648,
+    "y": 0.322,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4084,
+    3124
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/sise_gemi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/sise_gemi/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.25049,
+          0.25064
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_0_1.webp",
+        "rect": [
+          0.24951,
+          0.0,
+          0.250979,
+          0.25064
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_0_2.webp",
+        "rect": [
+          0.49951,
+          0.0,
+          0.250979,
+          0.25064
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_0_3.webp",
+        "rect": [
+          0.74951,
+          0.0,
+          0.25049,
+          0.25064
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.24936,
+          0.25049,
+          0.25128
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_1_1.webp",
+        "rect": [
+          0.24951,
+          0.24936,
+          0.250979,
+          0.25128
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_1_2.webp",
+        "rect": [
+          0.49951,
+          0.24936,
+          0.250979,
+          0.25128
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_1_3.webp",
+        "rect": [
+          0.74951,
+          0.24936,
+          0.25049,
+          0.25128
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.49936,
+          0.25049,
+          0.25128
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_2_1.webp",
+        "rect": [
+          0.24951,
+          0.49936,
+          0.250979,
+          0.25128
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_2_2.webp",
+        "rect": [
+          0.49951,
+          0.49936,
+          0.250979,
+          0.25128
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_2_3.webp",
+        "rect": [
+          0.74951,
+          0.49936,
+          0.25049,
+          0.25128
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.74936,
+          0.25049,
+          0.25064
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_3_1.webp",
+        "rect": [
+          0.24951,
+          0.74936,
+          0.250979,
+          0.25064
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_3_2.webp",
+        "rect": [
+          0.49951,
+          0.74936,
+          0.250979,
+          0.25064
+        ]
+      },
+      {
+        "path": "sahneler/sise_gemi/game/t_3_3.webp",
+        "rect": [
+          0.74951,
+          0.74936,
+          0.25049,
+          0.25064
+        ]
+      }
+    ]
+  },
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 1.9,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.4,
+      0.48
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}
