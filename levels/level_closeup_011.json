@@ -1,0 +1,466 @@
+{
+  "levelId": 11,
+  "sceneId": "yazi_masasi",
+  "scene": "sahneler/yazi_masasi/scene.webp",
+  "depth": "sahneler/yazi_masasi/depth.png",
+  "mode": "closeup",
+  "objectCount": 10,
+  "timePerObjectSec": 24,
+  "silhouetteCount": 2,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "elma",
+      "sprite": "nesneler/yazi_masasi/elma.png",
+      "x": 0.15,
+      "y": 0.2919,
+      "height": 0.0122,
+      "brightness": 0.94,
+      "tint": [
+        1.12,
+        1.001,
+        0.864
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/elma.png",
+        "pad": [
+          0.0857,
+          0.0,
+          0.0,
+          0.1463
+        ]
+      }
+    },
+    {
+      "id": "posta_kutusu_kirmizi",
+      "sprite": "nesneler/yazi_masasi/posta_kutusu_kirmizi.png",
+      "x": 0.545,
+      "y": 0.2789,
+      "height": 0.0121,
+      "brightness": 1.02,
+      "tint": [
+        1.075,
+        0.992,
+        0.933
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/posta_kutusu_kirmizi.png",
+        "pad": [
+          0.1,
+          0.0,
+          0.1,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "caydanlik",
+      "sprite": "nesneler/yazi_masasi/caydanlik.png",
+      "x": 0.848,
+      "y": 0.2999,
+      "height": 0.0122,
+      "brightness": 0.87,
+      "tint": [
+        1.12,
+        0.975,
+        0.85
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/caydanlik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1739,
+          0.122
+        ]
+      }
+    },
+    {
+      "id": "atki",
+      "sprite": "nesneler/yazi_masasi/atki.png",
+      "x": 0.385,
+      "y": 0.4137,
+      "height": 0.0127,
+      "brightness": 0.951,
+      "tint": [
+        1.084,
+        1.004,
+        0.912
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/atki.png",
+        "pad": [
+          0.1628,
+          0.0,
+          0.0,
+          0.119
+        ]
+      }
+    },
+    {
+      "id": "supurge",
+      "sprite": "nesneler/yazi_masasi/supurge.png",
+      "x": 0.284,
+      "y": 0.4725,
+      "height": 0.0129,
+      "brightness": 0.959,
+      "tint": [
+        1.12,
+        0.973,
+        0.877
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/supurge.png",
+        "pad": [
+          0.1304,
+          0.0,
+          0.0435,
+          0.1163
+        ]
+      }
+    },
+    {
+      "id": "lastik_ordek",
+      "sprite": "nesneler/yazi_masasi/lastik_ordek.png",
+      "x": 0.163,
+      "y": 0.4755,
+      "height": 0.0129,
+      "brightness": 1.02,
+      "tint": [
+        1.12,
+        0.982,
+        0.89
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/lastik_ordek.png",
+        "pad": [
+          0.1,
+          0.0,
+          0.0,
+          0.1395
+        ]
+      }
+    },
+    {
+      "id": "bisiklet",
+      "sprite": "nesneler/yazi_masasi/bisiklet.png",
+      "x": 0.865,
+      "y": 0.4616,
+      "height": 0.0129,
+      "brightness": 0.873,
+      "tint": [
+        1.12,
+        0.985,
+        0.863
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/bisiklet.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1731,
+          0.1163
+        ]
+      }
+    },
+    {
+      "id": "masa_zili",
+      "sprite": "nesneler/yazi_masasi/masa_zili.png",
+      "x": 0.22,
+      "y": 0.5843,
+      "height": 0.0134,
+      "brightness": 1.006,
+      "tint": [
+        1.118,
+        0.978,
+        0.904
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/masa_zili.png",
+        "pad": [
+          0.0208,
+          0.0,
+          0.0,
+          0.1333
+        ]
+      }
+    },
+    {
+      "id": "lolipop",
+      "sprite": "nesneler/yazi_masasi/lolipop.png",
+      "x": 0.912,
+      "y": 0.6163,
+      "height": 0.0135,
+      "brightness": 0.903,
+      "tint": [
+        1.12,
+        0.98,
+        0.864
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/lolipop.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.3043,
+          0.1333
+        ]
+      }
+    },
+    {
+      "id": "yoyo",
+      "sprite": "nesneler/yazi_masasi/yoyo.png",
+      "x": 0.632,
+      "y": 0.6362,
+      "height": 0.0136,
+      "brightness": 1.02,
+      "tint": [
+        1.092,
+        0.977,
+        0.931
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/yoyo.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1064,
+          0.1778
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.465,
+    "y": 0.323,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4087,
+    3325
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/yazi_masasi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/yazi_masasi/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_0_1.webp",
+        "rect": [
+          0.249572,
+          0.0,
+          0.25104,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_0_2.webp",
+        "rect": [
+          0.499633,
+          0.0,
+          0.250795,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_0_3.webp",
+        "rect": [
+          0.749449,
+          0.0,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249323,
+          0.250551,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_1_1.webp",
+        "rect": [
+          0.249572,
+          0.249323,
+          0.25104,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_1_2.webp",
+        "rect": [
+          0.499633,
+          0.249323,
+          0.250795,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_1_3.webp",
+        "rect": [
+          0.749449,
+          0.249323,
+          0.250551,
+          0.251128
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499248,
+          0.250551,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_2_1.webp",
+        "rect": [
+          0.249572,
+          0.499248,
+          0.25104,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_2_2.webp",
+        "rect": [
+          0.499633,
+          0.499248,
+          0.250795,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_2_3.webp",
+        "rect": [
+          0.749449,
+          0.499248,
+          0.250551,
+          0.251429
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749474,
+          0.250551,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_3_1.webp",
+        "rect": [
+          0.249572,
+          0.749474,
+          0.25104,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_3_2.webp",
+        "rect": [
+          0.499633,
+          0.749474,
+          0.250795,
+          0.250526
+        ]
+      },
+      {
+        "path": "sahneler/yazi_masasi/game/t_3_3.webp",
+        "rect": [
+          0.749449,
+          0.749474,
+          0.250551,
+          0.250526
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_posta_kutusu_mavi",
+      "sprite": "nesneler/yazi_masasi/ikiz_posta_kutusu_mavi.png",
+      "x": 0.545,
+      "y": 0.4636,
+      "height": 0.0129,
+      "brightness": 1.014,
+      "tint": [
+        1.082,
+        0.995,
+        0.922
+      ],
+      "shadow": 0.39,
+      "of": "posta_kutusu_kirmizi",
+      "look": {
+        "sprite": "nesneler/yazi_masasi/look/ikiz_posta_kutusu_mavi.png",
+        "pad": [
+          0.2381,
+          0.0,
+          0.0,
+          0.1395
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.65,
+      0.4
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}

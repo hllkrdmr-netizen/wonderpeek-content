@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "scene": "yazi_masasi",
+  "effects": [
+    { "type": "rays", "note": "sunset light through the left window", "from": [0.01, 0.12], "angle": 45, "width": 0.16, "length": 0.45, "color": "#ffc8a0", "opacity": 0.08, "sway": 2, "period": 14 },
+    { "type": "rays", "note": "sunset light through the right window", "from": [0.99, 0.12], "angle": 135, "width": 0.14, "length": 0.4, "color": "#ffc8a0", "opacity": 0.07, "sway": 2, "period": 16 },
+    { "type": "glow", "note": "brass desk lamp", "at": [0.16, 0.07], "radius": 0.05, "color": "#ffd890", "period": 3.0, "strength": 0.4 },
+    { "type": "glow", "note": "oil lamp, top right", "at": [0.895, 0.06], "radius": 0.035, "color": "#ffc870", "period": 2.4, "strength": 0.45, "phase": 0.5 },
+    { "type": "glow", "note": "lighthouse lantern", "at": [0.4, 0.365], "radius": 0.018, "color": "#ffe2a8", "period": 1.8, "strength": 0.45, "phase": 0.2 },
+    { "type": "glow", "note": "bakery oven fire", "at": [0.15, 0.555], "radius": 0.03, "color": "#ff9a40", "period": 1.3, "strength": 0.45, "phase": 0.4 },
+    { "type": "glow", "note": "observatory moon", "at": [0.885, 0.53], "radius": 0.022, "color": "#e6eeff", "period": 4.0, "strength": 0.3, "phase": 0.1 },
+    { "type": "glow", "note": "harbour moon", "at": [0.635, 0.365], "radius": 0.02, "color": "#e6eeff", "period": 4.0, "strength": 0.3, "phase": 0.6 },
+    { "type": "glow", "note": "post room lamp", "at": [0.21, 0.375], "radius": 0.02, "color": "#ffd890", "period": 2.6, "strength": 0.35, "phase": 0.7 },
+    { "type": "glow", "note": "greenhouse lamps", "at": [0.25, 0.68], "radius": 0.035, "color": "#ffd890", "period": 2.8, "strength": 0.3, "phase": 0.9 },
+    { "type": "water", "note": "harbour, moonlit", "polygon": [[0.57, 0.43], [0.72, 0.43], [0.72, 0.47], [0.6, 0.47]], "intensity": 0.5 },
+    { "type": "water", "note": "sea below the lighthouse", "polygon": [[0.4, 0.43], [0.51, 0.43], [0.51, 0.47], [0.42, 0.47]], "intensity": 0.5 },
+    { "type": "water", "note": "forest stream", "polygon": [[0.24, 0.3], [0.26, 0.3], [0.26, 0.325], [0.24, 0.325]], "intensity": 0.4 }
+  ]
+}
