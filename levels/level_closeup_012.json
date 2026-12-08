@@ -1,0 +1,466 @@
+{
+  "levelId": 12,
+  "sceneId": "daktilo_sehir",
+  "scene": "sahneler/daktilo_sehir/scene.webp",
+  "depth": "sahneler/daktilo_sehir/depth.png",
+  "mode": "closeup",
+  "objectCount": 10,
+  "timePerObjectSec": 24,
+  "silhouetteCount": 2,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "davul",
+      "sprite": "nesneler/daktilo_sehir/davul.png",
+      "x": 0.29,
+      "y": 0.1492,
+      "height": 0.0116,
+      "brightness": 1.02,
+      "tint": [
+        1.035,
+        0.991,
+        0.974
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/davul.png",
+        "pad": [
+          0.087,
+          0.0,
+          0.0,
+          0.1364
+        ]
+      }
+    },
+    {
+      "id": "balkabagi",
+      "sprite": "nesneler/daktilo_sehir/balkabagi.png",
+      "x": 0.185,
+      "y": 0.1123,
+      "height": 0.0115,
+      "brightness": 1.02,
+      "tint": [
+        1.038,
+        0.993,
+        0.969
+      ],
+      "shadow": 0.42,
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/balkabagi.png",
+        "pad": [
+          0.1429,
+          0.0,
+          0.0,
+          0.1395
+        ]
+      }
+    },
+    {
+      "id": "oyuncak_tekne",
+      "sprite": "nesneler/daktilo_sehir/oyuncak_tekne.png",
+      "x": 0.445,
+      "y": 0.1901,
+      "height": 0.0118,
+      "brightness": 1.02,
+      "tint": [
+        1.044,
+        0.992,
+        0.964
+      ],
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/oyuncak_tekne.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1875,
+          0.1364
+        ]
+      }
+    },
+    {
+      "id": "silindir_sapka",
+      "sprite": "nesneler/daktilo_sehir/silindir_sapka.png",
+      "x": 0.895,
+      "y": 0.1153,
+      "height": 0.0115,
+      "brightness": 1.02,
+      "tint": [
+        1.04,
+        1.0,
+        0.96
+      ],
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/silindir_sapka.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0741,
+          0.1163
+        ]
+      }
+    },
+    {
+      "id": "telefon",
+      "sprite": "nesneler/daktilo_sehir/telefon.png",
+      "x": 0.262,
+      "y": 0.4067,
+      "height": 0.0127,
+      "brightness": 0.993,
+      "tint": [
+        1.054,
+        0.995,
+        0.951
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/telefon.png",
+        "pad": [
+          0.0625,
+          0.0,
+          0.0312,
+          0.1667
+        ]
+      }
+    },
+    {
+      "id": "robot_kirmizi",
+      "sprite": "nesneler/daktilo_sehir/robot_kirmizi.png",
+      "x": 0.808,
+      "y": 0.4745,
+      "height": 0.0129,
+      "brightness": 1.001,
+      "tint": [
+        1.11,
+        0.992,
+        0.898
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/robot_kirmizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1515,
+          0.1633
+        ]
+      }
+    },
+    {
+      "id": "cay_ibrigi",
+      "sprite": "nesneler/daktilo_sehir/cay_ibrigi.png",
+      "x": 0.695,
+      "y": 0.6512,
+      "height": 0.0136,
+      "brightness": 0.938,
+      "tint": [
+        1.049,
+        1.0,
+        0.951
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/cay_ibrigi.png",
+        "pad": [
+          0.102,
+          0.0,
+          0.0,
+          0.1569
+        ]
+      }
+    },
+    {
+      "id": "yangin_musluk",
+      "sprite": "nesneler/daktilo_sehir/yangin_musluk.png",
+      "x": 0.365,
+      "y": 0.6512,
+      "height": 0.0136,
+      "brightness": 0.798,
+      "tint": [
+        1.1,
+        0.983,
+        0.917
+      ],
+      "shadow": 0.27,
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/yangin_musluk.png",
+        "pad": [
+          0.069,
+          0.0,
+          0.069,
+          0.1569
+        ]
+      }
+    },
+    {
+      "id": "sallanan_sandalye",
+      "sprite": "nesneler/daktilo_sehir/sallanan_sandalye.png",
+      "x": 0.625,
+      "y": 0.6512,
+      "height": 0.0136,
+      "brightness": 0.927,
+      "tint": [
+        1.067,
+        0.999,
+        0.934
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/sallanan_sandalye.png",
+        "pad": [
+          0.119,
+          0.0,
+          0.0,
+          0.1569
+        ]
+      }
+    },
+    {
+      "id": "bebek_arabasi",
+      "sprite": "nesneler/daktilo_sehir/bebek_arabasi.png",
+      "x": 0.81,
+      "y": 0.6532,
+      "height": 0.0136,
+      "brightness": 1.02,
+      "tint": [
+        1.043,
+        0.995,
+        0.962
+      ],
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/bebek_arabasi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.04,
+          0.1569
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.6,
+    "y": 0.198,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4094,
+    3770
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/daktilo_sehir/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/daktilo_sehir/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250611,
+          0.250398
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_0_1.webp",
+        "rect": [
+          0.249634,
+          0.0,
+          0.250855,
+          0.250398
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250855,
+          0.250398
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_0_3.webp",
+        "rect": [
+          0.749389,
+          0.0,
+          0.250611,
+          0.250398
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249337,
+          0.250611,
+          0.251194
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_1_1.webp",
+        "rect": [
+          0.249634,
+          0.249337,
+          0.250855,
+          0.251194
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249337,
+          0.250855,
+          0.251194
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_1_3.webp",
+        "rect": [
+          0.749389,
+          0.249337,
+          0.250611,
+          0.251194
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499469,
+          0.250611,
+          0.251194
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_2_1.webp",
+        "rect": [
+          0.249634,
+          0.499469,
+          0.250855,
+          0.251194
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499469,
+          0.250855,
+          0.251194
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_2_3.webp",
+        "rect": [
+          0.749389,
+          0.499469,
+          0.250611,
+          0.251194
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749602,
+          0.250611,
+          0.250398
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_3_1.webp",
+        "rect": [
+          0.249634,
+          0.749602,
+          0.250855,
+          0.250398
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749602,
+          0.250855,
+          0.250398
+        ]
+      },
+      {
+        "path": "sahneler/daktilo_sehir/game/t_3_3.webp",
+        "rect": [
+          0.749389,
+          0.749602,
+          0.250611,
+          0.250398
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_robot_mavi",
+      "sprite": "nesneler/daktilo_sehir/ikiz_robot_mavi.png",
+      "x": 0.875,
+      "y": 0.6532,
+      "height": 0.0136,
+      "brightness": 1.007,
+      "tint": [
+        1.043,
+        0.999,
+        0.958
+      ],
+      "shadow": 0.38,
+      "of": "robot_kirmizi",
+      "look": {
+        "sprite": "nesneler/daktilo_sehir/look/ikiz_robot_mavi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2,
+          0.1373
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.55,
+      0.42
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}

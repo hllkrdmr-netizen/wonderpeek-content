@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "scene": "daktilo_sehir",
+  "effects": [
+    { "type": "dust", "note": "faint twinkle in the night sky", "rect": [0.0, 0.0, 1.0, 0.12], "density": 0.35, "color": "#ffffff" },
+    { "type": "glow", "note": "paper road lamp, left", "at": [0.27, 0.12], "radius": 0.012, "color": "#ffd890", "period": 2.2, "strength": 0.4 },
+    { "type": "glow", "note": "paper road lamp, middle", "at": [0.415, 0.15], "radius": 0.012, "color": "#ffd890", "period": 2.6, "strength": 0.4, "phase": 0.3 },
+    { "type": "glow", "note": "paper road lamp, right", "at": [0.668, 0.155], "radius": 0.012, "color": "#ffd890", "period": 2.4, "strength": 0.4, "phase": 0.6 },
+    { "type": "glow", "note": "clock-tower station", "at": [0.87, 0.07], "radius": 0.02, "color": "#ffd890", "period": 3.0, "strength": 0.35, "phase": 0.2 },
+    { "type": "glow", "note": "carousel lights", "at": [0.19, 0.31], "radius": 0.04, "color": "#ffd890", "period": 1.6, "strength": 0.4, "phase": 0.1 },
+    { "type": "glow", "note": "bridge lanterns", "at": [0.53, 0.25], "radius": 0.03, "color": "#ffe2a8", "period": 2.0, "strength": 0.35, "phase": 0.5 },
+    { "type": "glow", "note": "greenhouse pavilion lights", "at": [0.80, 0.33], "radius": 0.045, "color": "#ffe8b0", "period": 3.2, "strength": 0.3, "phase": 0.8 },
+    { "type": "glow", "note": "café pavilion lights", "at": [0.38, 0.53], "radius": 0.035, "color": "#ffd890", "period": 2.8, "strength": 0.35, "phase": 0.4 },
+    { "type": "glow", "note": "promenade lamp, middle", "at": [0.48, 0.6], "radius": 0.014, "color": "#ffd890", "period": 2.3, "strength": 0.4, "phase": 0.7 },
+    { "type": "glow", "note": "promenade lamp, right", "at": [0.668, 0.605], "radius": 0.014, "color": "#ffd890", "period": 2.5, "strength": 0.4, "phase": 0.2 },
+    { "type": "glow", "note": "promenade lamp, left", "at": [0.152, 0.585], "radius": 0.014, "color": "#ffd890", "period": 2.1, "strength": 0.4, "phase": 0.9 },
+    { "type": "glow", "note": "desk candle", "at": [0.94, 0.80], "radius": 0.035, "color": "#ffc870", "period": 1.4, "strength": 0.5, "phase": 0.3 },
+    { "type": "water", "note": "fountain basin", "polygon": [[0.705, 0.497], [0.76, 0.497], [0.765, 0.51], [0.70, 0.51]], "intensity": 0.5 }
+  ]
+}
