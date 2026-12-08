@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "scene": "dikis_kutusu",
+  "effects": [
+    { "type": "rays", "note": "warm afternoon light through the workshop window", "from": [0.06, 0.04], "angle": 35, "width": 0.16, "length": 0.5, "color": "#ffd9a0", "opacity": 0.08, "sway": 2, "period": 13 },
+    { "type": "rays", "note": "lighthouse beam over the fabric sea", "from": [0.335, 0.425], "angle": 10, "width": 0.04, "length": 0.14, "color": "#fff0c0", "opacity": 0.06, "sway": 6, "period": 8 },
+    { "type": "glow", "note": "lighthouse lantern room", "at": [0.335, 0.425], "radius": 0.024, "color": "#ffd890", "period": 2.0, "strength": 0.45 },
+    { "type": "glow", "note": "lookout tower lamp, top right", "at": [0.895, 0.115], "radius": 0.02, "color": "#ffd890", "period": 2.4, "strength": 0.35, "phase": 0.3 },
+    { "type": "glow", "note": "lit thimble tower windows", "at": [0.745, 0.215], "radius": 0.022, "color": "#ffcf80", "period": 2.8, "strength": 0.3, "phase": 0.6 },
+    { "type": "glow", "note": "street lamp by the pincushion terrace", "at": [0.618, 0.263], "radius": 0.016, "color": "#ffe2a8", "period": 2.1, "strength": 0.35, "phase": 0.1 },
+    { "type": "glow", "note": "street lamp by the tunnel", "at": [0.64, 0.443], "radius": 0.016, "color": "#ffe2a8", "period": 2.3, "strength": 0.35, "phase": 0.5 },
+    { "type": "glow", "note": "lamp at the café house", "at": [0.876, 0.474], "radius": 0.016, "color": "#ffe2a8", "period": 1.9, "strength": 0.35, "phase": 0.8 },
+    { "type": "glow", "note": "lamp at the bridge head", "at": [0.585, 0.547], "radius": 0.016, "color": "#ffd890", "period": 2.6, "strength": 0.35, "phase": 0.2 },
+    { "type": "glow", "note": "lamp by the harbour cottage", "at": [0.255, 0.462], "radius": 0.015, "color": "#ffd890", "period": 2.2, "strength": 0.3, "phase": 0.4 },
+    { "type": "glow", "note": "park lanterns among the yarn trees", "at": [0.12, 0.585], "radius": 0.016, "color": "#ffd890", "period": 2.5, "strength": 0.3, "phase": 0.7 },
+    { "type": "dust", "note": "light dust floating in the window light over the box", "rect": [0.3, 0.04, 0.35, 0.36], "density": 0.35, "color": "#fff0d0" },
+    { "type": "water", "note": "fabric sea left of the harbour cottage", "polygon": [[0.16, 0.45], [0.25, 0.45], [0.26, 0.5], [0.255, 0.53], [0.2, 0.55], [0.16, 0.53]], "intensity": 0.4 },
+    { "type": "water", "note": "fabric sea right of the lighthouse island, the rowing boat", "polygon": [[0.38, 0.43], [0.46, 0.44], [0.47, 0.52], [0.41, 0.53], [0.385, 0.5]], "intensity": 0.4 }
+  ]
+}

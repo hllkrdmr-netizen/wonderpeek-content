@@ -1,0 +1,443 @@
+{
+  "levelId": 8,
+  "sceneId": "dikis_kutusu",
+  "scene": "sahneler/dikis_kutusu/scene.webp",
+  "depth": "sahneler/dikis_kutusu/depth.png",
+  "mode": "closeup",
+  "objectCount": 9,
+  "timePerObjectSec": 21,
+  "silhouetteCount": 0,
+  "camouflage": "light",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "ucurtma",
+      "sprite": "nesneler/dikis_kutusu/ucurtma.png",
+      "x": 0.15,
+      "y": 0.2748,
+      "height": 0.0124,
+      "brightness": 1.004,
+      "tint": [
+        1.087,
+        1.012,
+        0.9
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/dikis_kutusu/look/ucurtma.png",
+        "pad": [
+          0.2273,
+          0.0,
+          0.0,
+          0.1591
+        ]
+      }
+    },
+    {
+      "id": "kizak",
+      "sprite": "nesneler/dikis_kutusu/kizak.png",
+      "x": 0.297,
+      "y": 0.2698,
+      "height": 0.0124,
+      "brightness": 0.99,
+      "tint": [
+        1.101,
+        1.002,
+        0.897
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/dikis_kutusu/look/kizak.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1429,
+          0.1364
+        ]
+      }
+    },
+    {
+      "id": "balkabagi",
+      "sprite": "nesneler/dikis_kutusu/balkabagi.png",
+      "x": 0.692,
+      "y": 0.2259,
+      "height": 0.0122,
+      "brightness": 0.914,
+      "tint": [
+        1.097,
+        0.991,
+        0.912
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/dikis_kutusu/look/balkabagi.png",
+        "pad": [
+          0.0732,
+          0.0,
+          0.0,
+          0.1163
+        ]
+      }
+    },
+    {
+      "id": "keman",
+      "sprite": "nesneler/dikis_kutusu/keman.png",
+      "x": 0.866,
+      "y": 0.3167,
+      "height": 0.0126,
+      "brightness": 0.989,
+      "tint": [
+        1.096,
+        0.993,
+        0.911
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/dikis_kutusu/look/keman.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2353,
+          0.1364
+        ]
+      }
+    },
+    {
+      "id": "kovan",
+      "sprite": "nesneler/dikis_kutusu/kovan.png",
+      "x": 0.344,
+      "y": 0.3855,
+      "height": 0.013,
+      "brightness": 0.934,
+      "tint": [
+        1.112,
+        0.983,
+        0.905
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/dikis_kutusu/look/kovan.png",
+        "pad": [
+          0.1333,
+          0.0,
+          0.0,
+          0.1304
+        ]
+      }
+    },
+    {
+      "id": "sallanan_at",
+      "sprite": "nesneler/dikis_kutusu/sallanan_at.png",
+      "x": 0.345,
+      "y": 0.5012,
+      "height": 0.0135,
+      "brightness": 0.901,
+      "tint": [
+        1.12,
+        0.955,
+        0.91
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/dikis_kutusu/look/sallanan_at.png",
+        "pad": [
+          0.1136,
+          0.0,
+          0.0,
+          0.1702
+        ]
+      }
+    },
+    {
+      "id": "el_zili",
+      "sprite": "nesneler/dikis_kutusu/el_zili.png",
+      "x": 0.59,
+      "y": 0.5302,
+      "height": 0.0137,
+      "brightness": 0.967,
+      "tint": [
+        1.09,
+        0.981,
+        0.929
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/dikis_kutusu/look/el_zili.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.24,
+          0.1458
+        ]
+      }
+    },
+    {
+      "id": "sulama_kovasi",
+      "sprite": "nesneler/dikis_kutusu/sulama_kovasi.png",
+      "x": 0.22,
+      "y": 0.6578,
+      "height": 0.0143,
+      "brightness": 0.974,
+      "tint": [
+        1.087,
+        0.999,
+        0.914
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/dikis_kutusu/look/sulama_kovasi.png",
+        "pad": [
+          0.0625,
+          0.0,
+          0.0,
+          0.16
+        ]
+      }
+    },
+    {
+      "id": "kus_evi_kirmizi",
+      "sprite": "nesneler/dikis_kutusu/kus_evi_kirmizi.png",
+      "x": 0.824,
+      "y": 0.6129,
+      "height": 0.0141,
+      "brightness": 0.982,
+      "tint": [
+        1.094,
+        1.012,
+        0.894
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/dikis_kutusu/look/kus_evi_kirmizi.png",
+        "pad": [
+          0.0238,
+          0.0,
+          0.0238,
+          0.16
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.23,
+    "y": 0.415,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4094,
+    3517
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/dikis_kutusu/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/dikis_kutusu/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250611,
+          0.250498
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_0_1.webp",
+        "rect": [
+          0.249634,
+          0.0,
+          0.250855,
+          0.250498
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250855,
+          0.250498
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_0_3.webp",
+        "rect": [
+          0.749389,
+          0.0,
+          0.250611,
+          0.250498
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.24936,
+          0.250611,
+          0.251066
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_1_1.webp",
+        "rect": [
+          0.249634,
+          0.24936,
+          0.250855,
+          0.251066
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.24936,
+          0.250855,
+          0.251066
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_1_3.webp",
+        "rect": [
+          0.749389,
+          0.24936,
+          0.250611,
+          0.251066
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499289,
+          0.250611,
+          0.251351
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_2_1.webp",
+        "rect": [
+          0.249634,
+          0.499289,
+          0.250855,
+          0.251351
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499289,
+          0.250855,
+          0.251351
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_2_3.webp",
+        "rect": [
+          0.749389,
+          0.499289,
+          0.250611,
+          0.251351
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749502,
+          0.250611,
+          0.250498
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_3_1.webp",
+        "rect": [
+          0.249634,
+          0.749502,
+          0.250855,
+          0.250498
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749502,
+          0.250855,
+          0.250498
+        ]
+      },
+      {
+        "path": "sahneler/dikis_kutusu/game/t_3_3.webp",
+        "rect": [
+          0.749389,
+          0.749502,
+          0.250611,
+          0.250498
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_kus_evi_mavi",
+      "sprite": "nesneler/dikis_kutusu/ikiz_kus_evi_mavi.png",
+      "x": 0.733,
+      "y": 0.5501,
+      "height": 0.0138,
+      "brightness": 1.001,
+      "tint": [
+        1.079,
+        1.012,
+        0.909
+      ],
+      "shadow": 0.38,
+      "of": "kus_evi_kirmizi",
+      "look": {
+        "sprite": "nesneler/dikis_kutusu/look/ikiz_kus_evi_mavi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1463,
+          0.1633
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.5,
+      0.42
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}
