@@ -1,0 +1,394 @@
+{
+  "levelId": 15,
+  "sceneId": "sidney_harita",
+  "scene": "sahneler/sidney_harita/scene.webp",
+  "depth": "sahneler/sidney_harita/depth.png",
+  "mode": "closeup",
+  "objectCount": 8,
+  "timePerObjectSec": 25,
+  "silhouetteCount": 2,
+  "camouflage": "light",
+  "objectScale": 1,
+  "isBreather": true,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "sezlong",
+      "sprite": "nesneler/sidney_harita/sezlong.png",
+      "x": 0.205,
+      "y": 0.2497,
+      "height": 0.0126,
+      "brightness": 0.98,
+      "tint": [
+        1.02,
+        1.004,
+        0.976
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/sidney_harita/look/sezlong.png",
+        "pad": [
+          0.0811,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "sorf_tahtasi",
+      "sprite": "nesneler/sidney_harita/sorf_tahtasi.png",
+      "x": 0.158,
+      "y": 0.2937,
+      "height": 0.0126,
+      "brightness": 1.013,
+      "tint": [
+        1.036,
+        0.998,
+        0.966
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/sidney_harita/look/sorf_tahtasi.png",
+        "pad": [
+          0.3077,
+          0.0,
+          0.1538,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "snorkel_takimi",
+      "sprite": "nesneler/sidney_harita/snorkel_takimi.png",
+      "x": 0.405,
+      "y": 0.3237,
+      "height": 0.0126,
+      "brightness": 0.927,
+      "tint": [
+        1.047,
+        1.008,
+        0.945
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/sidney_harita/look/snorkel_takimi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "koala_oyuncak",
+      "sprite": "nesneler/sidney_harita/koala_oyuncak.png",
+      "x": 0.068,
+      "y": 0.3797,
+      "height": 0.0126,
+      "brightness": 0.932,
+      "tint": [
+        1.041,
+        1.006,
+        0.953
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/sidney_harita/look/koala_oyuncak.png",
+        "pad": [
+          0.1143,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "plaj_topu",
+      "sprite": "nesneler/sidney_harita/plaj_topu.png",
+      "x": 0.415,
+      "y": 0.7287,
+      "height": 0.0126,
+      "brightness": 0.943,
+      "tint": [
+        0.977,
+        1.027,
+        0.996
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/sidney_harita/look/plaj_topu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.05,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "bumerang",
+      "sprite": "nesneler/sidney_harita/bumerang.png",
+      "x": 0.235,
+      "y": 0.7217,
+      "height": 0.0126,
+      "brightness": 1.012,
+      "tint": [
+        1.037,
+        0.988,
+        0.974
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/sidney_harita/look/bumerang.png",
+        "pad": [
+          0.0423,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "terlik",
+      "sprite": "nesneler/sidney_harita/terlik.png",
+      "x": 0.77,
+      "y": 0.5507,
+      "height": 0.0126,
+      "brightness": 0.94,
+      "tint": [
+        1.007,
+        1.017,
+        0.975
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/sidney_harita/look/terlik.png",
+        "pad": [
+          0.1429,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "kaykay",
+      "sprite": "nesneler/sidney_harita/kaykay.png",
+      "x": 0.765,
+      "y": 0.6937,
+      "height": 0.0126,
+      "brightness": 0.951,
+      "tint": [
+        1.031,
+        0.995,
+        0.974
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/sidney_harita/look/kaykay.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.715,
+    "y": 0.57,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4095,
+    3145
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/sidney_harita/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/sidney_harita/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250549,
+          0.250556
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_0_1.webp",
+        "rect": [
+          0.249573,
+          0.0,
+          0.251038,
+          0.250556
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_0_2.webp",
+        "rect": [
+          0.499634,
+          0.0,
+          0.250794,
+          0.250556
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_0_3.webp",
+        "rect": [
+          0.749451,
+          0.0,
+          0.250549,
+          0.250556
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249285,
+          0.250549,
+          0.251192
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_1_1.webp",
+        "rect": [
+          0.249573,
+          0.249285,
+          0.251038,
+          0.251192
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_1_2.webp",
+        "rect": [
+          0.499634,
+          0.249285,
+          0.250794,
+          0.251192
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_1_3.webp",
+        "rect": [
+          0.749451,
+          0.249285,
+          0.250549,
+          0.251192
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499205,
+          0.250549,
+          0.25151
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_2_1.webp",
+        "rect": [
+          0.249573,
+          0.499205,
+          0.251038,
+          0.25151
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_2_2.webp",
+        "rect": [
+          0.499634,
+          0.499205,
+          0.250794,
+          0.25151
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_2_3.webp",
+        "rect": [
+          0.749451,
+          0.499205,
+          0.250549,
+          0.25151
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749444,
+          0.250549,
+          0.250556
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_3_1.webp",
+        "rect": [
+          0.249573,
+          0.749444,
+          0.251038,
+          0.250556
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_3_2.webp",
+        "rect": [
+          0.499634,
+          0.749444,
+          0.250794,
+          0.250556
+        ]
+      },
+      {
+        "path": "sahneler/sidney_harita/game/t_3_3.webp",
+        "rect": [
+          0.749451,
+          0.749444,
+          0.250549,
+          0.250556
+        ]
+      }
+    ]
+  },
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 1.9,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.55,
+      0.45
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}

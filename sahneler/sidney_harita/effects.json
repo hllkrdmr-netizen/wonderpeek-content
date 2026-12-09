@@ -1,0 +1,495 @@
+{
+  "schema": 1,
+  "scene": "sidney_harita",
+  "effects": [
+    {
+      "type": "rays",
+      "note": "sunset light from the pink sky over the bridge",
+      "from": [
+        0.62,
+        0.0
+      ],
+      "angle": -20,
+      "width": 0.2,
+      "length": 0.45,
+      "color": "#ffd6b0",
+      "opacity": 0.07,
+      "sway": 2,
+      "period": 14
+    },
+    {
+      "type": "rays",
+      "note": "golden-hour light across the opera house and the left shore",
+      "from": [
+        0.2,
+        0.05
+      ],
+      "angle": 15,
+      "width": 0.16,
+      "length": 0.4,
+      "color": "#ffe2b8",
+      "opacity": 0.06,
+      "sway": 2,
+      "period": 16
+    },
+    {
+      "type": "water",
+      "note": "harbour water, centre",
+      "polygon": [
+        [
+          0.44,
+          0.27
+        ],
+        [
+          0.7,
+          0.255
+        ],
+        [
+          0.69,
+          0.44
+        ],
+        [
+          0.62,
+          0.52
+        ],
+        [
+          0.61,
+          0.6
+        ],
+        [
+          0.64,
+          0.7
+        ],
+        [
+          0.36,
+          0.7
+        ],
+        [
+          0.37,
+          0.6
+        ],
+        [
+          0.43,
+          0.5
+        ],
+        [
+          0.445,
+          0.42
+        ],
+        [
+          0.44,
+          0.34
+        ]
+      ],
+      "intensity": 0.5
+    },
+    {
+      "type": "water",
+      "note": "harbour water, lower left by the ferry wharf",
+      "polygon": [
+        [
+          0.2,
+          0.57
+        ],
+        [
+          0.36,
+          0.54
+        ],
+        [
+          0.36,
+          0.69
+        ],
+        [
+          0.31,
+          0.665
+        ],
+        [
+          0.24,
+          0.62
+        ]
+      ],
+      "intensity": 0.45
+    },
+    {
+      "type": "water",
+      "note": "the beach cove",
+      "polygon": [
+        [
+          0.2,
+          0.265
+        ],
+        [
+          0.29,
+          0.255
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.2,
+          0.305
+        ]
+      ],
+      "intensity": 0.4
+    },
+    {
+      "type": "water",
+      "note": "the far harbour under the bridge",
+      "polygon": [
+        [
+          0.3,
+          0.16
+        ],
+        [
+          0.58,
+          0.16
+        ],
+        [
+          0.58,
+          0.19
+        ],
+        [
+          0.3,
+          0.2
+        ]
+      ],
+      "intensity": 0.35
+    },
+    {
+      "type": "dust",
+      "note": "sunset glints on the harbour water",
+      "rect": [
+        0.4,
+        0.3,
+        0.25,
+        0.35
+      ],
+      "density": 0.35,
+      "color": "#fff4dc"
+    },
+    {
+      "type": "splash",
+      "note": "waves on the lighthouse rocks",
+      "at": [
+        0.635,
+        0.63
+      ],
+      "direction": -100,
+      "spread": 60,
+      "speed": 0.04,
+      "count": 10,
+      "size": 0.003
+    },
+    {
+      "type": "glow",
+      "note": "street lamp, left café promenade",
+      "at": [
+        0.157,
+        0.56
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "street lamp by the ferry wharf",
+      "at": [
+        0.213,
+        0.58
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "street lamp, left promenade",
+      "at": [
+        0.27,
+        0.605
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "street lamp at the flower stall",
+      "at": [
+        0.305,
+        0.655
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "street lamp, lower promenade",
+      "at": [
+        0.338,
+        0.635
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "street lamp, lower centre",
+      "at": [
+        0.58,
+        0.7
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "street lamp, lower right",
+      "at": [
+        0.757,
+        0.69
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "street lamp, lighthouse path",
+      "at": [
+        0.79,
+        0.6
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "street lamps, marina road",
+      "at": [
+        0.936,
+        0.37
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "street lamp, marina road right",
+      "at": [
+        0.962,
+        0.39
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "bridge lamps, right",
+      "at": [
+        0.75,
+        0.185
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "bridge lamps, left",
+      "at": [
+        0.33,
+        0.26
+      ],
+      "radius": 0.012,
+      "color": "#ffd890",
+      "period": 2.6,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "left café lights under the umbrellas",
+      "at": [
+        0.13,
+        0.615
+      ],
+      "radius": 0.025,
+      "color": "#ffc870",
+      "period": 3.0,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "right café under the white awning",
+      "at": [
+        0.82,
+        0.705
+      ],
+      "radius": 0.03,
+      "color": "#ffc870",
+      "period": 3.0,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "terrace café, right",
+      "at": [
+        0.88,
+        0.63
+      ],
+      "radius": 0.03,
+      "color": "#ffc870",
+      "period": 3.0,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "marina café under the red umbrella",
+      "at": [
+        0.86,
+        0.385
+      ],
+      "radius": 0.02,
+      "color": "#ffc870",
+      "period": 3.0,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "cruise terminal windows",
+      "at": [
+        0.8,
+        0.33
+      ],
+      "radius": 0.03,
+      "color": "#ffc870",
+      "period": 3.0,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "opera house's lit windows",
+      "at": [
+        0.36,
+        0.41
+      ],
+      "radius": 0.03,
+      "color": "#ffc870",
+      "period": 3.0,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "carousel lights",
+      "at": [
+        0.835,
+        0.47
+      ],
+      "radius": 0.035,
+      "color": "#ffc870",
+      "period": 3.0,
+      "strength": 0.35
+    },
+    {
+      "type": "sprite_path",
+      "note": "gulls across the pink sky now and then (like the painted ones)",
+      "sheet": "efektler/marti.png",
+      "frames": 8,
+      "fps": 12,
+      "path": [
+        [
+          -0.06,
+          0.06
+        ],
+        [
+          0.3,
+          0.05
+        ],
+        [
+          0.65,
+          0.06
+        ],
+        [
+          1.06,
+          0.05
+        ]
+      ],
+      "every": [
+        9,
+        16
+      ],
+      "count": [
+        1,
+        3
+      ],
+      "spacing": 0.04,
+      "speed": 0.14,
+      "scale": 0.03,
+      "fade": 0.4,
+      "jitter": [
+        0,
+        0.008
+      ],
+      "both_ways": true,
+      "wobble": 0.006
+    },
+    {
+      "type": "sprite_path",
+      "note": "a gull or two low over the lower harbour now and then (like the painted ones)",
+      "sheet": "efektler/marti.png",
+      "frames": 8,
+      "fps": 12,
+      "path": [
+        [
+          0.36,
+          0.64
+        ],
+        [
+          0.48,
+          0.655
+        ],
+        [
+          0.6,
+          0.645
+        ]
+      ],
+      "every": [
+        10,
+        18
+      ],
+      "count": [
+        1,
+        2
+      ],
+      "spacing": 0.04,
+      "speed": 0.08,
+      "scale": 0.03,
+      "fade": 0.6,
+      "jitter": [
+        0,
+        0.006
+      ],
+      "both_ways": true,
+      "wobble": 0.006
+    }
+  ]
+}
