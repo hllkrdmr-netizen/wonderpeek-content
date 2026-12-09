@@ -1,0 +1,466 @@
+{
+  "levelId": 18,
+  "sceneId": "cay_teras",
+  "scene": "sahneler/cay_teras/scene.webp",
+  "depth": "sahneler/cay_teras/depth.png",
+  "mode": "closeup",
+  "objectCount": 10,
+  "timePerObjectSec": 24,
+  "silhouetteCount": 2,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "tirmik",
+      "sprite": "nesneler/cay_teras/tirmik.png",
+      "x": 0.87,
+      "y": 0.237,
+      "height": 0.03,
+      "brightness": 0.916,
+      "tint": [
+        1.001,
+        1.024,
+        0.975
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/cay_teras/look/tirmik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0693,
+          0.1538
+        ]
+      }
+    },
+    {
+      "id": "bambu_flut",
+      "sprite": "nesneler/cay_teras/bambu_flut.png",
+      "x": 0.965,
+      "y": 0.24,
+      "height": 0.012,
+      "brightness": 0.89,
+      "tint": [
+        1.016,
+        1.038,
+        0.946
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/cay_teras/look/bambu_flut.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0222,
+          0.1667
+        ]
+      }
+    },
+    {
+      "id": "merdiven",
+      "sprite": "nesneler/cay_teras/merdiven.png",
+      "x": 0.165,
+      "y": 0.3332,
+      "height": 0.0216,
+      "brightness": 0.952,
+      "tint": [
+        1.003,
+        1.006,
+        0.99
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/cay_teras/look/merdiven.png",
+        "pad": [
+          0.1143,
+          0.0,
+          0.0,
+          0.16
+        ]
+      }
+    },
+    {
+      "id": "semsiye_kirmizi",
+      "sprite": "nesneler/cay_teras/semsiye_kirmizi.png",
+      "x": 0.59,
+      "y": 0.4762,
+      "height": 0.0216,
+      "brightness": 0.95,
+      "tint": [
+        1.026,
+        0.988,
+        0.985
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/cay_teras/look/semsiye_kirmizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0779,
+          0.16
+        ]
+      }
+    },
+    {
+      "id": "havan",
+      "sprite": "nesneler/cay_teras/havan.png",
+      "x": 0.385,
+      "y": 0.509,
+      "height": 0.012,
+      "brightness": 0.94,
+      "tint": [
+        1.005,
+        1.014,
+        0.98
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/cay_teras/look/havan.png",
+        "pad": [
+          0.1471,
+          0.0,
+          0.0,
+          0.1429
+        ]
+      }
+    },
+    {
+      "id": "ruzgar_cani",
+      "sprite": "nesneler/cay_teras/ruzgar_cani.png",
+      "x": 0.155,
+      "y": 0.5078,
+      "height": 0.0144,
+      "brightness": 0.891,
+      "tint": [
+        1.01,
+        1.037,
+        0.952
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/cay_teras/look/ruzgar_cani.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.3043,
+          0.12
+        ]
+      }
+    },
+    {
+      "id": "su_kabagi",
+      "sprite": "nesneler/cay_teras/su_kabagi.png",
+      "x": 0.237,
+      "y": 0.336,
+      "height": 0.012,
+      "brightness": 0.93,
+      "tint": [
+        1.007,
+        1.012,
+        0.981
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/cay_teras/look/su_kabagi.png",
+        "pad": [
+          0.0968,
+          0.0,
+          0.0,
+          0.1429
+        ]
+      }
+    },
+    {
+      "id": "geta",
+      "sprite": "nesneler/cay_teras/geta.png",
+      "x": 0.905,
+      "y": 0.486,
+      "height": 0.012,
+      "brightness": 1.02,
+      "tint": [
+        1.004,
+        0.998,
+        0.998
+      ],
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/cay_teras/look/geta.png",
+        "pad": [
+          0.1231,
+          0.0,
+          0.0,
+          0.119
+        ]
+      }
+    },
+    {
+      "id": "bento_kutusu",
+      "sprite": "nesneler/cay_teras/bento_kutusu.png",
+      "x": 0.47,
+      "y": 0.684,
+      "height": 0.012,
+      "brightness": 0.915,
+      "tint": [
+        1.022,
+        0.997,
+        0.981
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/cay_teras/look/bento_kutusu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1034,
+          0.1429
+        ]
+      }
+    },
+    {
+      "id": "abakus",
+      "sprite": "nesneler/cay_teras/abakus.png",
+      "x": 0.555,
+      "y": 0.709,
+      "height": 0.012,
+      "brightness": 0.837,
+      "tint": [
+        1.036,
+        0.997,
+        0.967
+      ],
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/cay_teras/look/abakus.png",
+        "pad": [
+          0.1569,
+          0.0,
+          0.0,
+          0.1429
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.645,
+    "y": 0.708,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4095,
+    3477
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/cay_teras/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/cay_teras/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250549,
+          0.250503
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_0_1.webp",
+        "rect": [
+          0.249573,
+          0.0,
+          0.251038,
+          0.250503
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_0_2.webp",
+        "rect": [
+          0.499634,
+          0.0,
+          0.250794,
+          0.250503
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_0_3.webp",
+        "rect": [
+          0.749451,
+          0.0,
+          0.250549,
+          0.250503
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249353,
+          0.250549,
+          0.251079
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_1_1.webp",
+        "rect": [
+          0.249573,
+          0.249353,
+          0.251038,
+          0.251079
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_1_2.webp",
+        "rect": [
+          0.499634,
+          0.249353,
+          0.250794,
+          0.251079
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_1_3.webp",
+        "rect": [
+          0.749451,
+          0.249353,
+          0.250549,
+          0.251079
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499281,
+          0.250549,
+          0.251366
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_2_1.webp",
+        "rect": [
+          0.249573,
+          0.499281,
+          0.251038,
+          0.251366
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_2_2.webp",
+        "rect": [
+          0.499634,
+          0.499281,
+          0.250794,
+          0.251366
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_2_3.webp",
+        "rect": [
+          0.749451,
+          0.499281,
+          0.250549,
+          0.251366
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749497,
+          0.250549,
+          0.250503
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_3_1.webp",
+        "rect": [
+          0.249573,
+          0.749497,
+          0.251038,
+          0.250503
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_3_2.webp",
+        "rect": [
+          0.499634,
+          0.749497,
+          0.250794,
+          0.250503
+        ]
+      },
+      {
+        "path": "sahneler/cay_teras/game/t_3_3.webp",
+        "rect": [
+          0.749451,
+          0.749497,
+          0.250549,
+          0.250503
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_semsiye_mavi",
+      "sprite": "nesneler/cay_teras/ikiz_semsiye_mavi.png",
+      "x": 0.73,
+      "y": 0.3902,
+      "height": 0.0216,
+      "brightness": 0.931,
+      "tint": [
+        1.011,
+        1.013,
+        0.976
+      ],
+      "shadow": 0.34,
+      "of": "semsiye_kirmizi",
+      "look": {
+        "sprite": "nesneler/cay_teras/look/ikiz_semsiye_mavi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1558,
+          0.1467
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.5,
+      0.4
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}

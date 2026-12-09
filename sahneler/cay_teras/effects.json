@@ -1,0 +1,378 @@
+{
+  "schema": 1,
+  "scene": "cay_teras",
+  "effects": [
+    {
+      "type": "dust",
+      "note": "mist drifting in the valleys behind the cable car line",
+      "rect": [
+        0.3,
+        0.04,
+        0.75,
+        0.14
+      ],
+      "density": 0.25,
+      "color": "#eef3f6"
+    },
+    {
+      "type": "dust",
+      "note": "mist low in the valley under the cable car station",
+      "rect": [
+        0.45,
+        0.2,
+        0.75,
+        0.3
+      ],
+      "density": 0.25,
+      "color": "#eef3f6"
+    },
+    {
+      "type": "dust",
+      "note": "mist in the valley left of the drying house",
+      "rect": [
+        0.55,
+        0.27,
+        0.73,
+        0.33
+      ],
+      "density": 0.25,
+      "color": "#eef3f6"
+    },
+    {
+      "type": "water",
+      "note": "the left waterfall under the stone bridge",
+      "polygon": [
+        [
+          0.405,
+          0.545
+        ],
+        [
+          0.43,
+          0.545
+        ],
+        [
+          0.44,
+          0.62
+        ],
+        [
+          0.425,
+          0.67
+        ],
+        [
+          0.4,
+          0.66
+        ],
+        [
+          0.395,
+          0.6
+        ]
+      ],
+      "intensity": 0.5
+    },
+    {
+      "type": "water",
+      "note": "the waterfall right of the scale pavilion",
+      "polygon": [
+        [
+          0.725,
+          0.505
+        ],
+        [
+          0.75,
+          0.505
+        ],
+        [
+          0.76,
+          0.545
+        ],
+        [
+          0.745,
+          0.56
+        ],
+        [
+          0.725,
+          0.55
+        ]
+      ],
+      "intensity": 0.5
+    },
+    {
+      "type": "water",
+      "note": "the waterfalls under the rope bridge and by the water wheel",
+      "polygon": [
+        [
+          0.74,
+          0.53
+        ],
+        [
+          0.77,
+          0.53
+        ],
+        [
+          0.78,
+          0.6
+        ],
+        [
+          0.76,
+          0.62
+        ],
+        [
+          0.74,
+          0.6
+        ]
+      ],
+      "intensity": 0.45
+    },
+    {
+      "type": "water",
+      "note": "the waterfall by the water wheel",
+      "polygon": [
+        [
+          0.83,
+          0.58
+        ],
+        [
+          0.87,
+          0.57
+        ],
+        [
+          0.88,
+          0.63
+        ],
+        [
+          0.85,
+          0.66
+        ],
+        [
+          0.83,
+          0.64
+        ]
+      ],
+      "intensity": 0.5
+    },
+    {
+      "type": "water",
+      "note": "the stream down to the pond, right of the pavilion",
+      "polygon": [
+        [
+          0.77,
+          0.66
+        ],
+        [
+          0.84,
+          0.66
+        ],
+        [
+          0.86,
+          0.74
+        ],
+        [
+          0.8,
+          0.77
+        ],
+        [
+          0.76,
+          0.74
+        ]
+      ],
+      "intensity": 0.45
+    },
+    {
+      "type": "water",
+      "note": "the lily pond in front of the pavilion",
+      "polygon": [
+        [
+          0.4,
+          0.78
+        ],
+        [
+          0.55,
+          0.77
+        ],
+        [
+          0.75,
+          0.77
+        ],
+        [
+          0.8,
+          0.8
+        ],
+        [
+          0.78,
+          0.88
+        ],
+        [
+          0.62,
+          0.92
+        ],
+        [
+          0.45,
+          0.9
+        ],
+        [
+          0.39,
+          0.84
+        ]
+      ],
+      "intensity": 0.4
+    },
+    {
+      "type": "splash",
+      "note": "foam where the left waterfall lands",
+      "at": [
+        0.42,
+        0.665
+      ],
+      "direction": -90,
+      "spread": 70,
+      "speed": 0.03,
+      "count": 10,
+      "size": 0.003
+    },
+    {
+      "type": "splash",
+      "note": "foam where the wheel waterfall lands",
+      "at": [
+        0.85,
+        0.655
+      ],
+      "direction": -90,
+      "spread": 70,
+      "speed": 0.03,
+      "count": 10,
+      "size": 0.003
+    },
+    {
+      "type": "glow",
+      "note": "pavilion lantern, left",
+      "at": [
+        0.585,
+        0.66
+      ],
+      "radius": 0.025,
+      "color": "#ffcf7a",
+      "period": 3.6,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "pavilion lantern, right",
+      "at": [
+        0.67,
+        0.645
+      ],
+      "radius": 0.025,
+      "color": "#ffcf7a",
+      "period": 3.6,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "stone lantern by the rope bridge",
+      "at": [
+        0.643,
+        0.53
+      ],
+      "radius": 0.025,
+      "color": "#ffcf7a",
+      "period": 3.6,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "stone lantern at the rope bridge end",
+      "at": [
+        0.865,
+        0.655
+      ],
+      "radius": 0.025,
+      "color": "#ffcf7a",
+      "period": 3.6,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "drying house windows",
+      "at": [
+        0.7,
+        0.33
+      ],
+      "radius": 0.03,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "upper house windows",
+      "at": [
+        0.93,
+        0.12
+      ],
+      "radius": 0.03,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "pavilion interior",
+      "at": [
+        0.53,
+        0.65
+      ],
+      "radius": 0.03,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "dust",
+      "note": "cherry petals drifting from the trees by the upper house",
+      "rect": [
+        0.8,
+        0.06,
+        0.99,
+        0.3
+      ],
+      "density": 0.2,
+      "color": "#f7b8d2"
+    },
+    {
+      "type": "dust",
+      "note": "cherry petals from the tree by the left house",
+      "rect": [
+        0.0,
+        0.3,
+        0.2,
+        0.45
+      ],
+      "density": 0.2,
+      "color": "#f7b8d2"
+    },
+    {
+      "type": "dust",
+      "note": "cherry petals over the waterfalls",
+      "rect": [
+        0.62,
+        0.45,
+        0.8,
+        0.62
+      ],
+      "density": 0.2,
+      "color": "#f7b8d2"
+    },
+    {
+      "type": "dust",
+      "note": "cherry petals from the branch in front, bottom right",
+      "rect": [
+        0.85,
+        0.62,
+        1.0,
+        0.9
+      ],
+      "density": 0.2,
+      "color": "#f7b8d2"
+    }
+  ]
+}
