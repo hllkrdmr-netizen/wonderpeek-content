@@ -1,0 +1,466 @@
+{
+  "levelId": 14,
+  "sceneId": "tren_vagonu",
+  "scene": "sahneler/tren_vagonu/scene.webp",
+  "depth": "sahneler/tren_vagonu/depth.png",
+  "mode": "closeup",
+  "objectCount": 10,
+  "timePerObjectSec": 24,
+  "silhouetteCount": 2,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "kulaklik",
+      "sprite": "nesneler/tren_vagonu/kulaklik.png",
+      "x": 0.5,
+      "y": 0.25,
+      "height": 0.014,
+      "brightness": 0.914,
+      "tint": [
+        1.12,
+        0.953,
+        0.901
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/kulaklik.png",
+        "pad": [
+          0.0435,
+          0.0,
+          0.0,
+          0.1628
+        ]
+      }
+    },
+    {
+      "id": "duduk",
+      "sprite": "nesneler/tren_vagonu/duduk.png",
+      "x": 0.886,
+      "y": 0.2437,
+      "height": 0.0126,
+      "brightness": 0.918,
+      "tint": [
+        1.12,
+        0.983,
+        0.887
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/duduk.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0426,
+          0.1538
+        ]
+      }
+    },
+    {
+      "id": "buz_pateni",
+      "sprite": "nesneler/tren_vagonu/buz_pateni.png",
+      "x": 0.28,
+      "y": 0.44,
+      "height": 0.024,
+      "brightness": 0.892,
+      "tint": [
+        1.12,
+        0.959,
+        0.913
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/buz_pateni.png",
+        "pad": [
+          0.0333,
+          0.0,
+          0.0167,
+          0.1486
+        ]
+      }
+    },
+    {
+      "id": "gunes_gozlugu",
+      "sprite": "nesneler/tren_vagonu/gunes_gozlugu.png",
+      "x": 0.333,
+      "y": 0.6607,
+      "height": 0.0126,
+      "brightness": 0.958,
+      "tint": [
+        1.107,
+        0.983,
+        0.91
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/gunes_gozlugu.png",
+        "pad": [
+          0.1154,
+          0.0,
+          0.0,
+          0.1538
+        ]
+      }
+    },
+    {
+      "id": "baston_seker",
+      "sprite": "nesneler/tren_vagonu/baston_seker.png",
+      "x": 0.115,
+      "y": 0.712,
+      "height": 0.024,
+      "brightness": 0.816,
+      "tint": [
+        1.12,
+        0.978,
+        0.875
+      ],
+      "shadow": 0.28,
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/baston_seker.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2727,
+          0.1216
+        ]
+      }
+    },
+    {
+      "id": "kar_kuresi",
+      "sprite": "nesneler/tren_vagonu/kar_kuresi.png",
+      "x": 0.502,
+      "y": 0.3557,
+      "height": 0.0126,
+      "brightness": 0.954,
+      "tint": [
+        1.12,
+        0.961,
+        0.905
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/kar_kuresi.png",
+        "pad": [
+          0.0938,
+          0.0,
+          0.0,
+          0.1538
+        ]
+      }
+    },
+    {
+      "id": "corap_kirmizi",
+      "sprite": "nesneler/tren_vagonu/corap_kirmizi.png",
+      "x": 0.689,
+      "y": 0.485,
+      "height": 0.024,
+      "brightness": 0.922,
+      "tint": [
+        1.12,
+        0.977,
+        0.894
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/corap_kirmizi.png",
+        "pad": [
+          0.1667,
+          0.0,
+          0.0,
+          0.1486
+        ]
+      }
+    },
+    {
+      "id": "bere",
+      "sprite": "nesneler/tren_vagonu/bere.png",
+      "x": 0.848,
+      "y": 0.4505,
+      "height": 0.021,
+      "brightness": 0.913,
+      "tint": [
+        1.12,
+        0.981,
+        0.885
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/bere.png",
+        "pad": [
+          0.1154,
+          0.0,
+          0.0,
+          0.1385
+        ]
+      }
+    },
+    {
+      "id": "zencefilli_ev",
+      "sprite": "nesneler/tren_vagonu/zencefilli_ev.png",
+      "x": 0.46,
+      "y": 0.7146,
+      "height": 0.0189,
+      "brightness": 0.887,
+      "tint": [
+        1.085,
+        0.98,
+        0.934
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/zencefilli_ev.png",
+        "pad": [
+          0.0727,
+          0.0,
+          0.0,
+          0.1552
+        ]
+      }
+    },
+    {
+      "id": "termos",
+      "sprite": "nesneler/tren_vagonu/termos.png",
+      "x": 0.7,
+      "y": 0.374,
+      "height": 0.024,
+      "brightness": 0.923,
+      "tint": [
+        1.106,
+        0.974,
+        0.919
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/termos.png",
+        "pad": [
+          0.1071,
+          0.0,
+          0.2143,
+          0.1486
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.895,
+    "y": 0.72,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4072,
+    3078
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/tren_vagonu/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/tren_vagonu/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250491,
+          0.250812
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_0_1.webp",
+        "rect": [
+          0.249509,
+          0.0,
+          0.250982,
+          0.250812
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_0_2.webp",
+        "rect": [
+          0.499509,
+          0.0,
+          0.250982,
+          0.250812
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_0_3.webp",
+        "rect": [
+          0.749509,
+          0.0,
+          0.250491,
+          0.250812
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249513,
+          0.250491,
+          0.251137
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_1_1.webp",
+        "rect": [
+          0.249509,
+          0.249513,
+          0.250982,
+          0.251137
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_1_2.webp",
+        "rect": [
+          0.499509,
+          0.249513,
+          0.250982,
+          0.251137
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_1_3.webp",
+        "rect": [
+          0.749509,
+          0.249513,
+          0.250491,
+          0.251137
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.49935,
+          0.250491,
+          0.251137
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_2_1.webp",
+        "rect": [
+          0.249509,
+          0.49935,
+          0.250982,
+          0.251137
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_2_2.webp",
+        "rect": [
+          0.499509,
+          0.49935,
+          0.250982,
+          0.251137
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_2_3.webp",
+        "rect": [
+          0.749509,
+          0.49935,
+          0.250491,
+          0.251137
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749188,
+          0.250491,
+          0.250812
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_3_1.webp",
+        "rect": [
+          0.249509,
+          0.749188,
+          0.250982,
+          0.250812
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_3_2.webp",
+        "rect": [
+          0.499509,
+          0.749188,
+          0.250982,
+          0.250812
+        ]
+      },
+      {
+        "path": "sahneler/tren_vagonu/game/t_3_3.webp",
+        "rect": [
+          0.749509,
+          0.749188,
+          0.250491,
+          0.250812
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_corap_yesil",
+      "sprite": "nesneler/tren_vagonu/ikiz_corap_yesil.png",
+      "x": 0.688,
+      "y": 0.645,
+      "height": 0.024,
+      "brightness": 1.02,
+      "tint": [
+        1.084,
+        0.983,
+        0.933
+      ],
+      "shadow": 0.39,
+      "of": "corap_kirmizi",
+      "look": {
+        "sprite": "nesneler/tren_vagonu/look/ikiz_corap_yesil.png",
+        "pad": [
+          0.1628,
+          0.0,
+          0.0,
+          0.1622
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 1.9,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.65,
+      0.22
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}

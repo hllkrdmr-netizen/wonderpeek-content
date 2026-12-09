@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "scene": "tren_vagonu",
+  "effects": [
+    { "type": "glow", "note": "dining salon chandelier, left", "at": [0.195, 0.218], "radius": 0.025, "color": "#ffd890", "period": 2.2, "strength": 0.35 },
+    { "type": "glow", "note": "dining salon ceiling lamp, right", "at": [0.332, 0.192], "radius": 0.02, "color": "#ffd890", "period": 1.8, "strength": 0.35, "phase": 0.5 },
+    { "type": "glow", "note": "table lamp, dining left table", "at": [0.183, 0.336], "radius": 0.016, "color": "#ffd890", "period": 1.6, "strength": 0.4, "phase": 0.2 },
+    { "type": "glow", "note": "table lamp, dining right table", "at": [0.286, 0.334], "radius": 0.016, "color": "#ffd890", "period": 1.7, "strength": 0.4, "phase": 0.7 },
+    { "type": "glow", "note": "bunk compartment wall lamp", "at": [0.496, 0.215], "radius": 0.015, "color": "#ffd890", "period": 1.5, "strength": 0.4, "phase": 0.3 },
+    { "type": "glow", "note": "bunk compartment bedside lamps", "at": [0.50, 0.33], "radius": 0.018, "color": "#ffd890", "period": 1.9, "strength": 0.35, "phase": 0.9 },
+    { "type": "glow", "note": "observation lounge lamp, left", "at": [0.624, 0.285], "radius": 0.016, "color": "#ffd890", "period": 1.6, "strength": 0.4, "phase": 0.1 },
+    { "type": "glow", "note": "observation lounge lamp, right", "at": [0.775, 0.287], "radius": 0.016, "color": "#ffd890", "period": 1.8, "strength": 0.4, "phase": 0.6 },
+    { "type": "glow", "note": "luggage room ceiling lamp", "at": [0.882, 0.222], "radius": 0.018, "color": "#ffd890", "period": 1.7, "strength": 0.4, "phase": 0.4 },
+    { "type": "glow", "note": "toy room wall lamp", "at": [0.641, 0.418], "radius": 0.015, "color": "#ffd890", "period": 1.5, "strength": 0.4, "phase": 0.8 },
+    { "type": "glow", "note": "lower luggage room lamps", "at": [0.865, 0.42], "radius": 0.025, "color": "#ffd890", "period": 2.0, "strength": 0.35, "phase": 0.2 },
+    { "type": "glow", "note": "library hanging lamp", "at": [0.194, 0.516], "radius": 0.018, "color": "#ffd890", "period": 1.8, "strength": 0.4, "phase": 0.5 },
+    { "type": "glow", "note": "library reading lamp", "at": [0.2, 0.578], "radius": 0.016, "color": "#ffd890", "period": 1.6, "strength": 0.4, "phase": 0.9 },
+    { "type": "glow", "note": "conductor's desk lamp", "at": [0.32, 0.59], "radius": 0.016, "color": "#ffd890", "period": 1.7, "strength": 0.4, "phase": 0.3 },
+    { "type": "glow", "note": "kitchen hanging lamp", "at": [0.479, 0.508], "radius": 0.016, "color": "#ffd890", "period": 1.5, "strength": 0.4, "phase": 0.6 },
+    { "type": "glow", "note": "tailor's hanging lamp", "at": [0.587, 0.581], "radius": 0.018, "color": "#ffd890", "period": 1.9, "strength": 0.4, "phase": 0.1 },
+    { "type": "glow", "note": "bedroom wall sconce", "at": [0.69, 0.575], "radius": 0.014, "color": "#ffd890", "period": 1.6, "strength": 0.4, "phase": 0.7 },
+    { "type": "glow", "note": "bedroom table lamp", "at": [0.787, 0.605], "radius": 0.016, "color": "#ffd890", "period": 1.8, "strength": 0.4, "phase": 0.4 },
+    { "type": "glow", "note": "laundry room lamp", "at": [0.871, 0.555], "radius": 0.016, "color": "#ffd890", "period": 1.7, "strength": 0.4, "phase": 0.8 },
+    { "type": "glow", "note": "carriage lantern, left end", "at": [0.068, 0.34], "radius": 0.02, "color": "#ffc870", "period": 2.1, "strength": 0.4, "phase": 0.2 },
+    { "type": "glow", "note": "carriage lantern, right end", "at": [0.975, 0.33], "radius": 0.02, "color": "#ffc870", "period": 2.3, "strength": 0.4, "phase": 0.6 },
+    { "type": "smoke", "note": "steam from the cook's copper pot", "at": [0.468, 0.6], "count": 6, "rise": 0.05, "drift": 0.008, "size": 0.016, "opacity": 0.2, "life": 3.5 },
+    { "type": "rays", "note": "sunset light through the observation lounge's glass roof", "from": [0.68, 0.15], "angle": 100, "width": 0.18, "length": 0.24, "color": "#ffc890", "opacity": 0.07, "sway": 2, "period": 14 },
+    { "type": "rays", "note": "sunset light through the dining salon's windows", "from": [0.3, 0.24], "angle": 95, "width": 0.16, "length": 0.21, "color": "#ffc890", "opacity": 0.06, "sway": 2, "period": 13 },
+    { "type": "rays", "note": "sunset light through the bedroom window", "from": [0.765, 0.57], "angle": 110, "width": 0.05, "length": 0.14, "color": "#ffc890", "opacity": 0.07, "sway": 1, "period": 12 },
+    { "type": "sprite_path", "note": "light snow falling outside, above the carriage roof", "sheet": "efektler/kar_tanesi.png", "frames": 1, "motion": "fall", "area": [0.0, 0.0, 1.0, 0.1], "count": 8, "speed": 0.02, "scale": 0.01, "scale_var": 0.5, "sway": 0.015, "sway_period": 4, "tilt": 25, "spin": 30, "fade": 0.8 },
+    { "type": "sprite_path", "note": "light snow falling outside, over the rails and the snowy bushes", "sheet": "efektler/kar_tanesi.png", "frames": 1, "motion": "fall", "area": [0.0, 0.78, 1.0, 0.22], "count": 8, "speed": 0.02, "scale": 0.01, "scale_var": 0.5, "sway": 0.015, "sway_period": 4, "tilt": 25, "spin": 30, "fade": 0.8 }
+  ]
+}
