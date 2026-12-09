@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "scene": "eski_eczane",
+  "effects": [
+    {
+      "type": "rays",
+      "note": "daylight shafts through the tall window, falling across the shelves and the counter",
+      "from": [
+        0.02,
+        0.12
+      ],
+      "angle": 32,
+      "width": 0.28,
+      "length": 0.85,
+      "color": "#fff1c4",
+      "opacity": 0.1,
+      "sway": 2,
+      "period": 11
+    },
+    {
+      "type": "glow",
+      "note": "stained-glass chandelier: the teal and blue panes",
+      "at": [
+        0.21,
+        0.1
+      ],
+      "radius": 0.075,
+      "color": "#8fe6c8",
+      "period": 1.9,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "stained-glass chandelier: the warm bulb inside",
+      "at": [
+        0.215,
+        0.14
+      ],
+      "radius": 0.035,
+      "color": "#ffd78a",
+      "period": 1.6,
+      "strength": 0.5
+    },
+    {
+      "type": "glow",
+      "note": "candle flame on the brass holder (quick flicker)",
+      "at": [
+        0.452,
+        0.49
+      ],
+      "radius": 0.014,
+      "color": "#ffc062",
+      "period": 1.0,
+      "strength": 0.7
+    },
+    {
+      "type": "glow",
+      "note": "green glass globe, top shelf",
+      "at": [
+        0.655,
+        0.13
+      ],
+      "radius": 0.03,
+      "color": "#8dffb0",
+      "period": 1.8,
+      "strength": 0.4
+    },
+    {
+      "type": "glow",
+      "note": "blue glass globe, top shelf",
+      "at": [
+        0.73,
+        0.13
+      ],
+      "radius": 0.03,
+      "color": "#7fb0ff",
+      "period": 1.5,
+      "strength": 0.4
+    },
+    {
+      "type": "glow",
+      "note": "purple cut-glass decanter, top-left shelf",
+      "at": [
+        0.465,
+        0.13
+      ],
+      "radius": 0.02,
+      "color": "#d2acff",
+      "period": 1.7,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "blue bottle, top-right shelf",
+      "at": [
+        0.57,
+        0.135
+      ],
+      "radius": 0.015,
+      "color": "#7fa0ff",
+      "period": 1.3,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "green bottle, top-right shelf",
+      "at": [
+        0.6,
+        0.13
+      ],
+      "radius": 0.015,
+      "color": "#8dffa0",
+      "period": 2.0,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "blue bottle in the glass cabinet",
+      "at": [
+        0.132,
+        0.255
+      ],
+      "radius": 0.015,
+      "color": "#7f9cff",
+      "period": 1.4,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "blue cut-glass decanter, third shelf",
+      "at": [
+        0.757,
+        0.35
+      ],
+      "radius": 0.018,
+      "color": "#7fa8ff",
+      "period": 1.6,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "green bottles behind the ladder, third shelf",
+      "at": [
+        0.865,
+        0.35
+      ],
+      "radius": 0.015,
+      "color": "#8dffa0",
+      "period": 1.9,
+      "strength": 0.3
+    },
+    {
+      "type": "dust",
+      "note": "motes floating in the window light",
+      "rect": [
+        0.04,
+        0.1,
+        0.6,
+        0.7
+      ],
+      "density": 0.3,
+      "color": "#fff0c0"
+    }
+  ]
+}
