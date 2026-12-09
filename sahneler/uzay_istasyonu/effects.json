@@ -1,0 +1,432 @@
+{
+  "schema": 1,
+  "scene": "uzay_istasyonu",
+  "effects": [
+    {
+      "type": "glow",
+      "note": "observatory ceiling light",
+      "at": [
+        0.03,
+        0.09
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "workshop ceiling lights",
+      "at": [
+        0.12,
+        0.215
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "gym ceiling strips",
+      "at": [
+        0.38,
+        0.12
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "bedroom ceiling light",
+      "at": [
+        0.33,
+        0.262
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "kitchen ceiling lights",
+      "at": [
+        0.13,
+        0.36
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "cat room ceiling light",
+      "at": [
+        0.42,
+        0.355
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "music room ceiling strips",
+      "at": [
+        0.62,
+        0.105
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "art studio ceiling strips",
+      "at": [
+        0.85,
+        0.105
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "medical ceiling lamp",
+      "at": [
+        0.585,
+        0.295
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "laundry ceiling strip",
+      "at": [
+        0.86,
+        0.255
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "library ceiling",
+      "at": [
+        0.62,
+        0.42
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "dining ceiling strips",
+      "at": [
+        0.87,
+        0.425
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "lab ceiling strips",
+      "at": [
+        0.86,
+        0.61
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "control room ceiling",
+      "at": [
+        0.64,
+        0.615
+      ],
+      "radius": 0.03,
+      "color": "#dfeeff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "greenhouse purple grow-light neon",
+      "at": [
+        0.2,
+        0.505
+      ],
+      "radius": 0.06,
+      "color": "#c56cff",
+      "period": 2.8,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "greenhouse purple neon, right",
+      "at": [
+        0.33,
+        0.505
+      ],
+      "radius": 0.05,
+      "color": "#c56cff",
+      "period": 2.8,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "library purple neon strip",
+      "at": [
+        0.6,
+        0.42
+      ],
+      "radius": 0.045,
+      "color": "#c56cff",
+      "period": 2.8,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "control room purple neon",
+      "at": [
+        0.56,
+        0.615
+      ],
+      "radius": 0.04,
+      "color": "#c56cff",
+      "period": 2.8,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "greenhouse lower purple glow",
+      "at": [
+        0.38,
+        0.635
+      ],
+      "radius": 0.03,
+      "color": "#c56cff",
+      "period": 2.8,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "kitchen floor purple neon",
+      "at": [
+        0.2,
+        0.49
+      ],
+      "radius": 0.05,
+      "color": "#c56cff",
+      "period": 2.8,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "music room purple keyboard glow",
+      "at": [
+        0.62,
+        0.215
+      ],
+      "radius": 0.03,
+      "color": "#c56cff",
+      "period": 2.8,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "control room screens, left",
+      "at": [
+        0.585,
+        0.65
+      ],
+      "radius": 0.04,
+      "color": "#7fd8ff",
+      "period": 2.2,
+      "strength": 0.4
+    },
+    {
+      "type": "glow",
+      "note": "control room screens, centre",
+      "at": [
+        0.65,
+        0.66
+      ],
+      "radius": 0.05,
+      "color": "#7fd8ff",
+      "period": 2.2,
+      "strength": 0.4
+    },
+    {
+      "type": "glow",
+      "note": "control room screens, right",
+      "at": [
+        0.71,
+        0.66
+      ],
+      "radius": 0.04,
+      "color": "#7fd8ff",
+      "period": 2.2,
+      "strength": 0.4
+    },
+    {
+      "type": "glow",
+      "note": "control room desk tablets",
+      "at": [
+        0.65,
+        0.72
+      ],
+      "radius": 0.03,
+      "color": "#7fd8ff",
+      "period": 2.2,
+      "strength": 0.4
+    },
+    {
+      "type": "glow",
+      "note": "medical robot's tablet",
+      "at": [
+        0.65,
+        0.285
+      ],
+      "radius": 0.015,
+      "color": "#7fd8ff",
+      "period": 2.2,
+      "strength": 0.4
+    },
+    {
+      "type": "glow",
+      "note": "music room's small monitor",
+      "at": [
+        0.728,
+        0.205
+      ],
+      "radius": 0.012,
+      "color": "#7fd8ff",
+      "period": 2.2,
+      "strength": 0.4
+    },
+    {
+      "type": "water",
+      "note": "the floating aquarium sphere in the lab",
+      "polygon": [
+        [
+          0.84,
+          0.62
+        ],
+        [
+          0.875,
+          0.603
+        ],
+        [
+          0.91,
+          0.62
+        ],
+        [
+          0.92,
+          0.655
+        ],
+        [
+          0.905,
+          0.69
+        ],
+        [
+          0.875,
+          0.705
+        ],
+        [
+          0.845,
+          0.69
+        ],
+        [
+          0.83,
+          0.655
+        ]
+      ],
+      "intensity": 0.45
+    },
+    {
+      "type": "water",
+      "note": "the library's fishbowl",
+      "polygon": [
+        [
+          0.622,
+          0.53
+        ],
+        [
+          0.66,
+          0.53
+        ],
+        [
+          0.665,
+          0.55
+        ],
+        [
+          0.642,
+          0.562
+        ],
+        [
+          0.62,
+          0.55
+        ]
+      ],
+      "intensity": 0.35
+    },
+    {
+      "type": "dust",
+      "note": "stars twinkling in space above the station",
+      "rect": [
+        0.25,
+        0.0,
+        0.45,
+        0.07
+      ],
+      "density": 0.35,
+      "color": "#ffffff"
+    },
+    {
+      "type": "dust",
+      "note": "stars in the gap between the module columns",
+      "rect": [
+        0.46,
+        0.1,
+        0.05,
+        0.4
+      ],
+      "density": 0.35,
+      "color": "#ffffff"
+    },
+    {
+      "type": "dust",
+      "note": "stars in space, top left",
+      "rect": [
+        0.0,
+        0.0,
+        0.2,
+        0.04
+      ],
+      "density": 0.35,
+      "color": "#ffffff"
+    }
+  ]
+}
