@@ -131,23 +131,23 @@
     {
       "id": "olcu_kasigi",
       "sprite": "nesneler/eski_eczane/olcu_kasigi.png",
-      "x": 0.595,
-      "y": 0.379,
-      "height": 0.014,
-      "brightness": 0.851,
+      "x": 0.575,
+      "y": 0.721,
+      "height": 0.024,
+      "brightness": 1.02,
       "tint": [
-        1.08,
-        0.973,
-        0.948
+        1.036,
+        0.99,
+        0.974
       ],
-      "shadow": 0.29,
+      "shadow": 0.4,
       "look": {
         "sprite": "nesneler/eski_eczane/look/olcu_kasigi.png",
         "pad": [
-          0.1304,
           0.0,
           0.0,
-          0.1333
+          0.1441,
+          0.1299
         ]
       }
     },
@@ -155,13 +155,13 @@
       "id": "iskelet_anahtar",
       "sprite": "nesneler/eski_eczane/iskelet_anahtar.png",
       "x": 0.82,
-      "y": 0.723,
-      "height": 0.02,
+      "y": 0.721,
+      "height": 0.024,
       "brightness": 1.02,
       "tint": [
         1.004,
         0.998,
-        0.998
+        0.999
       ],
       "shadow": 0.42,
       "look": {
@@ -169,8 +169,8 @@
         "pad": [
           0.0,
           0.0,
-          0.1475,
-          0.1562
+          0.1507,
+          0.1558
         ]
       }
     },
