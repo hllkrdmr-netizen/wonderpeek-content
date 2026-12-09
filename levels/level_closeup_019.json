@@ -1,0 +1,466 @@
+{
+  "levelId": 19,
+  "sceneId": "cikolata_fabrikasi",
+  "scene": "sahneler/cikolata_fabrikasi/scene.webp",
+  "depth": "sahneler/cikolata_fabrikasi/depth.png",
+  "mode": "closeup",
+  "objectCount": 10,
+  "timePerObjectSec": 24,
+  "silhouetteCount": 2,
+  "camouflage": "medium",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "cirpma_teli",
+      "sprite": "nesneler/cikolata_fabrikasi/cirpma_teli.png",
+      "x": 0.285,
+      "y": 0.1312,
+      "height": 0.0156,
+      "brightness": 0.897,
+      "tint": [
+        1.027,
+        1.018,
+        0.955
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/cirpma_teli.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0476,
+          0.1538
+        ]
+      }
+    },
+    {
+      "id": "zencefilli_kurabiye",
+      "sprite": "nesneler/cikolata_fabrikasi/zencefilli_kurabiye.png",
+      "x": 0.746,
+      "y": 0.133,
+      "height": 0.012,
+      "brightness": 0.934,
+      "tint": [
+        1.022,
+        1.004,
+        0.974
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/zencefilli_kurabiye.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0625,
+          0.15
+        ]
+      }
+    },
+    {
+      "id": "elma_sekeri",
+      "sprite": "nesneler/cikolata_fabrikasi/elma_sekeri.png",
+      "x": 0.36,
+      "y": 0.2258,
+      "height": 0.0144,
+      "brightness": 0.925,
+      "tint": [
+        1.079,
+        0.991,
+        0.93
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/elma_sekeri.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2,
+          0.1667
+        ]
+      }
+    },
+    {
+      "id": "krema_torbasi",
+      "sprite": "nesneler/cikolata_fabrikasi/krema_torbasi.png",
+      "x": 0.69,
+      "y": 0.2018,
+      "height": 0.0144,
+      "brightness": 0.885,
+      "tint": [
+        1.116,
+        0.992,
+        0.892
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/krema_torbasi.png",
+        "pad": [
+          0.0682,
+          0.0,
+          0.0,
+          0.1667
+        ]
+      }
+    },
+    {
+      "id": "patlamis_misir",
+      "sprite": "nesneler/cikolata_fabrikasi/patlamis_misir.png",
+      "x": 0.738,
+      "y": 0.332,
+      "height": 0.012,
+      "brightness": 0.935,
+      "tint": [
+        1.081,
+        0.999,
+        0.92
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/patlamis_misir.png",
+        "pad": [
+          0.1875,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "pamuk_seker",
+      "sprite": "nesneler/cikolata_fabrikasi/pamuk_seker.png",
+      "x": 0.289,
+      "y": 0.373,
+      "height": 0.012,
+      "brightness": 0.907,
+      "tint": [
+        1.086,
+        0.991,
+        0.923
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/pamuk_seker.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.125,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "oklava",
+      "sprite": "nesneler/cikolata_fabrikasi/oklava.png",
+      "x": 0.53,
+      "y": 0.507,
+      "height": 0.012,
+      "brightness": 0.898,
+      "tint": [
+        1.074,
+        0.987,
+        0.939
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/oklava.png",
+        "pad": [
+          0.1463,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
+    },
+    {
+      "id": "kutu_palyaco_kirmizi",
+      "sprite": "nesneler/cikolata_fabrikasi/kutu_palyaco_kirmizi.png",
+      "x": 0.625,
+      "y": 0.5668,
+      "height": 0.0144,
+      "brightness": 0.923,
+      "tint": [
+        1.045,
+        1.0,
+        0.954
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/kutu_palyaco_kirmizi.png",
+        "pad": [
+          0.1842,
+          0.0,
+          0.0,
+          0.1458
+        ]
+      }
+    },
+    {
+      "id": "pretzel",
+      "sprite": "nesneler/cikolata_fabrikasi/pretzel.png",
+      "x": 0.29,
+      "y": 0.727,
+      "height": 0.012,
+      "brightness": 0.899,
+      "tint": [
+        1.061,
+        0.998,
+        0.941
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/pretzel.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1304,
+          0.15
+        ]
+      }
+    },
+    {
+      "id": "waffle_makinesi",
+      "sprite": "nesneler/cikolata_fabrikasi/waffle_makinesi.png",
+      "x": 0.425,
+      "y": 0.727,
+      "height": 0.012,
+      "brightness": 0.968,
+      "tint": [
+        1.066,
+        0.99,
+        0.944
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/waffle_makinesi.png",
+        "pad": [
+          0.0571,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.41,
+    "y": 0.139,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4092,
+    3322
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250489,
+          0.250452
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_0_1.webp",
+        "rect": [
+          0.249511,
+          0.0,
+          0.250978,
+          0.250452
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250978,
+          0.250452
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_0_3.webp",
+        "rect": [
+          0.749511,
+          0.0,
+          0.250489,
+          0.250452
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249247,
+          0.250489,
+          0.251355
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_1_1.webp",
+        "rect": [
+          0.249511,
+          0.249247,
+          0.250978,
+          0.251355
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249247,
+          0.250978,
+          0.251355
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_1_3.webp",
+        "rect": [
+          0.749511,
+          0.249247,
+          0.250489,
+          0.251355
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499398,
+          0.250489,
+          0.251355
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_2_1.webp",
+        "rect": [
+          0.249511,
+          0.499398,
+          0.250978,
+          0.251355
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499398,
+          0.250978,
+          0.251355
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_2_3.webp",
+        "rect": [
+          0.749511,
+          0.499398,
+          0.250489,
+          0.251355
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749548,
+          0.250489,
+          0.250452
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_3_1.webp",
+        "rect": [
+          0.249511,
+          0.749548,
+          0.250978,
+          0.250452
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749548,
+          0.250978,
+          0.250452
+        ]
+      },
+      {
+        "path": "sahneler/cikolata_fabrikasi/game/t_3_3.webp",
+        "rect": [
+          0.749511,
+          0.749548,
+          0.250489,
+          0.250452
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_kutu_palyaco_mavi",
+      "sprite": "nesneler/cikolata_fabrikasi/ikiz_kutu_palyaco_mavi.png",
+      "x": 0.68,
+      "y": 0.7248,
+      "height": 0.0144,
+      "brightness": 0.953,
+      "tint": [
+        1.046,
+        0.999,
+        0.954
+      ],
+      "shadow": 0.35,
+      "of": "kutu_palyaco_kirmizi",
+      "look": {
+        "sprite": "nesneler/cikolata_fabrikasi/look/ikiz_kutu_palyaco_mavi.png",
+        "pad": [
+          0.2105,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.5,
+      0.4
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}
