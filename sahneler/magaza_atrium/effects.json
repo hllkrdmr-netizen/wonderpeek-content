@@ -1,0 +1,372 @@
+{
+  "schema": 1,
+  "scene": "magaza_atrium",
+  "effects": [
+    {
+      "type": "rays",
+      "note": "daylight through the glass dome, down into the atrium",
+      "from": [
+        0.5,
+        -0.02
+      ],
+      "angle": 90,
+      "width": 0.34,
+      "length": 0.62,
+      "color": "#fff4d6",
+      "opacity": 0.08,
+      "sway": 2,
+      "period": 13
+    },
+    {
+      "type": "rays",
+      "note": "a second, slanted beam from the dome over the right balconies",
+      "from": [
+        0.62,
+        0.0
+      ],
+      "angle": 110,
+      "width": 0.14,
+      "length": 0.45,
+      "color": "#fff1c8",
+      "opacity": 0.06,
+      "sway": 2,
+      "period": 15
+    },
+    {
+      "type": "glow",
+      "note": "chandelier crystal sparkle (top left)",
+      "at": [
+        0.03,
+        0.25
+      ],
+      "radius": 0.018,
+      "color": "#ffffff",
+      "period": 2.2,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "chandelier crystal sparkle (top left)",
+      "at": [
+        0.09,
+        0.2
+      ],
+      "radius": 0.018,
+      "color": "#ffffff",
+      "period": 2.57,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "chandelier crystal sparkle (top left)",
+      "at": [
+        0.16,
+        0.155
+      ],
+      "radius": 0.018,
+      "color": "#ffffff",
+      "period": 2.94,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "chandelier crystal sparkle (top left)",
+      "at": [
+        0.12,
+        0.08
+      ],
+      "radius": 0.018,
+      "color": "#ffffff",
+      "period": 3.31,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "chandelier crystal sparkle (top left)",
+      "at": [
+        0.22,
+        0.06
+      ],
+      "radius": 0.018,
+      "color": "#ffffff",
+      "period": 3.68,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "chandelier crystal sparkle (top left)",
+      "at": [
+        0.05,
+        0.14
+      ],
+      "radius": 0.018,
+      "color": "#ffffff",
+      "period": 4.05,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "sconce, upper left balcony",
+      "at": [
+        0.215,
+        0.27
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sconce, left balcony",
+      "at": [
+        0.29,
+        0.385
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sconce, piano balcony",
+      "at": [
+        0.29,
+        0.465
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sconce, florist",
+      "at": [
+        0.185,
+        0.565
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sconce under the dome, left",
+      "at": [
+        0.375,
+        0.27
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sconce under the dome, right",
+      "at": [
+        0.595,
+        0.265
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sconce, top tea room",
+      "at": [
+        0.565,
+        0.25
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sconce, library",
+      "at": [
+        0.79,
+        0.29
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sconce, top right balcony",
+      "at": [
+        0.795,
+        0.05
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "globe lamp, stationery left",
+      "at": [
+        0.625,
+        0.605
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "globe lamp, stationery right",
+      "at": [
+        0.745,
+        0.595
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sconce, tailor",
+      "at": [
+        0.865,
+        0.55
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sconce, right pillar",
+      "at": [
+        0.955,
+        0.505
+      ],
+      "radius": 0.02,
+      "color": "#ffe3a6",
+      "period": 3.4,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "hat shop window light",
+      "at": [
+        0.07,
+        0.37
+      ],
+      "radius": 0.045,
+      "color": "#ffdca0",
+      "period": 4.6,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "glove shop window light",
+      "at": [
+        0.06,
+        0.52
+      ],
+      "radius": 0.045,
+      "color": "#ffdca0",
+      "period": 4.6,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "jewellery window light",
+      "at": [
+        0.9,
+        0.38
+      ],
+      "radius": 0.045,
+      "color": "#ffdca0",
+      "period": 4.6,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "toy shop window light",
+      "at": [
+        0.7,
+        0.48
+      ],
+      "radius": 0.045,
+      "color": "#ffdca0",
+      "period": 4.6,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "stationery window light",
+      "at": [
+        0.69,
+        0.6
+      ],
+      "radius": 0.045,
+      "color": "#ffdca0",
+      "period": 4.6,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "fabric shop window light",
+      "at": [
+        0.37,
+        0.61
+      ],
+      "radius": 0.045,
+      "color": "#ffdca0",
+      "period": 4.6,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "dress shop window light",
+      "at": [
+        0.24,
+        0.7
+      ],
+      "radius": 0.045,
+      "color": "#ffdca0",
+      "period": 4.6,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "umbrella shop window light",
+      "at": [
+        0.87,
+        0.72
+      ],
+      "radius": 0.045,
+      "color": "#ffdca0",
+      "period": 4.6,
+      "strength": 0.18
+    },
+    {
+      "type": "dust",
+      "note": "light dust floating in the dome light over the atrium",
+      "rect": [
+        0.36,
+        0.15,
+        0.66,
+        0.75
+      ],
+      "density": 0.22,
+      "color": "#fff4dc"
+    }
+  ]
+}
