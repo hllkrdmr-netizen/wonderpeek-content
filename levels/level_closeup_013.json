@@ -106,22 +106,22 @@
       }
     },
     {
-      "id": "maske_kirmizi",
-      "sprite": "nesneler/opera/maske_kirmizi.png",
-      "x": 0.803,
-      "y": 0.222,
+      "id": "kum_saati_kirmizi",
+      "sprite": "nesneler/opera/kum_saati_kirmizi.png",
+      "x": 0.928,
+      "y": 0.175,
       "height": 0.012,
-      "brightness": 1.011,
+      "brightness": 0.954,
       "tint": [
-        1.053,
-        0.998,
-        0.949
+        1.067,
+        1.001,
+        0.932
       ],
-      "shadow": 0.38,
+      "shadow": 0.35,
       "look": {
-        "sprite": "nesneler/opera/look/maske_kirmizi.png",
+        "sprite": "nesneler/opera/look/kum_saati_kirmizi.png",
         "pad": [
-          0.0256,
+          0.2105,
           0.0,
           0.0,
           0.1316
@@ -223,23 +223,23 @@
     {
       "id": "metronom",
       "sprite": "nesneler/opera/metronom.png",
-      "x": 0.15,
-      "y": 0.617,
-      "height": 0.02,
-      "brightness": 1.02,
+      "x": 0.202,
+      "y": 0.582,
+      "height": 0.018,
+      "brightness": 0.966,
       "tint": [
-        1.049,
-        1.0,
+        1.05,
+        0.998,
         0.952
       ],
-      "shadow": 0.39,
+      "shadow": 0.35,
       "look": {
         "sprite": "nesneler/opera/look/metronom.png",
         "pad": [
           0.0,
           0.0,
-          0.0889,
-          0.1719
+          0.125,
+          0.1579
         ]
       }
     }
@@ -415,26 +415,26 @@
   },
   "twins": [
     {
-      "id": "ikiz_maske_mavi",
-      "sprite": "nesneler/opera/ikiz_maske_mavi.png",
-      "x": 0.936,
-      "y": 0.334,
-      "height": 0.014,
-      "brightness": 1.007,
+      "id": "ikiz_kum_saati_mavi",
+      "sprite": "nesneler/opera/ikiz_kum_saati_mavi.png",
+      "x": 0.948,
+      "y": 0.335,
+      "height": 0.012,
+      "brightness": 0.987,
       "tint": [
-        1.045,
-        0.995,
-        0.96
+        1.052,
+        0.997,
+        0.951
       ],
-      "shadow": 0.38,
-      "of": "maske_kirmizi",
+      "shadow": 0.37,
+      "of": "kum_saati_kirmizi",
       "look": {
-        "sprite": "nesneler/opera/look/ikiz_maske_mavi.png",
+        "sprite": "nesneler/opera/look/ikiz_kum_saati_mavi.png",
         "pad": [
+          0.0526,
           0.0,
-          0.0,
-          0.0652,
-          0.1778
+          0.0526,
+          0.1579
         ]
       }
     }
