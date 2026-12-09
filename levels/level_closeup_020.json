@@ -129,71 +129,71 @@
       }
     },
     {
-      "id": "sicak_su_torbasi",
-      "sprite": "nesneler/eski_eczane/sicak_su_torbasi.png",
-      "x": 0.575,
-      "y": 0.673,
-      "height": 0.12,
-      "brightness": 1.02,
+      "id": "olcu_kasigi",
+      "sprite": "nesneler/eski_eczane/olcu_kasigi.png",
+      "x": 0.595,
+      "y": 0.379,
+      "height": 0.014,
+      "brightness": 0.851,
       "tint": [
-        1.039,
-        0.988,
-        0.973
+        1.08,
+        0.973,
+        0.948
       ],
-      "shadow": 0.39,
+      "shadow": 0.29,
       "look": {
-        "sprite": "nesneler/eski_eczane/look/sicak_su_torbasi.png",
+        "sprite": "nesneler/eski_eczane/look/olcu_kasigi.png",
         "pad": [
-          0.0077,
+          0.1304,
           0.0,
-          0.1042,
-          0.0959
+          0.0,
+          0.1333
         ]
       }
     },
     {
-      "id": "doktor_cantasi",
-      "sprite": "nesneler/eski_eczane/doktor_cantasi.png",
+      "id": "iskelet_anahtar",
+      "sprite": "nesneler/eski_eczane/iskelet_anahtar.png",
       "x": 0.82,
-      "y": 0.698,
-      "height": 0.07,
+      "y": 0.723,
+      "height": 0.02,
       "brightness": 1.02,
       "tint": [
-        1.009,
-        1.005,
-        0.986
+        1.004,
+        0.998,
+        0.998
       ],
       "shadow": 0.42,
       "look": {
-        "sprite": "nesneler/eski_eczane/look/doktor_cantasi.png",
+        "sprite": "nesneler/eski_eczane/look/iskelet_anahtar.png",
         "pad": [
           0.0,
           0.0,
-          0.1014,
-          0.1289
+          0.1475,
+          0.1562
         ]
       }
     },
     {
-      "id": "toz_alici",
-      "sprite": "nesneler/eski_eczane/toz_alici.png",
+      "id": "huni",
+      "sprite": "nesneler/eski_eczane/huni.png",
       "x": 0.945,
-      "y": 0.678,
-      "height": 0.11,
-      "brightness": 1.005,
+      "y": 0.714,
+      "height": 0.038,
+      "brightness": 1.02,
       "tint": [
-        1.027,
-        0.997,
-        0.976
+        1.003,
+        0.996,
+        1.001
       ],
-      "shadow": 0.38,
+      "shadow": 0.42,
       "look": {
-        "sprite": "nesneler/eski_eczane/look/toz_alici.png",
+        "sprite": "nesneler/eski_eczane/look/huni.png",
         "pad": [
           0.0,
           0.0,
-          0.0864,
-          0.1243
+          0.1983,
+          0.1311
         ]
       }
     }
