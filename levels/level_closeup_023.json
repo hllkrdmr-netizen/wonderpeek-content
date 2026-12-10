@@ -1,0 +1,536 @@
+{
+  "levelId": 23,
+  "sceneId": "saray_mutfagi",
+  "scene": "sahneler/saray_mutfagi/scene.webp",
+  "depth": "sahneler/saray_mutfagi/depth.png",
+  "mode": "closeup",
+  "objectCount": 12,
+  "timePerObjectSec": 22,
+  "silhouetteCount": 3,
+  "camouflage": "heavy",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "firin_eldiveni",
+      "sprite": "nesneler/saray_mutfagi/firin_eldiveni.png",
+      "x": 0.31,
+      "y": 0.2016,
+      "height": 0.0168,
+      "brightness": 0.953,
+      "tint": [
+        1.04,
+        0.993,
+        0.967
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/firin_eldiveni.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.05,
+          0.1509
+        ]
+      }
+    },
+    {
+      "id": "tarif_defteri",
+      "sprite": "nesneler/saray_mutfagi/tarif_defteri.png",
+      "x": 0.455,
+      "y": 0.186,
+      "height": 0.012,
+      "brightness": 0.919,
+      "tint": [
+        1.027,
+        0.993,
+        0.98
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/tarif_defteri.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1795,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "rende",
+      "sprite": "nesneler/saray_mutfagi/rende.png",
+      "x": 0.53,
+      "y": 0.1578,
+      "height": 0.0144,
+      "brightness": 1.004,
+      "tint": [
+        1.041,
+        0.997,
+        0.962
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/rende.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1471,
+          0.1304
+        ]
+      }
+    },
+    {
+      "id": "limon_sikacagi",
+      "sprite": "nesneler/saray_mutfagi/limon_sikacagi.png",
+      "x": 0.73,
+      "y": 0.194,
+      "height": 0.012,
+      "brightness": 1.02,
+      "tint": [
+        1.034,
+        0.996,
+        0.97
+      ],
+      "shadow": 0.4,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/limon_sikacagi.png",
+        "pad": [
+          0.1591,
+          0.0,
+          0.0,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "sut_gugumu_sari",
+      "sprite": "nesneler/saray_mutfagi/sut_gugumu_sari.png",
+      "x": 0.86,
+      "y": 0.3758,
+      "height": 0.0144,
+      "brightness": 0.966,
+      "tint": [
+        1.036,
+        0.996,
+        0.968
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/sut_gugumu_sari.png",
+        "pad": [
+          0.2,
+          0.0,
+          0.0,
+          0.1522
+        ]
+      }
+    },
+    {
+      "id": "yumurtalik",
+      "sprite": "nesneler/saray_mutfagi/yumurtalik.png",
+      "x": 0.4,
+      "y": 0.502,
+      "height": 0.012,
+      "brightness": 0.975,
+      "tint": [
+        1.044,
+        0.985,
+        0.971
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/yumurtalik.png",
+        "pad": [
+          0.125,
+          0.0,
+          0.0,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "bal_kupu",
+      "sprite": "nesneler/saray_mutfagi/bal_kupu.png",
+      "x": 0.175,
+      "y": 0.539,
+      "height": 0.012,
+      "brightness": 1.018,
+      "tint": [
+        1.016,
+        0.99,
+        0.994
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/bal_kupu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1471,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "baharat_kutusu",
+      "sprite": "nesneler/saray_mutfagi/baharat_kutusu.png",
+      "x": 0.25,
+      "y": 0.5488,
+      "height": 0.0144,
+      "brightness": 0.987,
+      "tint": [
+        1.034,
+        0.996,
+        0.97
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/baharat_kutusu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1351,
+          0.1304
+        ]
+      }
+    },
+    {
+      "id": "kurabiye_kavanozu",
+      "sprite": "nesneler/saray_mutfagi/kurabiye_kavanozu.png",
+      "x": 0.335,
+      "y": 0.5976,
+      "height": 0.0168,
+      "brightness": 0.896,
+      "tint": [
+        1.082,
+        0.993,
+        0.925
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/kurabiye_kavanozu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.175,
+          0.1321
+        ]
+      }
+    },
+    {
+      "id": "sufle_kirmizi",
+      "sprite": "nesneler/saray_mutfagi/sufle_kirmizi.png",
+      "x": 0.6,
+      "y": 0.614,
+      "height": 0.012,
+      "brightness": 0.994,
+      "tint": [
+        0.984,
+        0.99,
+        1.026
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/sufle_kirmizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1944,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "mutfak_saati",
+      "sprite": "nesneler/saray_mutfagi/mutfak_saati.png",
+      "x": 0.705,
+      "y": 0.599,
+      "height": 0.012,
+      "brightness": 0.924,
+      "tint": [
+        0.969,
+        0.99,
+        1.041
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/mutfak_saati.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2222,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "tuz_biber",
+      "sprite": "nesneler/saray_mutfagi/tuz_biber.png",
+      "x": 0.9,
+      "y": 0.579,
+      "height": 0.012,
+      "brightness": 0.985,
+      "tint": [
+        1.042,
+        0.992,
+        0.967
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/tuz_biber.png",
+        "pad": [
+          0.1579,
+          0.0,
+          0.0,
+          0.1316
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.59,
+    "y": 0.178,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4086,
+    3173
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/saray_mutfagi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/saray_mutfagi/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_0_1.webp",
+        "rect": [
+          0.249633,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_0_3.webp",
+        "rect": [
+          0.749388,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_1_1.webp",
+        "rect": [
+          0.249633,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_1_3.webp",
+        "rect": [
+          0.749388,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_2_1.webp",
+        "rect": [
+          0.249633,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_2_3.webp",
+        "rect": [
+          0.749388,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_3_1.webp",
+        "rect": [
+          0.249633,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/saray_mutfagi/game/t_3_3.webp",
+        "rect": [
+          0.749388,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_sufle_mavi",
+      "sprite": "nesneler/saray_mutfagi/ikiz_sufle_mavi.png",
+      "x": 0.522,
+      "y": 0.499,
+      "height": 0.012,
+      "brightness": 0.966,
+      "tint": [
+        1.032,
+        0.997,
+        0.97
+      ],
+      "shadow": 0.36,
+      "of": "sufle_kirmizi",
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/ikiz_sufle_mavi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0857,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "ikiz_sut_gugumu_yesil",
+      "sprite": "nesneler/saray_mutfagi/ikiz_sut_gugumu_yesil.png",
+      "x": 0.93,
+      "y": 0.1978,
+      "height": 0.0144,
+      "brightness": 1.02,
+      "tint": [
+        1.01,
+        0.992,
+        0.998
+      ],
+      "shadow": 0.39,
+      "of": "sut_gugumu_sari",
+      "look": {
+        "sprite": "nesneler/saray_mutfagi/look/ikiz_sut_gugumu_yesil.png",
+        "pad": [
+          0.05,
+          0.0,
+          0.025,
+          0.1304
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.5,
+      0.4
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}

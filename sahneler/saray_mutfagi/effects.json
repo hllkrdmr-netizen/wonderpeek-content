@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "scene": "saray_mutfagi",
+  "effects": [
+    {
+      "type": "glow",
+      "note": "the hearth's fire under the spit",
+      "at": [
+        0.3,
+        0.4
+      ],
+      "radius": 0.05,
+      "color": "#ff8a30",
+      "period": 2.4,
+      "strength": 0.35
+    },
+    {
+      "type": "smoke",
+      "note": "smoke rising from the hearth fire into the hood",
+      "at": [
+        0.3,
+        0.36
+      ],
+      "count": 5,
+      "rise": 0.05,
+      "drift": 0.006,
+      "size": 0.014,
+      "opacity": 0.14
+    },
+    {
+      "type": "smoke",
+      "note": "steam from the big copper stockpot",
+      "at": [
+        0.44,
+        0.455
+      ],
+      "count": 5,
+      "rise": 0.045,
+      "drift": 0.008,
+      "size": 0.012,
+      "opacity": 0.2
+    },
+    {
+      "type": "smoke",
+      "note": "steam from the potato pot on the vegetable counter",
+      "at": [
+        0.345,
+        0.47
+      ],
+      "count": 4,
+      "rise": 0.035,
+      "drift": 0.006,
+      "size": 0.01,
+      "opacity": 0.16
+    },
+    {
+      "type": "smoke",
+      "note": "steam from the copper pots on the stove counter",
+      "at": [
+        0.51,
+        0.27
+      ],
+      "count": 4,
+      "rise": 0.035,
+      "drift": 0.006,
+      "size": 0.01,
+      "opacity": 0.15
+    },
+    {
+      "type": "dust",
+      "note": "soap bubbles over the copper sinks",
+      "rect": [
+        0.6,
+        0.25,
+        0.71,
+        0.33
+      ],
+      "density": 0.25,
+      "color": "#ffffff"
+    },
+    {
+      "type": "dust",
+      "note": "flour sifting from the girl's sieve",
+      "rect": [
+        0.21,
+        0.15,
+        0.25,
+        0.2
+      ],
+      "density": 0.3,
+      "color": "#fffaf0"
+    },
+    {
+      "type": "smoke",
+      "note": "cold mist off the ice tub",
+      "at": [
+        0.62,
+        0.13
+      ],
+      "count": 3,
+      "rise": 0.02,
+      "drift": 0.006,
+      "size": 0.012,
+      "opacity": 0.12
+    },
+    {
+      "type": "fountain",
+      "note": "the garden fountain (right, outside)",
+      "at": [
+        0.955,
+        0.205
+      ],
+      "height": 0.03,
+      "spread": 0.012,
+      "count": 12
+    },
+    {
+      "type": "glow",
+      "note": "the bread oven in the cellar",
+      "at": [
+        0.585,
+        0.745
+      ],
+      "radius": 0.035,
+      "color": "#ff9a3c",
+      "period": 2.6,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "the dining hall's chandelier",
+      "at": [
+        0.89,
+        0.44
+      ],
+      "radius": 0.04,
+      "color": "#fff0c0",
+      "period": 5.5,
+      "strength": 0.2
+    },
+    {
+      "type": "glow",
+      "note": "the wall lantern in the service corridor (left)",
+      "at": [
+        0.555,
+        0.42
+      ],
+      "radius": 0.022,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the wall lantern in the service corridor (right)",
+      "at": [
+        0.66,
+        0.43
+      ],
+      "radius": 0.022,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the wall lantern above the copper pans",
+      "at": [
+        0.43,
+        0.24
+      ],
+      "radius": 0.022,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the garden street lamp (left, outside)",
+      "at": [
+        0.08,
+        0.43
+      ],
+      "radius": 0.025,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    }
+  ]
+}
