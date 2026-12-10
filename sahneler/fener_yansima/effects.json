@@ -1,0 +1,382 @@
+{
+  "schema": 1,
+  "scene": "fener_yansima",
+  "effects": [
+    {
+      "type": "glow",
+      "note": "full moon",
+      "at": [
+        0.376,
+        0.054
+      ],
+      "radius": 0.07,
+      "color": "#e8f0ff",
+      "period": 3.2,
+      "strength": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "sky lantern above the left roofs",
+      "at": [
+        0.3,
+        0.076
+      ],
+      "radius": 0.022,
+      "color": "#ffc98a",
+      "period": 2.3,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "sky lantern, left of the moon's column",
+      "at": [
+        0.382,
+        0.177
+      ],
+      "radius": 0.02,
+      "color": "#ffc98a",
+      "period": 2.0,
+      "strength": 0.4,
+      "phase": 0.4
+    },
+    {
+      "type": "glow",
+      "note": "sky lantern, top middle",
+      "at": [
+        0.47,
+        0.054
+      ],
+      "radius": 0.022,
+      "color": "#ffc98a",
+      "period": 2.5,
+      "strength": 0.45,
+      "phase": 0.8
+    },
+    {
+      "type": "glow",
+      "note": "sky lantern, top middle right",
+      "at": [
+        0.553,
+        0.04
+      ],
+      "radius": 0.022,
+      "color": "#ffc98a",
+      "period": 2.2,
+      "strength": 0.45,
+      "phase": 1.2
+    },
+    {
+      "type": "glow",
+      "note": "sky lantern over the mountains",
+      "at": [
+        0.435,
+        0.134
+      ],
+      "radius": 0.018,
+      "color": "#ffc98a",
+      "period": 1.9,
+      "strength": 0.4,
+      "phase": 0.2
+    },
+    {
+      "type": "glow",
+      "note": "sky lantern over the cliff",
+      "at": [
+        0.55,
+        0.137
+      ],
+      "radius": 0.018,
+      "color": "#ffc98a",
+      "period": 2.4,
+      "strength": 0.4,
+      "phase": 1.6
+    },
+    {
+      "type": "glow",
+      "note": "sky lantern, top right",
+      "at": [
+        0.671,
+        0.047
+      ],
+      "radius": 0.018,
+      "color": "#ffc98a",
+      "period": 2.1,
+      "strength": 0.4,
+      "phase": 0.9
+    },
+    {
+      "type": "glow",
+      "note": "big pink lantern, left house eave",
+      "at": [
+        0.06,
+        0.11
+      ],
+      "radius": 0.035,
+      "color": "#ffb0d8",
+      "period": 1.8,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "sky lantern in the family's hands, left jetty",
+      "at": [
+        0.088,
+        0.345
+      ],
+      "radius": 0.035,
+      "color": "#ffd9a8",
+      "period": 2.0,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "swan lantern on the left jetty",
+      "at": [
+        0.19,
+        0.347
+      ],
+      "radius": 0.03,
+      "color": "#fff0d8",
+      "period": 2.2,
+      "strength": 0.4,
+      "phase": 0.7
+    },
+    {
+      "type": "glow",
+      "note": "lotus lantern in the rowboat",
+      "at": [
+        0.327,
+        0.37
+      ],
+      "radius": 0.025,
+      "color": "#fff0c8",
+      "period": 1.9,
+      "strength": 0.45,
+      "phase": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "lantern pole, pink and cyan lanterns",
+      "at": [
+        0.665,
+        0.25
+      ],
+      "radius": 0.045,
+      "color": "#ffc0dc",
+      "period": 2.1,
+      "strength": 0.4,
+      "phase": 1.1
+    },
+    {
+      "type": "glow",
+      "note": "hanging lanterns at the lantern shop",
+      "at": [
+        0.76,
+        0.24
+      ],
+      "radius": 0.04,
+      "color": "#ffe0b8",
+      "period": 1.8,
+      "strength": 0.45,
+      "phase": 0.5
+    },
+    {
+      "type": "glow",
+      "note": "painted lantern on the shop counter",
+      "at": [
+        0.77,
+        0.3
+      ],
+      "radius": 0.03,
+      "color": "#ffe8c8",
+      "period": 2.3,
+      "strength": 0.35,
+      "phase": 1.4
+    },
+    {
+      "type": "glow",
+      "note": "fisherman's boat lantern",
+      "at": [
+        0.896,
+        0.393
+      ],
+      "radius": 0.025,
+      "color": "#ffcf80",
+      "period": 1.6,
+      "strength": 0.55
+    },
+    {
+      "type": "glow",
+      "note": "firefly jars on the jetty",
+      "at": [
+        0.74,
+        0.41
+      ],
+      "radius": 0.025,
+      "color": "#e8ff8a",
+      "period": 1.4,
+      "strength": 0.5,
+      "phase": 0.6
+    },
+    {
+      "type": "sprite_path",
+      "note": "fireflies over the firefly jetty and the shop's stilts",
+      "sheet": "efektler/ates_bocegi.png",
+      "frames": 6,
+      "fps": 6,
+      "motion": "wander",
+      "area": [
+        0.7,
+        0.33,
+        0.11,
+        0.07
+      ],
+      "count": 6,
+      "speed": 0.02,
+      "scale": 0.022,
+      "scale_var": 0.3,
+      "wobble": 0.006,
+      "phase_random": true,
+      "glow": {
+        "color": "#d9ff6b",
+        "radius": 0.015,
+        "offset": [
+          -0.1,
+          0.21
+        ],
+        "curve": [
+          0.15,
+          0.45,
+          0.85,
+          1,
+          0.6,
+          0.2
+        ],
+        "strength": 0.9
+      }
+    },
+    {
+      "type": "sprite_path",
+      "note": "fireflies by the left jetty's flowers",
+      "sheet": "efektler/ates_bocegi.png",
+      "frames": 6,
+      "fps": 6,
+      "motion": "wander",
+      "area": [
+        0.0,
+        0.35,
+        0.06,
+        0.08
+      ],
+      "count": 3,
+      "speed": 0.02,
+      "scale": 0.022,
+      "scale_var": 0.3,
+      "wobble": 0.006,
+      "phase_random": true,
+      "glow": {
+        "color": "#d9ff6b",
+        "radius": 0.015,
+        "offset": [
+          -0.1,
+          0.21
+        ],
+        "curve": [
+          0.15,
+          0.45,
+          0.85,
+          1,
+          0.6,
+          0.2
+        ],
+        "strength": 0.9
+      }
+    },
+    {
+      "type": "water",
+      "note": "the canal between the jetties and the bridges (ripples)",
+      "polygon": [
+        [
+          0.23,
+          0.39
+        ],
+        [
+          0.3,
+          0.385
+        ],
+        [
+          0.4,
+          0.375
+        ],
+        [
+          0.5,
+          0.365
+        ],
+        [
+          0.6,
+          0.43
+        ],
+        [
+          0.62,
+          0.47
+        ],
+        [
+          0.3,
+          0.47
+        ],
+        [
+          0.23,
+          0.45
+        ]
+      ],
+      "intensity": 0.45
+    },
+    {
+      "type": "water",
+      "note": "the reflection: the lower half of the scene, sparkles and ripples on the mirrored water",
+      "polygon": [
+        [
+          0.0,
+          0.48
+        ],
+        [
+          0.25,
+          0.475
+        ],
+        [
+          0.5,
+          0.475
+        ],
+        [
+          0.75,
+          0.47
+        ],
+        [
+          1.0,
+          0.47
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "intensity": 0.5
+    },
+    {
+      "type": "dust",
+      "note": "glints on the water under the moon's reflection",
+      "rect": [
+        0.28,
+        0.48,
+        0.2,
+        0.25
+      ],
+      "density": 0.35,
+      "color": "#f4f0ff"
+    }
+  ]
+}
