@@ -85,23 +85,23 @@
     {
       "id": "limon_sikacagi",
       "sprite": "nesneler/saray_mutfagi/limon_sikacagi.png",
-      "x": 0.73,
-      "y": 0.194,
+      "x": 0.285,
+      "y": 0.133,
       "height": 0.012,
       "brightness": 1.02,
       "tint": [
-        1.034,
-        0.996,
-        0.97
+        1.033,
+        0.995,
+        0.972
       ],
-      "shadow": 0.4,
+      "shadow": 0.42,
       "look": {
         "sprite": "nesneler/saray_mutfagi/look/limon_sikacagi.png",
         "pad": [
-          0.1591,
           0.0,
           0.0,
-          0.1316
+          0.1136,
+          0.1579
         ]
       }
     },
@@ -131,23 +131,23 @@
     {
       "id": "yumurtalik",
       "sprite": "nesneler/saray_mutfagi/yumurtalik.png",
-      "x": 0.4,
-      "y": 0.502,
+      "x": 0.39,
+      "y": 0.197,
       "height": 0.012,
-      "brightness": 0.975,
+      "brightness": 0.938,
       "tint": [
-        1.044,
-        0.985,
-        0.971
+        1.022,
+        0.996,
+        0.982
       ],
-      "shadow": 0.36,
+      "shadow": 0.34,
       "look": {
         "sprite": "nesneler/saray_mutfagi/look/yumurtalik.png",
         "pad": [
+          0.0,
+          0.0,
           0.125,
-          0.0,
-          0.0,
-          0.1316
+          0.1579
         ]
       }
     },
@@ -200,14 +200,14 @@
     {
       "id": "kurabiye_kavanozu",
       "sprite": "nesneler/saray_mutfagi/kurabiye_kavanozu.png",
-      "x": 0.335,
-      "y": 0.5976,
+      "x": 0.303,
+      "y": 0.6026,
       "height": 0.0168,
-      "brightness": 0.896,
+      "brightness": 0.9,
       "tint": [
-        1.082,
-        0.993,
-        0.925
+        1.103,
+        0.992,
+        0.905
       ],
       "shadow": 0.32,
       "look": {
@@ -215,7 +215,7 @@
         "pad": [
           0.0,
           0.0,
-          0.175,
+          0.225,
           0.1321
         ]
       }
@@ -223,22 +223,22 @@
     {
       "id": "sufle_kirmizi",
       "sprite": "nesneler/saray_mutfagi/sufle_kirmizi.png",
-      "x": 0.6,
-      "y": 0.614,
+      "x": 0.51,
+      "y": 0.324,
       "height": 0.012,
-      "brightness": 0.994,
+      "brightness": 0.914,
       "tint": [
-        0.984,
-        0.99,
-        1.026
+        1.072,
+        0.985,
+        0.943
       ],
-      "shadow": 0.37,
+      "shadow": 0.33,
       "look": {
         "sprite": "nesneler/saray_mutfagi/look/sufle_kirmizi.png",
         "pad": [
+          0.0556,
           0.0,
           0.0,
-          0.1944,
           0.1316
         ]
       }
