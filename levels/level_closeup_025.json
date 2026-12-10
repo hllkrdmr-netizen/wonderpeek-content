@@ -4,9 +4,9 @@
   "scene": "sahneler/fener_yansima/scene.webp",
   "depth": "sahneler/fener_yansima/depth.png",
   "mode": "closeup",
-  "objectCount": 8,
+  "objectCount": 7,
   "timePerObjectSec": 24,
-  "silhouetteCount": 3,
+  "silhouetteCount": 2,
   "camouflage": "medium",
   "objectScale": 1,
   "isBreather": true,
@@ -39,23 +39,23 @@
     {
       "id": "hishaku",
       "sprite": "nesneler/fener_yansima/hishaku.png",
-      "x": 0.402,
-      "y": 0.3548,
-      "height": 0.0144,
-      "brightness": 0.932,
+      "x": 0.41,
+      "y": 0.355,
+      "height": 0.012,
+      "brightness": 0.925,
       "tint": [
-        0.964,
-        0.973,
-        1.063
+        0.978,
+        0.974,
+        1.048
       ],
-      "shadow": 0.34,
+      "shadow": 0.33,
       "look": {
         "sprite": "nesneler/fener_yansima/look/hishaku.png",
         "pad": [
           0.0,
           0.0,
-          0.0909,
-          0.1739
+          0.027,
+          0.1579
         ]
       }
     },
@@ -125,29 +125,6 @@
           0.0,
           0.1667,
           0.1579
-        ]
-      }
-    },
-    {
-      "id": "kendama",
-      "sprite": "nesneler/fener_yansima/kendama.png",
-      "x": 0.708,
-      "y": 0.319,
-      "height": 0.012,
-      "brightness": 0.98,
-      "tint": [
-        1.067,
-        0.972,
-        0.962
-      ],
-      "shadow": 0.36,
-      "look": {
-        "sprite": "nesneler/fener_yansima/look/kendama.png",
-        "pad": [
-          0.0909,
-          0.0,
-          0.0455,
-          0.1316
         ]
       }
     },
