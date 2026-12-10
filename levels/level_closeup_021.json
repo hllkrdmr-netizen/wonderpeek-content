@@ -1,0 +1,536 @@
+{
+  "levelId": 21,
+  "sceneId": "mavi_damlar",
+  "scene": "sahneler/mavi_damlar/scene.webp",
+  "depth": "sahneler/mavi_damlar/depth.png",
+  "mode": "closeup",
+  "objectCount": 12,
+  "timePerObjectSec": 22,
+  "silhouetteCount": 3,
+  "camouflage": "heavy",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "deniz_kabugu",
+      "sprite": "nesneler/mavi_damlar/deniz_kabugu.png",
+      "x": 0.06,
+      "y": 0.216,
+      "height": 0.012,
+      "brightness": 1.01,
+      "tint": [
+        1.03,
+        0.993,
+        0.977
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/deniz_kabugu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0513,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "espadril",
+      "sprite": "nesneler/mavi_damlar/espadril.png",
+      "x": 0.325,
+      "y": 0.149,
+      "height": 0.012,
+      "brightness": 1.004,
+      "tint": [
+        1.012,
+        0.994,
+        0.994
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/espadril.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0204,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "tavla",
+      "sprite": "nesneler/mavi_damlar/tavla.png",
+      "x": 0.09,
+      "y": 0.6888,
+      "height": 0.0144,
+      "brightness": 1.005,
+      "tint": [
+        0.999,
+        0.995,
+        1.006
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/tavla.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0909,
+          0.1739
+        ]
+      }
+    },
+    {
+      "id": "deniz_feneri_kirmizi",
+      "sprite": "nesneler/mavi_damlar/deniz_feneri_kirmizi.png",
+      "x": 0.082,
+      "y": 0.4239,
+      "height": 0.0162,
+      "brightness": 0.996,
+      "tint": [
+        1.023,
+        0.993,
+        0.984
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/deniz_feneri_kirmizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1714,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "fes_kirmizi",
+      "sprite": "nesneler/mavi_damlar/fes_kirmizi.png",
+      "x": 0.46,
+      "y": 0.2804,
+      "height": 0.0132,
+      "brightness": 0.991,
+      "tint": [
+        0.991,
+        0.991,
+        1.018
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/fes_kirmizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1136,
+          0.1429
+        ]
+      }
+    },
+    {
+      "id": "deniz_yildizi",
+      "sprite": "nesneler/mavi_damlar/deniz_yildizi.png",
+      "x": 0.467,
+      "y": 0.458,
+      "height": 0.012,
+      "brightness": 0.942,
+      "tint": [
+        0.961,
+        0.999,
+        1.039
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/deniz_yildizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "darbuka",
+      "sprite": "nesneler/mavi_damlar/darbuka.png",
+      "x": 0.41,
+      "y": 0.6942,
+      "height": 0.0216,
+      "brightness": 0.941,
+      "tint": [
+        1.022,
+        0.99,
+        0.988
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/darbuka.png",
+        "pad": [
+          0.08,
+          0.0,
+          0.0,
+          0.1304
+        ]
+      }
+    },
+    {
+      "id": "cezve",
+      "sprite": "nesneler/mavi_damlar/cezve.png",
+      "x": 0.58,
+      "y": 0.456,
+      "height": 0.012,
+      "brightness": 0.934,
+      "tint": [
+        0.984,
+        0.991,
+        1.025
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/cezve.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1081,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "lokum",
+      "sprite": "nesneler/mavi_damlar/lokum.png",
+      "x": 0.86,
+      "y": 0.185,
+      "height": 0.012,
+      "brightness": 0.955,
+      "tint": [
+        1.031,
+        0.995,
+        0.974
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/lokum.png",
+        "pad": [
+          0.0857,
+          0.0,
+          0.0,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "nar",
+      "sprite": "nesneler/mavi_damlar/nar.png",
+      "x": 0.9,
+      "y": 0.676,
+      "height": 0.012,
+      "brightness": 1.02,
+      "tint": [
+        0.99,
+        0.99,
+        1.02
+      ],
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/nar.png",
+        "pad": [
+          0.1538,
+          0.0,
+          0.0,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "limon",
+      "sprite": "nesneler/mavi_damlar/limon.png",
+      "x": 0.965,
+      "y": 0.594,
+      "height": 0.012,
+      "brightness": 0.972,
+      "tint": [
+        0.976,
+        0.989,
+        1.035
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/limon.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0263,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "oyuncak_kayik",
+      "sprite": "nesneler/mavi_damlar/oyuncak_kayik.png",
+      "x": 0.745,
+      "y": 0.7081,
+      "height": 0.0138,
+      "brightness": 0.939,
+      "tint": [
+        1.002,
+        0.991,
+        1.007
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/oyuncak_kayik.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1136
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.8,
+    "y": 0.138,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4086,
+    3173
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/mavi_damlar/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/mavi_damlar/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_0_1.webp",
+        "rect": [
+          0.249633,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_0_3.webp",
+        "rect": [
+          0.749388,
+          0.0,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_1_1.webp",
+        "rect": [
+          0.249633,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249291,
+          0.250857,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_1_3.webp",
+        "rect": [
+          0.749388,
+          0.249291,
+          0.250612,
+          0.251182
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_2_1.webp",
+        "rect": [
+          0.249633,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499212,
+          0.250857,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_2_3.webp",
+        "rect": [
+          0.749388,
+          0.499212,
+          0.250612,
+          0.251497
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_3_1.webp",
+        "rect": [
+          0.249633,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749448,
+          0.250857,
+          0.250552
+        ]
+      },
+      {
+        "path": "sahneler/mavi_damlar/game/t_3_3.webp",
+        "rect": [
+          0.749388,
+          0.749448,
+          0.250612,
+          0.250552
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_fes_yesil",
+      "sprite": "nesneler/mavi_damlar/ikiz_fes_yesil.png",
+      "x": 0.537,
+      "y": 0.1364,
+      "height": 0.0132,
+      "brightness": 0.949,
+      "tint": [
+        0.941,
+        0.99,
+        1.068
+      ],
+      "shadow": 0.35,
+      "of": "fes_kirmizi",
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/ikiz_fes_yesil.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2045,
+          0.1429
+        ]
+      }
+    },
+    {
+      "id": "ikiz_deniz_feneri_mavi",
+      "sprite": "nesneler/mavi_damlar/ikiz_deniz_feneri_mavi.png",
+      "x": 0.24,
+      "y": 0.4889,
+      "height": 0.0162,
+      "brightness": 0.959,
+      "tint": [
+        0.991,
+        0.994,
+        1.015
+      ],
+      "shadow": 0.35,
+      "of": "deniz_feneri_kirmizi",
+      "look": {
+        "sprite": "nesneler/mavi_damlar/look/ikiz_deniz_feneri_mavi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2353,
+          0.1176
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.5,
+      0.4
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}

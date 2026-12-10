@@ -1,0 +1,351 @@
+{
+  "schema": 1,
+  "scene": "mavi_damlar",
+  "effects": [
+    {
+      "type": "water",
+      "note": "the rooftop pool (lower left), the swimmer's float on it",
+      "polygon": [
+        [
+          0.025,
+          0.79
+        ],
+        [
+          0.08,
+          0.765
+        ],
+        [
+          0.13,
+          0.775
+        ],
+        [
+          0.145,
+          0.82
+        ],
+        [
+          0.2,
+          0.83
+        ],
+        [
+          0.205,
+          0.93
+        ],
+        [
+          0.165,
+          0.955
+        ],
+        [
+          0.06,
+          0.955
+        ],
+        [
+          0.02,
+          0.91
+        ]
+      ],
+      "intensity": 0.45
+    },
+    {
+      "type": "water",
+      "note": "the fountain basin in the courtyard (the star-shaped rim)",
+      "polygon": [
+        [
+          0.256,
+          0.426
+        ],
+        [
+          0.25,
+          0.444
+        ],
+        [
+          0.235,
+          0.455
+        ],
+        [
+          0.217,
+          0.455
+        ],
+        [
+          0.202,
+          0.444
+        ],
+        [
+          0.196,
+          0.426
+        ],
+        [
+          0.202,
+          0.408
+        ],
+        [
+          0.217,
+          0.397
+        ],
+        [
+          0.235,
+          0.397
+        ],
+        [
+          0.25,
+          0.408
+        ]
+      ],
+      "intensity": 0.4
+    },
+    {
+      "type": "fountain",
+      "note": "the courtyard fountain's jet",
+      "at": [
+        0.225,
+        0.418
+      ],
+      "count": 16,
+      "direction": -90,
+      "spread": 30,
+      "speed": 0.05,
+      "gravity": 0.6,
+      "size": 0.0022,
+      "life": 0.9
+    },
+    {
+      "type": "splash",
+      "note": "spray falling back into the fountain basin",
+      "at": [
+        0.225,
+        0.428
+      ],
+      "direction": -90,
+      "spread": 120,
+      "speed": 0.02,
+      "count": 8,
+      "size": 0.002
+    },
+    {
+      "type": "water",
+      "note": "indigo dye vat the woman stirs (left)",
+      "polygon": [
+        [
+          0.662,
+          0.302
+        ],
+        [
+          0.656,
+          0.321
+        ],
+        [
+          0.639,
+          0.333
+        ],
+        [
+          0.619,
+          0.333
+        ],
+        [
+          0.602,
+          0.321
+        ],
+        [
+          0.596,
+          0.302
+        ],
+        [
+          0.602,
+          0.283
+        ],
+        [
+          0.619,
+          0.271
+        ],
+        [
+          0.639,
+          0.271
+        ],
+        [
+          0.656,
+          0.283
+        ]
+      ],
+      "intensity": 0.35
+    },
+    {
+      "type": "water",
+      "note": "dye vat, back right",
+      "polygon": [
+        [
+          0.709,
+          0.283
+        ],
+        [
+          0.705,
+          0.294
+        ],
+        [
+          0.694,
+          0.3
+        ],
+        [
+          0.68,
+          0.3
+        ],
+        [
+          0.669,
+          0.294
+        ],
+        [
+          0.665,
+          0.283
+        ],
+        [
+          0.669,
+          0.272
+        ],
+        [
+          0.68,
+          0.266
+        ],
+        [
+          0.694,
+          0.266
+        ],
+        [
+          0.705,
+          0.272
+        ]
+      ],
+      "intensity": 0.3
+    },
+    {
+      "type": "water",
+      "note": "dye vat, front right",
+      "polygon": [
+        [
+          0.713,
+          0.332
+        ],
+        [
+          0.708,
+          0.344
+        ],
+        [
+          0.696,
+          0.352
+        ],
+        [
+          0.68,
+          0.352
+        ],
+        [
+          0.668,
+          0.344
+        ],
+        [
+          0.663,
+          0.332
+        ],
+        [
+          0.668,
+          0.32
+        ],
+        [
+          0.68,
+          0.312
+        ],
+        [
+          0.696,
+          0.312
+        ],
+        [
+          0.708,
+          0.32
+        ]
+      ],
+      "intensity": 0.3
+    },
+    {
+      "type": "glow",
+      "note": "fire in the potter's bread oven",
+      "at": [
+        0.807,
+        0.09
+      ],
+      "radius": 0.022,
+      "color": "#ff9a3c",
+      "period": 2.4,
+      "strength": 0.35
+    },
+    {
+      "type": "smoke",
+      "note": "thin smoke from the potter's oven dome",
+      "at": [
+        0.805,
+        0.05
+      ],
+      "count": 5,
+      "rise": 0.05,
+      "drift": 0.015,
+      "size": 0.018,
+      "opacity": 0.18
+    },
+    {
+      "type": "smoke",
+      "note": "steam off the mint tea pots at the café terrace",
+      "at": [
+        0.374,
+        0.466
+      ],
+      "count": 4,
+      "rise": 0.04,
+      "drift": 0.008,
+      "size": 0.01,
+      "opacity": 0.16
+    },
+    {
+      "type": "dust",
+      "note": "bougainvillea petals drifting over the middle stairway and the café",
+      "rect": [
+        0.33,
+        0.25,
+        0.5,
+        0.58
+      ],
+      "density": 0.18,
+      "color": "#ff8fc8"
+    },
+    {
+      "type": "dust",
+      "note": "bougainvillea petals drifting over the window and the dance terrace",
+      "rect": [
+        0.6,
+        0.45,
+        0.8,
+        0.75
+      ],
+      "density": 0.18,
+      "color": "#ff8fc8"
+    },
+    {
+      "type": "dust",
+      "note": "bougainvillea petals over the kite terrace (left)",
+      "rect": [
+        0.0,
+        0.3,
+        0.12,
+        0.55
+      ],
+      "density": 0.15,
+      "color": "#ff8fc8"
+    },
+    {
+      "type": "glow",
+      "note": "sun glint on the pool water",
+      "at": [
+        0.09,
+        0.86
+      ],
+      "radius": 0.04,
+      "color": "#fff6d8",
+      "period": 5.0,
+      "strength": 0.15
+    }
+  ]
+}
