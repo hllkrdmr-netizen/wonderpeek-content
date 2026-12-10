@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "scene": "saat_kulesi",
+  "effects": [
+    {
+      "type": "water",
+      "note": "the waterfall off the water wheel (lower left)",
+      "polygon": [
+        [
+          0.215,
+          0.83
+        ],
+        [
+          0.26,
+          0.83
+        ],
+        [
+          0.28,
+          0.9
+        ],
+        [
+          0.29,
+          0.96
+        ],
+        [
+          0.22,
+          0.96
+        ],
+        [
+          0.205,
+          0.9
+        ]
+      ],
+      "intensity": 0.5
+    },
+    {
+      "type": "splash",
+      "note": "foam where the wheel's waterfall lands",
+      "at": [
+        0.26,
+        0.955
+      ],
+      "direction": -90,
+      "spread": 70,
+      "speed": 0.03,
+      "count": 10,
+      "size": 0.003
+    },
+    {
+      "type": "water",
+      "note": "the canal along the tower's foot",
+      "polygon": [
+        [
+          0.0,
+          0.955
+        ],
+        [
+          1.0,
+          0.955
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "intensity": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "the boiler furnace's fire (bottom right)",
+      "at": [
+        0.7,
+        0.895
+      ],
+      "radius": 0.03,
+      "color": "#ff8a30",
+      "period": 2.4,
+      "strength": 0.35
+    },
+    {
+      "type": "glow",
+      "note": "the living-room stove's fire",
+      "at": [
+        0.325,
+        0.547
+      ],
+      "radius": 0.02,
+      "color": "#ff9a3c",
+      "period": 2.6,
+      "strength": 0.3
+    },
+    {
+      "type": "smoke",
+      "note": "steam from the kettle on the stove",
+      "at": [
+        0.326,
+        0.5
+      ],
+      "count": 4,
+      "rise": 0.04,
+      "drift": 0.008,
+      "size": 0.01,
+      "opacity": 0.18
+    },
+    {
+      "type": "smoke",
+      "note": "steam from the teapot on the dining table",
+      "at": [
+        0.241,
+        0.552
+      ],
+      "count": 4,
+      "rise": 0.035,
+      "drift": 0.006,
+      "size": 0.009,
+      "opacity": 0.16
+    },
+    {
+      "type": "dust",
+      "note": "soap bubbles drifting up from the bathtub",
+      "rect": [
+        0.52,
+        0.48,
+        0.63,
+        0.56
+      ],
+      "density": 0.2,
+      "color": "#ffffff"
+    },
+    {
+      "type": "glow",
+      "note": "the moon in the bell floor's arch",
+      "at": [
+        0.193,
+        0.078
+      ],
+      "radius": 0.03,
+      "color": "#e8f0ff",
+      "period": 6.0,
+      "strength": 0.15
+    },
+    {
+      "type": "glow",
+      "note": "the clockmaker's green lamp",
+      "at": [
+        0.208,
+        0.366
+      ],
+      "radius": 0.028,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the painter's green lamp",
+      "at": [
+        0.807,
+        0.356
+      ],
+      "radius": 0.028,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the living-room table lamp",
+      "at": [
+        0.773,
+        0.508
+      ],
+      "radius": 0.028,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the lantern in the children's tent",
+      "at": [
+        0.455,
+        0.532
+      ],
+      "radius": 0.022,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the storage floor's lantern on the chest",
+      "at": [
+        0.203,
+        0.674
+      ],
+      "radius": 0.022,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the wall lantern on the living floor (left)",
+      "at": [
+        0.121,
+        0.493
+      ],
+      "radius": 0.022,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the hanging lantern on the gear floor",
+      "at": [
+        0.622,
+        0.278
+      ],
+      "radius": 0.022,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the bell floor's lantern",
+      "at": [
+        0.231,
+        0.068
+      ],
+      "radius": 0.022,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the street lamp at the tower's foot (left)",
+      "at": [
+        0.061,
+        0.908
+      ],
+      "radius": 0.025,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    },
+    {
+      "type": "glow",
+      "note": "the street lamp at the tower's foot (right)",
+      "at": [
+        0.895,
+        0.903
+      ],
+      "radius": 0.025,
+      "color": "#ffd890",
+      "period": 4.8,
+      "strength": 0.18
+    }
+  ]
+}
