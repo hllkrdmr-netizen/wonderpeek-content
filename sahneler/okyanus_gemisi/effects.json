@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "scene": "okyanus_gemisi",
+  "effects": [
+    {
+      "type": "sprite_path",
+      "note": "seagulls, 2–3 at a time, across the sky above the sun deck now and then (either way), behind the funnels' height",
+      "sheet": "efektler/marti.png",
+      "frames": 8,
+      "fps": 12,
+      "path": [
+        [
+          -0.08,
+          0.05
+        ],
+        [
+          0.25,
+          0.035
+        ],
+        [
+          0.7,
+          0.045
+        ],
+        [
+          1.08,
+          0.035
+        ]
+      ],
+      "every": [
+        8,
+        15
+      ],
+      "count": [
+        2,
+        3
+      ],
+      "spacing": 0.06,
+      "speed": 0.19,
+      "scale": 0.06,
+      "jitter": [
+        0,
+        0.01
+      ],
+      "both_ways": true,
+      "wobble": 0.008
+    },
+    {
+      "type": "smoke",
+      "note": "front funnel",
+      "at": [
+        0.445,
+        0.008
+      ],
+      "count": 6,
+      "rise": 0.05,
+      "drift": 0.025,
+      "size": 0.03,
+      "opacity": 0.2
+    },
+    {
+      "type": "smoke",
+      "note": "rear funnel",
+      "at": [
+        0.545,
+        0.008
+      ],
+      "count": 6,
+      "rise": 0.05,
+      "drift": 0.025,
+      "size": 0.03,
+      "opacity": 0.2
+    },
+    {
+      "type": "glow",
+      "note": "chandelier, dining salon",
+      "at": [
+        0.315,
+        0.245
+      ],
+      "radius": 0.026,
+      "color": "#ffe2a8",
+      "period": 1.9,
+      "strength": 0.45
+    },
+    {
+      "type": "glow",
+      "note": "chandelier, middle of the salon",
+      "at": [
+        0.68,
+        0.245
+      ],
+      "radius": 0.026,
+      "color": "#ffe2a8",
+      "period": 2.1,
+      "strength": 0.45,
+      "phase": 0.5
+    },
+    {
+      "type": "glow",
+      "note": "chandelier, ballroom by the stage",
+      "at": [
+        0.865,
+        0.245
+      ],
+      "radius": 0.026,
+      "color": "#ffe2a8",
+      "period": 1.7,
+      "strength": 0.45,
+      "phase": 1.1
+    },
+    {
+      "type": "dust",
+      "note": "chandelier glitter, dining salon",
+      "rect": [
+        0.29,
+        0.225,
+        0.05,
+        0.04
+      ],
+      "density": 0.5,
+      "color": "#fff3c8"
+    },
+    {
+      "type": "dust",
+      "note": "chandelier glitter, middle of the salon",
+      "rect": [
+        0.655,
+        0.225,
+        0.05,
+        0.04
+      ],
+      "density": 0.5,
+      "color": "#fff3c8"
+    },
+    {
+      "type": "dust",
+      "note": "chandelier glitter, ballroom",
+      "rect": [
+        0.84,
+        0.225,
+        0.05,
+        0.04
+      ],
+      "density": 0.5,
+      "color": "#fff3c8"
+    },
+    {
+      "type": "water",
+      "note": "sea along the waterline under the hull",
+      "polygon": [
+        [
+          0.0,
+          0.94
+        ],
+        [
+          0.2,
+          0.945
+        ],
+        [
+          0.5,
+          0.948
+        ],
+        [
+          0.8,
+          0.945
+        ],
+        [
+          1.0,
+          0.94
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "intensity": 0.5
+    },
+    {
+      "type": "water",
+      "note": "sea behind the bow, left edge",
+      "polygon": [
+        [
+          0.0,
+          0.76
+        ],
+        [
+          0.035,
+          0.76
+        ],
+        [
+          0.04,
+          0.94
+        ],
+        [
+          0.0,
+          0.94
+        ]
+      ],
+      "intensity": 0.35
+    },
+    {
+      "type": "water",
+      "note": "sea behind the stern, right edge",
+      "polygon": [
+        [
+          0.965,
+          0.76
+        ],
+        [
+          1.0,
+          0.76
+        ],
+        [
+          1.0,
+          0.94
+        ],
+        [
+          0.965,
+          0.94
+        ]
+      ],
+      "intensity": 0.35
+    }
+  ]
+}

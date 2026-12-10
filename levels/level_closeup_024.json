@@ -1,0 +1,536 @@
+{
+  "levelId": 24,
+  "sceneId": "okyanus_gemisi",
+  "scene": "sahneler/okyanus_gemisi/scene.webp",
+  "depth": "sahneler/okyanus_gemisi/depth.png",
+  "mode": "closeup",
+  "objectCount": 12,
+  "timePerObjectSec": 22,
+  "silhouetteCount": 3,
+  "camouflage": "heavy",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "tuylu_yelpaze",
+      "sprite": "nesneler/okyanus_gemisi/tuylu_yelpaze.png",
+      "x": 0.15,
+      "y": 0.171,
+      "height": 0.018,
+      "brightness": 0.965,
+      "tint": [
+        1.086,
+        0.988,
+        0.926
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/tuylu_yelpaze.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0441,
+          0.1719
+        ]
+      }
+    },
+    {
+      "id": "kutu_kamera",
+      "sprite": "nesneler/okyanus_gemisi/kutu_kamera.png",
+      "x": 0.68,
+      "y": 0.186,
+      "height": 0.012,
+      "brightness": 0.972,
+      "tint": [
+        1.094,
+        0.986,
+        0.92
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/kutu_kamera.png",
+        "pad": [
+          0.0588,
+          0.0,
+          0.0,
+          0.1628
+        ]
+      }
+    },
+    {
+      "id": "gemi_dudugu",
+      "sprite": "nesneler/okyanus_gemisi/gemi_dudugu.png",
+      "x": 0.85,
+      "y": 0.154,
+      "height": 0.012,
+      "brightness": 0.967,
+      "tint": [
+        1.082,
+        0.988,
+        0.93
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/gemi_dudugu.png",
+        "pad": [
+          0.0312,
+          0.0,
+          0.0625,
+          0.1628
+        ]
+      }
+    },
+    {
+      "id": "cay_kutusu_yesil",
+      "sprite": "nesneler/okyanus_gemisi/cay_kutusu_yesil.png",
+      "x": 0.185,
+      "y": 0.464,
+      "height": 0.012,
+      "brightness": 0.983,
+      "tint": [
+        1.06,
+        1.004,
+        0.937
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/cay_kutusu_yesil.png",
+        "pad": [
+          0.1429,
+          0.0,
+          0.0,
+          0.1395
+        ]
+      }
+    },
+    {
+      "id": "sekstant",
+      "sprite": "nesneler/okyanus_gemisi/sekstant.png",
+      "x": 0.575,
+      "y": 0.449,
+      "height": 0.012,
+      "brightness": 0.879,
+      "tint": [
+        1.105,
+        0.989,
+        0.906
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/sekstant.png",
+        "pad": [
+          0.175,
+          0.0,
+          0.0,
+          0.1163
+        ]
+      }
+    },
+    {
+      "id": "capa_biblosu",
+      "sprite": "nesneler/okyanus_gemisi/capa_biblosu.png",
+      "x": 0.775,
+      "y": 0.449,
+      "height": 0.012,
+      "brightness": 0.909,
+      "tint": [
+        1.109,
+        0.993,
+        0.898
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/capa_biblosu.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2258,
+          0.1163
+        ]
+      }
+    },
+    {
+      "id": "oyuncak_balik_kirmizi",
+      "sprite": "nesneler/okyanus_gemisi/oyuncak_balik_kirmizi.png",
+      "x": 0.875,
+      "y": 0.489,
+      "height": 0.012,
+      "brightness": 0.866,
+      "tint": [
+        1.12,
+        0.966,
+        0.904
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/oyuncak_balik_kirmizi.png",
+        "pad": [
+          0.12,
+          0.0,
+          0.0,
+          0.1163
+        ]
+      }
+    },
+    {
+      "id": "telgraf",
+      "sprite": "nesneler/okyanus_gemisi/telgraf.png",
+      "x": 0.415,
+      "y": 0.597,
+      "height": 0.012,
+      "brightness": 0.885,
+      "tint": [
+        1.091,
+        0.99,
+        0.919
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/telgraf.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1091,
+          0.1395
+        ]
+      }
+    },
+    {
+      "id": "seyahat_saati",
+      "sprite": "nesneler/okyanus_gemisi/seyahat_saati.png",
+      "x": 0.608,
+      "y": 0.613,
+      "height": 0.012,
+      "brightness": 0.87,
+      "tint": [
+        1.076,
+        0.99,
+        0.934
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/seyahat_saati.png",
+        "pad": [
+          0.0476,
+          0.0,
+          0.0,
+          0.1628
+        ]
+      }
+    },
+    {
+      "id": "iskambil",
+      "sprite": "nesneler/okyanus_gemisi/iskambil.png",
+      "x": 0.88,
+      "y": 0.595,
+      "height": 0.012,
+      "brightness": 0.904,
+      "tint": [
+        1.075,
+        0.992,
+        0.934
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/iskambil.png",
+        "pad": [
+          0.1633,
+          0.0,
+          0.0,
+          0.1395
+        ]
+      }
+    },
+    {
+      "id": "halat_bobini",
+      "sprite": "nesneler/okyanus_gemisi/halat_bobini.png",
+      "x": 0.135,
+      "y": 0.661,
+      "height": 0.012,
+      "brightness": 0.836,
+      "tint": [
+        1.081,
+        0.992,
+        0.927
+      ],
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/halat_bobini.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0952,
+          0.1395
+        ]
+      }
+    },
+    {
+      "id": "tenis_raketi",
+      "sprite": "nesneler/okyanus_gemisi/tenis_raketi.png",
+      "x": 0.757,
+      "y": 0.6892,
+      "height": 0.0276,
+      "brightness": 0.841,
+      "tint": [
+        1.079,
+        0.994,
+        0.927
+      ],
+      "shadow": 0.29,
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/tenis_raketi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0217,
+          0.1531
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/buyutecli.png",
+    "x": 0.81,
+    "y": 0.35,
+    "height": 0.02
+  },
+  "sceneSize": [
+    4092,
+    3551
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/okyanus_gemisi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.250489,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_0_1.webp",
+        "rect": [
+          0.249511,
+          0.0,
+          0.250978,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_0_2.webp",
+        "rect": [
+          0.499511,
+          0.0,
+          0.250978,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_0_3.webp",
+        "rect": [
+          0.749511,
+          0.0,
+          0.250489,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249507,
+          0.250489,
+          0.251197
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_1_1.webp",
+        "rect": [
+          0.249511,
+          0.249507,
+          0.250978,
+          0.251197
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_1_2.webp",
+        "rect": [
+          0.499511,
+          0.249507,
+          0.250978,
+          0.251197
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_1_3.webp",
+        "rect": [
+          0.749511,
+          0.249507,
+          0.250489,
+          0.251197
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499578,
+          0.250489,
+          0.250915
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_2_1.webp",
+        "rect": [
+          0.249511,
+          0.499578,
+          0.250978,
+          0.250915
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_2_2.webp",
+        "rect": [
+          0.499511,
+          0.499578,
+          0.250978,
+          0.250915
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_2_3.webp",
+        "rect": [
+          0.749511,
+          0.499578,
+          0.250489,
+          0.250915
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749366,
+          0.250489,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_3_1.webp",
+        "rect": [
+          0.249511,
+          0.749366,
+          0.250978,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_3_2.webp",
+        "rect": [
+          0.499511,
+          0.749366,
+          0.250978,
+          0.250634
+        ]
+      },
+      {
+        "path": "sahneler/okyanus_gemisi/game/t_3_3.webp",
+        "rect": [
+          0.749511,
+          0.749366,
+          0.250489,
+          0.250634
+        ]
+      }
+    ]
+  },
+  "twins": [
+    {
+      "id": "ikiz_cay_kutusu_kirmizi",
+      "sprite": "nesneler/okyanus_gemisi/ikiz_cay_kutusu_kirmizi.png",
+      "x": 0.318,
+      "y": 0.599,
+      "height": 0.012,
+      "brightness": 1.008,
+      "tint": [
+        1.054,
+        0.997,
+        0.949
+      ],
+      "shadow": 0.38,
+      "of": "cay_kutusu_yesil",
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/ikiz_cay_kutusu_kirmizi.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1471,
+          0.1395
+        ]
+      }
+    },
+    {
+      "id": "ikiz_oyuncak_balik_sari",
+      "sprite": "nesneler/okyanus_gemisi/ikiz_oyuncak_balik_sari.png",
+      "x": 0.862,
+      "y": 0.687,
+      "height": 0.012,
+      "brightness": 0.821,
+      "tint": [
+        1.104,
+        0.993,
+        0.903
+      ],
+      "shadow": 0.28,
+      "of": "oyuncak_balik_kirmizi",
+      "look": {
+        "sprite": "nesneler/okyanus_gemisi/look/ikiz_oyuncak_balik_sari.png",
+        "pad": [
+          0.12,
+          0.0,
+          0.0,
+          0.1395
+        ]
+      }
+    }
+  ],
+  "magnifier": {
+    "diameter": 0.4,
+    "zoom": 2,
+    "frame": "arayuz/buyutec.webp",
+    "start": [
+      0.5,
+      0.4
+    ],
+    "frameHole": [
+      0.3803,
+      0.3503,
+      0.2927
+    ],
+    "frameGrip": {
+      "ring": 0.3855,
+      "handle": [
+        0.2342,
+        0.2927,
+        0.6017,
+        0.694
+      ],
+      "handleHalf": 0.0628
+    }
+  }
+}
