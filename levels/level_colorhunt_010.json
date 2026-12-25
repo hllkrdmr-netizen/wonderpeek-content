@@ -1,0 +1,215 @@
+{
+  "levelId": 10,
+  "sceneId": "renk_ucanadalar",
+  "scene": "sahneler/renk_ucanadalar/scene.webp",
+  "depth": "sahneler/renk_ucanadalar/depth.webp",
+  "mode": "colorhunt",
+  "objectCount": 10,
+  "timePerObjectSec": 18,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": true,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "gear",
+      "sprite": "nesneler/renk_ucanadalar/gear.webp",
+      "x": 0.1271,
+      "y": 0.75716,
+      "height": 0.03255
+    },
+    {
+      "id": "oil_can",
+      "sprite": "nesneler/renk_ucanadalar/oil_can.webp",
+      "x": 0.37317,
+      "y": 0.2487,
+      "height": 0.02344
+    },
+    {
+      "id": "pilot_goggles",
+      "sprite": "nesneler/renk_ucanadalar/pilot_goggles.webp",
+      "x": 0.28935,
+      "y": 0.58659,
+      "height": 0.02214
+    },
+    {
+      "id": "potion_bottle",
+      "sprite": "nesneler/renk_ucanadalar/potion_bottle.webp",
+      "x": 0.44456,
+      "y": 0.55339,
+      "height": 0.02344
+    },
+    {
+      "id": "prism",
+      "sprite": "nesneler/renk_ucanadalar/prism.webp",
+      "x": 0.57545,
+      "y": 0.40234,
+      "height": 0.02344
+    },
+    {
+      "id": "crescent_necklace",
+      "sprite": "nesneler/renk_ucanadalar/crescent_necklace.webp",
+      "x": 0.15143,
+      "y": 0.33724,
+      "height": 0.04948
+    },
+    {
+      "id": "weather_vane",
+      "sprite": "nesneler/renk_ucanadalar/weather_vane.webp",
+      "x": 0.80043,
+      "y": 0.30794,
+      "height": 0.03125
+    },
+    {
+      "id": "pressure_gauge",
+      "sprite": "nesneler/renk_ucanadalar/pressure_gauge.webp",
+      "x": 0.92591,
+      "y": 0.82943,
+      "height": 0.03385
+    },
+    {
+      "id": "paper_plane",
+      "sprite": "nesneler/renk_ucanadalar/paper_plane.webp",
+      "x": 0.85019,
+      "y": 0.47591,
+      "height": 0.01432
+    },
+    {
+      "id": "kaleidoscope",
+      "sprite": "nesneler/renk_ucanadalar/kaleidoscope.webp",
+      "x": 0.78962,
+      "y": 0.63542,
+      "height": 0.01562
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.27204,
+    "y": 0.39648,
+    "height": 0.02734
+  },
+  "sceneSize": [
+    2465,
+    2048
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/renk_ucanadalar/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": []
+  },
+  "colorHunt": {
+    "color": "sahneler/renk_ucanadalar/renkli.webp",
+    "patches": {
+      "gear": {
+        "sprite": "nesneler/renk_ucanadalar/renk/gear.webp",
+        "box": [
+          0.107099,
+          0.733398,
+          0.040162,
+          0.047363
+        ]
+      },
+      "oil_can": {
+        "sprite": "nesneler/renk_ucanadalar/renk/oil_can.webp",
+        "box": [
+          0.358215,
+          0.230469,
+          0.03002,
+          0.036133
+        ]
+      },
+      "pilot_goggles": {
+        "sprite": "nesneler/renk_ucanadalar/renk/pilot_goggles.webp",
+        "box": [
+          0.270183,
+          0.568848,
+          0.038134,
+          0.035645
+        ]
+      },
+      "potion_bottle": {
+        "sprite": "nesneler/renk_ucanadalar/renk/potion_bottle.webp",
+        "box": [
+          0.434888,
+          0.535156,
+          0.019473,
+          0.036133
+        ]
+      },
+      "prism": {
+        "sprite": "nesneler/renk_ucanadalar/renk/prism.webp",
+        "box": [
+          0.559838,
+          0.384277,
+          0.031237,
+          0.036133
+        ]
+      },
+      "crescent_necklace": {
+        "sprite": "nesneler/renk_ucanadalar/renk/crescent_necklace.webp",
+        "box": [
+          0.1286,
+          0.304199,
+          0.045842,
+          0.065918
+        ]
+      },
+      "weather_vane": {
+        "sprite": "nesneler/renk_ucanadalar/renk/weather_vane.webp",
+        "box": [
+          0.764706,
+          0.282715,
+          0.071805,
+          0.050781
+        ]
+      },
+      "pressure_gauge": {
+        "sprite": "nesneler/renk_ucanadalar/renk/pressure_gauge.webp",
+        "box": [
+          0.908722,
+          0.805176,
+          0.034077,
+          0.04834
+        ]
+      },
+      "paper_plane": {
+        "sprite": "nesneler/renk_ucanadalar/renk/paper_plane.webp",
+        "box": [
+          0.835294,
+          0.462402,
+          0.03002,
+          0.026855
+        ]
+      },
+      "kaleidoscope": {
+        "sprite": "nesneler/renk_ucanadalar/renk/kaleidoscope.webp",
+        "box": [
+          0.774442,
+          0.621094,
+          0.03002,
+          0.02832
+        ]
+      },
+      "peek": {
+        "sprite": "nesneler/renk_ucanadalar/renk/peek.webp",
+        "box": [
+          0.258012,
+          0.375977,
+          0.027992,
+          0.041016
+        ]
+      }
+    }
+  }
+}

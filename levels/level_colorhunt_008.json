@@ -1,0 +1,215 @@
+{
+  "levelId": 8,
+  "sceneId": "renk_saraybahcesi",
+  "scene": "sahneler/renk_saraybahcesi/scene.webp",
+  "depth": "sahneler/renk_saraybahcesi/depth.webp",
+  "mode": "colorhunt",
+  "objectCount": 10,
+  "timePerObjectSec": 15,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "rosewater_flask",
+      "sprite": "nesneler/renk_saraybahcesi/rosewater_flask.webp",
+      "x": 0.18426,
+      "y": 0.49674,
+      "height": 0.02734
+    },
+    {
+      "id": "fez",
+      "sprite": "nesneler/renk_saraybahcesi/fez.webp",
+      "x": 0.37948,
+      "y": 0.69206,
+      "height": 0.02474
+    },
+    {
+      "id": "cushion",
+      "sprite": "nesneler/renk_saraybahcesi/cushion.webp",
+      "x": 0.27291,
+      "y": 0.33268,
+      "height": 0.02474
+    },
+    {
+      "id": "turban_ornament",
+      "sprite": "nesneler/renk_saraybahcesi/turban_ornament.webp",
+      "x": 0.59363,
+      "y": 0.2487,
+      "height": 0.01823
+    },
+    {
+      "id": "evil_eye_bead",
+      "sprite": "nesneler/renk_saraybahcesi/evil_eye_bead.webp",
+      "x": 0.66484,
+      "y": 0.61393,
+      "height": 0.01562
+    },
+    {
+      "id": "iznik_plate",
+      "sprite": "nesneler/renk_saraybahcesi/iznik_plate.webp",
+      "x": 0.2988,
+      "y": 0.70117,
+      "height": 0.01953
+    },
+    {
+      "id": "astrolabe",
+      "sprite": "nesneler/renk_saraybahcesi/astrolabe.webp",
+      "x": 0.7505,
+      "y": 0.31315,
+      "height": 0.02083
+    },
+    {
+      "id": "pomegranate",
+      "sprite": "nesneler/renk_saraybahcesi/pomegranate.webp",
+      "x": 0.74801,
+      "y": 0.58529,
+      "height": 0.02214
+    },
+    {
+      "id": "backgammon_set",
+      "sprite": "nesneler/renk_saraybahcesi/backgammon_set.webp",
+      "x": 0.86056,
+      "y": 0.43424,
+      "height": 0.02474
+    },
+    {
+      "id": "slipper",
+      "sprite": "nesneler/renk_saraybahcesi/slipper.webp",
+      "x": 0.36056,
+      "y": 0.51497,
+      "height": 0.01562
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.29631,
+    "y": 0.49674,
+    "height": 0.02734
+  },
+  "sceneSize": [
+    2677,
+    2048
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/renk_saraybahcesi/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": []
+  },
+  "colorHunt": {
+    "color": "sahneler/renk_saraybahcesi/renkli.webp",
+    "patches": {
+      "rosewater_flask": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/rosewater_flask.webp",
+        "box": [
+          0.173702,
+          0.476074,
+          0.021292,
+          0.041016
+        ]
+      },
+      "fez": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/fez.webp",
+        "box": [
+          0.363467,
+          0.672852,
+          0.032126,
+          0.038574
+        ]
+      },
+      "cushion": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/cushion.webp",
+        "box": [
+          0.253642,
+          0.312988,
+          0.038476,
+          0.039551
+        ]
+      },
+      "turban_ornament": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/turban_ornament.webp",
+        "box": [
+          0.583863,
+          0.233887,
+          0.019798,
+          0.029785
+        ]
+      },
+      "evil_eye_bead": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/evil_eye_bead.webp",
+        "box": [
+          0.656705,
+          0.600098,
+          0.016436,
+          0.027344
+        ]
+      },
+      "iznik_plate": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/iznik_plate.webp",
+        "box": [
+          0.286888,
+          0.685547,
+          0.023907,
+          0.03125
+        ]
+      },
+      "astrolabe": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/astrolabe.webp",
+        "box": [
+          0.740007,
+          0.296387,
+          0.021292,
+          0.033691
+        ]
+      },
+      "pomegranate": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/pomegranate.webp",
+        "box": [
+          0.734404,
+          0.567871,
+          0.026896,
+          0.034668
+        ]
+      },
+      "backgammon_set": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/backgammon_set.webp",
+        "box": [
+          0.844602,
+          0.415039,
+          0.032126,
+          0.038574
+        ]
+      },
+      "slipper": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/slipper.webp",
+        "box": [
+          0.346283,
+          0.500977,
+          0.028764,
+          0.02832
+        ]
+      },
+      "peek": {
+        "sprite": "nesneler/renk_saraybahcesi/renk/peek.webp",
+        "box": [
+          0.283526,
+          0.476074,
+          0.025775,
+          0.041016
+        ]
+      }
+    }
+  }
+}

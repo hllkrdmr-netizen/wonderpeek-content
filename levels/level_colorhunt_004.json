@@ -1,0 +1,324 @@
+{
+  "levelId": 4,
+  "sceneId": "renk_alp",
+  "scene": "sahneler/renk_alp/scene.webp",
+  "depth": "sahneler/renk_alp/depth.webp",
+  "mode": "colorhunt",
+  "objectCount": 10,
+  "timePerObjectSec": 15,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "cow_bell",
+      "sprite": "nesneler/renk_alp/cow_bell.webp",
+      "x": 0.78125,
+      "y": 0.16495,
+      "height": 0.01237
+    },
+    {
+      "id": "nutcracker",
+      "sprite": "nesneler/renk_alp/nutcracker.webp",
+      "x": 0.31738,
+      "y": 0.23299,
+      "height": 0.01649
+    },
+    {
+      "id": "copper_kettle",
+      "sprite": "nesneler/renk_alp/copper_kettle.webp",
+      "x": 0.625,
+      "y": 0.33162,
+      "height": 0.01306
+    },
+    {
+      "id": "pine_cone",
+      "sprite": "nesneler/renk_alp/pine_cone.webp",
+      "x": 0.45703,
+      "y": 0.4378,
+      "height": 0.01237
+    },
+    {
+      "id": "snowshoes",
+      "sprite": "nesneler/renk_alp/snowshoes.webp",
+      "x": 0.85156,
+      "y": 0.43608,
+      "height": 0.01581
+    },
+    {
+      "id": "fondue_pot",
+      "sprite": "nesneler/renk_alp/fondue_pot.webp",
+      "x": 0.19531,
+      "y": 0.64399,
+      "height": 0.01443
+    },
+    {
+      "id": "snow_globe",
+      "sprite": "nesneler/renk_alp/snow_globe.webp",
+      "x": 0.27148,
+      "y": 0.7543,
+      "height": 0.01443
+    },
+    {
+      "id": "alpine_hat",
+      "sprite": "nesneler/renk_alp/alpine_hat.webp",
+      "x": 0.75684,
+      "y": 0.77457,
+      "height": 0.01237
+    },
+    {
+      "id": "christmas_bauble",
+      "sprite": "nesneler/renk_alp/christmas_bauble.webp",
+      "x": 0.91309,
+      "y": 0.54639,
+      "height": 0.01306
+    },
+    {
+      "id": "cuckoo_clock",
+      "sprite": "nesneler/renk_alp/cuckoo_clock.webp",
+      "x": 0.28027,
+      "y": 0.57148,
+      "height": 0.01856
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.89258,
+    "y": 0.63162,
+    "height": 0.01512
+  },
+  "sceneSize": [
+    2048,
+    5820
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/renk_alp/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/renk_alp/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.500977,
+          0.16701
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_0_1.webp",
+        "rect": [
+          0.499023,
+          0.0,
+          0.500977,
+          0.16701
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.166323,
+          0.500977,
+          0.167354
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_1_1.webp",
+        "rect": [
+          0.499023,
+          0.166323,
+          0.500977,
+          0.167354
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.33299,
+          0.500977,
+          0.167354
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_2_1.webp",
+        "rect": [
+          0.499023,
+          0.33299,
+          0.500977,
+          0.167354
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.499656,
+          0.500977,
+          0.167354
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_3_1.webp",
+        "rect": [
+          0.499023,
+          0.499656,
+          0.500977,
+          0.167354
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_4_0.webp",
+        "rect": [
+          0.0,
+          0.666323,
+          0.500977,
+          0.167354
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_4_1.webp",
+        "rect": [
+          0.499023,
+          0.666323,
+          0.500977,
+          0.167354
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_5_0.webp",
+        "rect": [
+          0.0,
+          0.83299,
+          0.500977,
+          0.16701
+        ]
+      },
+      {
+        "path": "sahneler/renk_alp/game/t_5_1.webp",
+        "rect": [
+          0.499023,
+          0.83299,
+          0.500977,
+          0.16701
+        ]
+      }
+    ]
+  },
+  "colorHunt": {
+    "color": "sahneler/renk_alp/renkli.webp",
+    "patches": {
+      "cow_bell": {
+        "sprite": "nesneler/renk_alp/renk/cow_bell.webp",
+        "box": [
+          0.764648,
+          0.156186,
+          0.033203,
+          0.017526
+        ]
+      },
+      "nutcracker": {
+        "sprite": "nesneler/renk_alp/renk/nutcracker.webp",
+        "box": [
+          0.300293,
+          0.221821,
+          0.034668,
+          0.022337
+        ]
+      },
+      "copper_kettle": {
+        "sprite": "nesneler/renk_alp/renk/copper_kettle.webp",
+        "box": [
+          0.598145,
+          0.322509,
+          0.053223,
+          0.018213
+        ]
+      },
+      "pine_cone": {
+        "sprite": "nesneler/renk_alp/renk/pine_cone.webp",
+        "box": [
+          0.435059,
+          0.429038,
+          0.043945,
+          0.017526
+        ]
+      },
+      "snowshoes": {
+        "sprite": "nesneler/renk_alp/renk/snowshoes.webp",
+        "box": [
+          0.827637,
+          0.42543,
+          0.04834,
+          0.021306
+        ]
+      },
+      "fondue_pot": {
+        "sprite": "nesneler/renk_alp/renk/fondue_pot.webp",
+        "box": [
+          0.167969,
+          0.634021,
+          0.055176,
+          0.019931
+        ]
+      },
+      "snow_globe": {
+        "sprite": "nesneler/renk_alp/renk/snow_globe.webp",
+        "box": [
+          0.24707,
+          0.74433,
+          0.04834,
+          0.019931
+        ]
+      },
+      "alpine_hat": {
+        "sprite": "nesneler/renk_alp/renk/alpine_hat.webp",
+        "box": [
+          0.726562,
+          0.765636,
+          0.061035,
+          0.017869
+        ]
+      },
+      "christmas_bauble": {
+        "sprite": "nesneler/renk_alp/renk/christmas_bauble.webp",
+        "box": [
+          0.891602,
+          0.537285,
+          0.043457,
+          0.018213
+        ]
+      },
+      "cuckoo_clock": {
+        "sprite": "nesneler/renk_alp/renk/cuckoo_clock.webp",
+        "box": [
+          0.253418,
+          0.559107,
+          0.053223,
+          0.024742
+        ]
+      },
+      "peek": {
+        "sprite": "nesneler/renk_alp/renk/peek.webp",
+        "box": [
+          0.869141,
+          0.621306,
+          0.046875,
+          0.020619
+        ]
+      }
+    }
+  }
+}

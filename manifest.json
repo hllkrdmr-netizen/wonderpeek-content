@@ -2302,10 +2302,10 @@
       "id": 1,
       "mode": "crowd",
       "thumb": "sahneler/festival/thumb.webp",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "level": "levels/level_crowd_001.json",
-      "size": 7981720,
+      "size": 7937930,
       "files": [
         {
           "path": "levels/level_crowd_001.json",
@@ -2359,8 +2359,8 @@
         },
         {
           "path": "nesneler/festival/look/trompetci.png",
-          "size": 219534,
-          "sha256": "63f3b80ed1b005a6ad59ba25e3b651d5ed9ed851205e56fedeed44bcdbd64ed7",
+          "size": 204315,
+          "sha256": "c6f9bea6154b495351e1cfd8a7299289d61676fd8d4315931b76071c709ee3eb",
           "width": 429,
           "height": 654
         },
@@ -2373,8 +2373,8 @@
         },
         {
           "path": "nesneler/festival/look/semsiyeli_kadin.png",
-          "size": 210111,
-          "sha256": "839c3c7b35313828364ca69e5180c9b7dcfde0710c8cf5fbfddd4d3c46d5182e",
+          "size": 202937,
+          "sha256": "552bcfc5cde64c48b348613203ac0aa4941d48b94098ffc2a286960af1f0ac6e",
           "width": 336,
           "height": 569
         },
@@ -2387,8 +2387,8 @@
         },
         {
           "path": "nesneler/festival/look/turist.png",
-          "size": 85281,
-          "sha256": "ad8c9804cfbafaa3c995ed8d2880b5f29540c7485f81e875132f59f572ad7e59",
+          "size": 83050,
+          "sha256": "3918eddabf7db1aa9bdf96ca53f79668f8c3d684c702321a41b34a6f41be386f",
           "width": 243,
           "height": 358
         },
@@ -2401,8 +2401,8 @@
         },
         {
           "path": "nesneler/festival/look/postaci.png",
-          "size": 121728,
-          "sha256": "aba33e3400df614ffe273494f570f54dc7eaaf2345021ddce20e6432b829aeb9",
+          "size": 116150,
+          "sha256": "fcab81e6eae97771e0b43fd6a28de7654e4a29a14c8216516db4fa7cce311c6f",
           "width": 290,
           "height": 433
         },
@@ -2415,8 +2415,8 @@
         },
         {
           "path": "nesneler/festival/look/garson.png",
-          "size": 190155,
-          "sha256": "38cf59707f64d0199e26dc8eee88e1591429ad7a41511fbd7090bafb6b477618",
+          "size": 183392,
+          "sha256": "7b932ea938d790c1548f8094d3a154cd4981095a5962d520525dfb5e578edb4c",
           "width": 359,
           "height": 549
         },
@@ -2429,8 +2429,8 @@
         },
         {
           "path": "nesneler/festival/look/firinci.png",
-          "size": 166386,
-          "sha256": "470582230dc79c3ac9ec3dca681836ee0c5802f096cbdb863fb87b89da1461ba",
+          "size": 163171,
+          "sha256": "e33268236c2a71f3b69d87be33c372634c1b62f0d3d9f1d992b54ae26c765bb8",
           "width": 331,
           "height": 528
         },
@@ -2443,8 +2443,8 @@
         },
         {
           "path": "nesneler/festival/look/kedili_kiz.png",
-          "size": 45052,
-          "sha256": "22912cae5bbcf7587a83bd2cd04d50769a3e1a3575674be5c0fbdc7d65a12a76",
+          "size": 43396,
+          "sha256": "f319177e755d3e21af2269dd0809e5b922b3485c87b87ecf68a9ee2e86144942",
           "width": 150,
           "height": 237
         },
@@ -2457,8 +2457,8 @@
         },
         {
           "path": "nesneler/festival/look/ressam.png",
-          "size": 72759,
-          "sha256": "5cfb0c148821ae50ef3d5cd6dc73efc10f29061589c5292303d1d53e01da3dff",
+          "size": 70805,
+          "sha256": "626b50584df79c6d5627e47371f8d8e4bf2500e8af390d1013f60cff9d4c3fe3",
           "width": 194,
           "height": 323
         }

@@ -1,0 +1,215 @@
+{
+  "levelId": 5,
+  "sceneId": "renk_siseliman",
+  "scene": "sahneler/renk_siseliman/scene.webp",
+  "depth": "sahneler/renk_siseliman/depth.webp",
+  "mode": "colorhunt",
+  "objectCount": 10,
+  "timePerObjectSec": 18,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": true,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "amphora",
+      "sprite": "nesneler/renk_siseliman/amphora.webp",
+      "x": 0.18526,
+      "y": 0.24674,
+      "height": 0.02344
+    },
+    {
+      "id": "red_coral",
+      "sprite": "nesneler/renk_siseliman/red_coral.webp",
+      "x": 0.43078,
+      "y": 0.6888,
+      "height": 0.03906
+    },
+    {
+      "id": "diving_helmet",
+      "sprite": "nesneler/renk_siseliman/diving_helmet.webp",
+      "x": 0.31275,
+      "y": 0.53906,
+      "height": 0.02604
+    },
+    {
+      "id": "coffee_pot",
+      "sprite": "nesneler/renk_siseliman/coffee_pot.webp",
+      "x": 0.28984,
+      "y": 0.34701,
+      "height": 0.03776
+    },
+    {
+      "id": "mandolin",
+      "sprite": "nesneler/renk_siseliman/mandolin.webp",
+      "x": 0.76444,
+      "y": 0.46354,
+      "height": 0.04297
+    },
+    {
+      "id": "clay_oil_lamp",
+      "sprite": "nesneler/renk_siseliman/clay_oil_lamp.webp",
+      "x": 0.61753,
+      "y": 0.5651,
+      "height": 0.02083
+    },
+    {
+      "id": "straw_hat",
+      "sprite": "nesneler/renk_siseliman/straw_hat.webp",
+      "x": 0.35159,
+      "y": 0.33008,
+      "height": 0.03255
+    },
+    {
+      "id": "pearl_oyster",
+      "sprite": "nesneler/renk_siseliman/pearl_oyster.webp",
+      "x": 0.76544,
+      "y": 0.26302,
+      "height": 0.02083
+    },
+    {
+      "id": "lemon_branch",
+      "sprite": "nesneler/renk_siseliman/lemon_branch.webp",
+      "x": 0.82271,
+      "y": 0.42383,
+      "height": 0.02214
+    },
+    {
+      "id": "starfish",
+      "sprite": "nesneler/renk_siseliman/starfish.webp",
+      "x": 0.57271,
+      "y": 0.6224,
+      "height": 0.03776
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.09462,
+    "y": 0.29492,
+    "height": 0.02995
+  },
+  "sceneSize": [
+    2677,
+    2048
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/renk_siseliman/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": []
+  },
+  "colorHunt": {
+    "color": "sahneler/renk_siseliman/renkli.webp",
+    "patches": {
+      "amphora": {
+        "sprite": "nesneler/renk_siseliman/renk/amphora.webp",
+        "box": [
+          0.173702,
+          0.228516,
+          0.022787,
+          0.036133
+        ]
+      },
+      "red_coral": {
+        "sprite": "nesneler/renk_siseliman/renk/red_coral.webp",
+        "box": [
+          0.411281,
+          0.662109,
+          0.039223,
+          0.053711
+        ]
+      },
+      "diving_helmet": {
+        "sprite": "nesneler/renk_siseliman/renk/diving_helmet.webp",
+        "box": [
+          0.299963,
+          0.52002,
+          0.025775,
+          0.038574
+        ]
+      },
+      "coffee_pot": {
+        "sprite": "nesneler/renk_siseliman/renk/coffee_pot.webp",
+        "box": [
+          0.266716,
+          0.320312,
+          0.045947,
+          0.053223
+        ]
+      },
+      "mandolin": {
+        "sprite": "nesneler/renk_siseliman/renk/mandolin.webp",
+        "box": [
+          0.746358,
+          0.434082,
+          0.035861,
+          0.058594
+        ]
+      },
+      "clay_oil_lamp": {
+        "sprite": "nesneler/renk_siseliman/renk/clay_oil_lamp.webp",
+        "box": [
+          0.600299,
+          0.547852,
+          0.034367,
+          0.034668
+        ]
+      },
+      "straw_hat": {
+        "sprite": "nesneler/renk_siseliman/renk/straw_hat.webp",
+        "box": [
+          0.323123,
+          0.304688,
+          0.057154,
+          0.050293
+        ]
+      },
+      "pearl_oyster": {
+        "sprite": "nesneler/renk_siseliman/renk/pearl_oyster.webp",
+        "box": [
+          0.751961,
+          0.246094,
+          0.026896,
+          0.033691
+        ]
+      },
+      "lemon_branch": {
+        "sprite": "nesneler/renk_siseliman/renk/lemon_branch.webp",
+        "box": [
+          0.808741,
+          0.406738,
+          0.027643,
+          0.034668
+        ]
+      },
+      "starfish": {
+        "sprite": "nesneler/renk_siseliman/renk/starfish.webp",
+        "box": [
+          0.552484,
+          0.596191,
+          0.040717,
+          0.052246
+        ]
+      },
+      "peek": {
+        "sprite": "nesneler/renk_siseliman/renk/peek.webp",
+        "box": [
+          0.081061,
+          0.273438,
+          0.027269,
+          0.043457
+        ]
+      }
+    }
+  }
+}

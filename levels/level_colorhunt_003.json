@@ -1,0 +1,324 @@
+{
+  "levelId": 3,
+  "sceneId": "renk_orman",
+  "scene": "sahneler/renk_orman/scene.webp",
+  "depth": "sahneler/renk_orman/depth.webp",
+  "mode": "colorhunt",
+  "objectCount": 10,
+  "timePerObjectSec": 20,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "sun_amulet",
+      "sprite": "nesneler/renk_orman/sun_amulet.webp",
+      "x": 0.71777,
+      "y": 0.17974,
+      "height": 0.01228
+    },
+    {
+      "id": "jade_monkey",
+      "sprite": "nesneler/renk_orman/jade_monkey.webp",
+      "x": 0.49121,
+      "y": 0.38438,
+      "height": 0.01296
+    },
+    {
+      "id": "field_journal",
+      "sprite": "nesneler/renk_orman/field_journal.webp",
+      "x": 0.29297,
+      "y": 0.19065,
+      "height": 0.01296
+    },
+    {
+      "id": "maracas",
+      "sprite": "nesneler/renk_orman/maracas.webp",
+      "x": 0.68359,
+      "y": 0.46555,
+      "height": 0.01364
+    },
+    {
+      "id": "sextant",
+      "sprite": "nesneler/renk_orman/sextant.webp",
+      "x": 0.54199,
+      "y": 0.52592,
+      "height": 0.01364
+    },
+    {
+      "id": "treasure_map",
+      "sprite": "nesneler/renk_orman/treasure_map.webp",
+      "x": 0.22949,
+      "y": 0.65211,
+      "height": 0.01228
+    },
+    {
+      "id": "rainstick",
+      "sprite": "nesneler/renk_orman/rainstick.webp",
+      "x": 0.79297,
+      "y": 0.68213,
+      "height": 0.01364
+    },
+    {
+      "id": "cacao_pod",
+      "sprite": "nesneler/renk_orman/cacao_pod.webp",
+      "x": 0.52734,
+      "y": 0.75409,
+      "height": 0.01296
+    },
+    {
+      "id": "beetle_jar",
+      "sprite": "nesneler/renk_orman/beetle_jar.webp",
+      "x": 0.5,
+      "y": 0.853,
+      "height": 0.01432
+    },
+    {
+      "id": "coconut_bowl",
+      "sprite": "nesneler/renk_orman/coconut_bowl.webp",
+      "x": 0.68359,
+      "y": 0.91371,
+      "height": 0.01569
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.16113,
+    "y": 0.3148,
+    "height": 0.01501
+  },
+  "sceneSize": [
+    2048,
+    5864
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/renk_orman/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/renk_orman/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.500977,
+          0.166951
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_0_1.webp",
+        "rect": [
+          0.499023,
+          0.0,
+          0.500977,
+          0.166951
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.166269,
+          0.500977,
+          0.167462
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_1_1.webp",
+        "rect": [
+          0.499023,
+          0.166269,
+          0.500977,
+          0.167462
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.333049,
+          0.500977,
+          0.167292
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_2_1.webp",
+        "rect": [
+          0.499023,
+          0.333049,
+          0.500977,
+          0.167292
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.499659,
+          0.500977,
+          0.167292
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_3_1.webp",
+        "rect": [
+          0.499023,
+          0.499659,
+          0.500977,
+          0.167292
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_4_0.webp",
+        "rect": [
+          0.0,
+          0.666269,
+          0.500977,
+          0.167462
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_4_1.webp",
+        "rect": [
+          0.499023,
+          0.666269,
+          0.500977,
+          0.167462
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_5_0.webp",
+        "rect": [
+          0.0,
+          0.833049,
+          0.500977,
+          0.166951
+        ]
+      },
+      {
+        "path": "sahneler/renk_orman/game/t_5_1.webp",
+        "rect": [
+          0.499023,
+          0.833049,
+          0.500977,
+          0.166951
+        ]
+      }
+    ]
+  },
+  "colorHunt": {
+    "color": "sahneler/renk_orman/renkli.webp",
+    "patches": {
+      "sun_amulet": {
+        "sprite": "nesneler/renk_orman/renk/sun_amulet.webp",
+        "box": [
+          0.69873,
+          0.171044,
+          0.038574,
+          0.017394
+        ]
+      },
+      "jade_monkey": {
+        "sprite": "nesneler/renk_orman/renk/jade_monkey.webp",
+        "box": [
+          0.470703,
+          0.375341,
+          0.041016,
+          0.018076
+        ]
+      },
+      "field_journal": {
+        "sprite": "nesneler/renk_orman/renk/field_journal.webp",
+        "box": [
+          0.269531,
+          0.181617,
+          0.047363,
+          0.018076
+        ]
+      },
+      "maracas": {
+        "sprite": "nesneler/renk_orman/renk/maracas.webp",
+        "box": [
+          0.659668,
+          0.456173,
+          0.047852,
+          0.018759
+        ]
+      },
+      "sextant": {
+        "sprite": "nesneler/renk_orman/renk/sextant.webp",
+        "box": [
+          0.516113,
+          0.516542,
+          0.051758,
+          0.018759
+        ]
+      },
+      "treasure_map": {
+        "sprite": "nesneler/renk_orman/renk/treasure_map.webp",
+        "box": [
+          0.203613,
+          0.643417,
+          0.051758,
+          0.017394
+        ]
+      },
+      "rainstick": {
+        "sprite": "nesneler/renk_orman/renk/rainstick.webp",
+        "box": [
+          0.769531,
+          0.672749,
+          0.046875,
+          0.018759
+        ]
+      },
+      "cacao_pod": {
+        "sprite": "nesneler/renk_orman/renk/cacao_pod.webp",
+        "box": [
+          0.497559,
+          0.744884,
+          0.05957,
+          0.018417
+        ]
+      },
+      "beetle_jar": {
+        "sprite": "nesneler/renk_orman/renk/beetle_jar.webp",
+        "box": [
+          0.479492,
+          0.843111,
+          0.040527,
+          0.019782
+        ]
+      },
+      "coconut_bowl": {
+        "sprite": "nesneler/renk_orman/renk/coconut_bowl.webp",
+        "box": [
+          0.643555,
+          0.902626,
+          0.080078,
+          0.022169
+        ]
+      },
+      "peek": {
+        "sprite": "nesneler/renk_orman/renk/peek.webp",
+        "box": [
+          0.137695,
+          0.30457,
+          0.046875,
+          0.020464
+        ]
+      }
+    }
+  }
+}

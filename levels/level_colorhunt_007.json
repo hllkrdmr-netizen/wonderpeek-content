@@ -1,0 +1,215 @@
+{
+  "levelId": 7,
+  "sceneId": "renk_kabuk",
+  "scene": "sahneler/renk_kabuk/scene.webp",
+  "depth": "sahneler/renk_kabuk/depth.webp",
+  "mode": "colorhunt",
+  "objectCount": 10,
+  "timePerObjectSec": 15,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "pearl_tiara",
+      "sprite": "nesneler/renk_kabuk/pearl_tiara.webp",
+      "x": 0.17915,
+      "y": 0.27148,
+      "height": 0.02214
+    },
+    {
+      "id": "sea_glass_bottle",
+      "sprite": "nesneler/renk_kabuk/sea_glass_bottle.webp",
+      "x": 0.09501,
+      "y": 0.8431,
+      "height": 0.03255
+    },
+    {
+      "id": "goblet",
+      "sprite": "nesneler/renk_kabuk/goblet.webp",
+      "x": 0.68078,
+      "y": 0.20117,
+      "height": 0.02734
+    },
+    {
+      "id": "crystal_ball",
+      "sprite": "nesneler/renk_kabuk/crystal_ball.webp",
+      "x": 0.4316,
+      "y": 0.48828,
+      "height": 0.02344
+    },
+    {
+      "id": "shell_pocket_watch",
+      "sprite": "nesneler/renk_kabuk/shell_pocket_watch.webp",
+      "x": 0.58523,
+      "y": 0.50651,
+      "height": 0.02344
+    },
+    {
+      "id": "coin_pouch",
+      "sprite": "nesneler/renk_kabuk/coin_pouch.webp",
+      "x": 0.83496,
+      "y": 0.70833,
+      "height": 0.02344
+    },
+    {
+      "id": "trident",
+      "sprite": "nesneler/renk_kabuk/trident.webp",
+      "x": 0.61346,
+      "y": 0.76172,
+      "height": 0.03385
+    },
+    {
+      "id": "lyre",
+      "sprite": "nesneler/renk_kabuk/lyre.webp",
+      "x": 0.19815,
+      "y": 0.59961,
+      "height": 0.03125
+    },
+    {
+      "id": "porthole",
+      "sprite": "nesneler/renk_kabuk/porthole.webp",
+      "x": 0.84148,
+      "y": 0.41992,
+      "height": 0.02474
+    },
+    {
+      "id": "compact_mirror",
+      "sprite": "nesneler/renk_kabuk/compact_mirror.webp",
+      "x": 0.84419,
+      "y": 0.57487,
+      "height": 0.02474
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.76602,
+    "y": 0.49089,
+    "height": 0.02865
+  },
+  "sceneSize": [
+    2456,
+    2048
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/renk_kabuk/game/lo.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": []
+  },
+  "colorHunt": {
+    "color": "sahneler/renk_kabuk/renkli.webp",
+    "patches": {
+      "pearl_tiara": {
+        "sprite": "nesneler/renk_kabuk/renk/pearl_tiara.webp",
+        "box": [
+          0.160016,
+          0.253906,
+          0.038274,
+          0.035645
+        ]
+      },
+      "sea_glass_bottle": {
+        "sprite": "nesneler/renk_kabuk/renk/sea_glass_bottle.webp",
+        "box": [
+          0.081026,
+          0.819336,
+          0.027687,
+          0.047363
+        ]
+      },
+      "goblet": {
+        "sprite": "nesneler/renk_kabuk/renk/goblet.webp",
+        "box": [
+          0.667752,
+          0.180664,
+          0.026059,
+          0.041016
+        ]
+      },
+      "crystal_ball": {
+        "sprite": "nesneler/renk_kabuk/renk/crystal_ball.webp",
+        "box": [
+          0.418974,
+          0.470215,
+          0.025244,
+          0.036133
+        ]
+      },
+      "shell_pocket_watch": {
+        "sprite": "nesneler/renk_kabuk/renk/shell_pocket_watch.webp",
+        "box": [
+          0.572476,
+          0.488281,
+          0.025244,
+          0.036133
+        ]
+      },
+      "coin_pouch": {
+        "sprite": "nesneler/renk_kabuk/renk/coin_pouch.webp",
+        "box": [
+          0.816775,
+          0.689941,
+          0.036645,
+          0.037109
+        ]
+      },
+      "trident": {
+        "sprite": "nesneler/renk_kabuk/renk/trident.webp",
+        "box": [
+          0.595277,
+          0.737793,
+          0.036238,
+          0.04834
+        ]
+      },
+      "lyre": {
+        "sprite": "nesneler/renk_kabuk/renk/lyre.webp",
+        "box": [
+          0.181596,
+          0.577148,
+          0.033388,
+          0.044922
+        ]
+      },
+      "porthole": {
+        "sprite": "nesneler/renk_kabuk/renk/porthole.webp",
+        "box": [
+          0.824919,
+          0.400391,
+          0.033388,
+          0.038574
+        ]
+      },
+      "compact_mirror": {
+        "sprite": "nesneler/renk_kabuk/renk/compact_mirror.webp",
+        "box": [
+          0.826547,
+          0.555664,
+          0.035423,
+          0.038574
+        ]
+      },
+      "peek": {
+        "sprite": "nesneler/renk_kabuk/renk/peek.webp",
+        "box": [
+          0.751629,
+          0.469727,
+          0.028909,
+          0.04248
+        ]
+      }
+    }
+  }
+}

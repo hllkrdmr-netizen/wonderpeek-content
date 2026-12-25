@@ -1,0 +1,1114 @@
+{
+  "levelId": 3,
+  "sceneId": "usta_nil",
+  "scene": "sahneler/usta_nil/scene.webp",
+  "depth": "sahneler/usta_nil/depth.webp",
+  "mode": "master",
+  "objectCount": 40,
+  "timePerObjectSec": 20,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "ruby_brooch",
+      "sprite": "nesneler/usta_nil/ruby_brooch.webp",
+      "x": 0.35206,
+      "y": 0.34505,
+      "height": 0.02344,
+      "brightness": 1.0,
+      "tint": [
+        1.085,
+        1.002,
+        0.913
+      ],
+      "shadow": 0.38
+    },
+    {
+      "id": "cherries",
+      "sprite": "nesneler/usta_nil/cherries.webp",
+      "x": 0.089,
+      "y": 0.78255,
+      "height": 0.02604,
+      "brightness": 1.02,
+      "tint": [
+        1.085,
+        1.002,
+        0.913
+      ],
+      "shadow": 0.4
+    },
+    {
+      "id": "pith_helmet",
+      "sprite": "nesneler/usta_nil/pith_helmet.webp",
+      "x": 0.7318,
+      "y": 0.83529,
+      "height": 0.02214,
+      "brightness": 0.916,
+      "tint": [
+        1.093,
+        0.983,
+        0.923
+      ],
+      "shadow": 0.33
+    },
+    {
+      "id": "toy_car",
+      "sprite": "nesneler/usta_nil/toy_car.webp",
+      "x": 0.89399,
+      "y": 0.25586,
+      "height": 0.02214,
+      "brightness": 0.981,
+      "tint": [
+        1.088,
+        1.019,
+        0.893
+      ],
+      "shadow": 0.36
+    },
+    {
+      "id": "hourglass",
+      "sprite": "nesneler/usta_nil/hourglass.webp",
+      "x": 0.57753,
+      "y": 0.30339,
+      "height": 0.03125,
+      "brightness": 0.898,
+      "tint": [
+        1.111,
+        0.997,
+        0.892
+      ],
+      "shadow": 0.32
+    },
+    {
+      "id": "trumpet",
+      "sprite": "nesneler/usta_nil/trumpet.webp",
+      "x": 0.85146,
+      "y": 0.41797,
+      "height": 0.02344,
+      "brightness": 1.002,
+      "tint": [
+        1.084,
+        0.997,
+        0.919
+      ],
+      "shadow": 0.38
+    },
+    {
+      "id": "archaeology_brush",
+      "sprite": "nesneler/usta_nil/archaeology_brush.webp",
+      "x": 0.71203,
+      "y": 0.27214,
+      "height": 0.02865,
+      "brightness": 1.02,
+      "tint": [
+        1.086,
+        1.009,
+        0.905
+      ],
+      "shadow": 0.42
+    },
+    {
+      "id": "pretzel",
+      "sprite": "nesneler/usta_nil/pretzel.webp",
+      "x": 0.2235,
+      "y": 0.41211,
+      "height": 0.02214,
+      "brightness": 0.983,
+      "tint": [
+        1.053,
+        1.022,
+        0.925
+      ],
+      "shadow": 0.37
+    },
+    {
+      "id": "cheese_wedge",
+      "sprite": "nesneler/usta_nil/cheese_wedge.webp",
+      "x": 0.05934,
+      "y": 0.20703,
+      "height": 0.02214,
+      "brightness": 0.982,
+      "tint": [
+        1.091,
+        0.995,
+        0.914
+      ],
+      "shadow": 0.37
+    },
+    {
+      "id": "sapphire_ring",
+      "sprite": "nesneler/usta_nil/sapphire_ring.webp",
+      "x": 0.49842,
+      "y": 0.52995,
+      "height": 0.02344,
+      "brightness": 1.02,
+      "tint": [
+        1.065,
+        1.003,
+        0.932
+      ],
+      "shadow": 0.42
+    },
+    {
+      "id": "soccer_ball",
+      "sprite": "nesneler/usta_nil/soccer_ball.webp",
+      "x": 0.03165,
+      "y": 0.79492,
+      "height": 0.02474,
+      "brightness": 1.012,
+      "tint": [
+        1.073,
+        1.0,
+        0.926
+      ],
+      "shadow": 0.38
+    },
+    {
+      "id": "jewelry_box",
+      "sprite": "nesneler/usta_nil/jewelry_box.webp",
+      "x": 0.33426,
+      "y": 0.16732,
+      "height": 0.02344,
+      "brightness": 1.011,
+      "tint": [
+        1.1,
+        0.999,
+        0.9
+      ],
+      "shadow": 0.38
+    },
+    {
+      "id": "lollipop",
+      "sprite": "nesneler/usta_nil/lollipop.webp",
+      "x": 0.94343,
+      "y": 0.77799,
+      "height": 0.03255,
+      "brightness": 1.015,
+      "tint": [
+        1.079,
+        1.015,
+        0.906
+      ],
+      "shadow": 0.39
+    },
+    {
+      "id": "cupcake",
+      "sprite": "nesneler/usta_nil/cupcake.webp",
+      "x": 0.4015,
+      "y": 0.73633,
+      "height": 0.02734,
+      "brightness": 1.02,
+      "tint": [
+        1.083,
+        1.004,
+        0.913
+      ],
+      "shadow": 0.4
+    },
+    {
+      "id": "ice_cream_cone",
+      "sprite": "nesneler/usta_nil/ice_cream_cone.webp",
+      "x": 0.62698,
+      "y": 0.43359,
+      "height": 0.03125,
+      "brightness": 1.02,
+      "tint": [
+        1.058,
+        1.014,
+        0.927
+      ],
+      "shadow": 0.4
+    },
+    {
+      "id": "emerald_pendant",
+      "sprite": "nesneler/usta_nil/emerald_pendant.webp",
+      "x": 0.30854,
+      "y": 0.78906,
+      "height": 0.02995,
+      "brightness": 1.02,
+      "tint": [
+        1.075,
+        1.006,
+        0.919
+      ],
+      "shadow": 0.42
+    },
+    {
+      "id": "pearl_necklace",
+      "sprite": "nesneler/usta_nil/pearl_necklace.webp",
+      "x": 0.92959,
+      "y": 0.51497,
+      "height": 0.02214,
+      "brightness": 1.02,
+      "tint": [
+        1.08,
+        1.004,
+        0.916
+      ],
+      "shadow": 0.4
+    },
+    {
+      "id": "canteen",
+      "sprite": "nesneler/usta_nil/canteen.webp",
+      "x": 0.1157,
+      "y": 0.66016,
+      "height": 0.02734,
+      "brightness": 1.02,
+      "tint": [
+        1.055,
+        1.007,
+        0.938
+      ],
+      "shadow": 0.39
+    },
+    {
+      "id": "watermelon_slice",
+      "sprite": "nesneler/usta_nil/watermelon_slice.webp",
+      "x": 0.68038,
+      "y": 0.51497,
+      "height": 0.02214,
+      "brightness": 1.02,
+      "tint": [
+        1.062,
+        1.009,
+        0.929
+      ],
+      "shadow": 0.4
+    },
+    {
+      "id": "donut",
+      "sprite": "nesneler/usta_nil/donut.webp",
+      "x": 0.53402,
+      "y": 0.44466,
+      "height": 0.02214,
+      "brightness": 1.02,
+      "tint": [
+        1.089,
+        1.003,
+        0.908
+      ],
+      "shadow": 0.4
+    },
+    {
+      "id": "whistle",
+      "sprite": "nesneler/usta_nil/whistle.webp",
+      "x": 0.62698,
+      "y": 0.76888,
+      "height": 0.02474,
+      "brightness": 1.02,
+      "tint": [
+        1.084,
+        0.997,
+        0.918
+      ],
+      "shadow": 0.41
+    },
+    {
+      "id": "trowel",
+      "sprite": "nesneler/usta_nil/trowel.webp",
+      "x": 0.91377,
+      "y": 0.69792,
+      "height": 0.02995,
+      "brightness": 0.969,
+      "tint": [
+        0.973,
+        1.05,
+        0.978
+      ],
+      "shadow": 0.36
+    },
+    {
+      "id": "binoculars",
+      "sprite": "nesneler/usta_nil/binoculars.webp",
+      "x": 0.25712,
+      "y": 0.83464,
+      "height": 0.02344,
+      "brightness": 0.89,
+      "tint": [
+        1.081,
+        1.004,
+        0.915
+      ],
+      "shadow": 0.31
+    },
+    {
+      "id": "umbrella",
+      "sprite": "nesneler/usta_nil/umbrella.webp",
+      "x": 0.05142,
+      "y": 0.36914,
+      "height": 0.03646,
+      "brightness": 0.97,
+      "tint": [
+        1.069,
+        1.002,
+        0.929
+      ],
+      "shadow": 0.36
+    },
+    {
+      "id": "paper_boat",
+      "sprite": "nesneler/usta_nil/paper_boat.webp",
+      "x": 0.4915,
+      "y": 0.28971,
+      "height": 0.02214,
+      "brightness": 1.02,
+      "tint": [
+        1.092,
+        1.004,
+        0.904
+      ],
+      "shadow": 0.39
+    },
+    {
+      "id": "guitar",
+      "sprite": "nesneler/usta_nil/guitar.webp",
+      "x": 0.02176,
+      "y": 0.30729,
+      "height": 0.03646,
+      "brightness": 0.933,
+      "tint": [
+        1.099,
+        0.996,
+        0.905
+      ],
+      "shadow": 0.34
+    },
+    {
+      "id": "chocolate_bar",
+      "sprite": "nesneler/usta_nil/chocolate_bar.webp",
+      "x": 0.30063,
+      "y": 0.14974,
+      "height": 0.02604,
+      "brightness": 0.98,
+      "tint": [
+        1.089,
+        1.007,
+        0.903
+      ],
+      "shadow": 0.36
+    },
+    {
+      "id": "wristwatch",
+      "sprite": "nesneler/usta_nil/wristwatch.webp",
+      "x": 0.9731,
+      "y": 0.50911,
+      "height": 0.02995,
+      "brightness": 0.994,
+      "tint": [
+        1.079,
+        1.026,
+        0.895
+      ],
+      "shadow": 0.37
+    },
+    {
+      "id": "sextant",
+      "sprite": "nesneler/usta_nil/sextant.webp",
+      "x": 0.52116,
+      "y": 0.77865,
+      "height": 0.02474,
+      "brightness": 1.02,
+      "tint": [
+        1.082,
+        1.002,
+        0.915
+      ],
+      "shadow": 0.42
+    },
+    {
+      "id": "baseball_cap",
+      "sprite": "nesneler/usta_nil/baseball_cap.webp",
+      "x": 0.64082,
+      "y": 0.20182,
+      "height": 0.02344,
+      "brightness": 1.02,
+      "tint": [
+        1.076,
+        1.012,
+        0.912
+      ],
+      "shadow": 0.42
+    },
+    {
+      "id": "sunglasses",
+      "sprite": "nesneler/usta_nil/sunglasses.webp",
+      "x": 0.3926,
+      "y": 0.47396,
+      "height": 0.02214,
+      "brightness": 0.95,
+      "tint": [
+        1.081,
+        1.013,
+        0.906
+      ],
+      "shadow": 0.35
+    },
+    {
+      "id": "croissant",
+      "sprite": "nesneler/usta_nil/croissant.webp",
+      "x": 0.17405,
+      "y": 0.26888,
+      "height": 0.02214,
+      "brightness": 1.02,
+      "tint": [
+        1.06,
+        1.008,
+        0.932
+      ],
+      "shadow": 0.41
+    },
+    {
+      "id": "roller_skate",
+      "sprite": "nesneler/usta_nil/roller_skate.webp",
+      "x": 0.87025,
+      "y": 0.83268,
+      "height": 0.02734,
+      "brightness": 0.935,
+      "tint": [
+        1.091,
+        0.99,
+        0.919
+      ],
+      "shadow": 0.34
+    },
+    {
+      "id": "headphones",
+      "sprite": "nesneler/usta_nil/headphones.webp",
+      "x": 0.70411,
+      "y": 0.36068,
+      "height": 0.02734,
+      "brightness": 1.02,
+      "tint": [
+        1.07,
+        1.013,
+        0.917
+      ],
+      "shadow": 0.4
+    },
+    {
+      "id": "pearl_earrings",
+      "sprite": "nesneler/usta_nil/pearl_earrings.webp",
+      "x": 0.01879,
+      "y": 0.39258,
+      "height": 0.02865,
+      "brightness": 0.931,
+      "tint": [
+        1.061,
+        1.022,
+        0.917
+      ],
+      "shadow": 0.34
+    },
+    {
+      "id": "compass",
+      "sprite": "nesneler/usta_nil/compass.webp",
+      "x": 0.75158,
+      "y": 0.50391,
+      "height": 0.02734,
+      "brightness": 1.02,
+      "tint": [
+        1.086,
+        1.001,
+        0.913
+      ],
+      "shadow": 0.4
+    },
+    {
+      "id": "hair_comb",
+      "sprite": "nesneler/usta_nil/hair_comb.webp",
+      "x": 0.84652,
+      "y": 0.59766,
+      "height": 0.02214,
+      "brightness": 1.02,
+      "tint": [
+        1.065,
+        1.001,
+        0.935
+      ],
+      "shadow": 0.4
+    },
+    {
+      "id": "perfume_vial",
+      "sprite": "nesneler/usta_nil/perfume_vial.webp",
+      "x": 0.26305,
+      "y": 0.50781,
+      "height": 0.02604,
+      "brightness": 0.98,
+      "tint": [
+        1.084,
+        1.002,
+        0.914
+      ],
+      "shadow": 0.36
+    },
+    {
+      "id": "silver_bangle",
+      "sprite": "nesneler/usta_nil/silver_bangle.webp",
+      "x": 0.18987,
+      "y": 0.51628,
+      "height": 0.02214,
+      "brightness": 0.956,
+      "tint": [
+        1.02,
+        1.034,
+        0.946
+      ],
+      "shadow": 0.35
+    },
+    {
+      "id": "pocket_knife",
+      "sprite": "nesneler/usta_nil/pocket_knife.webp",
+      "x": 0.26602,
+      "y": 0.68294,
+      "height": 0.02474,
+      "brightness": 1.011,
+      "tint": [
+        1.033,
+        1.026,
+        0.941
+      ],
+      "shadow": 0.38
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.43216,
+    "y": 0.48372,
+    "height": 0.02865
+  },
+  "sceneSize": [
+    6741,
+    2048
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/usta_nil/genel.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/usta_nil/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.071799,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_1.webp",
+        "rect": [
+          0.071206,
+          0.0,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_2.webp",
+        "rect": [
+          0.14256,
+          0.0,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_3.webp",
+        "rect": [
+          0.213915,
+          0.0,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_4.webp",
+        "rect": [
+          0.285418,
+          0.0,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_5.webp",
+        "rect": [
+          0.35692,
+          0.0,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_6.webp",
+        "rect": [
+          0.428275,
+          0.0,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_7.webp",
+        "rect": [
+          0.499629,
+          0.0,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_8.webp",
+        "rect": [
+          0.571132,
+          0.0,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_9.webp",
+        "rect": [
+          0.642635,
+          0.0,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_10.webp",
+        "rect": [
+          0.713989,
+          0.0,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_11.webp",
+        "rect": [
+          0.785343,
+          0.0,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_12.webp",
+        "rect": [
+          0.856846,
+          0.0,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_0_13.webp",
+        "rect": [
+          0.928349,
+          0.0,
+          0.071651,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249023,
+          0.071799,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_1.webp",
+        "rect": [
+          0.071206,
+          0.249023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_2.webp",
+        "rect": [
+          0.14256,
+          0.249023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_3.webp",
+        "rect": [
+          0.213915,
+          0.249023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_4.webp",
+        "rect": [
+          0.285418,
+          0.249023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_5.webp",
+        "rect": [
+          0.35692,
+          0.249023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_6.webp",
+        "rect": [
+          0.428275,
+          0.249023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_7.webp",
+        "rect": [
+          0.499629,
+          0.249023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_8.webp",
+        "rect": [
+          0.571132,
+          0.249023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_9.webp",
+        "rect": [
+          0.642635,
+          0.249023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_10.webp",
+        "rect": [
+          0.713989,
+          0.249023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_11.webp",
+        "rect": [
+          0.785343,
+          0.249023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_12.webp",
+        "rect": [
+          0.856846,
+          0.249023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_1_13.webp",
+        "rect": [
+          0.928349,
+          0.249023,
+          0.071651,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499023,
+          0.071799,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_1.webp",
+        "rect": [
+          0.071206,
+          0.499023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_2.webp",
+        "rect": [
+          0.14256,
+          0.499023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_3.webp",
+        "rect": [
+          0.213915,
+          0.499023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_4.webp",
+        "rect": [
+          0.285418,
+          0.499023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_5.webp",
+        "rect": [
+          0.35692,
+          0.499023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_6.webp",
+        "rect": [
+          0.428275,
+          0.499023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_7.webp",
+        "rect": [
+          0.499629,
+          0.499023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_8.webp",
+        "rect": [
+          0.571132,
+          0.499023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_9.webp",
+        "rect": [
+          0.642635,
+          0.499023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_10.webp",
+        "rect": [
+          0.713989,
+          0.499023,
+          0.071948,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_11.webp",
+        "rect": [
+          0.785343,
+          0.499023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_12.webp",
+        "rect": [
+          0.856846,
+          0.499023,
+          0.072096,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_2_13.webp",
+        "rect": [
+          0.928349,
+          0.499023,
+          0.071651,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749023,
+          0.071799,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_1.webp",
+        "rect": [
+          0.071206,
+          0.749023,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_2.webp",
+        "rect": [
+          0.14256,
+          0.749023,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_3.webp",
+        "rect": [
+          0.213915,
+          0.749023,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_4.webp",
+        "rect": [
+          0.285418,
+          0.749023,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_5.webp",
+        "rect": [
+          0.35692,
+          0.749023,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_6.webp",
+        "rect": [
+          0.428275,
+          0.749023,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_7.webp",
+        "rect": [
+          0.499629,
+          0.749023,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_8.webp",
+        "rect": [
+          0.571132,
+          0.749023,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_9.webp",
+        "rect": [
+          0.642635,
+          0.749023,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_10.webp",
+        "rect": [
+          0.713989,
+          0.749023,
+          0.071948,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_11.webp",
+        "rect": [
+          0.785343,
+          0.749023,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_12.webp",
+        "rect": [
+          0.856846,
+          0.749023,
+          0.072096,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_nil/game/t_3_13.webp",
+        "rect": [
+          0.928349,
+          0.749023,
+          0.071651,
+          0.250977
+        ]
+      }
+    ]
+  },
+  "master": {
+    "trayWindow": 6,
+    "grid": [
+      14,
+      4
+    ],
+    "card": "sahneler/usta_nil/kart.webp"
+  }
+}
