@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "levels": [
     {
       "id": 1,
@@ -29421,19 +29421,19 @@
       "id": 2,
       "mode": "master",
       "thumb": "sahneler/usta_seker/thumb.webp",
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene",
         "master"
       ],
       "level": "levels/level_master_002.json",
-      "size": 4033887,
+      "size": 4209661,
       "files": [
         {
           "path": "levels/level_master_002.json",
-          "size": 21746,
-          "sha256": "b3a1bc2787638b7f2bccf69f6ab123f499a486a3b0a9f4601324ac759aa69d32"
+          "size": 28843,
+          "sha256": "76e87b8bb53c9d64db8b74ae55d887f7ef5fad82a86116a1bf9729574b506e50"
         },
         {
           "path": "sahneler/usta_seker/genel.webp",
@@ -29743,25 +29743,18 @@
           "height": 352
         },
         {
-          "path": "nesneler/usta_seker/magnifying_glass.webp",
-          "size": 14440,
-          "sha256": "63e3b0196a9c178772491cb93e2fe6429b7d30601d1e402968ad81133bdb9f8e",
-          "width": 221,
+          "path": "nesneler/usta_seker/box_camera.webp",
+          "size": 26294,
+          "sha256": "b5f70d7e50881476e3c481bae7e166e65e1a151f220347b52eab31d2a33883e0",
+          "width": 227,
           "height": 256
         },
         {
-          "path": "nesneler/usta_seker/tin_robot.webp",
-          "size": 23610,
-          "sha256": "d63e6598daca932205cc77278cca93ba6ab1f2625fc82778e62006b6dc305589",
-          "width": 202,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/rubber_duck.webp",
-          "size": 17786,
-          "sha256": "44336391cf74120420e15eb84902aa8f9bccd5b5f0a29bdd8c121c954b83acac",
-          "width": 232,
-          "height": 256
+          "path": "nesneler/usta_seker/look/box_camera.png",
+          "size": 4268,
+          "sha256": "f3d696913dfc23162e0e06ac8bf848d95ff58a319655ef9453f6abd2bfbae20e",
+          "width": 40,
+          "height": 43
         },
         {
           "path": "nesneler/usta_seker/kite.webp",
@@ -29771,242 +29764,11 @@
           "height": 256
         },
         {
-          "path": "nesneler/usta_seker/hand_fan.webp",
-          "size": 23994,
-          "sha256": "528966bea3de5b1aae62969022e0e177c83556ae4241a45a54a5e3828f51bef6",
-          "width": 256,
-          "height": 168
-        },
-        {
-          "path": "nesneler/usta_seker/pencil.webp",
-          "size": 10170,
-          "sha256": "b68bb31b3b42826b8bf9c34e5b8212e5761efee4347fe2a777ef1a2a498c4246",
-          "width": 189,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/paint_palette.webp",
-          "size": 20080,
-          "sha256": "bc0e69b426c35fce2ee54b3fcf07152100c9da73352e4a4419496e55ba3a145f",
-          "width": 256,
-          "height": 199
-        },
-        {
-          "path": "nesneler/usta_seker/top_hat.webp",
-          "size": 20468,
-          "sha256": "d7a6eab1a4cce91274c23c902e8cba4b3e9485124e858a7d9f846069356dfb0d",
-          "width": 256,
-          "height": 229
-        },
-        {
-          "path": "nesneler/usta_seker/bow_tie.webp",
-          "size": 17940,
-          "sha256": "996523151bda2a7c20b2cdd5a2fbe74e0d6e5e6753ae0981da33512728298ad7",
-          "width": 256,
-          "height": 155
-        },
-        {
-          "path": "nesneler/usta_seker/thread_spool.webp",
-          "size": 20270,
-          "sha256": "53c66b5d1b0198bc7a3ccc7e987495facd3652214be80494246b03d555532ef2",
-          "width": 189,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/embroidery_hoop.webp",
-          "size": 24532,
-          "sha256": "e99d1cc69eafa24088a4ee84c71efd1de9d2ce3c2c277751ecf7e1e671e402e5",
-          "width": 220,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/light_bulb.webp",
-          "size": 14098,
-          "sha256": "c4a55be29c310e0c9f3ec46c3d6a02632b9d99508a293ea46c216311154219ec",
-          "width": 162,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/toy_soldier.webp",
-          "size": 14632,
-          "sha256": "bfe5a66a93db7b13c15149471d5f7bb479c4c8eea0175d458cfc4a251d6e753f",
-          "width": 100,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/embroidery_scissors.webp",
-          "size": 17830,
-          "sha256": "54babc849d3cb48aeb4d9af43359dd4faff082e057607fa7393264bae548650d",
-          "width": 256,
-          "height": 217
-        },
-        {
-          "path": "nesneler/usta_seker/telescope.webp",
-          "size": 13418,
-          "sha256": "1dca709802ee319d5ae620e169a601b5d2c145bfebb84e8dd499d0152a347825",
-          "width": 256,
-          "height": 219
-        },
-        {
-          "path": "nesneler/usta_seker/rain_boot.webp",
-          "size": 17090,
-          "sha256": "bd72671f82b376ecf24cc633f7fc0262d2ec8b4ed5b572db5c7cbc391e39c781",
-          "width": 210,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/alarm_clock.webp",
-          "size": 21034,
-          "sha256": "834e95b0e2f5e89196c790b2c73ba9ce3b325a00b707772265c4117f5288bacf",
-          "width": 188,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/sewing_needle.webp",
-          "size": 15884,
-          "sha256": "668d690b4ffbf0c61a15a8007bb1706bc8e5192f58943af07d1b5dfc84924c1c",
-          "width": 204,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/yoyo.webp",
-          "size": 24654,
-          "sha256": "0a8dd45e9d2eede5564bd9e77457699f5e74b18dfdfcb1d0b029a30d4b398f06",
-          "width": 198,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/monocle.webp",
-          "size": 22448,
-          "sha256": "ffd484c803e63f01df3e96aa281c7fa91a5a9b96485dc4f371d76e845e3e6e00",
-          "width": 227,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/toy_airplane.webp",
-          "size": 22272,
-          "sha256": "b9d80f1406f4c004a0fd7238b751471903cd670daca759c4b1e04aa4d9e8b3a0",
-          "width": 256,
-          "height": 201
-        },
-        {
-          "path": "nesneler/usta_seker/teddy_bear.webp",
-          "size": 26508,
-          "sha256": "c96f7cc9f7eac78fd51e5e6b04f6a9120844af00c942725f6bd72c481b5289f9",
-          "width": 205,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/jack_in_the_box.webp",
-          "size": 24218,
-          "sha256": "fa0e90c17997a5565270d23fbc936aaddfc106f09e75dc11483776fe443ceb60",
-          "width": 201,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/envelope.webp",
-          "size": 10704,
-          "sha256": "07e44312c95ff5f58d6b931dd0cf680058f9ecb64fbfb18f9b1eb388bd037791",
-          "width": 256,
-          "height": 175
-        },
-        {
-          "path": "nesneler/usta_seker/box_camera.webp",
-          "size": 26294,
-          "sha256": "b5f70d7e50881476e3c481bae7e166e65e1a151f220347b52eab31d2a33883e0",
-          "width": 227,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/yarn_ball.webp",
-          "size": 21396,
-          "sha256": "5454609a8fb8d265f2ed67b69df3b2c594cc55c35e6e118bffe3f50694ee12c7",
-          "width": 204,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/paintbrush.webp",
-          "size": 9864,
-          "sha256": "12c96a1cdc1bcc5503df99bbabe8b5477a82126f57a01b028c78dd9203aec016",
-          "width": 220,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/glove.webp",
-          "size": 20214,
-          "sha256": "0f90dd29bda340c3b300b763af92f486af2222d4e67a45b26907e078d81ea93c",
-          "width": 256,
-          "height": 254
-        },
-        {
-          "path": "nesneler/usta_seker/pincushion.webp",
-          "size": 25244,
-          "sha256": "70d32b2b3aac26c42b8f5053c026e31833da168218a47dd0ec0e3ed9f6f62a67",
-          "width": 228,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/walking_cane.webp",
-          "size": 10476,
-          "sha256": "3499634eeb982290e56a7dcd463c8ac8ca9e5ab3943bd33d0a7ab4fdcdf0ba0d",
-          "width": 214,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/toy_train.webp",
-          "size": 30202,
-          "sha256": "cf0bccbf05654f41523d45833137000e742e4b1ba0f5e4263d69e14dd2d65688",
-          "width": 256,
-          "height": 227
-        },
-        {
-          "path": "nesneler/usta_seker/scarf.webp",
-          "size": 29484,
-          "sha256": "80d755806255f0f96d1abfa9aac4ca238e709d71977a10be48b0afca5b692de2",
-          "width": 229,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/thimble.webp",
-          "size": 25054,
-          "sha256": "591eefbc777305ef8bf678f2b05a6b1b7fe92edbd1e860140518ec81793342a1",
-          "width": 224,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/spinning_top.webp",
-          "size": 16124,
-          "sha256": "344882e8322afd2fe29499c490a07c6b94c60bbddb7f94a5cc1023d2c0835797",
-          "width": 211,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/measuring_tape.webp",
-          "size": 25226,
-          "sha256": "5db18351dbc84a39fcbf48c7276944627790eb67f7d03669b057033f94af8e4e",
-          "width": 244,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_seker/crayon.webp",
-          "size": 10808,
-          "sha256": "97d7340dfd40eb74c50db990b6a2e15fbf3dac7734b17b694168954238f673fa",
-          "width": 256,
-          "height": 231
-        },
-        {
-          "path": "nesneler/usta_seker/spectacles.webp",
-          "size": 15742,
-          "sha256": "88d0ea08ae89d47cf99f723d57a9b8808aff16ef6fb99042dc97e51ecaada65b",
-          "width": 256,
-          "height": 112
-        },
-        {
-          "path": "nesneler/usta_seker/sewing_button.webp",
-          "size": 16152,
-          "sha256": "a06ff52c034501ad1d0ef9ffb484519656386b03ba37427f803e977f57dad61b",
-          "width": 241,
-          "height": 251
+          "path": "nesneler/usta_seker/look/kite.png",
+          "size": 3617,
+          "sha256": "afc5e60591ed7b2d5784b6d25343909fd8179bb38ece12fd7db039f266badb92",
+          "width": 37,
+          "height": 48
         },
         {
           "path": "nesneler/usta_seker/safety_pin.webp",
@@ -30016,11 +29778,529 @@
           "height": 256
         },
         {
+          "path": "nesneler/usta_seker/look/safety_pin.png",
+          "size": 3047,
+          "sha256": "e7778546b215c25bdbec0d8823c0cfeb8ade735a1437a10f065a94e2ebee7185",
+          "width": 39,
+          "height": 41
+        },
+        {
+          "path": "nesneler/usta_seker/jack_in_the_box.webp",
+          "size": 24218,
+          "sha256": "fa0e90c17997a5565270d23fbc936aaddfc106f09e75dc11483776fe443ceb60",
+          "width": 201,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/jack_in_the_box.png",
+          "size": 3494,
+          "sha256": "093b04bb01e2fddec1e93113d843a116009b2d336fa9c85cb6abcccf8f32c2fc",
+          "width": 34,
+          "height": 42
+        },
+        {
+          "path": "nesneler/usta_seker/yarn_ball.webp",
+          "size": 21396,
+          "sha256": "5454609a8fb8d265f2ed67b69df3b2c594cc55c35e6e118bffe3f50694ee12c7",
+          "width": 204,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/yarn_ball.png",
+          "size": 3175,
+          "sha256": "aa1d6b03e499759d0f320f9ab25171a4c5e68f4d3d44e3664dffd3c6a7200095",
+          "width": 35,
+          "height": 41
+        },
+        {
+          "path": "nesneler/usta_seker/walking_cane.webp",
+          "size": 10476,
+          "sha256": "3499634eeb982290e56a7dcd463c8ac8ca9e5ab3943bd33d0a7ab4fdcdf0ba0d",
+          "width": 214,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/walking_cane.png",
+          "size": 3151,
+          "sha256": "76180dbb07b2f6dbc41d75e0c14d0261953870abcc5214eab88350b6c2492e3f",
+          "width": 46,
+          "height": 56
+        },
+        {
+          "path": "nesneler/usta_seker/tin_robot.webp",
+          "size": 23610,
+          "sha256": "d63e6598daca932205cc77278cca93ba6ab1f2625fc82778e62006b6dc305589",
+          "width": 202,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/tin_robot.png",
+          "size": 3519,
+          "sha256": "20c1983ffc0974dbbf8a0ce4439454220987f9809b6bb13a5994a1cf05ed6ab0",
+          "width": 35,
+          "height": 44
+        },
+        {
+          "path": "nesneler/usta_seker/thread_spool.webp",
+          "size": 20270,
+          "sha256": "53c66b5d1b0198bc7a3ccc7e987495facd3652214be80494246b03d555532ef2",
+          "width": 189,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/thread_spool.png",
+          "size": 2921,
+          "sha256": "d1fa69f6c8193c1e5b569b6dea21ed55aa1bd324c976893a58d17c2f85b288fb",
+          "width": 29,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_seker/crayon.webp",
+          "size": 10808,
+          "sha256": "97d7340dfd40eb74c50db990b6a2e15fbf3dac7734b17b694168954238f673fa",
+          "width": 256,
+          "height": 231
+        },
+        {
+          "path": "nesneler/usta_seker/look/crayon.png",
+          "size": 3245,
+          "sha256": "6528b2fe0e91d38f640697e1fdb04693cd0c99d09f23f0518bdcb6fafedaf579",
+          "width": 44,
+          "height": 42
+        },
+        {
+          "path": "nesneler/usta_seker/embroidery_scissors.webp",
+          "size": 17830,
+          "sha256": "54babc849d3cb48aeb4d9af43359dd4faff082e057607fa7393264bae548650d",
+          "width": 256,
+          "height": 217
+        },
+        {
+          "path": "nesneler/usta_seker/look/embroidery_scissors.png",
+          "size": 3262,
+          "sha256": "bfb9c949cf6f79ba152d327b7a05e85d65609752d6b54e4a3241331fc23ac6dd",
+          "width": 49,
+          "height": 41
+        },
+        {
+          "path": "nesneler/usta_seker/light_bulb.webp",
+          "size": 14098,
+          "sha256": "c4a55be29c310e0c9f3ec46c3d6a02632b9d99508a293ea46c216311154219ec",
+          "width": 162,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/light_bulb.png",
+          "size": 2524,
+          "sha256": "184f9d27598f21a68ef54476b342a533cd09d5e16396bfb64f6205c2552df663",
+          "width": 24,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_seker/yoyo.webp",
+          "size": 24654,
+          "sha256": "0a8dd45e9d2eede5564bd9e77457699f5e74b18dfdfcb1d0b029a30d4b398f06",
+          "width": 198,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/yoyo.png",
+          "size": 3656,
+          "sha256": "57e53cec14a9e5cefe54cb64fffd60ebb6ebef7f4574757974e24ae3478946f3",
+          "width": 31,
+          "height": 43
+        },
+        {
+          "path": "nesneler/usta_seker/scarf.webp",
+          "size": 29484,
+          "sha256": "80d755806255f0f96d1abfa9aac4ca238e709d71977a10be48b0afca5b692de2",
+          "width": 229,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/scarf.png",
+          "size": 3257,
+          "sha256": "fc4b0780dc875d7cdc43c719274e3c9b9a0464f50194b5a508e0412cedf173d9",
+          "width": 31,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_seker/telescope.webp",
+          "size": 13418,
+          "sha256": "1dca709802ee319d5ae620e169a601b5d2c145bfebb84e8dd499d0152a347825",
+          "width": 256,
+          "height": 219
+        },
+        {
+          "path": "nesneler/usta_seker/look/telescope.png",
+          "size": 2913,
+          "sha256": "72f9b7f8f998bb946fc5e347453c2783dd0959be8421d52340f38c55b2567c20",
+          "width": 40,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_seker/spinning_top.webp",
+          "size": 16124,
+          "sha256": "344882e8322afd2fe29499c490a07c6b94c60bbddb7f94a5cc1023d2c0835797",
+          "width": 211,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/spinning_top.png",
+          "size": 3660,
+          "sha256": "bbd51dd5f88e3b1e46211a532d693dbb7e78ac73410fb56174fb150072051e37",
+          "width": 38,
+          "height": 47
+        },
+        {
+          "path": "nesneler/usta_seker/toy_train.webp",
+          "size": 30202,
+          "sha256": "cf0bccbf05654f41523d45833137000e742e4b1ba0f5e4263d69e14dd2d65688",
+          "width": 256,
+          "height": 227
+        },
+        {
+          "path": "nesneler/usta_seker/look/toy_train.png",
+          "size": 5212,
+          "sha256": "87536531739310065fd32f4948a2c01ededf5b97d865b34910cd568dfd0e7001",
+          "width": 48,
+          "height": 44
+        },
+        {
+          "path": "nesneler/usta_seker/rubber_duck.webp",
+          "size": 17786,
+          "sha256": "44336391cf74120420e15eb84902aa8f9bccd5b5f0a29bdd8c121c954b83acac",
+          "width": 232,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/rubber_duck.png",
+          "size": 4773,
+          "sha256": "6b2876f82dc2f216a0483877443bc7eb896092c03cdf05d1683097b2e9a8d7a2",
+          "width": 40,
+          "height": 49
+        },
+        {
+          "path": "nesneler/usta_seker/pencil.webp",
+          "size": 10170,
+          "sha256": "b68bb31b3b42826b8bf9c34e5b8212e5761efee4347fe2a777ef1a2a498c4246",
+          "width": 189,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/pencil.png",
+          "size": 2757,
+          "sha256": "ccb5558d248aa28fc2de28f027fab6f093295cfac157a45701ea0af5b88e8cf2",
+          "width": 38,
+          "height": 51
+        },
+        {
           "path": "nesneler/usta_seker/harmonica.webp",
           "size": 19970,
           "sha256": "b76e1fc2c956086dbb86f34e1a4027979c8e72531fe971162ee0b18af095cdf6",
           "width": 256,
           "height": 251
+        },
+        {
+          "path": "nesneler/usta_seker/look/harmonica.png",
+          "size": 4238,
+          "sha256": "685250e352d6911e64575e2d539a46a49cebe79a4309ec365aef9fa13902db2a",
+          "width": 45,
+          "height": 49
+        },
+        {
+          "path": "nesneler/usta_seker/hand_fan.webp",
+          "size": 23994,
+          "sha256": "528966bea3de5b1aae62969022e0e177c83556ae4241a45a54a5e3828f51bef6",
+          "width": 256,
+          "height": 168
+        },
+        {
+          "path": "nesneler/usta_seker/look/hand_fan.png",
+          "size": 7682,
+          "sha256": "966782ae592d9ff3e70dee8315c1f0d851765aaa3f7c68ae2a4e0998cfd85eca",
+          "width": 71,
+          "height": 47
+        },
+        {
+          "path": "nesneler/usta_seker/rain_boot.webp",
+          "size": 17090,
+          "sha256": "bd72671f82b376ecf24cc633f7fc0262d2ec8b4ed5b572db5c7cbc391e39c781",
+          "width": 210,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/rain_boot.png",
+          "size": 2943,
+          "sha256": "d112cb9b9806e1127b67e4164c39b12680feee52ced7b8076345026108c0ab06",
+          "width": 31,
+          "height": 42
+        },
+        {
+          "path": "nesneler/usta_seker/envelope.webp",
+          "size": 10704,
+          "sha256": "07e44312c95ff5f58d6b931dd0cf680058f9ecb64fbfb18f9b1eb388bd037791",
+          "width": 256,
+          "height": 175
+        },
+        {
+          "path": "nesneler/usta_seker/look/envelope.png",
+          "size": 7250,
+          "sha256": "ca831deea9af08a0201b12c5ea42dc498e474479816de783d3289a9f38f920fb",
+          "width": 68,
+          "height": 47
+        },
+        {
+          "path": "nesneler/usta_seker/monocle.webp",
+          "size": 22448,
+          "sha256": "ffd484c803e63f01df3e96aa281c7fa91a5a9b96485dc4f371d76e845e3e6e00",
+          "width": 227,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/monocle.png",
+          "size": 3217,
+          "sha256": "5f9d9ca438ae49e7e74f479eceff1a5ffd7cde5f6d9b4edd1af0b9ec34f1017f",
+          "width": 32,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_seker/teddy_bear.webp",
+          "size": 26508,
+          "sha256": "c96f7cc9f7eac78fd51e5e6b04f6a9120844af00c942725f6bd72c481b5289f9",
+          "width": 205,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/teddy_bear.png",
+          "size": 3519,
+          "sha256": "ffa2bfe8f6712b6fbffa6d2ff5d039bbd93028bb29c00c5487114315c0ef2b9e",
+          "width": 32,
+          "height": 41
+        },
+        {
+          "path": "nesneler/usta_seker/measuring_tape.webp",
+          "size": 25226,
+          "sha256": "5db18351dbc84a39fcbf48c7276944627790eb67f7d03669b057033f94af8e4e",
+          "width": 244,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/measuring_tape.png",
+          "size": 3492,
+          "sha256": "13f87d8aa0a33c662944d1e955b2494e5d5ad49ca8c453fbf093c811e432f49c",
+          "width": 38,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_seker/bow_tie.webp",
+          "size": 17940,
+          "sha256": "996523151bda2a7c20b2cdd5a2fbe74e0d6e5e6753ae0981da33512728298ad7",
+          "width": 256,
+          "height": 155
+        },
+        {
+          "path": "nesneler/usta_seker/look/bow_tie.png",
+          "size": 8419,
+          "sha256": "b5af75cec390c422d246b1debee37bfc742199e5e5db78c4dbafac59bc91be6f",
+          "width": 79,
+          "height": 47
+        },
+        {
+          "path": "nesneler/usta_seker/glove.webp",
+          "size": 20214,
+          "sha256": "0f90dd29bda340c3b300b763af92f486af2222d4e67a45b26907e078d81ea93c",
+          "width": 256,
+          "height": 254
+        },
+        {
+          "path": "nesneler/usta_seker/look/glove.png",
+          "size": 3041,
+          "sha256": "e1ee53ec5713bdfdc676606e894e2ab7c767661f3363077a9bba7a047066f953",
+          "width": 38,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_seker/top_hat.webp",
+          "size": 20468,
+          "sha256": "d7a6eab1a4cce91274c23c902e8cba4b3e9485124e858a7d9f846069356dfb0d",
+          "width": 256,
+          "height": 229
+        },
+        {
+          "path": "nesneler/usta_seker/look/top_hat.png",
+          "size": 4799,
+          "sha256": "f12c2afc1726cf4e114707317fc13c708a495d028df4bda9b008cccc92163ca4",
+          "width": 45,
+          "height": 44
+        },
+        {
+          "path": "nesneler/usta_seker/thimble.webp",
+          "size": 25054,
+          "sha256": "591eefbc777305ef8bf678f2b05a6b1b7fe92edbd1e860140518ec81793342a1",
+          "width": 224,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/thimble.png",
+          "size": 4714,
+          "sha256": "6179eb56b282ca3d2cbfe406642ebd398be00a766a4855b2e7d896db90332f7e",
+          "width": 44,
+          "height": 47
+        },
+        {
+          "path": "nesneler/usta_seker/toy_airplane.webp",
+          "size": 22272,
+          "sha256": "b9d80f1406f4c004a0fd7238b751471903cd670daca759c4b1e04aa4d9e8b3a0",
+          "width": 256,
+          "height": 201
+        },
+        {
+          "path": "nesneler/usta_seker/look/toy_airplane.png",
+          "size": 4560,
+          "sha256": "703d552b844dd869b1bc2bfe2712d95f29b8e30ed3d57918df74fa6e3b382fcd",
+          "width": 43,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_seker/pincushion.webp",
+          "size": 25244,
+          "sha256": "70d32b2b3aac26c42b8f5053c026e31833da168218a47dd0ec0e3ed9f6f62a67",
+          "width": 228,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/pincushion.png",
+          "size": 4714,
+          "sha256": "098c72a0b5bb478d3debe411356372d2b3e3cfb67f641c62e02ba19bc8ee1695",
+          "width": 41,
+          "height": 47
+        },
+        {
+          "path": "nesneler/usta_seker/magnifying_glass.webp",
+          "size": 14440,
+          "sha256": "63e3b0196a9c178772491cb93e2fe6429b7d30601d1e402968ad81133bdb9f8e",
+          "width": 221,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/magnifying_glass.png",
+          "size": 3600,
+          "sha256": "2eb7e9fd0935ad619a898ca8221d332fb5f8e975630efb5c3e589a1344d68747",
+          "width": 39,
+          "height": 49
+        },
+        {
+          "path": "nesneler/usta_seker/toy_soldier.webp",
+          "size": 14632,
+          "sha256": "bfe5a66a93db7b13c15149471d5f7bb479c4c8eea0175d458cfc4a251d6e753f",
+          "width": 100,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/toy_soldier.png",
+          "size": 2813,
+          "sha256": "7f0dcddefad172ff427741689c157077e81cfc1b828a029b8f97d679ea67f24a",
+          "width": 23,
+          "height": 49
+        },
+        {
+          "path": "nesneler/usta_seker/paintbrush.webp",
+          "size": 9864,
+          "sha256": "12c96a1cdc1bcc5503df99bbabe8b5477a82126f57a01b028c78dd9203aec016",
+          "width": 220,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/paintbrush.png",
+          "size": 2597,
+          "sha256": "7838a1ffb930f9aaeec42be4e536acd02e46b2a9a93c273a9a4b017db37b4730",
+          "width": 37,
+          "height": 47
+        },
+        {
+          "path": "nesneler/usta_seker/spectacles.webp",
+          "size": 15742,
+          "sha256": "88d0ea08ae89d47cf99f723d57a9b8808aff16ef6fb99042dc97e51ecaada65b",
+          "width": 256,
+          "height": 112
+        },
+        {
+          "path": "nesneler/usta_seker/look/spectacles.png",
+          "size": 11166,
+          "sha256": "fbf151df4cc683bdf59e6fe998825491c9a43b59b77fb377e7a4e83e57790f86",
+          "width": 109,
+          "height": 48
+        },
+        {
+          "path": "nesneler/usta_seker/alarm_clock.webp",
+          "size": 21034,
+          "sha256": "834e95b0e2f5e89196c790b2c73ba9ce3b325a00b707772265c4117f5288bacf",
+          "width": 188,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/alarm_clock.png",
+          "size": 4630,
+          "sha256": "66c3c714a7f3ff22719178e7f76a81924855c44c3b1b691aae643f0c7ad15c8e",
+          "width": 37,
+          "height": 47
+        },
+        {
+          "path": "nesneler/usta_seker/sewing_button.webp",
+          "size": 16152,
+          "sha256": "a06ff52c034501ad1d0ef9ffb484519656386b03ba37427f803e977f57dad61b",
+          "width": 241,
+          "height": 251
+        },
+        {
+          "path": "nesneler/usta_seker/look/sewing_button.png",
+          "size": 5261,
+          "sha256": "265000663d778887afa616fbf0de8675e4b03c3664251b85a67f8ef152f5154c",
+          "width": 43,
+          "height": 47
+        },
+        {
+          "path": "nesneler/usta_seker/paint_palette.webp",
+          "size": 20080,
+          "sha256": "bc0e69b426c35fce2ee54b3fcf07152100c9da73352e4a4419496e55ba3a145f",
+          "width": 256,
+          "height": 199
+        },
+        {
+          "path": "nesneler/usta_seker/look/paint_palette.png",
+          "size": 6341,
+          "sha256": "93d2c660aedb10350c6d738df2d51ae0f1123672d7a65f1973ab3e9f1d923772",
+          "width": 54,
+          "height": 47
+        },
+        {
+          "path": "nesneler/usta_seker/embroidery_hoop.webp",
+          "size": 24532,
+          "sha256": "e99d1cc69eafa24088a4ee84c71efd1de9d2ce3c2c277751ecf7e1e671e402e5",
+          "width": 220,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/embroidery_hoop.png",
+          "size": 3737,
+          "sha256": "23d77db715e605ccaa7c4316dc9a108733d578e50c3bfa52b4d982a9dbd8aeab",
+          "width": 35,
+          "height": 42
+        },
+        {
+          "path": "nesneler/usta_seker/sewing_needle.webp",
+          "size": 15884,
+          "sha256": "668d690b4ffbf0c61a15a8007bb1706bc8e5192f58943af07d1b5dfc84924c1c",
+          "width": 204,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_seker/look/sewing_needle.png",
+          "size": 3493,
+          "sha256": "28b1cf927edba66caabf7750e156613cfb49d12d3dbc78eea2964c0c1b6754b4",
+          "width": 35,
+          "height": 47
         },
         {
           "path": "sahneler/usta_seker/kart.webp",
@@ -30033,19 +30313,19 @@
       "id": 3,
       "mode": "master",
       "thumb": "sahneler/usta_nil/thumb.webp",
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "requires": [
         "longScene",
         "master"
       ],
       "level": "levels/level_master_003.json",
-      "size": 4326937,
+      "size": 4488157,
       "files": [
         {
           "path": "levels/level_master_003.json",
-          "size": 21572,
-          "sha256": "284e8691fd971c03292998c51a8bcbf0f1677f9c0b3862fcadbb325552a29325"
+          "size": 28608,
+          "sha256": "f0b59304e9182ed341b3c93ddf4004bfe754e716ba9d240abf5e5f964863d208"
         },
         {
           "path": "sahneler/usta_nil/genel.webp",
@@ -30355,90 +30635,6 @@
           "height": 352
         },
         {
-          "path": "nesneler/usta_nil/ruby_brooch.webp",
-          "size": 37352,
-          "sha256": "f6c7bf7869df0b74c416a7c4d0eba31c55957ab38bdc015844cdc27aa30f34f6",
-          "width": 256,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/cherries.webp",
-          "size": 25274,
-          "sha256": "5d4b944cfa60155c954351537ffb7f5340724caf2b0f58900546d351a5d59493",
-          "width": 224,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/pith_helmet.webp",
-          "size": 17926,
-          "sha256": "9c8839d17ded17c1ab950b1465561f2ada05c4c6bd171fd94e286ceea0f043f7",
-          "width": 256,
-          "height": 188
-        },
-        {
-          "path": "nesneler/usta_nil/toy_car.webp",
-          "size": 17822,
-          "sha256": "e4e0c937b7f80c846cf1e5b13f295eb6bda21223a8afbb30bd4005143ca293aa",
-          "width": 256,
-          "height": 159
-        },
-        {
-          "path": "nesneler/usta_nil/hourglass.webp",
-          "size": 22454,
-          "sha256": "6cd8e8a32a9ebeab87d625c4f1efdbbc7ed05e584742dcf9049a4b72b9db9450",
-          "width": 143,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/trumpet.webp",
-          "size": 22812,
-          "sha256": "7cdafe4c89be15890412c9f367e95667587c447e51099ccdd601b88e7bc5e033",
-          "width": 250,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/archaeology_brush.webp",
-          "size": 16740,
-          "sha256": "507982888a09811b7a5d516c43620b0c67e500ea68a61c23c73af87839e38b22",
-          "width": 222,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/pretzel.webp",
-          "size": 31274,
-          "sha256": "1dfcdf83bd319615d3c58171e25ffb552b009f21bc2a311e3b6d7dd921af7fb1",
-          "width": 256,
-          "height": 212
-        },
-        {
-          "path": "nesneler/usta_nil/cheese_wedge.webp",
-          "size": 18366,
-          "sha256": "9a71b68906c0a8c1792e6ca59e29caacca7308fbe55f5dcae642e32facdc69e8",
-          "width": 248,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/sapphire_ring.webp",
-          "size": 30924,
-          "sha256": "640acde3dfb69a6824395ecd8749f734d0c27a3dea8181c856607ff406e916e1",
-          "width": 256,
-          "height": 248
-        },
-        {
-          "path": "nesneler/usta_nil/soccer_ball.webp",
-          "size": 23542,
-          "sha256": "e35801dd1c80d4e64275ddbe2212a0e583e5ab6c0ae775d80268db7068e90a21",
-          "width": 256,
-          "height": 254
-        },
-        {
-          "path": "nesneler/usta_nil/jewelry_box.webp",
-          "size": 23880,
-          "sha256": "fab6defc0e91ee57963d2fd9b03360965585fb3014b1cdba2bd19105fa4eadab",
-          "width": 229,
-          "height": 256
-        },
-        {
           "path": "nesneler/usta_nil/lollipop.webp",
           "size": 17598,
           "sha256": "11292426aa4d0d164e6e0b25f16d1bffa31a7e1812719f1645041ef7c3067f6e",
@@ -30446,144 +30642,11 @@
           "height": 256
         },
         {
-          "path": "nesneler/usta_nil/cupcake.webp",
-          "size": 21354,
-          "sha256": "1f3ec8e931e367d1f136299b949e40cd76042d037c3697078751562e3ac84055",
-          "width": 189,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/ice_cream_cone.webp",
-          "size": 18776,
-          "sha256": "11fc290eebe6a5f2e0614811653b9fa193abe3a8232542be932032ef03fad502",
-          "width": 164,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/emerald_pendant.webp",
-          "size": 14606,
-          "sha256": "8166653e0d24b972a810bef214bc08dec84705b27eda9ca45e6542cb827bbbcb",
-          "width": 141,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/pearl_necklace.webp",
-          "size": 17864,
-          "sha256": "720d738952efc6891c81ebd83048a208f8adc44ff6460dccec2f0937ff61cf92",
-          "width": 256,
-          "height": 190
-        },
-        {
-          "path": "nesneler/usta_nil/canteen.webp",
-          "size": 30200,
-          "sha256": "65948fe71e95646b30a759699b6d56e27df444d2afde8ce4a9535174316cf0cb",
-          "width": 245,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/watermelon_slice.webp",
-          "size": 24104,
-          "sha256": "51f206e12994bf489fc4f08833d6d7cda510e57efab72b00a4368bb708b32740",
-          "width": 235,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/donut.webp",
-          "size": 27108,
-          "sha256": "a9e93ee7e6c07daaedf683ddb6a75136993dffb173014b55f2bed3490e5d2c5b",
-          "width": 256,
-          "height": 243
-        },
-        {
-          "path": "nesneler/usta_nil/whistle.webp",
-          "size": 22778,
-          "sha256": "b9de253040a3f74211ce74e6ce11732526707e3746324a1ce103023e1e7c0816",
-          "width": 256,
-          "height": 218
-        },
-        {
-          "path": "nesneler/usta_nil/trowel.webp",
-          "size": 13270,
-          "sha256": "bc5a02ec5d2aa9e56fdabccbe7a06daf3ac16013302e2613515ca154bca9c39c",
-          "width": 206,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/binoculars.webp",
-          "size": 24676,
-          "sha256": "b778c8e5d182f339c6aab16a9021b96e60d0a7cba37a1af1c444cb69ebc7f6c3",
-          "width": 256,
-          "height": 232
-        },
-        {
-          "path": "nesneler/usta_nil/umbrella.webp",
-          "size": 14002,
-          "sha256": "0383d475748931cc05702ffb04db6d813eff45e6fd77177a7a90d1c5d788e7b6",
-          "width": 237,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/paper_boat.webp",
-          "size": 11148,
-          "sha256": "8626218d0bd81b264af05168c50371489ad084c4a5c94d308c2c069a5c408064",
-          "width": 256,
-          "height": 147
-        },
-        {
-          "path": "nesneler/usta_nil/guitar.webp",
-          "size": 14920,
-          "sha256": "f1ff69c0da5e468d3ac06e8dc1c46628a8e696e7a9314d4b2aeaa58de501e1c7",
-          "width": 180,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/chocolate_bar.webp",
-          "size": 21108,
-          "sha256": "5deef9ae5720608b3ec575213e39d53355d61cc219a5ce1a94b36969e8ef773b",
-          "width": 240,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/wristwatch.webp",
-          "size": 17990,
-          "sha256": "d38c4159479071c0f48583df258562426c2e92fe1f6ffab308d198cd7a05be7a",
-          "width": 164,
-          "height": 256
-        },
-        {
-          "path": "nesneler/usta_nil/sextant.webp",
-          "size": 28002,
-          "sha256": "08d8a127863feead2ffb0225b9e1af3b94ff59b0573f61aa8bf00d8703276205",
-          "width": 256,
-          "height": 228
-        },
-        {
-          "path": "nesneler/usta_nil/baseball_cap.webp",
-          "size": 18740,
-          "sha256": "8019dd2e7f74b1a0e0f4e586ebf29ffb46d696453ccb28316872d002e2a1dd82",
-          "width": 256,
-          "height": 207
-        },
-        {
-          "path": "nesneler/usta_nil/sunglasses.webp",
-          "size": 14006,
-          "sha256": "4a84d784bb4fd59de0422dc11bd67cf8adaf761ab05b6a75365fe0920a3f522d",
-          "width": 256,
-          "height": 127
-        },
-        {
-          "path": "nesneler/usta_nil/croissant.webp",
-          "size": 25780,
-          "sha256": "a145600c7462fc03eebab26c0013349eec53316c88b3c59db81c40090ee5b148",
-          "width": 256,
-          "height": 207
-        },
-        {
-          "path": "nesneler/usta_nil/roller_skate.webp",
-          "size": 23424,
-          "sha256": "0baf4f0b071c748fd807506e6249176788738eda6d4db874222df2d0b383838e",
-          "width": 216,
-          "height": 256
+          "path": "nesneler/usta_nil/look/lollipop.png",
+          "size": 5080,
+          "sha256": "5acceb531324e5c7597ebb094744845a2bed10cfc2275832354b05394f034f35",
+          "width": 41,
+          "height": 60
         },
         {
           "path": "nesneler/usta_nil/headphones.webp",
@@ -30593,11 +30656,25 @@
           "height": 256
         },
         {
-          "path": "nesneler/usta_nil/pearl_earrings.webp",
-          "size": 20854,
-          "sha256": "57bcafb9d945fbd05d33d15da1988b5a9897bfd3afe883c5db924c31e65bd440",
-          "width": 150,
-          "height": 256
+          "path": "nesneler/usta_nil/look/headphones.png",
+          "size": 3739,
+          "sha256": "3e5f1e753dacb15e3ad8a57e12fe3736ccd98abb4ed5e3f6373406b7b9ecfe05",
+          "width": 36,
+          "height": 41
+        },
+        {
+          "path": "nesneler/usta_nil/whistle.webp",
+          "size": 22778,
+          "sha256": "b9de253040a3f74211ce74e6ce11732526707e3746324a1ce103023e1e7c0816",
+          "width": 256,
+          "height": 218
+        },
+        {
+          "path": "nesneler/usta_nil/look/whistle.png",
+          "size": 4011,
+          "sha256": "0ae31123ca4225135c955a26af4f14cd98dea08a2b248e86937ec4f31ee95c72",
+          "width": 44,
+          "height": 39
         },
         {
           "path": "nesneler/usta_nil/compass.webp",
@@ -30607,11 +30684,389 @@
           "height": 256
         },
         {
-          "path": "nesneler/usta_nil/hair_comb.webp",
-          "size": 44700,
-          "sha256": "293a34a157348da1a2e5b48e838e954f3077b8e3fa4fd08ec6f2946aa96babfc",
+          "path": "nesneler/usta_nil/look/compass.png",
+          "size": 2835,
+          "sha256": "6df69e8ff904b2c01fc0629ffae1929c8e3c63ed3dd0bb6289a4f563f9bbc987",
+          "width": 28,
+          "height": 39
+        },
+        {
+          "path": "nesneler/usta_nil/trowel.webp",
+          "size": 13270,
+          "sha256": "bc5a02ec5d2aa9e56fdabccbe7a06daf3ac16013302e2613515ca154bca9c39c",
+          "width": 206,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/trowel.png",
+          "size": 2266,
+          "sha256": "316f8507134ceaf94e495cb359f2a0c67c6ef35c3711e120a002e8c486b78145",
+          "width": 31,
+          "height": 39
+        },
+        {
+          "path": "nesneler/usta_nil/paper_boat.webp",
+          "size": 11148,
+          "sha256": "8626218d0bd81b264af05168c50371489ad084c4a5c94d308c2c069a5c408064",
           "width": 256,
-          "height": 242
+          "height": 147
+        },
+        {
+          "path": "nesneler/usta_nil/look/paper_boat.png",
+          "size": 5232,
+          "sha256": "c50b3fecfbbf04b705a975446b3f5be74435448fcc89bf95339336b851744aea",
+          "width": 68,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_nil/pearl_earrings.webp",
+          "size": 20854,
+          "sha256": "57bcafb9d945fbd05d33d15da1988b5a9897bfd3afe883c5db924c31e65bd440",
+          "width": 150,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/pearl_earrings.png",
+          "size": 2782,
+          "sha256": "d1f36e9c7e94ac7452eb9ca6fdc64b673eaa70194121255e43f6d38693d3ae80",
+          "width": 26,
+          "height": 42
+        },
+        {
+          "path": "nesneler/usta_nil/jewelry_box.webp",
+          "size": 23880,
+          "sha256": "fab6defc0e91ee57963d2fd9b03360965585fb3014b1cdba2bd19105fa4eadab",
+          "width": 229,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/jewelry_box.png",
+          "size": 3495,
+          "sha256": "a210ac7164a8e9ed6ee48d110b678f682e9115866c701701758b2dd3437f3f5e",
+          "width": 32,
+          "height": 40
+        },
+        {
+          "path": "nesneler/usta_nil/sextant.webp",
+          "size": 28002,
+          "sha256": "08d8a127863feead2ffb0225b9e1af3b94ff59b0573f61aa8bf00d8703276205",
+          "width": 256,
+          "height": 228
+        },
+        {
+          "path": "nesneler/usta_nil/look/sextant.png",
+          "size": 4365,
+          "sha256": "6592bf043b22d8b2018305c79195b24a042b7c26edb2594643889e054dc11978",
+          "width": 38,
+          "height": 40
+        },
+        {
+          "path": "nesneler/usta_nil/croissant.webp",
+          "size": 25780,
+          "sha256": "a145600c7462fc03eebab26c0013349eec53316c88b3c59db81c40090ee5b148",
+          "width": 256,
+          "height": 207
+        },
+        {
+          "path": "nesneler/usta_nil/look/croissant.png",
+          "size": 4176,
+          "sha256": "20b6a91efd30ab6eb5e5fc7ca056c9658beff07fec8e1e2bf629d181ffeaac22",
+          "width": 43,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_nil/emerald_pendant.webp",
+          "size": 14606,
+          "sha256": "8166653e0d24b972a810bef214bc08dec84705b27eda9ca45e6542cb827bbbcb",
+          "width": 141,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/emerald_pendant.png",
+          "size": 4014,
+          "sha256": "4cd347ca675029a4e701870ebd8385caa02647b91244e26c28c6a072d6249134",
+          "width": 33,
+          "height": 58
+        },
+        {
+          "path": "nesneler/usta_nil/cupcake.webp",
+          "size": 21354,
+          "sha256": "1f3ec8e931e367d1f136299b949e40cd76042d037c3697078751562e3ac84055",
+          "width": 189,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/cupcake.png",
+          "size": 2747,
+          "sha256": "aed1aabd704ac3b0fb21c8c99bf73751ea2eec8e1142b733e2ad389d08d85aa0",
+          "width": 31,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_nil/ice_cream_cone.webp",
+          "size": 18776,
+          "sha256": "11fc290eebe6a5f2e0614811653b9fa193abe3a8232542be932032ef03fad502",
+          "width": 164,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/ice_cream_cone.png",
+          "size": 2730,
+          "sha256": "ed48e91c1e6cd510d34d38f24251e1dc9e4724bd5e2d5faae1f91e31b8eb1270",
+          "width": 26,
+          "height": 42
+        },
+        {
+          "path": "nesneler/usta_nil/wristwatch.webp",
+          "size": 17990,
+          "sha256": "d38c4159479071c0f48583df258562426c2e92fe1f6ffab308d198cd7a05be7a",
+          "width": 164,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/wristwatch.png",
+          "size": 3062,
+          "sha256": "9e7c838339bee82eda558a01b4dfee09392c22aeb243c9c9e9b1b7d1407605c4",
+          "width": 29,
+          "height": 41
+        },
+        {
+          "path": "nesneler/usta_nil/soccer_ball.webp",
+          "size": 23542,
+          "sha256": "e35801dd1c80d4e64275ddbe2212a0e583e5ab6c0ae775d80268db7068e90a21",
+          "width": 256,
+          "height": 254
+        },
+        {
+          "path": "nesneler/usta_nil/look/soccer_ball.png",
+          "size": 3773,
+          "sha256": "7dacd7f39dfcb9299e3d5fd5afa077a26c303f5aa0d32ccf59ee07037801284a",
+          "width": 36,
+          "height": 39
+        },
+        {
+          "path": "nesneler/usta_nil/pretzel.webp",
+          "size": 31274,
+          "sha256": "1dfcdf83bd319615d3c58171e25ffb552b009f21bc2a311e3b6d7dd921af7fb1",
+          "width": 256,
+          "height": 212
+        },
+        {
+          "path": "nesneler/usta_nil/look/pretzel.png",
+          "size": 4922,
+          "sha256": "ecc17ecaed4f1cff0108acaafe8cabc266f363821172e43234f364b8ba55bcfb",
+          "width": 44,
+          "height": 39
+        },
+        {
+          "path": "nesneler/usta_nil/archaeology_brush.webp",
+          "size": 16740,
+          "sha256": "507982888a09811b7a5d516c43620b0c67e500ea68a61c23c73af87839e38b22",
+          "width": 222,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/archaeology_brush.png",
+          "size": 2535,
+          "sha256": "bbb34a3c44d7e5b14008abebb68885606bdf050dee094e2f7d96f30eae032126",
+          "width": 35,
+          "height": 39
+        },
+        {
+          "path": "nesneler/usta_nil/chocolate_bar.webp",
+          "size": 21108,
+          "sha256": "5deef9ae5720608b3ec575213e39d53355d61cc219a5ce1a94b36969e8ef773b",
+          "width": 240,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/chocolate_bar.png",
+          "size": 3438,
+          "sha256": "4198f889100d6a3089a0d450b58746c6ca6f7f59e20abb1049532dfddad48a82",
+          "width": 33,
+          "height": 39
+        },
+        {
+          "path": "nesneler/usta_nil/ruby_brooch.webp",
+          "size": 37352,
+          "sha256": "f6c7bf7869df0b74c416a7c4d0eba31c55957ab38bdc015844cdc27aa30f34f6",
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/ruby_brooch.png",
+          "size": 4105,
+          "sha256": "028cdbb84a7c8751c06c0e5ec9dced1339b4ca4284dfdb47447d93b3420d1bd6",
+          "width": 40,
+          "height": 39
+        },
+        {
+          "path": "nesneler/usta_nil/canteen.webp",
+          "size": 30200,
+          "sha256": "65948fe71e95646b30a759699b6d56e27df444d2afde8ce4a9535174316cf0cb",
+          "width": 245,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/canteen.png",
+          "size": 3564,
+          "sha256": "69505dc9c9071a180ea26760e8ac6e12aadbeb7902fb4de722361a2f1be8454d",
+          "width": 35,
+          "height": 40
+        },
+        {
+          "path": "nesneler/usta_nil/baseball_cap.webp",
+          "size": 18740,
+          "sha256": "8019dd2e7f74b1a0e0f4e586ebf29ffb46d696453ccb28316872d002e2a1dd82",
+          "width": 256,
+          "height": 207
+        },
+        {
+          "path": "nesneler/usta_nil/look/baseball_cap.png",
+          "size": 3901,
+          "sha256": "7a96aaa498e047485ab7eab9cbcec2deb2d327f46655ac2fd6c47d6ad9ccebfc",
+          "width": 43,
+          "height": 39
+        },
+        {
+          "path": "nesneler/usta_nil/sunglasses.webp",
+          "size": 14006,
+          "sha256": "4a84d784bb4fd59de0422dc11bd67cf8adaf761ab05b6a75365fe0920a3f522d",
+          "width": 256,
+          "height": 127
+        },
+        {
+          "path": "nesneler/usta_nil/look/sunglasses.png",
+          "size": 6585,
+          "sha256": "5b71e8e44fa3335aa2fcf34f69f9e8068882924cb7cdcd95f925607021074432",
+          "width": 75,
+          "height": 40
+        },
+        {
+          "path": "nesneler/usta_nil/guitar.webp",
+          "size": 14920,
+          "sha256": "f1ff69c0da5e468d3ac06e8dc1c46628a8e696e7a9314d4b2aeaa58de501e1c7",
+          "width": 180,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/guitar.png",
+          "size": 2712,
+          "sha256": "70432be593cecc5c02140cc6abc213e8d741d06a0c6a3964ea466bf149f6d012",
+          "width": 29,
+          "height": 43
+        },
+        {
+          "path": "nesneler/usta_nil/toy_car.webp",
+          "size": 17822,
+          "sha256": "e4e0c937b7f80c846cf1e5b13f295eb6bda21223a8afbb30bd4005143ca293aa",
+          "width": 256,
+          "height": 159
+        },
+        {
+          "path": "nesneler/usta_nil/look/toy_car.png",
+          "size": 5373,
+          "sha256": "2194c9a2bb54bfb6e7eb14335f1c44dac6199694e8a5226b480076a125158c40",
+          "width": 61,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_nil/pith_helmet.webp",
+          "size": 17926,
+          "sha256": "9c8839d17ded17c1ab950b1465561f2ada05c4c6bd171fd94e286ceea0f043f7",
+          "width": 256,
+          "height": 188
+        },
+        {
+          "path": "nesneler/usta_nil/look/pith_helmet.png",
+          "size": 4200,
+          "sha256": "fdf41d087007a68ed7373cefc3139a7076cad46d0519139e847d5299d650dc78",
+          "width": 47,
+          "height": 39
+        },
+        {
+          "path": "nesneler/usta_nil/pocket_knife.webp",
+          "size": 17634,
+          "sha256": "f27502f1b7d64dd122a9be17241b83230de423a11d9feab9549634619e8a886e",
+          "width": 223,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/pocket_knife.png",
+          "size": 2757,
+          "sha256": "f587584ab50825b8797b2d1aea0b405ce761b9f00ed5ca842d75cae472940db3",
+          "width": 34,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_nil/binoculars.webp",
+          "size": 24676,
+          "sha256": "b778c8e5d182f339c6aab16a9021b96e60d0a7cba37a1af1c444cb69ebc7f6c3",
+          "width": 256,
+          "height": 232
+        },
+        {
+          "path": "nesneler/usta_nil/look/binoculars.png",
+          "size": 4092,
+          "sha256": "e4618248d0cc6d50fdd5bb0310ef806ab832787e1802ef084474a0d1f343c114",
+          "width": 40,
+          "height": 39
+        },
+        {
+          "path": "nesneler/usta_nil/sapphire_ring.webp",
+          "size": 30924,
+          "sha256": "640acde3dfb69a6824395ecd8749f734d0c27a3dea8181c856607ff406e916e1",
+          "width": 256,
+          "height": 248
+        },
+        {
+          "path": "nesneler/usta_nil/look/sapphire_ring.png",
+          "size": 4096,
+          "sha256": "ec9f8e4a6134f0c51ab32c121d33d7d8fca604b6c8c4e2831376a99b1a69b9e7",
+          "width": 36,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_nil/pearl_necklace.webp",
+          "size": 17864,
+          "sha256": "720d738952efc6891c81ebd83048a208f8adc44ff6460dccec2f0937ff61cf92",
+          "width": 256,
+          "height": 190
+        },
+        {
+          "path": "nesneler/usta_nil/look/pearl_necklace.png",
+          "size": 4254,
+          "sha256": "a498ceeefd913e104906d8ecdb1125b736a1cf8bd722a114c7fe0d94625e2d36",
+          "width": 47,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_nil/hourglass.webp",
+          "size": 22454,
+          "sha256": "6cd8e8a32a9ebeab87d625c4f1efdbbc7ed05e584742dcf9049a4b72b9db9450",
+          "width": 143,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/hourglass.png",
+          "size": 2463,
+          "sha256": "3050ec29575d8fe59788eaf0871f010924b7c231bb0c38d7471fcb38d078ad90",
+          "width": 24,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_nil/cheese_wedge.webp",
+          "size": 18366,
+          "sha256": "9a71b68906c0a8c1792e6ca59e29caacca7308fbe55f5dcae642e32facdc69e8",
+          "width": 248,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/cheese_wedge.png",
+          "size": 4653,
+          "sha256": "d1ce56490c6fcfeb81deff8105426f47ddb74d399840616d7af1e15af4d86324",
+          "width": 40,
+          "height": 45
         },
         {
           "path": "nesneler/usta_nil/perfume_vial.webp",
@@ -30621,6 +31076,97 @@
           "height": 256
         },
         {
+          "path": "nesneler/usta_nil/look/perfume_vial.png",
+          "size": 3295,
+          "sha256": "9ac3c6f556c175ecdac0dfad68ece4cd36fa4760ddd0ea720cf7106bf60eb907",
+          "width": 33,
+          "height": 41
+        },
+        {
+          "path": "nesneler/usta_nil/donut.webp",
+          "size": 27108,
+          "sha256": "a9e93ee7e6c07daaedf683ddb6a75136993dffb173014b55f2bed3490e5d2c5b",
+          "width": 256,
+          "height": 243
+        },
+        {
+          "path": "nesneler/usta_nil/look/donut.png",
+          "size": 5954,
+          "sha256": "7d14f19016337d73bac8fe33f49fc9d936541edd2e0c231f7013796a5ebf7ba9",
+          "width": 45,
+          "height": 49
+        },
+        {
+          "path": "nesneler/usta_nil/watermelon_slice.webp",
+          "size": 24104,
+          "sha256": "51f206e12994bf489fc4f08833d6d7cda510e57efab72b00a4368bb708b32740",
+          "width": 235,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/watermelon_slice.png",
+          "size": 3076,
+          "sha256": "a5a25b0c99b5a3ab0d46414561631401fba4f70ce9000ef1cb7a56e4bde740ad",
+          "width": 33,
+          "height": 38
+        },
+        {
+          "path": "nesneler/usta_nil/hair_comb.webp",
+          "size": 44700,
+          "sha256": "293a34a157348da1a2e5b48e838e954f3077b8e3fa4fd08ec6f2946aa96babfc",
+          "width": 256,
+          "height": 242
+        },
+        {
+          "path": "nesneler/usta_nil/look/hair_comb.png",
+          "size": 5862,
+          "sha256": "d006b91ec0d5333c8eda525cf459c9c475a0f2e84048588eb95298708388d119",
+          "width": 48,
+          "height": 46
+        },
+        {
+          "path": "nesneler/usta_nil/roller_skate.webp",
+          "size": 23424,
+          "sha256": "0baf4f0b071c748fd807506e6249176788738eda6d4db874222df2d0b383838e",
+          "width": 216,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/roller_skate.png",
+          "size": 3439,
+          "sha256": "c5a6dd5a58db15dda0fa16dca170ee05990bd2b9641d6de3a91af6c21739eb68",
+          "width": 32,
+          "height": 42
+        },
+        {
+          "path": "nesneler/usta_nil/cherries.webp",
+          "size": 25274,
+          "sha256": "5d4b944cfa60155c954351537ffb7f5340724caf2b0f58900546d351a5d59493",
+          "width": 224,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/cherries.png",
+          "size": 3691,
+          "sha256": "f7130c9bd7171d5a406a233f32f2c09a63d03596e8995037fdc6c112b24cde93",
+          "width": 35,
+          "height": 42
+        },
+        {
+          "path": "nesneler/usta_nil/umbrella.webp",
+          "size": 14002,
+          "sha256": "0383d475748931cc05702ffb04db6d813eff45e6fd77177a7a90d1c5d788e7b6",
+          "width": 237,
+          "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/umbrella.png",
+          "size": 2956,
+          "sha256": "6a68938dea786c05dc322697208df73388ba025688d6c62cc558b1817af87873",
+          "width": 38,
+          "height": 45
+        },
+        {
           "path": "nesneler/usta_nil/silver_bangle.webp",
           "size": 25850,
           "sha256": "29228d19ad794b619ea3cbc08c2bf62d8de7a2cd36e4f52c2139df746376dc7c",
@@ -30628,11 +31174,25 @@
           "height": 216
         },
         {
-          "path": "nesneler/usta_nil/pocket_knife.webp",
-          "size": 17634,
-          "sha256": "f27502f1b7d64dd122a9be17241b83230de423a11d9feab9549634619e8a886e",
-          "width": 223,
+          "path": "nesneler/usta_nil/look/silver_bangle.png",
+          "size": 4528,
+          "sha256": "a3a675179a025c44139d376e8efca2b6580f9e755ce692dc25b5cec12128315b",
+          "width": 41,
+          "height": 40
+        },
+        {
+          "path": "nesneler/usta_nil/trumpet.webp",
+          "size": 22812,
+          "sha256": "7cdafe4c89be15890412c9f367e95667587c447e51099ccdd601b88e7bc5e033",
+          "width": 250,
           "height": 256
+        },
+        {
+          "path": "nesneler/usta_nil/look/trumpet.png",
+          "size": 3426,
+          "sha256": "d392232e1ec2a7080383be4bbb2ca54720800e98b93a33b054132afce85d94f9",
+          "width": 43,
+          "height": 44
         },
         {
           "path": "sahneler/usta_nil/kart.webp",
