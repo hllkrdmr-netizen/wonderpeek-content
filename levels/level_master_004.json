@@ -1,0 +1,1438 @@
+{
+  "levelId": 4,
+  "sceneId": "usta_viking",
+  "scene": "sahneler/usta_viking/scene.webp",
+  "depth": "sahneler/usta_viking/depth.webp",
+  "mode": "master",
+  "objectCount": 40,
+  "timePerObjectSec": 20,
+  "silhouetteCount": 0,
+  "camouflage": "none",
+  "objectScale": 1,
+  "isBreather": false,
+  "wrongTapPenaltySec": 0,
+  "loseEnabled": true,
+  "objects": [
+    {
+      "id": "snowshoes",
+      "sprite": "nesneler/usta_viking/snowshoes.webp",
+      "x": 0.06794,
+      "y": 0.44206,
+      "height": 0.02995,
+      "brightness": 0.919,
+      "tint": [
+        1.027,
+        0.99,
+        0.983
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/snowshoes.png",
+        "pad": [
+          0.1667,
+          0.0,
+          0.0,
+          0.1522
+        ]
+      }
+    },
+    {
+      "id": "bone_flute",
+      "sprite": "nesneler/usta_viking/bone_flute.webp",
+      "x": 0.86782,
+      "y": 0.77604,
+      "height": 0.02604,
+      "brightness": 0.979,
+      "tint": [
+        1.014,
+        0.999,
+        0.987
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/bone_flute.png",
+        "pad": [
+          0.2778,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "candle_holder",
+      "sprite": "nesneler/usta_viking/candle_holder.webp",
+      "x": 0.72884,
+      "y": 0.38411,
+      "height": 0.02604,
+      "brightness": 0.99,
+      "tint": [
+        1.0,
+        0.998,
+        1.001
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/candle_holder.png",
+        "pad": [
+          0.1481,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
+    },
+    {
+      "id": "toy_horse",
+      "sprite": "nesneler/usta_viking/toy_horse.webp",
+      "x": 0.43648,
+      "y": 0.7181,
+      "height": 0.02474,
+      "brightness": 0.95,
+      "tint": [
+        1.057,
+        0.994,
+        0.949
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/toy_horse.png",
+        "pad": [
+          0.0333,
+          0.0,
+          0.0,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "drop_spindle",
+      "sprite": "nesneler/usta_viking/drop_spindle.webp",
+      "x": 0.3881,
+      "y": 0.50716,
+      "height": 0.02734,
+      "brightness": 0.895,
+      "tint": [
+        1.032,
+        0.985,
+        0.983
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/drop_spindle.png",
+        "pad": [
+          0.1429,
+          0.0,
+          0.2143,
+          0.119
+        ]
+      }
+    },
+    {
+      "id": "king_figurine",
+      "sprite": "nesneler/usta_viking/king_figurine.webp",
+      "x": 0.56105,
+      "y": 0.57682,
+      "height": 0.02474,
+      "brightness": 0.881,
+      "tint": [
+        1.088,
+        0.989,
+        0.923
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/king_figurine.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0952,
+          0.1579
+        ]
+      }
+    },
+    {
+      "id": "raven_figurine",
+      "sprite": "nesneler/usta_viking/raven_figurine.webp",
+      "x": 0.80296,
+      "y": 0.61523,
+      "height": 0.02604,
+      "brightness": 0.967,
+      "tint": [
+        1.003,
+        0.996,
+        1.002
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/raven_figurine.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1562,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "jewelry_box",
+      "sprite": "nesneler/usta_viking/jewelry_box.webp",
+      "x": 0.68561,
+      "y": 0.72135,
+      "height": 0.02214,
+      "brightness": 0.912,
+      "tint": [
+        1.052,
+        0.991,
+        0.957
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/jewelry_box.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1111,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "copper_kettle",
+      "sprite": "nesneler/usta_viking/copper_kettle.webp",
+      "x": 0.29813,
+      "y": 0.62956,
+      "height": 0.02344,
+      "brightness": 0.9,
+      "tint": [
+        1.072,
+        0.993,
+        0.935
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/copper_kettle.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0938,
+          0.1389
+        ]
+      }
+    },
+    {
+      "id": "pickaxe",
+      "sprite": "nesneler/usta_viking/pickaxe.webp",
+      "x": 0.02779,
+      "y": 0.63672,
+      "height": 0.02865,
+      "brightness": 0.856,
+      "tint": [
+        1.083,
+        0.983,
+        0.934
+      ],
+      "shadow": 0.3,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/pickaxe.png",
+        "pad": [
+          0.1,
+          0.0,
+          0.0,
+          0.1136
+        ]
+      }
+    },
+    {
+      "id": "amber_necklace",
+      "sprite": "nesneler/usta_viking/amber_necklace.webp",
+      "x": 0.97179,
+      "y": 0.82878,
+      "height": 0.02214,
+      "brightness": 0.927,
+      "tint": [
+        1.028,
+        0.998,
+        0.974
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/amber_necklace.png",
+        "pad": [
+          0.1304,
+          0.0,
+          0.0,
+          0.1471
+        ]
+      }
+    },
+    {
+      "id": "bone_comb",
+      "sprite": "nesneler/usta_viking/bone_comb.webp",
+      "x": 0.56002,
+      "y": 0.66276,
+      "height": 0.02214,
+      "brightness": 0.921,
+      "tint": [
+        1.049,
+        0.988,
+        0.963
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/bone_comb.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0612,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "lyre",
+      "sprite": "nesneler/usta_viking/lyre.webp",
+      "x": 0.33972,
+      "y": 0.29427,
+      "height": 0.02604,
+      "brightness": 1.003,
+      "tint": [
+        0.998,
+        0.996,
+        1.005
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/lyre.png",
+        "pad": [
+          0.1111,
+          0.0,
+          0.0,
+          0.15
+        ]
+      }
+    },
+    {
+      "id": "bone_dice",
+      "sprite": "nesneler/usta_viking/bone_dice.webp",
+      "x": 0.61767,
+      "y": 0.79102,
+      "height": 0.02214,
+      "brightness": 0.941,
+      "tint": [
+        1.062,
+        0.994,
+        0.944
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/bone_dice.png",
+        "pad": [
+          0.1071,
+          0.0,
+          0.0,
+          0.1471
+        ]
+      }
+    },
+    {
+      "id": "bronze_brooches",
+      "sprite": "nesneler/usta_viking/bronze_brooches.webp",
+      "x": 0.10706,
+      "y": 0.50781,
+      "height": 0.02214,
+      "brightness": 0.89,
+      "tint": [
+        0.993,
+        1.001,
+        1.006
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/bronze_brooches.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1333,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "pewter_tankard",
+      "sprite": "nesneler/usta_viking/pewter_tankard.webp",
+      "x": 0.32222,
+      "y": 0.4069,
+      "height": 0.02344,
+      "brightness": 0.9,
+      "tint": [
+        1.021,
+        0.99,
+        0.988
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/pewter_tankard.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1562,
+          0.1389
+        ]
+      }
+    },
+    {
+      "id": "board_game",
+      "sprite": "nesneler/usta_viking/board_game.webp",
+      "x": 0.65267,
+      "y": 0.54102,
+      "height": 0.02214,
+      "brightness": 0.909,
+      "tint": [
+        1.047,
+        0.992,
+        0.961
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/board_game.png",
+        "pad": [
+          0.0286,
+          0.0,
+          0.0,
+          0.1471
+        ]
+      }
+    },
+    {
+      "id": "coin_pouch",
+      "sprite": "nesneler/usta_viking/coin_pouch.webp",
+      "x": 0.93885,
+      "y": 0.49805,
+      "height": 0.02214,
+      "brightness": 0.954,
+      "tint": [
+        1.02,
+        0.998,
+        0.982
+      ],
+      "shadow": 0.35,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/coin_pouch.png",
+        "pad": [
+          0.0294,
+          0.0,
+          0.0,
+          0.1471
+        ]
+      }
+    },
+    {
+      "id": "iron_shears",
+      "sprite": "nesneler/usta_viking/iron_shears.webp",
+      "x": 0.49207,
+      "y": 0.48958,
+      "height": 0.02604,
+      "brightness": 0.903,
+      "tint": [
+        1.038,
+        0.991,
+        0.97
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/iron_shears.png",
+        "pad": [
+          0.2273,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "fur_hat",
+      "sprite": "nesneler/usta_viking/fur_hat.webp",
+      "x": 0.05765,
+      "y": 0.72005,
+      "height": 0.02474,
+      "brightness": 1.02,
+      "tint": [
+        1.008,
+        0.992,
+        1.0
+      ],
+      "shadow": 0.41,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/fur_hat.png",
+        "pad": [
+          0.1786,
+          0.0,
+          0.0,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "silver_circlet",
+      "sprite": "nesneler/usta_viking/silver_circlet.webp",
+      "x": 0.97797,
+      "y": 0.50977,
+      "height": 0.02214,
+      "brightness": 0.926,
+      "tint": [
+        1.039,
+        0.995,
+        0.965
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/silver_circlet.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0328,
+          0.1471
+        ]
+      }
+    },
+    {
+      "id": "hand_drum",
+      "sprite": "nesneler/usta_viking/hand_drum.webp",
+      "x": 0.52399,
+      "y": 0.27018,
+      "height": 0.02344,
+      "brightness": 0.968,
+      "tint": [
+        1.005,
+        0.992,
+        1.003
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/hand_drum.png",
+        "pad": [
+          0.1714,
+          0.0,
+          0.0,
+          0.1389
+        ]
+      }
+    },
+    {
+      "id": "knitted_mitten",
+      "sprite": "nesneler/usta_viking/knitted_mitten.webp",
+      "x": 0.70517,
+      "y": 0.55599,
+      "height": 0.02344,
+      "brightness": 0.992,
+      "tint": [
+        1.031,
+        0.99,
+        0.979
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/knitted_mitten.png",
+        "pad": [
+          0.2083,
+          0.0,
+          0.0,
+          0.1667
+        ]
+      }
+    },
+    {
+      "id": "toy_sled",
+      "sprite": "nesneler/usta_viking/toy_sled.webp",
+      "x": 0.19765,
+      "y": 0.71289,
+      "height": 0.02214,
+      "brightness": 1.02,
+      "tint": [
+        0.992,
+        0.998,
+        1.01
+      ],
+      "shadow": 0.39,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/toy_sled.png",
+        "pad": [
+          0.0227,
+          0.0,
+          0.0,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "frying_pan",
+      "sprite": "nesneler/usta_viking/frying_pan.webp",
+      "x": 0.27692,
+      "y": 0.37826,
+      "height": 0.02214,
+      "brightness": 0.89,
+      "tint": [
+        1.064,
+        0.993,
+        0.943
+      ],
+      "shadow": 0.31,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/frying_pan.png",
+        "pad": [
+          0.087,
+          0.0,
+          0.0,
+          0.1471
+        ]
+      }
+    },
+    {
+      "id": "festival_mask",
+      "sprite": "nesneler/usta_viking/festival_mask.webp",
+      "x": 0.87297,
+      "y": 0.33008,
+      "height": 0.02474,
+      "brightness": 1.002,
+      "tint": [
+        1.023,
+        1.007,
+        0.97
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/festival_mask.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1739,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "wooden_spoon",
+      "sprite": "nesneler/usta_viking/wooden_spoon.webp",
+      "x": 0.52707,
+      "y": 0.625,
+      "height": 0.02604,
+      "brightness": 0.905,
+      "tint": [
+        1.05,
+        0.992,
+        0.958
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/wooden_spoon.png",
+        "pad": [
+          0.1667,
+          0.0,
+          0.25,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "berry_bowl",
+      "sprite": "nesneler/usta_viking/berry_bowl.webp",
+      "x": 0.32119,
+      "y": 0.68229,
+      "height": 0.02214,
+      "brightness": 1.002,
+      "tint": [
+        1.016,
+        0.989,
+        0.996
+      ],
+      "shadow": 0.38,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/berry_bowl.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1795,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "rye_bread",
+      "sprite": "nesneler/usta_viking/rye_bread.webp",
+      "x": 0.60222,
+      "y": 0.41992,
+      "height": 0.02214,
+      "brightness": 0.928,
+      "tint": [
+        0.934,
+        1.016,
+        1.05
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/rye_bread.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1471
+        ]
+      }
+    },
+    {
+      "id": "fish_trap",
+      "sprite": "nesneler/usta_viking/fish_trap.webp",
+      "x": 0.13177,
+      "y": 0.56966,
+      "height": 0.02604,
+      "brightness": 0.922,
+      "tint": [
+        1.026,
+        0.994,
+        0.981
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/fish_trap.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1026,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "arm_ring",
+      "sprite": "nesneler/usta_viking/arm_ring.webp",
+      "x": 0.34795,
+      "y": 0.68034,
+      "height": 0.02214,
+      "brightness": 0.989,
+      "tint": [
+        1.037,
+        0.99,
+        0.973
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/arm_ring.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.0,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "sun_compass",
+      "sprite": "nesneler/usta_viking/sun_compass.webp",
+      "x": 0.65884,
+      "y": 0.23047,
+      "height": 0.02604,
+      "brightness": 0.928,
+      "tint": [
+        1.016,
+        0.993,
+        0.992
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/sun_compass.png",
+        "pad": [
+          0.1136,
+          0.0,
+          0.0,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "golden_goblet",
+      "sprite": "nesneler/usta_viking/golden_goblet.webp",
+      "x": 0.83591,
+      "y": 0.69401,
+      "height": 0.02474,
+      "brightness": 0.984,
+      "tint": [
+        1.004,
+        0.993,
+        1.003
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/golden_goblet.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2727,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "felt_boots",
+      "sprite": "nesneler/usta_viking/felt_boots.webp",
+      "x": 0.02471,
+      "y": 0.23763,
+      "height": 0.02474,
+      "brightness": 0.903,
+      "tint": [
+        1.039,
+        0.993,
+        0.968
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/felt_boots.png",
+        "pad": [
+          0.1333,
+          0.0,
+          0.0,
+          0.1316
+        ]
+      }
+    },
+    {
+      "id": "sealskin_pouch",
+      "sprite": "nesneler/usta_viking/sealskin_pouch.webp",
+      "x": 0.51472,
+      "y": 0.8099,
+      "height": 0.02344,
+      "brightness": 0.945,
+      "tint": [
+        1.007,
+        1.0,
+        0.993
+      ],
+      "shadow": 0.34,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/sealskin_pouch.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1562,
+          0.1667
+        ]
+      }
+    },
+    {
+      "id": "leather_map",
+      "sprite": "nesneler/usta_viking/leather_map.webp",
+      "x": 0.92238,
+      "y": 0.70768,
+      "height": 0.02344,
+      "brightness": 0.995,
+      "tint": [
+        1.005,
+        0.995,
+        0.999
+      ],
+      "shadow": 0.37,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/leather_map.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.1905,
+          0.1389
+        ]
+      }
+    },
+    {
+      "id": "cheese_wheel",
+      "sprite": "nesneler/usta_viking/cheese_wheel.webp",
+      "x": 0.58678,
+      "y": 0.7181,
+      "height": 0.02214,
+      "brightness": 0.924,
+      "tint": [
+        1.031,
+        0.991,
+        0.979
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/cheese_wheel.png",
+        "pad": [
+          0.027,
+          0.0,
+          0.0,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "hand_bell",
+      "sprite": "nesneler/usta_viking/hand_bell.webp",
+      "x": 0.7412,
+      "y": 0.29167,
+      "height": 0.02344,
+      "brightness": 0.975,
+      "tint": [
+        1.035,
+        0.996,
+        0.969
+      ],
+      "shadow": 0.36,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/hand_bell.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.2,
+          0.1389
+        ]
+      }
+    },
+    {
+      "id": "iron_key",
+      "sprite": "nesneler/usta_viking/iron_key.webp",
+      "x": 0.89664,
+      "y": 0.57812,
+      "height": 0.02214,
+      "brightness": 0.923,
+      "tint": [
+        0.928,
+        1.014,
+        1.058
+      ],
+      "shadow": 0.33,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/iron_key.png",
+        "pad": [
+          0.0,
+          0.0,
+          0.25,
+          0.1176
+        ]
+      }
+    },
+    {
+      "id": "bird_nest",
+      "sprite": "nesneler/usta_viking/bird_nest.webp",
+      "x": 0.49413,
+      "y": 0.4069,
+      "height": 0.02214,
+      "brightness": 0.897,
+      "tint": [
+        1.074,
+        1.001,
+        0.925
+      ],
+      "shadow": 0.32,
+      "look": {
+        "sprite": "nesneler/usta_viking/look/bird_nest.png",
+        "pad": [
+          0.1389,
+          0.0,
+          0.0,
+          0.1471
+        ]
+      }
+    }
+  ],
+  "peek": {
+    "sprite": "peek/bakan.png",
+    "x": 0.75355,
+    "y": 0.80924,
+    "height": 0.02865
+  },
+  "sceneSize": [
+    6476,
+    2048
+  ],
+  "tiles": {
+    "lo": [
+      {
+        "path": "sahneler/usta_viking/genel.webp",
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "hi": [
+      {
+        "path": "sahneler/usta_viking/game/t_0_0.webp",
+        "rect": [
+          0.0,
+          0.0,
+          0.077208,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_1.webp",
+        "rect": [
+          0.07659,
+          0.0,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_2.webp",
+        "rect": [
+          0.15349,
+          0.0,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_3.webp",
+        "rect": [
+          0.230389,
+          0.0,
+          0.077671,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_4.webp",
+        "rect": [
+          0.307443,
+          0.0,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_5.webp",
+        "rect": [
+          0.384342,
+          0.0,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_6.webp",
+        "rect": [
+          0.461242,
+          0.0,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_7.webp",
+        "rect": [
+          0.538141,
+          0.0,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_8.webp",
+        "rect": [
+          0.61504,
+          0.0,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_9.webp",
+        "rect": [
+          0.691939,
+          0.0,
+          0.077671,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_10.webp",
+        "rect": [
+          0.768993,
+          0.0,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_11.webp",
+        "rect": [
+          0.845893,
+          0.0,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_0_12.webp",
+        "rect": [
+          0.922792,
+          0.0,
+          0.077208,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_0.webp",
+        "rect": [
+          0.0,
+          0.249023,
+          0.077208,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_1.webp",
+        "rect": [
+          0.07659,
+          0.249023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_2.webp",
+        "rect": [
+          0.15349,
+          0.249023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_3.webp",
+        "rect": [
+          0.230389,
+          0.249023,
+          0.077671,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_4.webp",
+        "rect": [
+          0.307443,
+          0.249023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_5.webp",
+        "rect": [
+          0.384342,
+          0.249023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_6.webp",
+        "rect": [
+          0.461242,
+          0.249023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_7.webp",
+        "rect": [
+          0.538141,
+          0.249023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_8.webp",
+        "rect": [
+          0.61504,
+          0.249023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_9.webp",
+        "rect": [
+          0.691939,
+          0.249023,
+          0.077671,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_10.webp",
+        "rect": [
+          0.768993,
+          0.249023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_11.webp",
+        "rect": [
+          0.845893,
+          0.249023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_1_12.webp",
+        "rect": [
+          0.922792,
+          0.249023,
+          0.077208,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_0.webp",
+        "rect": [
+          0.0,
+          0.499023,
+          0.077208,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_1.webp",
+        "rect": [
+          0.07659,
+          0.499023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_2.webp",
+        "rect": [
+          0.15349,
+          0.499023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_3.webp",
+        "rect": [
+          0.230389,
+          0.499023,
+          0.077671,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_4.webp",
+        "rect": [
+          0.307443,
+          0.499023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_5.webp",
+        "rect": [
+          0.384342,
+          0.499023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_6.webp",
+        "rect": [
+          0.461242,
+          0.499023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_7.webp",
+        "rect": [
+          0.538141,
+          0.499023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_8.webp",
+        "rect": [
+          0.61504,
+          0.499023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_9.webp",
+        "rect": [
+          0.691939,
+          0.499023,
+          0.077671,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_10.webp",
+        "rect": [
+          0.768993,
+          0.499023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_11.webp",
+        "rect": [
+          0.845893,
+          0.499023,
+          0.077517,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_2_12.webp",
+        "rect": [
+          0.922792,
+          0.499023,
+          0.077208,
+          0.251953
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_0.webp",
+        "rect": [
+          0.0,
+          0.749023,
+          0.077208,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_1.webp",
+        "rect": [
+          0.07659,
+          0.749023,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_2.webp",
+        "rect": [
+          0.15349,
+          0.749023,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_3.webp",
+        "rect": [
+          0.230389,
+          0.749023,
+          0.077671,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_4.webp",
+        "rect": [
+          0.307443,
+          0.749023,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_5.webp",
+        "rect": [
+          0.384342,
+          0.749023,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_6.webp",
+        "rect": [
+          0.461242,
+          0.749023,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_7.webp",
+        "rect": [
+          0.538141,
+          0.749023,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_8.webp",
+        "rect": [
+          0.61504,
+          0.749023,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_9.webp",
+        "rect": [
+          0.691939,
+          0.749023,
+          0.077671,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_10.webp",
+        "rect": [
+          0.768993,
+          0.749023,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_11.webp",
+        "rect": [
+          0.845893,
+          0.749023,
+          0.077517,
+          0.250977
+        ]
+      },
+      {
+        "path": "sahneler/usta_viking/game/t_3_12.webp",
+        "rect": [
+          0.922792,
+          0.749023,
+          0.077208,
+          0.250977
+        ]
+      }
+    ]
+  },
+  "master": {
+    "trayWindow": 6,
+    "grid": [
+      13,
+      4
+    ],
+    "card": "sahneler/usta_viking/kart.webp"
+  }
+}
